@@ -10,7 +10,7 @@ sells:
   - Molds and releases
   - Polymers and resins
   - Reinforcement
-items_priced: 5
+items_priced: 7
 visited: false
 updated: 2026-12-30
 tags:

@@ -42,3 +42,9 @@
 .sc-actions{display:flex;gap:8px;flex-wrap:wrap;margin:8px 0}.sc button.sc-link{background:none;box-shadow:none;border:0;color:var(--text-faint);padding:4px 0;font-size:.85em;text-decoration:underline}
 .sc-clock{font-size:3.4em;font-weight:600;font-variant-numeric:tabular-nums;line-height:1.1;text-align:center;margin:.1em 0}
 .calc{--file-line-width:900px}.calc .metadata-container{display:none!important}
+/* Master sheet */
+.wide-sheet{--file-line-width:1500px}.wide-sheet .metadata-container{display:none!important}
+.sc-master .sc-actions{align-items:center}.sc-master .sc-actions span{color:var(--text-muted);font-size:.9em}
+.sc-master .sc-scroll{max-height:75vh;overflow:auto;border:1px solid var(--sc-line);border-radius:10px}.sc-master table{border:0!important;font-size:.88em}
+.sc-master th{position:sticky;top:0;z-index:1;background:var(--table-header-background,var(--background-secondary))}.sc-master th button{all:unset;cursor:pointer;font-weight:600;white-space:nowrap}.sc-master th button:focus-visible{outline:2px solid var(--interactive-accent)}
+.sc-master td.c-price,.sc-master td.c-shipping,.sc-master td.c-total,.sc-master td.c-each,.sc-master td.c-checked{white-space:nowrap}.sc-master td.c-item{min-width:210px}

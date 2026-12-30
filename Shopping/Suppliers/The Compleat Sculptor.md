@@ -10,7 +10,7 @@ sells:
   - Polymers and resins
   - Safety gear
   - Stone
-items_priced: 7
+items_priced: 8
 visited: false
 updated: 2026-12-30
 tags:

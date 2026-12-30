@@ -5,7 +5,7 @@ best_for: Urethane casting resin
 website: "https://www.specialtyresin.com"
 sells:
   - Polymers and resins
-items_priced: 1
+items_priced: 2
 visited: false
 updated: 2026-12-30
 tags:

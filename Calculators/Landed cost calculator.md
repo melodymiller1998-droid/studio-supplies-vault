@@ -14,13 +14,11 @@ cssclasses:
 tags:
   - calculator
 ---
-> [!calc] Change the numbers in **Properties** above.
+Up to four offers, with tax, shipping, driving and leftovers.
 
-| | Total | Per lb |
-|---|---|---|
-| Online | $`= round(this.online_price * (1 + this.tax_percent/100) + this.online_shipping, 2)` | $`= round((this.online_price * (1 + this.tax_percent/100) + this.online_shipping) / this.pounds, 2)` |
-| Local | $`= round(this.local_price * (1 + this.tax_percent/100) + this.round_trip_miles * this.cost_per_mile, 2)` | $`= round((this.local_price * (1 + this.tax_percent/100) + this.round_trip_miles * this.cost_per_mile) / this.pounds, 2)` |
+```datacorejsx
+const { Landed } = await dc.require("Scripts/tools.jsx");
+return Landed;
+```
 
-**Cheaper:** `= choice(this.online_price * (1 + this.tax_percent/100) + this.online_shipping < this.local_price * (1 + this.tax_percent/100) + this.round_trip_miles * this.cost_per_mile, "Online", "Local")`
-
-**Don't know the shipping?** See the guesses in [[Prices and shipping]].
+**Read:** [[Prices and shipping]] · [[Prices.base]]

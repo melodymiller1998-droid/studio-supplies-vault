@@ -17,7 +17,7 @@ sells:
   - Silicone
   - Steel and armatures
   - Wood
-items_priced: 20
+items_priced: 31
 visited: false
 updated: 2026-12-30
 tags:

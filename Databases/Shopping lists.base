@@ -1,6 +1,6 @@
 filters:
   and:
-    - 'type == "shopping-list"'
+    - type == "shopping-list"
 properties:
   file.name:
     displayName: List

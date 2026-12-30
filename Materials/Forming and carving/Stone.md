@@ -62,7 +62,7 @@ Some soapstone contains [asbestos minerals](https://media.clemson.edu/research/o
 The [MARBLE/marble symposium](https://marbleinst.org/suppliers/) runs carving sessions in Marble, CO, and lists Denver tool suppliers.
 
 ## Buying
-Boulders are landscape stone: check for cracks and bring help. Not listed: soapstone, because I found no US seller showing an asbestos test. Colorado Alabaster Supply in Fort Collins (970-221-0723) may be closed, so call. Countertop shops often give away marble offcuts; leave "quartz" alone, as it is extremely high in silica.
+Boulders are landscape stone: check for cracks and bring help. For soapstone, Sculpture Supply says its lemon green block is certified asbestos-free, but it was out of stock on Dec 30. That is the seller's claim, so ask for the lab test. Colorado Alabaster Supply in Fort Collins (970-221-0723) may be closed, so call. Countertop shops often give away marble offcuts; leave "quartz" alone, as it is extremely high in silica.
 
 ![[Prices.base#Stone]]
 

@@ -48,7 +48,7 @@ const Text = ({ s, set, k, label }) => <Row label={label}><input type="text" val
 const Panel = ({ title, children }) => <section className="sc-panel">{title && <h4>{title}</h4>}{children}</section>;
 const App = ({ children, reset }) => <div className="sc">{children}{reset && <button className="sc-link" onClick={reset}>Reset to defaults</button>}</div>;
 const Big = ({ items }) => <div className="sc-big">{items.filter(Boolean).map(([l, v, sub]) => <div><small>{l}</small><b>{v}</b>{sub && <i>{sub}</i>}</div>)}</div>;
-const Table = ({ head, rows }) => <div className="sc-scroll"><table>{head && <thead><tr>{head.map(h => <th>{h}</th>)}</tr></thead>}<tbody>{rows.filter(Boolean).map(r => <tr>{r.map(c => <td>{c}</td>)}</tr>)}</tbody></table></div>;
+const Table = ({ head, rows }) => <div className="sc-scroll"><table>{head && <thead><tr>{head.map(x => <th>{x}</th>)}</tr></thead>}<tbody>{rows.filter(Boolean).map(r => <tr>{r.map(c => <td>{c}</td>)}</tr>)}</tbody></table></div>;
 const Notes = ({ items }) => { const l = items.filter(Boolean); return l.length ? <ul className="sc-notes">{l.map(([kind, t]) => <li className={kind}><b>{{ stop: "Stop", warn: "Watch", tip: "Tip", ok: "Good" }[kind]}</b> {t}</li>)}</ul> : null; };
 const Bars = ({ rows, fmt }) => { const mx = Math.max(...rows.map(r => r[1]), 1e-9); return <div className="sc-bars">{rows.map(([l, v]) => <div><span>{l}</span><i style={{ width: Math.max(1, v / mx * 100) * .55 + "%" }} /><b>{fmt ? fmt(v) : v}</b></div>)}</div>; };
 const Go = ({ to, children }) => <a className="internal-link" onClick={e => { e.preventDefault(); A.workspace.openLinkText(to, "", e.ctrlKey || e.metaKey); }}>{children ?? to}</a>;

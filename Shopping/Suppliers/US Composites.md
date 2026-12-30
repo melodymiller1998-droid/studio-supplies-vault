@@ -6,7 +6,7 @@ website: "https://www.uscomposites.com"
 sells:
   - Polymers and resins
   - Reinforcement
-items_priced: 5
+items_priced: 6
 visited: false
 updated: 2026-12-30
 tags:

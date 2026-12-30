@@ -9,8 +9,11 @@ cssclasses:
 tags:
   - calculator
 ---
-> [!calc] Change the numbers in **Properties** above.
+How big to make it, and whether it fits the kiln.
 
-**Make it `= round(this.finished_size_in / (1 - this.shrinkage_percent/100), 1)` in tall** to finish at `= this.finished_size_in` in.
+```datacorejsx
+const { Clay } = await dc.require("Scripts/tools.jsx");
+return Clay;
+```
 
-Use the shrinkage on the clay's label. Grogged sculpture clays run about 7-8%; porcelain can pass 12%. **More:** [[Clay and wax]]
+**Read:** [[Clay and wax]] · [[Clay minerals and firing]]

@@ -15,6 +15,7 @@ tags:
 
 ## Later, if a project needs it
 - [ ] [[Optipozz metakaolin, 50 lb (Optipozz)|Optipozz metakaolin, 50 lb]]: **$117.85**, [[Optipozz]] ([page](https://www.optipozz.com/shop/)). Cheapest per pound, if you'll use it within a year or so.
+- [ ] [[VCAS white pozzolan, 50 lb (Sculpture Supply)|VCAS white pozzolan, 50 lb]]: **$128.21** with my shipping guess, [[Sculpture Supply]] ([page](https://sculpturesupply.com/products/vcas-160-pozzolan)). Does the same job as metakaolin. Ask the bag weight and shipping.
 - [ ] [[Opticast kaolin, 1 lb (Rocky Mountain Clay)|Opticast kaolin, 1 lb]]: **$1.46**, [[Rocky Mountain Clay]] ([page](https://rockymountainclay.com/products/opticast-kaolin)). Cheapest local kaolin to try roasting.
 - [ ] [[Grolleg kaolin, 1 lb (Rocky Mountain Clay)|Grolleg kaolin, 1 lb]]: **$2.73**, [[Rocky Mountain Clay]] ([page](https://rockymountainclay.com/collections/raw-materials)). Whitest local kaolin to roast, or for porcelain slip.
 - [ ] [[White high-reactivity metakaolin (ask the bag size) (Concrete Countertop Supply)|White high-reactivity metakaolin (ask the bag size)]]: **$128.24**, [[Concrete Countertop Supply]] ([page](https://concretecountertopsupply.com/metakaolin-PowerPozz-white/)). Ask the bag size first.

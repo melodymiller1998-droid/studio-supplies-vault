@@ -5,7 +5,7 @@ best_for: Aluminum wire
 website: "https://www.artsupplywarehouse.com"
 sells:
   - Steel and armatures
-items_priced: 1
+items_priced: 2
 visited: false
 updated: 2026-12-30
 tags:
