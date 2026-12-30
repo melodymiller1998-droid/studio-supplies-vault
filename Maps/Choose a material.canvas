@@ -1,266 +1,36 @@
 {
- "nodes": [
-  {
-   "id": "s",
-   "type": "text",
-   "text": "## Will it live outside?",
-   "x": 420,
-   "y": 0,
-   "width": 320,
-   "height": 80,
-   "color": "3"
-  },
-  {
-   "id": "in",
-   "type": "text",
-   "text": "### Indoors\nWhat matters most?",
-   "x": 60,
-   "y": 180,
-   "width": 280,
-   "height": 100,
-   "color": "6"
-  },
-  {
-   "id": "out",
-   "type": "text",
-   "text": "### Outdoors\nHow big?",
-   "x": 860,
-   "y": 180,
-   "width": 280,
-   "height": 100,
-   "color": "6"
-  },
-  {
-   "id": "a",
-   "type": "text",
-   "text": "**Cheap, white, sharp**\nPlain Denscal",
-   "x": -180,
-   "y": 360,
-   "width": 270,
-   "height": 90,
-   "color": "4"
-  },
-  {
-   "id": "fa",
-   "type": "file",
-   "file": "Recipes/Plain Denscal cast.md",
-   "x": -180,
-   "y": 510,
-   "width": 270,
-   "height": 320
-  },
-  {
-   "id": "b",
-   "type": "text",
-   "text": "**Tougher**\nPlaster with acrylic",
-   "x": 120,
-   "y": 360,
-   "width": 270,
-   "height": 90,
-   "color": "4"
-  },
-  {
-   "id": "fb",
-   "type": "file",
-   "file": "Recipes/DIY Jesmonite, indoor.md",
-   "x": 120,
-   "y": 510,
-   "width": 270,
-   "height": 320
-  },
-  {
-   "id": "d",
-   "type": "text",
-   "text": "**Looks like marble**\nScagliola",
-   "x": 420,
-   "y": 360,
-   "width": 270,
-   "height": 90,
-   "color": "4"
-  },
-  {
-   "id": "fd",
-   "type": "file",
-   "file": "Recipes/Scagliola.md",
-   "x": 420,
-   "y": 510,
-   "width": 270,
-   "height": 320
-  },
-  {
-   "id": "e",
-   "type": "text",
-   "text": "**Small and quick**\nFast cement",
-   "x": 740,
-   "y": 360,
-   "width": 270,
-   "height": 90,
-   "color": "4"
-  },
-  {
-   "id": "fe",
-   "type": "file",
-   "file": "Recipes/Fast outdoor cement.md",
-   "x": 740,
-   "y": 510,
-   "width": 270,
-   "height": 320
-  },
-  {
-   "id": "g",
-   "type": "text",
-   "text": "**Thin, strong shell**\nGFRC",
-   "x": 1040,
-   "y": 360,
-   "width": 270,
-   "height": 90,
-   "color": "4"
-  },
-  {
-   "id": "fg",
-   "type": "file",
-   "file": "Recipes/Outdoor GFRC.md",
-   "x": 1040,
-   "y": 510,
-   "width": 270,
-   "height": 320
-  },
-  {
-   "id": "h",
-   "type": "text",
-   "text": "**Huge and light**\nFoam with cement skin",
-   "x": 1340,
-   "y": 360,
-   "width": 270,
-   "height": 90,
-   "color": "4"
-  },
-  {
-   "id": "fh",
-   "type": "file",
-   "file": "Materials/Forming and carving/Foam.md",
-   "x": 1340,
-   "y": 510,
-   "width": 270,
-   "height": 320
-  },
-  {
-   "id": "no",
-   "type": "text",
-   "text": "**Not outdoors:** plaster, acrylic plaster, joint compound, ordinary drywall mesh in cement.",
-   "x": 420,
-   "y": 900,
-   "width": 420,
-   "height": 90,
-   "color": "1"
-  }
- ],
- "edges": [
-  {
-   "id": "e0",
-   "fromNode": "s",
-   "fromSide": "bottom",
-   "toNode": "in",
-   "toSide": "top",
-   "label": "No"
-  },
-  {
-   "id": "e1",
-   "fromNode": "s",
-   "fromSide": "bottom",
-   "toNode": "out",
-   "toSide": "top",
-   "label": "Yes"
-  },
-  {
-   "id": "e2",
-   "fromNode": "in",
-   "fromSide": "bottom",
-   "toNode": "a",
-   "toSide": "top",
-   "label": "Cost"
-  },
-  {
-   "id": "e3",
-   "fromNode": "a",
-   "fromSide": "bottom",
-   "toNode": "fa",
-   "toSide": "top"
-  },
-  {
-   "id": "e4",
-   "fromNode": "in",
-   "fromSide": "bottom",
-   "toNode": "b",
-   "toSide": "top",
-   "label": "Knocks"
-  },
-  {
-   "id": "e5",
-   "fromNode": "b",
-   "fromSide": "bottom",
-   "toNode": "fb",
-   "toSide": "top"
-  },
-  {
-   "id": "e6",
-   "fromNode": "in",
-   "fromSide": "bottom",
-   "toNode": "d",
-   "toSide": "top",
-   "label": "Looks"
-  },
-  {
-   "id": "e7",
-   "fromNode": "d",
-   "fromSide": "bottom",
-   "toNode": "fd",
-   "toSide": "top"
-  },
-  {
-   "id": "e8",
-   "fromNode": "out",
-   "fromSide": "bottom",
-   "toNode": "e",
-   "toSide": "top",
-   "label": "Under 1 ft"
-  },
-  {
-   "id": "e9",
-   "fromNode": "e",
-   "fromSide": "bottom",
-   "toNode": "fe",
-   "toSide": "top"
-  },
-  {
-   "id": "e10",
-   "fromNode": "out",
-   "fromSide": "bottom",
-   "toNode": "g",
-   "toSide": "top",
-   "label": "1-4 ft"
-  },
-  {
-   "id": "e11",
-   "fromNode": "g",
-   "fromSide": "bottom",
-   "toNode": "fg",
-   "toSide": "top"
-  },
-  {
-   "id": "e12",
-   "fromNode": "out",
-   "fromSide": "bottom",
-   "toNode": "h",
-   "toSide": "top",
-   "label": "Over 4 ft"
-  },
-  {
-   "id": "e13",
-   "fromNode": "h",
-   "fromSide": "bottom",
-   "toNode": "fh",
-   "toSide": "top"
-  }
- ]
+	"nodes":[
+		{"id":"s","type":"text","text":"## Will it live outside?","x":420,"y":0,"width":320,"height":80,"color":"3"},
+		{"id":"in","type":"text","text":"### Indoors\nWhat matters most?","x":60,"y":180,"width":280,"height":100,"color":"6"},
+		{"id":"out","type":"text","text":"### Outdoors\nHow big?","x":860,"y":180,"width":280,"height":100,"color":"6"},
+		{"id":"a","type":"text","text":"**Cheap, white, sharp**\nPlain Denscal","x":-180,"y":360,"width":270,"height":90,"color":"4"},
+		{"id":"fa","type":"file","file":"Recipes/Plain Denscal cast.md","x":-180,"y":510,"width":270,"height":320},
+		{"id":"b","type":"text","text":"**Tougher**\nPlaster with acrylic","x":120,"y":360,"width":270,"height":90,"color":"4"},
+		{"id":"fb","type":"file","file":"Recipes/DIY Jesmonite, indoor.md","x":120,"y":510,"width":270,"height":320},
+		{"id":"d","type":"text","text":"**Looks like marble**\nScagliola","x":420,"y":360,"width":270,"height":90,"color":"4"},
+		{"id":"fd","type":"file","file":"Recipes/Scagliola.md","x":420,"y":510,"width":270,"height":320},
+		{"id":"e","type":"text","text":"**Small and quick**\nFast cement","x":740,"y":360,"width":270,"height":90,"color":"4"},
+		{"id":"fe","type":"file","file":"Recipes/Fast outdoor cement.md","x":740,"y":510,"width":270,"height":320},
+		{"id":"g","type":"text","text":"**Thin, strong shell**\nGFRC","x":1040,"y":360,"width":270,"height":90,"color":"4"},
+		{"id":"fg","type":"file","file":"Recipes/Outdoor GFRC.md","x":1040,"y":510,"width":270,"height":320},
+		{"id":"h","type":"text","text":"**Huge and light**\nFoam with cement skin","x":1340,"y":360,"width":270,"height":90,"color":"4"},
+		{"id":"fh","type":"file","file":"Materials/Forming and carving/Foam.md","x":1340,"y":510,"width":270,"height":320},
+		{"id":"no","type":"text","text":"**Not outdoors:** plaster, acrylic plaster, joint compound, ordinary drywall mesh in cement.","x":420,"y":900,"width":420,"height":90,"color":"1"}
+	],
+	"edges":[
+		{"id":"e0","fromNode":"s","fromSide":"bottom","toNode":"in","toSide":"top","label":"No"},
+		{"id":"e1","fromNode":"s","fromSide":"bottom","toNode":"out","toSide":"top","label":"Yes"},
+		{"id":"e2","fromNode":"in","fromSide":"bottom","toNode":"a","toSide":"top","label":"Cost"},
+		{"id":"e3","fromNode":"a","fromSide":"bottom","toNode":"fa","toSide":"top"},
+		{"id":"e4","fromNode":"in","fromSide":"bottom","toNode":"b","toSide":"top","label":"Knocks"},
+		{"id":"e5","fromNode":"b","fromSide":"bottom","toNode":"fb","toSide":"top"},
+		{"id":"e6","fromNode":"in","fromSide":"bottom","toNode":"d","toSide":"top","label":"Looks"},
+		{"id":"e7","fromNode":"d","fromSide":"bottom","toNode":"fd","toSide":"top"},
+		{"id":"e8","fromNode":"out","fromSide":"bottom","toNode":"e","toSide":"top","label":"Under 1 ft"},
+		{"id":"e9","fromNode":"e","fromSide":"bottom","toNode":"fe","toSide":"top"},
+		{"id":"e10","fromNode":"out","fromSide":"bottom","toNode":"g","toSide":"top","label":"1-4 ft"},
+		{"id":"e11","fromNode":"g","fromSide":"bottom","toNode":"fg","toSide":"top"},
+		{"id":"e12","fromNode":"out","fromSide":"bottom","toNode":"h","toSide":"top","label":"Over 4 ft"},
+		{"id":"e13","fromNode":"h","fromSide":"bottom","toNode":"fh","toSide":"top"}
+	]
 }

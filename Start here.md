@@ -58,6 +58,8 @@ group by heading
 hide backlink
 ```
 
+**Phone:** [[Sync with phone]]
+
 ## Drawings
 [[Waste mold steps.excalidraw|Waste mold]] · [[Mesh shell layers.excalidraw|Mesh shell]] · [[GFRC shell layers.excalidraw|Outdoor shell]] · [[Brush-on silicone mold.excalidraw|Silicone mold]] · [[Two-part block mold.excalidraw|Block mold]] · [[Undercuts and parting lines.excalidraw|Undercuts]] · [[Armature anatomy.excalidraw|Armature]]
 
