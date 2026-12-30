@@ -1,7 +1,7 @@
 ---
 type: calculator
 solves: How big to make it
-finished_size_in: 10
+finished_size_in: 20
 shrinkage_percent: 8
 updated: 2026-12-30
 cssclasses:
