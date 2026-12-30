@@ -2,7 +2,7 @@
 type: product
 item: Magic Sculpt putty, about 1.4 lb
 category: Polymers and resins
-group: Putties
+group: Resins
 lists:
   - Polymers and resins
 price: 25.35

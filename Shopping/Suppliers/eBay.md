@@ -6,7 +6,7 @@ website: "https://www.ebay.com"
 sells:
   - Grinders and abrasives
   - Kaolin and metakaolin
-items_priced: 2
+items_priced: 3
 visited: false
 updated: 2026-12-30
 tags:

@@ -2,7 +2,7 @@
 type: product
 item: Wood pellets for sawdust, 40 lb
 category: Sand and aggregates
-group: Lightweight
+group: Lightweight and mineral
 lists:
   - Sand and aggregates
 price: 7.33

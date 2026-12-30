@@ -2,7 +2,7 @@
 type: product
 item: duoMatrix-G liquid, 9.7 lb (plaster separate)
 category: Gypsum
-group: Acrylic plaster systems
+group: Plaster and additives
 lists:
   - Gypsum
 price: 102.98

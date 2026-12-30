@@ -5,7 +5,7 @@ best_for: Scale
 website: "https://sculpturesupply.com"
 sells:
   - Safety gear
-items_priced: 1
+items_priced: 7
 visited: false
 updated: 2026-12-30
 tags:

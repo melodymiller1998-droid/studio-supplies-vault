@@ -2,7 +2,7 @@
 type: product
 item: School glue, 1 gal (washable)
 category: Polymers and resins
-group: Glues
+group: Acrylics, glues and fillers
 lists:
   - Polymers and resins
 price: 17.97

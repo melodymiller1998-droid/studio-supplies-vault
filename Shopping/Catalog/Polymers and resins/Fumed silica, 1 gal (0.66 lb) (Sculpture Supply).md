@@ -2,7 +2,7 @@
 type: product
 item: Fumed silica, 1 gal (0.66 lb)
 category: Polymers and resins
-group: Fillers
+group: Acrylics, glues and fillers
 lists:
   - Polymers and resins
 price: 32.95

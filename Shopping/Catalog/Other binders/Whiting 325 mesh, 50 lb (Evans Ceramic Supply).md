@@ -2,7 +2,7 @@
 type: product
 item: Whiting 325 mesh, 50 lb
 category: Other binders
-group: Lime
+group: Lime, magnesia and others
 lists:
   - Other binders
 price: 25.0

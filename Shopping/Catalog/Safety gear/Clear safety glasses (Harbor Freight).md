@@ -2,7 +2,7 @@
 type: product
 item: Clear safety glasses
 category: Safety gear
-group: Eyes and skin
+group: Lungs, eyes and hands
 lists:
   - Safety gear
 price: 2.99

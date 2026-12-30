@@ -2,7 +2,7 @@
 type: product
 item: Titebond wood glue, 1 gal
 category: Polymers and resins
-group: Glues
+group: Acrylics, glues and fillers
 lists:
   - Polymers and resins
 price: 37.25

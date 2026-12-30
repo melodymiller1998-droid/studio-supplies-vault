@@ -70,7 +70,7 @@ Wear goggles and gloves: lime is caustic.
 | Substitute | Good for | Limit |
 |---|---|---|
 | Silica fume | Strength | Grey; very fine, hazardous dust |
-| White glass pozzolan (VCAS) | White GFRC | Sold by concrete-countertop shops |
+| White glass pozzolan (VCAS) | White GFRC | [Sculpture Supply](https://sculpturesupply.com/products/vcas-160-pozzolan) lists it at $53.50 (Dec 30), about 50 lb. Ask for shipping |
 | Pumice powder | Mild effect, sold locally | Slow and weaker |
 | Leave it out | Simple, painted work | More bloom. Use 100% cement and a longer damp cure |
 

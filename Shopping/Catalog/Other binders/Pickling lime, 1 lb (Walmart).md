@@ -2,7 +2,7 @@
 type: product
 item: Pickling lime, 1 lb
 category: Other binders
-group: Lime
+group: Lime, magnesia and others
 lists:
   - Other binders
 price: 9.9

@@ -2,7 +2,7 @@
 type: product
 item: Ultracal 30, 50 lb (remaining stock)
 category: Gypsum
-group: Plaster
+group: Plaster and additives
 lists:
   - Gypsum
 price: 43.0

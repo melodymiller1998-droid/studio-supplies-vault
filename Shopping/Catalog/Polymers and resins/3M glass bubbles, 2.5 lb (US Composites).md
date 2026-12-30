@@ -2,7 +2,7 @@
 type: product
 item: 3M glass bubbles, 2.5 lb
 category: Polymers and resins
-group: Fillers
+group: Acrylics, glues and fillers
 lists:
   - Polymers and resins
 price: 44.75

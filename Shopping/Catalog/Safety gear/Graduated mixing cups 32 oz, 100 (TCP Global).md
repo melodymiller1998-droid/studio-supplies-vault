@@ -2,7 +2,7 @@
 type: product
 item: Graduated mixing cups 32 oz, 100
 category: Safety gear
-group: Mixing
+group: Measuring and mixing
 lists:
   - Safety gear
 price: 59.99

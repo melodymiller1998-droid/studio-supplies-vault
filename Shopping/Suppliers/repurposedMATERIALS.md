@@ -6,7 +6,7 @@ where: 1005 S 120th St, Lafayette
 website: "https://www.repurposedmaterialsinc.com/Denver-Location-Product-Inventory"
 sells:
   - Reinforcement
-items_priced: 1
+items_priced: 2
 visited: false
 updated: 2026-12-30
 tags:

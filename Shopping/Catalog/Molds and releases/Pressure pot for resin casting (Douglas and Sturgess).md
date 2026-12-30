@@ -2,7 +2,7 @@
 type: product
 item: Pressure pot for resin casting
 category: Molds and releases
-group: Equipment
+group: Other mold materials
 lists:
   - Molds and releases
 price: 585.65

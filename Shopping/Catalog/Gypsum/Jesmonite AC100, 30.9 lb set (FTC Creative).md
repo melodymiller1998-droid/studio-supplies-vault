@@ -2,7 +2,7 @@
 type: product
 item: Jesmonite AC100, 30.9 lb set
 category: Gypsum
-group: Acrylic plaster systems
+group: Plaster and additives
 lists:
   - Gypsum
 price: 207.5

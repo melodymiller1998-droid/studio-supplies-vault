@@ -5,7 +5,7 @@ best_for: Lime putty, rare pigments
 website: "https://www.naturalpigments.com"
 sells:
   - Other binders
-items_priced: 1
+items_priced: 2
 visited: false
 updated: 2026-12-30
 tags:

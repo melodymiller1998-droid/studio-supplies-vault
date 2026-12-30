@@ -2,7 +2,7 @@
 type: product
 item: Dynaplast alpha plaster, 10 lb
 category: Gypsum
-group: Plaster
+group: Plaster and additives
 lists:
   - Gypsum
 price: 13.25

@@ -12,7 +12,7 @@ sells:
   - Polymers and resins
   - Steel and armatures
   - Wood
-items_priced: 9
+items_priced: 15
 visited: false
 updated: 2026-12-30
 tags:

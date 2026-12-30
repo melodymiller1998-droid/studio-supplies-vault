@@ -2,7 +2,7 @@
 type: product
 item: Sodium silicate, 1 qt
 category: Other binders
-group: Silicates
+group: Lime, magnesia and others
 lists:
   - Other binders
 price: 11.67

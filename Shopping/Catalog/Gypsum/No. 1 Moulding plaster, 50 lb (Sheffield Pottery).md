@@ -2,7 +2,7 @@
 type: product
 item: No. 1 Moulding plaster, 50 lb
 category: Gypsum
-group: Plaster
+group: Plaster and additives
 lists:
   - Gypsum
 price: 27.5

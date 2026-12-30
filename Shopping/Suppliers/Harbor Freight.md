@@ -8,7 +8,7 @@ sells:
   - Foam
   - Grinders and abrasives
   - Safety gear
-items_priced: 5
+items_priced: 6
 visited: false
 updated: 2026-12-30
 tags:

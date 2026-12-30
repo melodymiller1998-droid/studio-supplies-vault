@@ -2,7 +2,7 @@
 type: product
 item: Silica-free skin-safe alginate, 1 lb
 category: Molds and releases
-group: Alginate
+group: Other mold materials
 lists:
   - Molds and releases
 price: 10.95

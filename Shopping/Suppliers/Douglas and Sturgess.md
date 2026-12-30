@@ -14,7 +14,7 @@ sells:
   - Pigments
   - Polymers and resins
   - Reinforcement
-items_priced: 18
+items_priced: 22
 visited: false
 updated: 2026-12-30
 tags:

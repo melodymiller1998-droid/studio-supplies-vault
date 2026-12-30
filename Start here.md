@@ -15,16 +15,23 @@ tags:
 > - [[Material map.canvas|Material map]]Everything on one board
 > - [[Chemistry map.canvas|Chemistry map]]Why things harden
 
-## Calculators
+## Calculators and tools
 > [!tiles]
-> - [[Plaster batch calculator|Plaster]]Grams for a mold
-> - [[GFRC batch calculator|GFRC]]Whole cement mix
-> - [[Silicone calculator|Silicone]]Pounds and cost
+> - [[Plaster batch calculator|Plaster]]Any mold, wall or skin
+> - [[GFRC batch calculator|GFRC]]Coats, weight, cost
+> - [[Silicone calculator|Silicone]]Kits and cure problems
+> - [[Resin calculator|Resin]]Part A, B and filler
 > - [[Acrylic calculator|Acrylic]]Tough plaster
-> - [[Plasticizer calculator|Plasticizer]]Dose and new water
-> - [[Metakaolin roasting calculator|Metakaolin]]Is it roasted?
-> - [[Clay shrinkage calculator|Clay shrinkage]]How big to model
-> - [[Landed cost calculator|Real cost]]Online or local?
+> - [[Plasticizer calculator|Plasticizer]]Dose and test tiles
+> - [[Pigment test calculator|Pigment]]Color test tiles
+> - [[Clay shrinkage calculator|Clay]]How big to model
+> - [[Metakaolin roasting calculator|Metakaolin]]Plan and check a roast
+> - [[Enlarging calculator|Enlarging]]Small model to big
+> - [[Will it stand|Will it stand?]]Tipping and rods
+> - [[Drying tracker|Drying]]Safe to seal yet?
+> - [[Studio timer|Timer]]Record a set time
+> - [[Unit converter|Units]]Convert anything
+> - [[Landed cost calculator|Real cost]]Compare offers
 
 ## Materials
 ![[Materials.base#Gallery]]
@@ -34,6 +41,8 @@ tags:
 
 ## Shopping
 > [!tiles]
+> - [[Master sheet|Master sheet]]Every material, one table
+> - [[Shopping trip|Shopping trip]]Build a list by store
 > - [[Prices.base|All prices]]Tables you can filter
 > - [[Shopping lists.base|Shopping lists]]One per category
 > - [[Suppliers.base|Suppliers]]Phone, distance, traps

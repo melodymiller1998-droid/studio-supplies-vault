@@ -2,7 +2,7 @@
 type: product
 item: Type III dental stone, 50 lb
 category: Gypsum
-group: Plaster
+group: Plaster and additives
 lists:
   - Gypsum
 price: 53.74

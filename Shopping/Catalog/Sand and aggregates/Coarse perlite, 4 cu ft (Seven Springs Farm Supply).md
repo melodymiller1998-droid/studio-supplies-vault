@@ -2,7 +2,7 @@
 type: product
 item: Coarse perlite, 4 cu ft
 category: Sand and aggregates
-group: Lightweight
+group: Lightweight and mineral
 lists:
   - Sand and aggregates
 price: 21.9

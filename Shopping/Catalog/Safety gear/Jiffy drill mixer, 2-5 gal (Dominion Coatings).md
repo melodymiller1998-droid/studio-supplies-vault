@@ -2,7 +2,7 @@
 type: product
 item: Jiffy drill mixer, 2-5 gal
 category: Safety gear
-group: Mixing
+group: Measuring and mixing
 lists:
   - Safety gear
 price: 58.0

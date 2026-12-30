@@ -2,7 +2,7 @@
 type: product
 item: Type S hydrated lime, 50 lb
 category: Other binders
-group: Lime
+group: Lime, magnesia and others
 lists:
   - Other binders
 price: 29.95

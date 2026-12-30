@@ -6,7 +6,7 @@ where: Connecticut
 website: "https://atlaspreservation.com"
 sells:
   - Cement and GFRC
-items_priced: 1
+items_priced: 2
 visited: false
 updated: 2026-12-30
 tags:

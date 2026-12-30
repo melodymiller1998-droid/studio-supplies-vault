@@ -2,7 +2,7 @@
 type: product
 item: N95 dust masks, 20
 category: Safety gear
-group: Breathing
+group: Lungs, eyes and hands
 lists:
   - Safety gear
 price: 22.46

@@ -12,7 +12,7 @@ sells:
   - Molds and releases
   - Polymers and resins
   - Silicone
-items_priced: 23
+items_priced: 25
 visited: false
 updated: 2026-12-30
 tags:
