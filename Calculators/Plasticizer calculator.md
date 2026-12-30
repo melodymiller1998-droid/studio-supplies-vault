@@ -12,12 +12,11 @@ cssclasses:
 tags:
   - calculator
 ---
-> [!calc] Change the numbers in **Properties** above.
+Dose, new water, and a test ladder.
 
-| Weigh out | Amount |
-|---|---|
-| **Plasticizer** | **`= round(this.binder_g * this.dose_percent/100, 2)` g** |
-| **Water** | **`= round(this.binder_g * this.normal_water_percent/100 * (1 - this.water_cut_percent/100))` g** instead of `= round(this.binder_g * this.normal_water_percent/100)` g |
-| Cost of this dose | $`= round(this.binder_g * this.dose_percent/100 / 454 * this.price_per_lb, 2)` |
+```datacorejsx
+const { Plasticizer } = await dc.require("Scripts/mixes.jsx");
+return Plasticizer;
+```
 
-**Start at:** Melment 0.25%. PCE powder 0.1%. Go up by small steps and stay under the maker's limit. **More:** [[Plasticizers]]
+**Read:** [[Plasticizers]] · [[How plasticizers work]]

@@ -8,13 +8,11 @@
 .markdown-rendered th{background:var(--studio-soft)}
 .callout[data-callout="calc"]{--callout-color:#a4552f;--callout-icon:lucide-calculator}
 .calc .markdown-rendered table td{font-size:1.1em;padding:.5em .8em}
-.calc .metadata-container{background:var(--studio-soft);border:1px solid var(--studio-line);border-radius:10px;padding:10px}
 /* Start here */
 .dashboard{--file-line-width:1100px}
 .dashboard .inline-title,.dashboard .metadata-container{display:none!important}
 .inline-title{color:var(--studio-a)}
 .canvas-node .metadata-container{display:none!important}
-.canvas-node .calc .metadata-container{display:block!important}
 .dashboard .callout[data-callout="tiles"]{background:none;border:0;padding:0;mix-blend-mode:normal}
 .dashboard .callout[data-callout="tiles"]>.callout-title{display:none}
 .dashboard .callout[data-callout="tiles"]>.callout-content>ul{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px;padding:0;margin:0;list-style:none}
@@ -22,3 +20,25 @@
 .dashboard .callout[data-callout="tiles"] li::marker{content:""}
 .dashboard .callout[data-callout="tiles"] li .list-bullet,.dashboard .callout[data-callout="tiles"] li .list-collapse-indicator{display:none}
 .dashboard .callout[data-callout="tiles"] li a{display:block;font-weight:600;font-size:1.12em;text-decoration:none;color:var(--studio-a)}
+/* Calculators */
+.sc{--sc-line:var(--ox-line,var(--background-modifier-border));font-size:.95em}
+.sc-cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,330px),1fr));gap:12px}
+.sc-panel{background:var(--studio-soft);border:1px solid var(--sc-line);border-radius:12px;padding:12px 14px;margin:0 0 12px}
+.sc-panel h4{margin:0 0 8px;font-size:1.05em}
+.sc-panel p{margin:.4em 0;color:var(--text-muted);font-size:.92em}
+.sc-row{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:5px 0;min-height:36px;flex-wrap:wrap}
+.sc-label{flex:1 1 130px;line-height:1.25}.sc-label small{display:block;color:var(--text-faint);font-size:.82em}
+.sc-in{display:flex;align-items:center;gap:7px;flex:0 1 auto}
+.sc-in em{font-style:normal;color:var(--text-muted);font-size:.86em;min-width:1.4em}
+.sc input[type=number]{width:78px;text-align:right}.sc input[type=text]{width:150px}.sc input[type=range]{width:96px;accent-color:var(--interactive-accent)}.sc select{max-width:200px}
+.sc-tabs{display:flex;gap:4px;margin-bottom:8px;flex-wrap:wrap}.sc-tabs button.on{background:var(--interactive-accent);color:var(--text-on-accent)}
+.sc-big{display:grid;grid-template-columns:repeat(auto-fit,minmax(145px,1fr));gap:10px;margin:4px 0 14px}
+.sc-big>div{border:1px solid var(--sc-line);border-top:3px solid var(--interactive-accent);border-radius:12px;padding:10px 13px;background:var(--studio-soft)}
+.sc-big small{display:block;color:var(--text-muted)}.sc-big b{display:block;font-size:1.5em;line-height:1.25;font-variant-numeric:tabular-nums;color:var(--text-normal)}.sc-big i{font-style:normal;color:var(--text-faint);font-size:.84em}
+.sc-scroll{overflow-x:auto;margin-bottom:12px}.sc table{margin:0;width:100%}.sc td{font-variant-numeric:tabular-nums}
+.sc ul.sc-notes{list-style:none;padding:0;margin:0 0 12px}.sc-notes li{margin:0 0 6px;padding:7px 11px;border-radius:8px;border-left:3px solid var(--c);background:color-mix(in srgb,var(--c) 10%,transparent)}
+.sc-notes .stop{--c:var(--color-red)}.sc-notes .warn{--c:var(--color-yellow)}.sc-notes .tip{--c:var(--color-cyan)}.sc-notes .ok{--c:var(--color-green)}.sc-notes b{color:var(--c)}
+.sc-bars>div{display:flex;align-items:center;gap:8px;margin:5px 0}.sc-bars span{flex:0 0 32%}.sc-bars i{height:14px;border-radius:0 4px 4px 0;background:var(--interactive-accent)}
+.sc-actions{display:flex;gap:8px;flex-wrap:wrap;margin:8px 0}.sc button.sc-link{background:none;box-shadow:none;border:0;color:var(--text-faint);padding:4px 0;font-size:.85em;text-decoration:underline}
+.sc-clock{font-size:3.4em;font-weight:600;font-variant-numeric:tabular-nums;line-height:1.1;text-align:center;margin:.1em 0}
+.calc{--file-line-width:900px}.calc .metadata-container{display:none!important}

@@ -11,16 +11,11 @@ cssclasses:
 tags:
   - calculator
 ---
-> [!calc] Change the numbers in **Properties** above.
+Acrylic is part water. This counts it for you.
 
-| Weigh out | Grams |
-|---|---|
-| Plaster | `= this.plaster_g` |
-| **Acrylic liquid** | **`= round(this.plaster_g * this.solids_wanted_percent / this.acrylic_liquid_strength)`** |
-| **Water to add** | **`= round(this.plaster_g * this.total_water_percent/100 - this.plaster_g * this.solids_wanted_percent / this.acrylic_liquid_strength * (1 - this.acrylic_liquid_strength/100))`** |
+```datacorejsx
+const { Acrylic } = await dc.require("Scripts/mixes.jsx");
+return Acrylic;
+```
 
-- **Strength:** the percent of your liquid that is plastic. Measure it: [[Mixing math]].
-- **Start at 5-6% solids.** 12.5% copies the high dose in [[DIY Jesmonite, indoor]].
-- **Negative water** means the acrylic is too dilute for that dose.
-
-**Why it works:** [[How acrylics form films]]
+**Read:** [[Polymers and resins]] · [[How acrylics form films]]
