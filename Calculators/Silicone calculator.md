@@ -15,13 +15,11 @@ cssclasses:
 tags:
   - calculator
 ---
-> [!calc] Change the numbers in **Properties** above. Includes 15% extra.
+Pounds, cheapest kits, and what will stop it curing.
 
-| | Pounds | Cost |
-|---|---|---|
-| **Poured block** | `= round((this.box_length_in * this.box_width_in * this.box_height_in - this.object_volume_cu_in) / this.cu_in_per_lb * 1.15, 1)` | $`= round((this.box_length_in * this.box_width_in * this.box_height_in - this.object_volume_cu_in) / this.cu_in_per_lb * 1.15 * this.price_per_lb, 2)` |
-| **Brushed skin** | `= round(this.brush_area_sq_in * this.brush_thickness_in / this.cu_in_per_lb * 1.15, 1)` | $`= round(this.brush_area_sq_in * this.brush_thickness_in / this.cu_in_per_lb * 1.15 * this.price_per_lb, 2)` |
+```datacorejsx
+const { Silicone } = await dc.require("Scripts/tools.jsx");
+return Silicone;
+```
 
-**Cubic inches per lb:** Mold Star 30 24.7 · Rebound 25 23.5 · Dragon Skin 20 25.6 · OOMOO 30 20.6
-**Object volume:** sink it in a full bucket and measure what spills. 1 cup = 14.4 cubic inches.
-**More:** [[Silicone]] · [[Molds and releases]]
+**Read:** [[Silicone]] · [[Molds and releases]] · [[How silicone cures]]
