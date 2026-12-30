@@ -9,5 +9,14 @@
   "obsidian-linter",
   "tag-wrangler",
   "realclaudian",
-  "notebook-navigator"
+  "notebook-navigator",
+  "symbat",
+  "obsidian-meta-bind-plugin",
+  "datacore",
+  "obsidian-react-components",
+  "prism-viz",
+  "note-toolbar",
+  "modules",
+  "customjs",
+  "code-runner"
 ]
