@@ -6,7 +6,8 @@ cssclasses:
   - calc
 tags:
   - calculator
-material: Wax
+material: Bronze
+hollow: false
 ---
 From small model to full size: measurements, weight, surface.
 

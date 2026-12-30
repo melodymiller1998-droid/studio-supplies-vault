@@ -27,7 +27,7 @@ Tick a box when it's done. To add a date, type `📅 2027-01-15` at the end of a
 - [ ] Colorado Alabaster Supply, 970-221-0723: still open?
 
 ## Buy first
-- [ ] P100 respirator, if you don't own one ⏫
+- [x] P100 respirator, if you don't own one ⏫ ✅ 2026-12-30
 - [ ] Gram scale
 - [ ] Yellow and black iron oxide
 - [ ] Petroleum jelly
