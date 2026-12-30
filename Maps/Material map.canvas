@@ -1,262 +1,35 @@
 {
- "nodes": [
-  {
-   "id": "g3",
-   "type": "group",
-   "label": "Structure and molds",
-   "x": 1320,
-   "y": 0,
-   "width": 400,
-   "height": 1340,
-   "color": "6"
-  },
-  {
-   "id": "g2",
-   "type": "group",
-   "label": "Forming and carving",
-   "x": 880,
-   "y": 0,
-   "width": 400,
-   "height": 1340,
-   "color": "2"
-  },
-  {
-   "id": "g1",
-   "type": "group",
-   "label": "Additives",
-   "x": 440,
-   "y": 0,
-   "width": 400,
-   "height": 1340,
-   "color": "5"
-  },
-  {
-   "id": "g0",
-   "type": "group",
-   "label": "Binders",
-   "x": 0,
-   "y": 0,
-   "width": 400,
-   "height": 1340,
-   "color": "4"
-  },
-  {
-   "id": "hub",
-   "type": "text",
-   "text": "# Material map\nDrag to move, scroll to zoom. Double-click a card to read it.",
-   "x": 640,
-   "y": -240,
-   "width": 420,
-   "height": 130,
-   "color": "3"
-  },
-  {
-   "id": "Gypsum",
-   "type": "file",
-   "file": "Materials/Binders/Gypsum.md",
-   "x": 30,
-   "y": 40,
-   "width": 340,
-   "height": 290
-  },
-  {
-   "id": "Cement and GFRC",
-   "type": "file",
-   "file": "Materials/Binders/Cement and GFRC.md",
-   "x": 30,
-   "y": 360,
-   "width": 340,
-   "height": 290
-  },
-  {
-   "id": "Other binders",
-   "type": "file",
-   "file": "Materials/Binders/Other binders.md",
-   "x": 30,
-   "y": 680,
-   "width": 340,
-   "height": 290
-  },
-  {
-   "id": "Polymers and resins",
-   "type": "file",
-   "file": "Materials/Binders/Polymers and resins.md",
-   "x": 30,
-   "y": 1000,
-   "width": 340,
-   "height": 290
-  },
-  {
-   "id": "Kaolin and metakaolin",
-   "type": "file",
-   "file": "Materials/Additives/Kaolin and metakaolin.md",
-   "x": 470,
-   "y": 40,
-   "width": 340,
-   "height": 290
-  },
-  {
-   "id": "Sand and aggregates",
-   "type": "file",
-   "file": "Materials/Additives/Sand and aggregates.md",
-   "x": 470,
-   "y": 360,
-   "width": 340,
-   "height": 290
-  },
-  {
-   "id": "Plasticizers",
-   "type": "file",
-   "file": "Materials/Additives/Plasticizers.md",
-   "x": 470,
-   "y": 680,
-   "width": 340,
-   "height": 290
-  },
-  {
-   "id": "Pigments",
-   "type": "file",
-   "file": "Materials/Surface/Pigments.md",
-   "x": 470,
-   "y": 1000,
-   "width": 340,
-   "height": 290
-  },
-  {
-   "id": "Clay and wax",
-   "type": "file",
-   "file": "Materials/Forming and carving/Clay and wax.md",
-   "x": 910,
-   "y": 40,
-   "width": 340,
-   "height": 290
-  },
-  {
-   "id": "Foam",
-   "type": "file",
-   "file": "Materials/Forming and carving/Foam.md",
-   "x": 910,
-   "y": 360,
-   "width": 340,
-   "height": 290
-  },
-  {
-   "id": "Stone",
-   "type": "file",
-   "file": "Materials/Forming and carving/Stone.md",
-   "x": 910,
-   "y": 680,
-   "width": 340,
-   "height": 290
-  },
-  {
-   "id": "Wood",
-   "type": "file",
-   "file": "Materials/Forming and carving/Wood.md",
-   "x": 910,
-   "y": 1000,
-   "width": 340,
-   "height": 290
-  },
-  {
-   "id": "Reinforcement",
-   "type": "file",
-   "file": "Materials/Structure/Reinforcement.md",
-   "x": 1350,
-   "y": 40,
-   "width": 340,
-   "height": 290
-  },
-  {
-   "id": "Steel and armatures",
-   "type": "file",
-   "file": "Materials/Structure/Steel and armatures.md",
-   "x": 1350,
-   "y": 360,
-   "width": 340,
-   "height": 290
-  },
-  {
-   "id": "Molds and releases",
-   "type": "file",
-   "file": "Materials/Molds/Molds and releases.md",
-   "x": 1350,
-   "y": 680,
-   "width": 340,
-   "height": 290
-  },
-  {
-   "id": "Silicone",
-   "type": "file",
-   "file": "Materials/Molds/Silicone.md",
-   "x": 1350,
-   "y": 1000,
-   "width": 340,
-   "height": 290
-  },
-  {
-   "id": "fin",
-   "type": "file",
-   "file": "Materials/Surface/Finishes.md",
-   "x": 660,
-   "y": 1420,
-   "width": 380,
-   "height": 290,
-   "color": "1"
-  },
-  {
-   "id": "ft",
-   "type": "text",
-   "text": "**Last step for all of them:** dry fully, then seal, wax or patina.",
-   "x": 240,
-   "y": 1500,
-   "width": 340,
-   "height": 90
-  }
- ],
- "edges": [
-  {
-   "id": "e0",
-   "fromNode": "hub",
-   "fromSide": "bottom",
-   "toNode": "g0",
-   "toSide": "top"
-  },
-  {
-   "id": "e1",
-   "fromNode": "hub",
-   "fromSide": "bottom",
-   "toNode": "g1",
-   "toSide": "top"
-  },
-  {
-   "id": "e2",
-   "fromNode": "hub",
-   "fromSide": "bottom",
-   "toNode": "g2",
-   "toSide": "top"
-  },
-  {
-   "id": "e3",
-   "fromNode": "hub",
-   "fromSide": "bottom",
-   "toNode": "g3",
-   "toSide": "top"
-  },
-  {
-   "id": "e4",
-   "fromNode": "ft",
-   "fromSide": "right",
-   "toNode": "fin",
-   "toSide": "left"
-  },
-  {
-   "id": "e5",
-   "fromNode": "Cement and GFRC",
-   "fromSide": "right",
-   "toNode": "Kaolin and metakaolin",
-   "toSide": "left",
-   "label": "swap 10-15%"
-  }
- ]
+	"nodes":[
+		{"id":"g3","type":"group","label":"Structure and molds","x":1320,"y":0,"width":400,"height":1340,"color":"6"},
+		{"id":"g2","type":"group","label":"Forming and carving","x":880,"y":0,"width":400,"height":1340,"color":"2"},
+		{"id":"g1","type":"group","label":"Additives","x":440,"y":0,"width":400,"height":1340,"color":"5"},
+		{"id":"g0","type":"group","label":"Binders","x":0,"y":0,"width":400,"height":1340,"color":"4"},
+		{"id":"hub","type":"text","text":"# Material map\nDrag to move, scroll to zoom. Double-click a card to read it.","x":640,"y":-240,"width":420,"height":130,"color":"3"},
+		{"id":"Gypsum","type":"file","file":"Materials/Binders/Gypsum.md","x":30,"y":40,"width":340,"height":290},
+		{"id":"Cement and GFRC","type":"file","file":"Materials/Binders/Cement and GFRC.md","x":30,"y":360,"width":340,"height":290},
+		{"id":"Other binders","type":"file","file":"Materials/Binders/Other binders.md","x":30,"y":680,"width":340,"height":290},
+		{"id":"Polymers and resins","type":"file","file":"Materials/Binders/Polymers and resins.md","x":30,"y":1000,"width":340,"height":290},
+		{"id":"Kaolin and metakaolin","type":"file","file":"Materials/Additives/Kaolin and metakaolin.md","x":470,"y":40,"width":340,"height":290},
+		{"id":"Sand and aggregates","type":"file","file":"Materials/Additives/Sand and aggregates.md","x":470,"y":360,"width":340,"height":290},
+		{"id":"Plasticizers","type":"file","file":"Materials/Additives/Plasticizers.md","x":470,"y":680,"width":340,"height":290},
+		{"id":"Pigments","type":"file","file":"Materials/Surface/Pigments.md","x":470,"y":1000,"width":340,"height":290},
+		{"id":"Clay and wax","type":"file","file":"Materials/Forming and carving/Clay and wax.md","x":910,"y":40,"width":340,"height":290},
+		{"id":"Foam","type":"file","file":"Materials/Forming and carving/Foam.md","x":910,"y":360,"width":340,"height":290},
+		{"id":"Stone","type":"file","file":"Materials/Forming and carving/Stone.md","x":910,"y":680,"width":340,"height":290},
+		{"id":"Wood","type":"file","file":"Materials/Forming and carving/Wood.md","x":910,"y":1000,"width":340,"height":290},
+		{"id":"Reinforcement","type":"file","file":"Materials/Structure/Reinforcement.md","x":1350,"y":40,"width":340,"height":290},
+		{"id":"Steel and armatures","type":"file","file":"Materials/Structure/Steel and armatures.md","x":1350,"y":360,"width":340,"height":290},
+		{"id":"Molds and releases","type":"file","file":"Materials/Molds/Molds and releases.md","x":1350,"y":680,"width":340,"height":290},
+		{"id":"Silicone","type":"file","file":"Materials/Molds/Silicone.md","x":1350,"y":1000,"width":340,"height":290},
+		{"id":"fin","type":"file","file":"Materials/Surface/Finishes.md","x":660,"y":1420,"width":380,"height":290,"color":"1"},
+		{"id":"ft","type":"text","text":"**Last step for all of them:** dry fully, then seal, wax or patina.","x":240,"y":1500,"width":340,"height":90}
+	],
+	"edges":[
+		{"id":"e0","fromNode":"hub","fromSide":"bottom","toNode":"g0","toSide":"top"},
+		{"id":"e1","fromNode":"hub","fromSide":"bottom","toNode":"g1","toSide":"top"},
+		{"id":"e2","fromNode":"hub","fromSide":"bottom","toNode":"g2","toSide":"top"},
+		{"id":"e3","fromNode":"hub","fromSide":"bottom","toNode":"g3","toSide":"top"},
+		{"id":"e4","fromNode":"ft","fromSide":"right","toNode":"fin","toSide":"left"},
+		{"id":"e5","fromNode":"Cement and GFRC","fromSide":"right","toNode":"Kaolin and metakaolin","toSide":"left","label":"swap 10-15%"}
+	]
 }

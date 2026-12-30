@@ -3,5 +3,7 @@
   "enabledCssSnippets": [
     "studio"
   ],
-  "cssTheme": "Iron Oxide"
+  "cssTheme": "Iron Oxide",
+  "theme": "obsidian",
+  "accentColor": "#ff0000"
 }
