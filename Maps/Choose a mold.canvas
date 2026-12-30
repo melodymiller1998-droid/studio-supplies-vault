@@ -1,0 +1,36 @@
+{
+	"nodes":[
+		{"id":"s","type":"text","text":"## Which mold?\nHow many copies do you want?","x":620,"y":0,"width":320,"height":110,"color":"3"},
+		{"id":"one","type":"text","text":"### Just one\nIs the original soft clay?","x":60,"y":220,"width":280,"height":110,"color":"6"},
+		{"id":"few","type":"text","text":"### A few, up to about 20\nAny undercuts?","x":640,"y":220,"width":280,"height":110,"color":"6"},
+		{"id":"many","type":"text","text":"### Many, or fine detail\nCan you lay it flat in a box?","x":1245,"y":220,"width":280,"height":110,"color":"6"},
+		{"id":"waste","type":"text","text":"**Plaster waste mold**\nBreak it off the cast. About $10 of plaster.","x":-100,"y":440,"width":270,"height":110,"color":"4"},
+		{"id":"alg","type":"text","text":"**Alginate**\nHands, faces, small things. Use it the same day.","x":200,"y":440,"width":270,"height":110,"color":"4"},
+		{"id":"piece","type":"text","text":"**Plaster piece mold**\nSlow to make, cheap, reusable.","x":510,"y":440,"width":270,"height":110,"color":"4"},
+		{"id":"oogoo","type":"text","text":"**Silicone putty or oogoo**\nCheap and stretchy. Test first.","x":800,"y":440,"width":270,"height":110,"color":"4"},
+		{"id":"block","type":"text","text":"**Poured silicone block**\nPour Mold Star 30.","x":1100,"y":440,"width":270,"height":110,"color":"4"},
+		{"id":"brush","type":"text","text":"**Brushed silicone and shell**\nBrush Rebound 25, add a plaster shell.","x":1400,"y":440,"width":270,"height":110,"color":"4"},
+		{"id":"dwaste","type":"file","file":"Assets/Drawings/Waste mold steps.excalidraw.md","x":-100,"y":620,"width":270,"height":240},
+		{"id":"dblock","type":"file","file":"Assets/Drawings/Two-part block mold.excalidraw.md","x":1100,"y":620,"width":270,"height":240},
+		{"id":"dbrush","type":"file","file":"Assets/Drawings/Brush-on silicone mold.excalidraw.md","x":1400,"y":620,"width":270,"height":240},
+		{"id":"dpiece","type":"file","file":"Assets/Drawings/Undercuts and parting lines.excalidraw.md","x":510,"y":620,"width":270,"height":240},
+		{"id":"nm","type":"file","file":"Materials/Molds/Molds and releases.md","x":200,"y":960,"width":420,"height":360},
+		{"id":"ns","type":"file","file":"Materials/Molds/Silicone.md","x":700,"y":960,"width":420,"height":360},
+		{"id":"nc","type":"file","file":"Calculators/Silicone calculator.md","x":1160,"y":960,"width":420,"height":360}
+	],
+	"edges":[
+		{"id":"e0","fromNode":"s","fromSide":"bottom","toNode":"one","toSide":"top","label":"1"},
+		{"id":"e1","fromNode":"s","fromSide":"bottom","toNode":"few","toSide":"top","label":"2-20"},
+		{"id":"e2","fromNode":"s","fromSide":"bottom","toNode":"many","toSide":"top","label":"20+"},
+		{"id":"e3","fromNode":"one","fromSide":"bottom","toNode":"waste","toSide":"top","label":"Yes"},
+		{"id":"e4","fromNode":"one","fromSide":"bottom","toNode":"alg","toSide":"top","label":"No, it's skin"},
+		{"id":"e5","fromNode":"few","fromSide":"bottom","toNode":"piece","toSide":"top","label":"No"},
+		{"id":"e6","fromNode":"few","fromSide":"bottom","toNode":"oogoo","toSide":"top","label":"Yes"},
+		{"id":"e7","fromNode":"many","fromSide":"bottom","toNode":"block","toSide":"top","label":"Yes, small"},
+		{"id":"e8","fromNode":"many","fromSide":"bottom","toNode":"brush","toSide":"top","label":"No, big"},
+		{"id":"e9","fromNode":"waste","fromSide":"bottom","toNode":"dwaste","toSide":"top"},
+		{"id":"e10","fromNode":"block","fromSide":"bottom","toNode":"dblock","toSide":"top"},
+		{"id":"e11","fromNode":"brush","fromSide":"bottom","toNode":"dbrush","toSide":"top"},
+		{"id":"e12","fromNode":"piece","fromSide":"bottom","toNode":"dpiece","toSide":"top"}
+	]
+}

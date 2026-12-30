@@ -1,0 +1,52 @@
+filters:
+  and:
+    - 'type == "recipe"'
+properties:
+  file.name:
+    displayName: Recipe
+  note.status:
+    displayName: Ready?
+  note.use:
+    displayName: Where
+  note.set_time:
+    displayName: Set time
+  note.uses:
+    displayName: Made with
+  note.tried:
+    displayName: Tried it
+  note.difficulty:
+    displayName: Difficulty
+views:
+  - type: table
+    name: All recipes
+    groupBy:
+      property: status
+      direction: ASC
+    order:
+      - file.name
+      - status
+      - use
+      - difficulty
+      - set_time
+      - uses
+      - tried
+  - type: table
+    name: Outdoors
+    filters:
+      and:
+        - 'use == "Outdoors"'
+    order:
+      - file.name
+      - status
+      - difficulty
+      - uses
+  - type: table
+    name: Uses this material
+    filters:
+      and:
+        - 'file.hasLink(this.file)'
+    order:
+      - file.name
+      - status
+      - use
+      - difficulty

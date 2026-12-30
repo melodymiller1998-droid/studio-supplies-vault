@@ -1,0 +1,57 @@
+filters:
+  and:
+    - 'type == "supplier"'
+properties:
+  file.name:
+    displayName: Supplier
+  note.reach:
+    displayName: Reach
+  note.best_for:
+    displayName: Go for
+  note.where:
+    displayName: Where
+  note.phone:
+    displayName: Phone
+  note.website:
+    displayName: Website
+  note.items_priced:
+    displayName: Items priced
+  note.visited:
+    displayName: Been there
+views:
+  - type: table
+    name: By distance
+    groupBy:
+      property: reach
+      direction: ASC
+    order:
+      - file.name
+      - best_for
+      - where
+      - phone
+      - website
+      - items_priced
+      - visited
+  - type: table
+    name: Call list
+    filters:
+      and:
+        - 'phone'
+    groupBy:
+      property: reach
+      direction: ASC
+    order:
+      - file.name
+      - phone
+      - best_for
+  - type: table
+    name: Denver pickup
+    filters:
+      and:
+        - 'reach == "Denver pickup"'
+    order:
+      - file.name
+      - best_for
+      - where
+      - phone
+      - items_priced

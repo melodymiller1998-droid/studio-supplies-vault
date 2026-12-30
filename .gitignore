@@ -1,0 +1,9 @@
+# Differs on each device
+.obsidian/workspace*.json
+.obsidian/plugins/obsidian-git/
+# Desktop-only assistant: private chats and settings
+.obsidian/plugins/realclaudian/
+.claudian/
+.claude/
+.trash/
+.DS_Store

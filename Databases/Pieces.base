@@ -1,0 +1,43 @@
+filters:
+  and:
+    - 'type == "piece"'
+    - '!file.inFolder("Templates")'
+properties:
+  file.name:
+    displayName: Piece
+  note.stage:
+    displayName: Stage
+  note.material:
+    displayName: Material
+  note.mold:
+    displayName: Mold
+  note.started:
+    displayName: Started
+  note.finished:
+    displayName: Finished
+views:
+  - type: cards
+    name: My pieces
+    groupBy:
+      property: stage
+      direction: ASC
+    order:
+      - file.name
+      - stage
+      - material
+    image: note.photo
+    imageFit: cover
+    imageAspectRatio: 0.6
+    cardSize: 190
+  - type: table
+    name: Table
+    groupBy:
+      property: stage
+      direction: ASC
+    order:
+      - file.name
+      - stage
+      - material
+      - mold
+      - started
+      - finished

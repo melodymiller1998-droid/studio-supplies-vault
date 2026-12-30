@@ -1,0 +1,67 @@
+filters:
+  and:
+    - 'type == "test"'
+    - '!file.inFolder("Templates")'
+formulas:
+  ratio: 'if(plaster_g && water_g, (water_g / plaster_g * 100).round(1), "")'
+  soaks: 'if(dry_g && wet_g, ((wet_g - dry_g) / dry_g * 100).round(1), "")'
+properties:
+  file.name:
+    displayName: Test
+  note.stage:
+    displayName: Stage
+  note.added:
+    displayName: Added
+  note.plaster_g:
+    displayName: Plaster g
+  note.water_g:
+    displayName: Water g
+  note.set_min:
+    displayName: Set, min
+  note.dry_g:
+    displayName: Dry g
+  note.wet_g:
+    displayName: Wet g
+  formula.ratio:
+    displayName: Water per 100
+  formula.soaks:
+    displayName: Soaks up %
+  note.rating:
+    displayName: Rating
+  note.date:
+    displayName: Date
+  note.recipe:
+    displayName: About
+views:
+  - type: table
+    name: All tests
+    groupBy:
+      property: stage
+      direction: ASC
+    order:
+      - file.name
+      - stage
+      - added
+      - plaster_g
+      - water_g
+      - formula.ratio
+      - set_min
+      - dry_g
+      - wet_g
+      - formula.soaks
+      - rating
+      - date
+  - type: table
+    name: Best results
+    filters:
+      and:
+        - 'rating >= 4'
+    order:
+      - file.name
+      - added
+      - rating
+      - formula.ratio
+      - formula.soaks
+    sort:
+      - property: rating
+        direction: DESC

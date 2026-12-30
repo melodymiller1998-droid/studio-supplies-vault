@@ -1,0 +1,23 @@
+filters:
+  and:
+    - 'type == "inventory"'
+properties:
+  file.name:
+    displayName: I have
+  note.amount:
+    displayName: Amount
+  note.good_for:
+    displayName: Good for
+  note.read:
+    displayName: Read
+  note.running_low:
+    displayName: Running low
+views:
+  - type: table
+    name: On the shelf
+    order:
+      - file.name
+      - amount
+      - good_for
+      - read
+      - running_low

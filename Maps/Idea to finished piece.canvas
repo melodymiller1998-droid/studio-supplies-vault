@@ -1,0 +1,280 @@
+{
+ "nodes": [
+  {
+   "id": "t",
+   "type": "text",
+   "text": "# From idea to finished piece\nFollow the arrows. Safety applies at every step.",
+   "x": 0,
+   "y": -200,
+   "width": 480,
+   "height": 120
+  },
+  {
+   "id": "Idea",
+   "type": "text",
+   "text": "## 1. Idea\nWhat size? Indoors or out? How many?",
+   "x": 0,
+   "y": 0,
+   "width": 320,
+   "height": 130,
+   "color": "3"
+  },
+  {
+   "id": "Idea0",
+   "type": "file",
+   "file": "Start here.md",
+   "x": 0,
+   "y": 190,
+   "width": 320,
+   "height": 280
+  },
+  {
+   "id": "Idea1",
+   "type": "file",
+   "file": "Studio log/What I can make now.md",
+   "x": 0,
+   "y": 510,
+   "width": 320,
+   "height": 280
+  },
+  {
+   "id": "Model",
+   "type": "text",
+   "text": "## 2. Model\nClay, wax or foam over an armature",
+   "x": 380,
+   "y": 0,
+   "width": 320,
+   "height": 130,
+   "color": "2"
+  },
+  {
+   "id": "Model0",
+   "type": "file",
+   "file": "Materials/Forming and carving/Clay and wax.md",
+   "x": 380,
+   "y": 190,
+   "width": 320,
+   "height": 280
+  },
+  {
+   "id": "Model1",
+   "type": "file",
+   "file": "Materials/Structure/Steel and armatures.md",
+   "x": 380,
+   "y": 510,
+   "width": 320,
+   "height": 280
+  },
+  {
+   "id": "Mold",
+   "type": "text",
+   "text": "## 3. Mold\nSeal, release, then mold",
+   "x": 760,
+   "y": 0,
+   "width": 320,
+   "height": 130,
+   "color": "6"
+  },
+  {
+   "id": "Mold0",
+   "type": "file",
+   "file": "Maps/Choose a mold.canvas",
+   "x": 760,
+   "y": 190,
+   "width": 320,
+   "height": 280
+  },
+  {
+   "id": "Mold1",
+   "type": "file",
+   "file": "Materials/Molds/Molds and releases.md",
+   "x": 760,
+   "y": 510,
+   "width": 320,
+   "height": 280
+  },
+  {
+   "id": "Cast",
+   "type": "text",
+   "text": "## 4. Cast\nWeigh, mix, pour",
+   "x": 1140,
+   "y": 0,
+   "width": 320,
+   "height": 130,
+   "color": "5"
+  },
+  {
+   "id": "Cast0",
+   "type": "file",
+   "file": "Calculators/Plaster batch calculator.md",
+   "x": 1140,
+   "y": 190,
+   "width": 320,
+   "height": 280
+  },
+  {
+   "id": "Cast1",
+   "type": "file",
+   "file": "Calculators/GFRC batch calculator.md",
+   "x": 1140,
+   "y": 510,
+   "width": 320,
+   "height": 280
+  },
+  {
+   "id": "Dry",
+   "type": "text",
+   "text": "## 5. Dry\nPlaster: moving air. Cement: keep it damp for 7 days first",
+   "x": 1520,
+   "y": 0,
+   "width": 320,
+   "height": 130,
+   "color": "4"
+  },
+  {
+   "id": "Dry0",
+   "type": "file",
+   "file": "Chemistry/Water and strength.md",
+   "x": 1520,
+   "y": 190,
+   "width": 320,
+   "height": 280
+  },
+  {
+   "id": "Dry1",
+   "type": "file",
+   "file": "Chemistry/How cement hardens.md",
+   "x": 1520,
+   "y": 510,
+   "width": 320,
+   "height": 280
+  },
+  {
+   "id": "Finish",
+   "type": "text",
+   "text": "## 6. Finish\nRepair, sand, seal, color, wax",
+   "x": 1900,
+   "y": 0,
+   "width": 320,
+   "height": 130,
+   "color": "1"
+  },
+  {
+   "id": "Finish0",
+   "type": "file",
+   "file": "Materials/Surface/Finishes.md",
+   "x": 1900,
+   "y": 190,
+   "width": 320,
+   "height": 280
+  },
+  {
+   "id": "Finish1",
+   "type": "file",
+   "file": "Tools and safety/Grinders and abrasives.md",
+   "x": 1900,
+   "y": 510,
+   "width": 320,
+   "height": 280
+  },
+  {
+   "id": "saf",
+   "type": "file",
+   "file": "Tools and safety/Safety.md",
+   "x": 0,
+   "y": 860,
+   "width": 700,
+   "height": 300,
+   "color": "1"
+  },
+  {
+   "id": "log",
+   "type": "file",
+   "file": "Studio log/Test log.md",
+   "x": 760,
+   "y": 860,
+   "width": 700,
+   "height": 300,
+   "color": "4"
+  }
+ ],
+ "edges": [
+  {
+   "id": "e0",
+   "fromNode": "Idea",
+   "fromSide": "bottom",
+   "toNode": "Idea0",
+   "toSide": "top"
+  },
+  {
+   "id": "e1",
+   "fromNode": "Model",
+   "fromSide": "bottom",
+   "toNode": "Model0",
+   "toSide": "top"
+  },
+  {
+   "id": "e2",
+   "fromNode": "Idea",
+   "fromSide": "right",
+   "toNode": "Model",
+   "toSide": "left"
+  },
+  {
+   "id": "e3",
+   "fromNode": "Mold",
+   "fromSide": "bottom",
+   "toNode": "Mold0",
+   "toSide": "top"
+  },
+  {
+   "id": "e4",
+   "fromNode": "Model",
+   "fromSide": "right",
+   "toNode": "Mold",
+   "toSide": "left"
+  },
+  {
+   "id": "e5",
+   "fromNode": "Cast",
+   "fromSide": "bottom",
+   "toNode": "Cast0",
+   "toSide": "top"
+  },
+  {
+   "id": "e6",
+   "fromNode": "Mold",
+   "fromSide": "right",
+   "toNode": "Cast",
+   "toSide": "left"
+  },
+  {
+   "id": "e7",
+   "fromNode": "Dry",
+   "fromSide": "bottom",
+   "toNode": "Dry0",
+   "toSide": "top"
+  },
+  {
+   "id": "e8",
+   "fromNode": "Cast",
+   "fromSide": "right",
+   "toNode": "Dry",
+   "toSide": "left"
+  },
+  {
+   "id": "e9",
+   "fromNode": "Finish",
+   "fromSide": "bottom",
+   "toNode": "Finish0",
+   "toSide": "top"
+  },
+  {
+   "id": "e10",
+   "fromNode": "Dry",
+   "fromSide": "right",
+   "toNode": "Finish",
+   "toSide": "left"
+  }
+ ]
+}

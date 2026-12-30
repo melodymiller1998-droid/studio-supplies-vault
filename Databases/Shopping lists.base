@@ -1,0 +1,17 @@
+filters:
+  and:
+    - 'type == "shopping-list"'
+properties:
+  file.name:
+    displayName: List
+  note.buy_first_total:
+    displayName: Buy-first total $
+  note.updated:
+    displayName: Updated
+views:
+  - type: table
+    name: All lists
+    order:
+      - file.name
+      - buy_first_total
+      - updated

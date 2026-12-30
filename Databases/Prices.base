@@ -1,0 +1,629 @@
+filters:
+  and:
+    - type == "product"
+formulas:
+  total: (price * 1.0881 + shipping).round(2)
+  each: if(qty, ((price * 1.0881 + shipping) / qty).round(2), "")
+  per: if(unit, "per " + unit, "")
+  age: if(checked, if((today() - date(checked)).days > 60, "Recheck", "OK"), "Confirm first")
+  product: link(file, item)
+properties:
+  formula.product:
+    displayName: Item
+  formula.total:
+    displayName: Total $
+  formula.each:
+    displayName: $ each
+  formula.per:
+    displayName: Unit
+  formula.age:
+    displayName: Price age
+  note.price:
+    displayName: Price $
+  note.shipping:
+    displayName: Shipping $
+  note.delivery:
+    displayName: Delivery
+  note.supplier:
+    displayName: From
+  note.status:
+    displayName: Status
+  note.warning:
+    displayName: Watch for
+  note.proof:
+    displayName: Seen on
+views:
+  - type: table
+    name: Everything
+    groupBy:
+      property: category
+      direction: ASC
+    order:
+      - formula.product
+      - formula.total
+      - formula.each
+      - formula.per
+      - price
+      - shipping
+      - delivery
+      - supplier
+      - proof
+      - formula.age
+      - warning
+      - status
+    sort:
+      - property: formula.total
+        direction: ASC
+  - type: table
+    name: To buy
+    filters:
+      and:
+        - 'status == "Buy"'
+    groupBy:
+      property: supplier
+      direction: ASC
+    order:
+      - formula.product
+      - formula.total
+      - formula.each
+      - formula.per
+      - price
+      - shipping
+      - delivery
+      - supplier
+      - proof
+      - formula.age
+      - warning
+      - status
+    sort:
+      - property: formula.total
+        direction: ASC
+  - type: table
+    name: Bought
+    filters:
+      and:
+        - 'status == "Bought"'
+    groupBy:
+      property: category
+      direction: ASC
+    order:
+      - formula.product
+      - formula.total
+      - formula.each
+      - formula.per
+      - price
+      - shipping
+      - delivery
+      - supplier
+      - proof
+      - formula.age
+      - warning
+      - status
+    sort:
+      - property: formula.total
+        direction: ASC
+  - type: table
+    name: Pick up near Denver
+    filters:
+      and:
+        - 'delivery == "Pick up"'
+    groupBy:
+      property: supplier
+      direction: ASC
+    order:
+      - formula.product
+      - formula.total
+      - formula.each
+      - formula.per
+      - price
+      - shipping
+      - delivery
+      - supplier
+      - proof
+      - formula.age
+      - warning
+      - status
+    sort:
+      - property: formula.total
+        direction: ASC
+  - type: table
+    name: Confirm the price
+    filters:
+      and:
+        - 'proof != "Store page"'
+    groupBy:
+      property: category
+      direction: ASC
+    order:
+      - formula.product
+      - formula.total
+      - formula.each
+      - formula.per
+      - price
+      - shipping
+      - delivery
+      - supplier
+      - proof
+      - formula.age
+      - warning
+      - status
+    sort:
+      - property: formula.total
+        direction: ASC
+  - type: table
+    name: From this supplier
+    filters:
+      and:
+        - file.hasLink(this.file)
+    order:
+      - formula.product
+      - formula.total
+      - formula.each
+      - formula.per
+      - price
+      - shipping
+      - delivery
+      - supplier
+      - proof
+      - formula.age
+      - warning
+      - status
+    sort:
+      - property: formula.total
+        direction: ASC
+  - type: table
+    name: Gypsum
+    filters:
+      and:
+        - 'lists.contains("Gypsum")'
+    groupBy:
+      property: group
+      direction: ASC
+    order:
+      - formula.product
+      - formula.total
+      - formula.each
+      - formula.per
+      - price
+      - shipping
+      - delivery
+      - supplier
+      - proof
+      - formula.age
+      - warning
+      - status
+    sort:
+      - property: formula.total
+        direction: ASC
+  - type: table
+    name: Cement and GFRC
+    filters:
+      and:
+        - 'lists.contains("Cement and GFRC")'
+    groupBy:
+      property: group
+      direction: ASC
+    order:
+      - formula.product
+      - formula.total
+      - formula.each
+      - formula.per
+      - price
+      - shipping
+      - delivery
+      - supplier
+      - proof
+      - formula.age
+      - warning
+      - status
+    sort:
+      - property: formula.total
+        direction: ASC
+  - type: table
+    name: Kaolin and metakaolin
+    filters:
+      and:
+        - 'lists.contains("Kaolin and metakaolin")'
+    groupBy:
+      property: group
+      direction: ASC
+    order:
+      - formula.product
+      - formula.total
+      - formula.each
+      - formula.per
+      - price
+      - shipping
+      - delivery
+      - supplier
+      - proof
+      - formula.age
+      - warning
+      - status
+    sort:
+      - property: formula.total
+        direction: ASC
+  - type: table
+    name: Sand and aggregates
+    filters:
+      and:
+        - 'lists.contains("Sand and aggregates")'
+    groupBy:
+      property: group
+      direction: ASC
+    order:
+      - formula.product
+      - formula.total
+      - formula.each
+      - formula.per
+      - price
+      - shipping
+      - delivery
+      - supplier
+      - proof
+      - formula.age
+      - warning
+      - status
+    sort:
+      - property: formula.total
+        direction: ASC
+  - type: table
+    name: Plasticizers
+    filters:
+      and:
+        - 'lists.contains("Plasticizers")'
+    groupBy:
+      property: group
+      direction: ASC
+    order:
+      - formula.product
+      - formula.total
+      - formula.each
+      - formula.per
+      - price
+      - shipping
+      - delivery
+      - supplier
+      - proof
+      - formula.age
+      - warning
+      - status
+    sort:
+      - property: formula.total
+        direction: ASC
+  - type: table
+    name: Other binders
+    filters:
+      and:
+        - 'lists.contains("Other binders")'
+    groupBy:
+      property: group
+      direction: ASC
+    order:
+      - formula.product
+      - formula.total
+      - formula.each
+      - formula.per
+      - price
+      - shipping
+      - delivery
+      - supplier
+      - proof
+      - formula.age
+      - warning
+      - status
+    sort:
+      - property: formula.total
+        direction: ASC
+  - type: table
+    name: Polymers and resins
+    filters:
+      and:
+        - 'lists.contains("Polymers and resins")'
+    groupBy:
+      property: group
+      direction: ASC
+    order:
+      - formula.product
+      - formula.total
+      - formula.each
+      - formula.per
+      - price
+      - shipping
+      - delivery
+      - supplier
+      - proof
+      - formula.age
+      - warning
+      - status
+    sort:
+      - property: formula.total
+        direction: ASC
+  - type: table
+    name: Silicone
+    filters:
+      and:
+        - 'lists.contains("Silicone")'
+    groupBy:
+      property: group
+      direction: ASC
+    order:
+      - formula.product
+      - formula.total
+      - formula.each
+      - formula.per
+      - price
+      - shipping
+      - delivery
+      - supplier
+      - proof
+      - formula.age
+      - warning
+      - status
+    sort:
+      - property: formula.total
+        direction: ASC
+  - type: table
+    name: Molds and releases
+    filters:
+      and:
+        - 'lists.contains("Molds and releases")'
+    groupBy:
+      property: group
+      direction: ASC
+    order:
+      - formula.product
+      - formula.total
+      - formula.each
+      - formula.per
+      - price
+      - shipping
+      - delivery
+      - supplier
+      - proof
+      - formula.age
+      - warning
+      - status
+    sort:
+      - property: formula.total
+        direction: ASC
+  - type: table
+    name: Clay and wax
+    filters:
+      and:
+        - 'lists.contains("Clay and wax")'
+    groupBy:
+      property: group
+      direction: ASC
+    order:
+      - formula.product
+      - formula.total
+      - formula.each
+      - formula.per
+      - price
+      - shipping
+      - delivery
+      - supplier
+      - proof
+      - formula.age
+      - warning
+      - status
+    sort:
+      - property: formula.total
+        direction: ASC
+  - type: table
+    name: Stone
+    filters:
+      and:
+        - 'lists.contains("Stone")'
+    groupBy:
+      property: group
+      direction: ASC
+    order:
+      - formula.product
+      - formula.total
+      - formula.each
+      - formula.per
+      - price
+      - shipping
+      - delivery
+      - supplier
+      - proof
+      - formula.age
+      - warning
+      - status
+    sort:
+      - property: formula.total
+        direction: ASC
+  - type: table
+    name: Wood
+    filters:
+      and:
+        - 'lists.contains("Wood")'
+    groupBy:
+      property: group
+      direction: ASC
+    order:
+      - formula.product
+      - formula.total
+      - formula.each
+      - formula.per
+      - price
+      - shipping
+      - delivery
+      - supplier
+      - proof
+      - formula.age
+      - warning
+      - status
+    sort:
+      - property: formula.total
+        direction: ASC
+  - type: table
+    name: Foam
+    filters:
+      and:
+        - 'lists.contains("Foam")'
+    groupBy:
+      property: group
+      direction: ASC
+    order:
+      - formula.product
+      - formula.total
+      - formula.each
+      - formula.per
+      - price
+      - shipping
+      - delivery
+      - supplier
+      - proof
+      - formula.age
+      - warning
+      - status
+    sort:
+      - property: formula.total
+        direction: ASC
+  - type: table
+    name: Reinforcement
+    filters:
+      and:
+        - 'lists.contains("Reinforcement")'
+    groupBy:
+      property: group
+      direction: ASC
+    order:
+      - formula.product
+      - formula.total
+      - formula.each
+      - formula.per
+      - price
+      - shipping
+      - delivery
+      - supplier
+      - proof
+      - formula.age
+      - warning
+      - status
+    sort:
+      - property: formula.total
+        direction: ASC
+  - type: table
+    name: Steel and armatures
+    filters:
+      and:
+        - 'lists.contains("Steel and armatures")'
+    groupBy:
+      property: group
+      direction: ASC
+    order:
+      - formula.product
+      - formula.total
+      - formula.each
+      - formula.per
+      - price
+      - shipping
+      - delivery
+      - supplier
+      - proof
+      - formula.age
+      - warning
+      - status
+    sort:
+      - property: formula.total
+        direction: ASC
+  - type: table
+    name: Pigments
+    filters:
+      and:
+        - 'lists.contains("Pigments")'
+    groupBy:
+      property: group
+      direction: ASC
+    order:
+      - formula.product
+      - formula.total
+      - formula.each
+      - formula.per
+      - price
+      - shipping
+      - delivery
+      - supplier
+      - proof
+      - formula.age
+      - warning
+      - status
+    sort:
+      - property: formula.total
+        direction: ASC
+  - type: table
+    name: Finishes
+    filters:
+      and:
+        - 'lists.contains("Finishes")'
+    groupBy:
+      property: group
+      direction: ASC
+    order:
+      - formula.product
+      - formula.total
+      - formula.each
+      - formula.per
+      - price
+      - shipping
+      - delivery
+      - supplier
+      - proof
+      - formula.age
+      - warning
+      - status
+    sort:
+      - property: formula.total
+        direction: ASC
+  - type: table
+    name: Grinders and abrasives
+    filters:
+      and:
+        - 'lists.contains("Grinders and abrasives")'
+    groupBy:
+      property: group
+      direction: ASC
+    order:
+      - formula.product
+      - formula.total
+      - formula.each
+      - formula.per
+      - price
+      - shipping
+      - delivery
+      - supplier
+      - proof
+      - formula.age
+      - warning
+      - status
+    sort:
+      - property: formula.total
+        direction: ASC
+  - type: table
+    name: Safety gear
+    filters:
+      and:
+        - 'lists.contains("Safety gear")'
+    groupBy:
+      property: group
+      direction: ASC
+    order:
+      - formula.product
+      - formula.total
+      - formula.each
+      - formula.per
+      - price
+      - shipping
+      - delivery
+      - supplier
+      - proof
+      - formula.age
+      - warning
+      - status
+    sort:
+      - property: formula.total
+        direction: ASC

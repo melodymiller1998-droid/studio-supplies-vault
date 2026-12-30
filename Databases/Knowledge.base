@@ -1,0 +1,33 @@
+filters:
+  and:
+    - 'type == "chemistry" || type == "calculator"'
+properties:
+  file.name:
+    displayName: Note
+  note.topic:
+    displayName: Topic
+  note.explains:
+    displayName: Explains
+  note.solves:
+    displayName: Answers
+views:
+  - type: table
+    name: Chemistry
+    filters:
+      and:
+        - 'type == "chemistry"'
+        - 'topic != "Overview" || file.name != "Chemistry of the studio"'
+    groupBy:
+      property: topic
+      direction: ASC
+    order:
+      - file.name
+      - explains
+  - type: table
+    name: Calculators
+    filters:
+      and:
+        - 'type == "calculator"'
+    order:
+      - file.name
+      - solves

@@ -1,0 +1,38 @@
+filters:
+  and:
+    - 'type == "material"'
+properties:
+  file.name:
+    displayName: Material
+  note.role:
+    displayName: Use it for
+  note.outdoors:
+    displayName: Outdoors?
+  note.hazard:
+    displayName: Hazard
+  note.group:
+    displayName: Group
+views:
+  - type: cards
+    name: Gallery
+    groupBy:
+      property: group
+      direction: ASC
+    order:
+      - file.name
+      - role
+    image: note.photo
+    imageFit: cover
+    imageAspectRatio: 0.6
+    cardSize: 190
+  - type: table
+    name: Compare
+    groupBy:
+      property: group
+      direction: ASC
+    order:
+      - file.name
+      - group
+      - role
+      - outdoors
+      - hazard

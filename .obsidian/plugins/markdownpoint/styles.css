@@ -1,0 +1,1089 @@
+/*
+ * MarkdownPoint - Plugin for Obsidian
+ * Copyright (c) 2026 Johan Sanneblad
+ *
+ * This program is free software: you can redistribute it and/or modify
+ * it under the terms of the GNU General Public License as published by
+ * the Free Software Foundation, either version 3 of the License, or
+ * (at your option) any later version.
+ *
+ * This program is distributed in the hope that it will be useful,
+ * but WITHOUT ANY WARRANTY; without even the implied warranty of
+ * MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+ * GNU General Public License for more details.
+ *
+ * You should have received a copy of the GNU General Public License
+ * along with this program.  If not, see <https://www.gnu.org/licenses/>.
+ */
+
+.markdownpoint-outline,
+.markdownpoint-presentation {
+    --markdownpoint-thumbnail-width: 58px;
+    --markdownpoint-muted: color-mix(in srgb, var(--text-normal) 70%, transparent);
+}
+
+.markdownpoint-outline {
+    padding: var(--size-4-2);
+}
+
+.markdownpoint-outline-list {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.markdownpoint-outline-list > li {
+    position: relative;
+    margin: 0;
+    padding: 0;
+}
+
+.markdownpoint-outline-list > .is-drop-before::before,
+.markdownpoint-outline-list > .is-drop-after::after {
+    content: '';
+    position: absolute;
+    inset-inline: 0;
+    height: 1px;
+    background: var(--markdownpoint-muted);
+    pointer-events: none;
+    z-index: 1;
+}
+
+.markdownpoint-outline-list > .is-drop-before::before {
+    top: 0;
+}
+
+.markdownpoint-outline-list > .is-drop-after::after {
+    bottom: 0;
+}
+
+.markdownpoint-outline .markdownpoint-outline-row.is-dragging {
+    opacity: 0.45;
+}
+
+.markdownpoint-outline .markdownpoint-outline-row {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    gap: var(--size-4-3);
+    width: 100%;
+    height: auto;
+    min-height: var(--input-height);
+    padding: 9px var(--size-4-2);
+    border: 0;
+    border-radius: 0;
+    background: transparent;
+    box-shadow: none;
+    color: var(--text-normal);
+    text-align: start;
+    white-space: normal;
+    overflow-wrap: anywhere;
+}
+
+.markdownpoint-outline .markdownpoint-outline-row[aria-pressed='true'] {
+    background: color-mix(in srgb, var(--text-normal) 8%, var(--background-secondary));
+}
+
+.markdownpoint-outline .markdownpoint-outline-row[aria-current='true'] .markdownpoint-outline-title {
+    min-width: 0;
+    flex: 1;
+    font-weight: var(--font-semibold);
+}
+
+.markdownpoint-outline-title {
+    min-width: 0;
+    flex: 1;
+    display: -webkit-box;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 2;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.markdownpoint-outline .markdownpoint-outline-row:not([aria-pressed='true']):hover {
+    background: var(--background-modifier-hover);
+}
+
+.markdownpoint-outline .markdownpoint-outline-row:focus-visible {
+    outline: 1px solid var(--markdownpoint-muted);
+    outline-offset: -1px;
+}
+
+.markdownpoint-outline-section {
+    margin: 0;
+    padding: var(--size-4-2);
+    font-size: var(--font-ui-small);
+    font-weight: var(--font-semibold);
+    color: var(--markdownpoint-muted);
+    overflow-wrap: anywhere;
+}
+
+.markdownpoint-presentation .markdown-source-view.mod-cm6 .cm-content > .markdownpoint-slide-boundary {
+    position: relative;
+    display: flex;
+    width: calc(100% + var(--markdownpoint-thumbnail-width) + 16px);
+    align-items: center;
+    gap: var(--size-4-3);
+    padding-block: var(--size-4-6) var(--size-4-3);
+    color: var(--text-muted);
+    font-family: var(--font-interface);
+    font-size: var(--font-ui-small);
+    line-height: var(--line-height-tight);
+}
+
+/* The blank line between the marker and the first block, held in the boundary at a line's height */
+.markdownpoint-presentation .markdown-source-view.mod-cm6 .cm-content > .markdownpoint-slide-boundary.holds-opening {
+    padding-block-end: calc(var(--size-4-3) + var(--font-text-size) * var(--line-height-normal));
+}
+
+.markdownpoint-slide-boundary::after {
+    content: '';
+    flex: 1;
+    height: 1px;
+    background: var(--background-modifier-border);
+}
+
+.markdownpoint-presentation {
+    --markdownpoint-faint: color-mix(in srgb, var(--text-normal) 10%, transparent);
+    --markdownpoint-notes-indent: calc(var(--font-ui-small) + var(--size-2-2));
+}
+
+.markdownpoint-presentation .markdown-source-view.is-live-preview.show-properties .metadata-container:not(.mod-error),
+.markdownpoint-presentation .inline-title {
+    display: none;
+}
+
+/* A span's marks, out of sight until a selection touches its word, and a line break's backslash, until one touches its line */
+.markdownpoint-presentation .markdownpoint-hidden-mark {
+    display: none;
+}
+
+/* Obsidian reads a span's brackets as a bare link; its words keep the look of the words around them */
+.markdownpoint-presentation .markdownpoint-span {
+    --link-external-decoration-hover: none;
+}
+
+.markdownpoint-presentation .markdownpoint-span span.cm-link {
+    color: inherit;
+}
+
+/* When the words hold a link, Obsidian draws all of them as one; only the link's own words keep a link's look */
+.markdownpoint-presentation .markdownpoint-span-linked .cm-link .cm-underline,
+.markdownpoint-presentation .markdownpoint-span-linked .cm-link .cm-underline:hover {
+    color: inherit;
+    text-decoration: none;
+    cursor: inherit;
+}
+
+.markdownpoint-presentation .markdownpoint-span-link {
+    color: var(--link-external-color);
+    text-decoration: var(--link-external-decoration);
+    cursor: var(--cursor-link);
+}
+
+.markdownpoint-presentation .markdownpoint-span-link:hover {
+    color: var(--link-external-color-hover);
+}
+
+/* Code the plugin draws in a link's words takes the link's color, as Obsidian's own code there does */
+.markdownpoint-presentation .markdownpoint-span-link span.cm-inline-code {
+    color: inherit;
+}
+
+.markdownpoint-field-header {
+    padding-top: var(--size-4-4);
+    color: var(--markdownpoint-muted);
+    font-family: var(--font-interface);
+    font-size: var(--font-ui-smaller);
+    line-height: 18px;
+}
+
+.markdownpoint-field-label {
+    box-sizing: border-box;
+    height: 21px;
+    padding-bottom: 3px;
+}
+
+.markdownpoint-field-header.is-opening {
+    padding-top: 0;
+}
+
+.markdownpoint-field-header.is-empty .markdownpoint-field-label {
+    height: 0;
+    padding: 0;
+    overflow: hidden;
+}
+
+/* The space an empty field's hidden header keeps above its ghost is the field's row, and a press there writes in it */
+.markdownpoint-field-header.is-empty {
+    opacity: 0;
+    cursor: text;
+}
+
+.markdownpoint-field-header.is-revealing {
+    animation: markdownpoint-reveal-header 180ms ease-out;
+}
+
+.markdownpoint-field-ghost {
+    color: var(--markdownpoint-faint);
+    cursor: text;
+}
+
+.markdownpoint-save-retry {
+    margin-top: var(--size-4-2);
+}
+
+.markdownpoint-empty-draft {
+    padding: var(--size-4-6) 0;
+    color: var(--markdownpoint-muted);
+    font-family: var(--font-interface);
+}
+
+.markdownpoint-field-ghost.is-compact {
+    display: block;
+}
+
+/* A button, so it looks like the ghost of a field with its block: the draft's own font, color and wrapping, in place of
+   Obsidian's button text */
+.markdownpoint-missing-field .markdownpoint-field-ghost {
+    width: 100%;
+    height: auto;
+    padding: 0;
+    border: 0;
+    border-radius: 0;
+    background: transparent;
+    box-shadow: none;
+    color: var(--markdownpoint-faint);
+    font: inherit;
+    text-align: start;
+    white-space: inherit;
+}
+
+.markdownpoint-missing-field .markdownpoint-field-ghost:focus-visible {
+    color: var(--markdownpoint-muted);
+    outline: none;
+}
+
+.markdownpoint-writing-field.markdownpoint-field-title,
+.markdownpoint-field-ghost.is-compact.markdownpoint-field-title {
+    font-size: 1.6em;
+    font-weight: var(--font-semibold);
+    line-height: 1.3;
+}
+
+.markdownpoint-writing-field.markdownpoint-field-title .cm-header {
+    font-size: inherit;
+}
+
+.markdownpoint-writing-field.markdownpoint-field-eyebrow,
+.markdownpoint-field-ghost.is-compact.markdownpoint-field-eyebrow {
+    font-size: 0.85em;
+    line-height: 1.5;
+}
+
+.markdownpoint-presentation .markdown-source-view.mod-cm6 .cm-content > .markdownpoint-section-heading {
+    padding-top: var(--size-4-6);
+    font-size: var(--h2-size);
+    font-weight: var(--font-semibold);
+}
+
+.markdownpoint-presentation .markdown-source-view.mod-cm6 .cm-content > .markdownpoint-first-section {
+    padding-top: 0;
+}
+
+.markdownpoint-notes {
+    padding: var(--size-4-4) 0 var(--size-4-2);
+    font-family: var(--font-interface);
+}
+
+.markdownpoint-notes .markdownpoint-notes-toggle,
+.markdownpoint-notes .markdownpoint-notes-empty {
+    width: 100%;
+    height: auto;
+    padding: var(--size-2-2) 0;
+    border: 0;
+    border-radius: 0;
+    background: transparent;
+    box-shadow: none;
+    text-align: start;
+}
+
+.markdownpoint-notes .markdownpoint-notes-toggle {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    gap: var(--size-2-2);
+    color: var(--markdownpoint-muted);
+    font-size: var(--font-ui-small);
+}
+
+.markdownpoint-notes-chevron {
+    display: flex;
+    --icon-size: var(--font-ui-small);
+}
+
+.markdownpoint-notes .markdownpoint-notes-toggle:hover {
+    color: var(--text-normal);
+}
+
+.markdownpoint-notes .markdownpoint-notes-toggle:focus-visible {
+    outline: 1px solid var(--markdownpoint-muted);
+    outline-offset: 1px;
+}
+
+.markdownpoint-notes .markdownpoint-notes-empty {
+    display: block;
+    color: var(--markdownpoint-faint);
+    font-family: var(--font-text);
+    font-size: var(--font-text-size);
+    font-weight: var(--font-normal);
+    line-height: var(--line-height-normal);
+    cursor: text;
+}
+
+.markdownpoint-notes .markdownpoint-notes-empty,
+.markdownpoint-presentation .markdown-source-view.mod-cm6 .markdownpoint-notes-field {
+    position: relative;
+    padding-inline-start: var(--markdownpoint-notes-indent);
+}
+
+.markdownpoint-notes .markdownpoint-notes-empty::before,
+.markdownpoint-presentation .markdown-source-view.mod-cm6 .markdownpoint-notes-field::before {
+    content: '';
+    position: absolute;
+    inset-block: 0;
+    inset-inline-start: calc(var(--font-ui-small) / 2);
+    width: 1px;
+    background: var(--background-modifier-border);
+    pointer-events: none;
+}
+
+.markdownpoint-notes .markdownpoint-notes-empty:focus-visible {
+    color: var(--markdownpoint-muted);
+    outline: none;
+}
+
+.markdownpoint-presentation .markdown-source-view.mod-cm6 .markdownpoint-terminal-line {
+    height: 0;
+    min-height: 0;
+    padding-block: 0;
+    font-size: 0;
+    line-height: 0;
+    overflow: hidden;
+}
+
+@keyframes markdownpoint-reveal-header {
+    from {
+        opacity: 0;
+        transform: translateY(3px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .markdownpoint-field-header.is-revealing {
+        animation: none;
+    }
+}
+
+/* Structural previews show writing and media areas, independent of slide styling. */
+.markdownpoint-thumbnail {
+    display: block;
+    flex: 0 0 var(--markdownpoint-thumbnail-width, 58px);
+    width: var(--markdownpoint-thumbnail-width, 58px);
+    border: 1px solid color-mix(in srgb, var(--text-muted) 24%, transparent);
+    border-radius: 4px;
+    color: var(--text-normal);
+    background: var(--background-primary);
+    overflow: hidden;
+}
+
+.markdownpoint-thumbnail.is-unavailable {
+    display: none;
+}
+
+.markdownpoint-thumbnail svg {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+.markdownpoint-thumbnail-region {
+    fill: color-mix(in srgb, currentColor 38%, var(--background-primary));
+    stroke: var(--background-primary);
+    stroke-width: 1px;
+    vector-effect: non-scaling-stroke;
+}
+
+.markdownpoint-outline-row:hover .markdownpoint-thumbnail-region,
+.markdownpoint-slide-tools:hover .markdownpoint-thumbnail-region {
+    fill: color-mix(in srgb, currentColor 48%, var(--background-primary));
+}
+
+.markdownpoint-outline-row[aria-current='true'] .markdownpoint-thumbnail,
+.markdownpoint-outline-row:hover .markdownpoint-thumbnail,
+.markdownpoint-slide-tools:hover,
+.markdownpoint-slide-tools:focus-visible {
+    border-color: var(--markdownpoint-muted);
+    color: var(--text-normal);
+}
+
+.markdownpoint-presentation .markdown-source-view.is-live-preview .cm-content {
+    padding-inline-end: calc(var(--markdownpoint-thumbnail-width) + 16px);
+}
+
+.markdownpoint-presentation .markdownpoint-slide-tools {
+    width: var(--markdownpoint-thumbnail-width);
+    height: auto;
+    padding: 0;
+    box-shadow: none;
+    outline: none;
+    cursor: pointer;
+}
+
+.markdownpoint-slide-tools-layer {
+    position: absolute;
+    inset: 0;
+    overflow: visible;
+    pointer-events: none;
+    z-index: 2;
+}
+
+.markdownpoint-slide-tools-layer .markdownpoint-slide-tools {
+    pointer-events: auto;
+    background: var(--background-primary);
+}
+
+.markdownpoint-outline-toolbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 var(--size-4-2) var(--size-4-2);
+    color: var(--text-muted);
+    font-size: var(--font-ui-small);
+}
+
+.markdownpoint-layout-picker {
+    width: 780px;
+    max-width: 90vw;
+}
+
+.markdownpoint-layout-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(124px, 1fr));
+    gap: var(--size-4-3);
+    padding: var(--size-4-1);
+}
+
+.markdownpoint-layout-grid .markdownpoint-layout-choice {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+    gap: var(--size-4-2);
+    height: auto;
+    padding: var(--size-4-2);
+    border: 1px solid transparent;
+    border-radius: var(--radius-m);
+    box-shadow: none;
+    background: transparent;
+    color: var(--text-normal);
+}
+
+.markdownpoint-layout-choice .markdownpoint-thumbnail {
+    width: 100%;
+    max-width: 128px;
+    flex: none;
+}
+
+.markdownpoint-layout-choice:hover,
+.markdownpoint-layout-choice:focus-visible {
+    border-color: var(--text-muted);
+    outline: none;
+    background: var(--background-modifier-hover);
+}
+
+.markdownpoint-layout-name {
+    font-size: var(--font-ui-small);
+    white-space: normal;
+    text-align: center;
+}
+
+.markdownpoint-layout-caption {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: var(--size-4-2);
+    width: 100%;
+    max-width: 128px;
+}
+
+.markdownpoint-layout-caption .markdownpoint-layout-name {
+    min-width: 0;
+    text-align: start;
+}
+
+.markdownpoint-layout-shortcut {
+    flex: none;
+    min-width: 18px;
+    padding: 1px 4px;
+    border: 0;
+    border-radius: 3px;
+    box-shadow: none;
+    background: var(--background-modifier-hover);
+    color: var(--text-muted);
+    font-family: var(--font-interface);
+    font-size: var(--font-ui-smaller);
+    font-variant-numeric: tabular-nums;
+    text-align: center;
+}
+
+.markdownpoint-layout-shortcut.is-unassigned {
+    visibility: hidden;
+}
+
+.markdownpoint-layout-hint {
+    margin: var(--size-4-4) var(--size-4-1) 0;
+    color: var(--text-muted);
+    font-size: var(--font-ui-small);
+    line-height: var(--line-height-normal);
+}
+
+.markdownpoint-slide-column {
+    position: absolute;
+    top: var(--markdownpoint-thumbnail-top);
+    inset-inline-end: var(--markdownpoint-thumbnail-right);
+    width: var(--markdownpoint-thumbnail-width);
+    pointer-events: auto;
+}
+
+.markdownpoint-slide-column.has-images {
+    padding-bottom: var(--size-4-3);
+}
+
+.markdownpoint-slide-column .markdownpoint-slide-tools {
+    position: static;
+    width: 100%;
+}
+
+.markdownpoint-slide-images {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    margin-top: 6px;
+}
+
+.markdownpoint-slide-images:empty {
+    display: none;
+}
+
+/* A picture fits its box from its pixels as stored, its sides swapped inside it for a quarter turn, then turned about its
+   center by the orientation MarkdownPoint reads: EXIF's eight, as transforms. */
+.markdownpoint-slide-image {
+    position: relative;
+    display: block;
+    overflow: hidden;
+    container-type: size;
+    width: 100%;
+    height: 32px;
+    border: 1px solid var(--background-modifier-border);
+    border-radius: 3px;
+    background: var(--background-secondary);
+    transition:
+        border-color 120ms ease,
+        filter 120ms ease;
+}
+
+.markdownpoint-slide-image > img {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    display: block;
+    width: 100cqw;
+    height: 100cqh;
+    translate: -50% -50%;
+    object-fit: contain;
+    image-orientation: none;
+}
+
+.markdownpoint-slide-image:not([data-orientation]) > img {
+    visibility: hidden;
+}
+
+.markdownpoint-slide-image:is([data-orientation='5'], [data-orientation='6'], [data-orientation='7'], [data-orientation='8']) > img {
+    width: 100cqh;
+    height: 100cqw;
+}
+
+.markdownpoint-slide-image[data-orientation='2'] > img {
+    transform: scale(-1, 1);
+}
+
+.markdownpoint-slide-image[data-orientation='3'] > img {
+    transform: scale(-1, -1);
+}
+
+.markdownpoint-slide-image[data-orientation='4'] > img {
+    transform: scale(1, -1);
+}
+
+.markdownpoint-slide-image[data-orientation='5'] > img {
+    transform: rotate(90deg) scale(1, -1);
+}
+
+.markdownpoint-slide-image[data-orientation='6'] > img {
+    transform: rotate(90deg);
+}
+
+.markdownpoint-slide-image[data-orientation='7'] > img {
+    transform: rotate(90deg) scale(-1, 1);
+}
+
+.markdownpoint-slide-image[data-orientation='8'] > img {
+    transform: rotate(-90deg);
+}
+
+.markdownpoint-slide-image:hover {
+    border-color: var(--markdownpoint-muted);
+    filter: brightness(1.08);
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .markdownpoint-slide-image {
+        transition: none;
+    }
+}
+
+.markdownpoint-slide-image-space {
+    height: var(--markdownpoint-image-space);
+    padding: 0;
+    line-height: 0;
+    pointer-events: none;
+}
+
+.markdownpoint-slide-column .markdownpoint-slide-tools.is-fallback {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 26px;
+}
+
+.markdownpoint-slide-tools.is-fallback svg {
+    width: 14px;
+    height: 14px;
+}
+
+.markdownpoint-creation-modal {
+    width: 600px;
+    max-width: 90vw;
+}
+
+.markdownpoint-creation-form {
+    display: flex;
+    flex-direction: column;
+    gap: var(--size-4-4);
+}
+
+.markdownpoint-creation-field {
+    display: flex;
+    flex-direction: column;
+    gap: var(--size-4-2);
+}
+
+.markdownpoint-creation-field > span,
+.markdownpoint-creation-label {
+    font-size: var(--font-ui-small);
+    color: var(--text-muted);
+}
+
+.markdownpoint-creation-field input,
+.markdownpoint-creation-field select {
+    width: 100%;
+}
+
+.markdownpoint-creation-themes {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+    gap: var(--size-4-2);
+    margin-top: calc(-1 * var(--size-4-2));
+    max-height: 280px;
+    overflow-y: auto;
+    padding: var(--size-2-2);
+}
+
+.markdownpoint-creation-modal .markdownpoint-creation-theme {
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    gap: var(--size-4-3);
+    height: auto;
+    padding: var(--size-4-3);
+    border: 1px solid var(--background-modifier-border);
+    border-radius: var(--radius-m);
+    background: var(--background-primary);
+    box-shadow: none;
+    text-align: start;
+}
+
+.markdownpoint-creation-modal .markdownpoint-creation-theme[aria-checked='true'] {
+    border-color: var(--text-muted);
+    background: var(--background-modifier-hover);
+}
+
+.markdownpoint-creation-modal .markdownpoint-creation-theme:focus-visible {
+    outline: 1px solid var(--text-muted);
+    outline-offset: 2px;
+}
+
+.markdownpoint-creation-preview {
+    width: 72px;
+    flex: 0 0 72px;
+    overflow: hidden;
+}
+
+.markdownpoint-creation-preview img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+.markdownpoint-creation-caption {
+    display: flex;
+    flex-direction: column;
+    gap: var(--size-2-2);
+    min-width: 0;
+}
+
+.markdownpoint-creation-detail {
+    overflow: hidden;
+    text-overflow: ellipsis;
+    color: var(--text-muted);
+    font-size: var(--font-ui-smaller);
+    white-space: nowrap;
+}
+
+.markdownpoint-creation-error {
+    color: var(--text-error);
+    font-size: var(--font-ui-small);
+}
+
+.markdownpoint-creation-error:empty {
+    display: none;
+}
+
+.markdownpoint-creation-actions {
+    display: flex;
+    justify-content: flex-end;
+    gap: var(--size-4-2);
+    margin-top: var(--size-4-2);
+}
+
+/* What's new: the release list is the only part that scrolls, so the close button stays visible however many versions it shows. */
+.modal.markdownpoint-whats-new {
+    width: 600px;
+    max-width: 90vw;
+}
+
+.modal.markdownpoint-whats-new .modal-content {
+    display: flex;
+    flex-direction: column;
+    min-height: 0;
+}
+
+.markdownpoint-release-scroll {
+    flex: 1 1 auto;
+    min-height: 0;
+    max-height: min(60vh, 480px);
+    overflow-y: auto;
+    padding-inline-end: var(--size-4-2);
+}
+
+.markdownpoint-release + .markdownpoint-release {
+    margin-top: var(--size-4-4);
+}
+
+.markdownpoint-release h3 {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    gap: var(--size-4-2);
+    margin: 0 0 var(--size-4-2);
+    padding: var(--size-4-1) var(--size-4-2);
+    border-radius: var(--radius-s);
+    background-color: var(--background-secondary);
+    font-size: var(--font-ui-medium);
+}
+
+/* The version reads as heading text and only shows that it is a link on hover */
+.markdownpoint-release h3 a {
+    color: inherit;
+    text-decoration: none;
+}
+
+.markdownpoint-release h3 a:hover {
+    text-decoration: underline;
+}
+
+.markdownpoint-release-date {
+    color: var(--text-muted);
+    font-size: var(--font-ui-small);
+    font-weight: var(--font-normal);
+}
+
+.markdownpoint-release h4 {
+    margin: var(--size-4-3) 0 var(--size-4-1);
+    font-size: var(--font-ui-small);
+}
+
+.markdownpoint-release ul {
+    margin: 0;
+    padding-inline-start: var(--size-4-5);
+}
+
+.markdownpoint-release li {
+    margin-bottom: var(--size-4-1);
+}
+
+.markdownpoint-release-info {
+    margin: 0 0 var(--size-4-3);
+    color: var(--text-muted);
+}
+
+/* Inline code in a release note, set the way a theme sets code in a note */
+.markdownpoint-release code {
+    padding: 0.1em 0.35em;
+    border-radius: var(--radius-s);
+    background-color: var(--code-background);
+    color: var(--code-normal);
+    font-size: 0.9em;
+}
+
+/* Marks the one point a release note wants read first, as a highlight in a note does */
+.markdownpoint-release-emphasis {
+    padding: 0 var(--size-2-1);
+    border-radius: var(--radius-s);
+    background-color: var(--text-highlight-bg);
+    color: var(--text-normal);
+    font-weight: var(--font-semibold);
+}
+
+.markdownpoint-whats-new-buttons {
+    display: flex;
+    justify-content: center;
+    gap: var(--size-4-2);
+    margin-top: var(--size-4-4);
+}
+
+/* MarkdownPoint banner: Notebook Navigator's, with the same styles under this plugin's class names */
+
+/* The banner is the only row in its group and draws its own frame. */
+.setting-group.markdownpoint-banner-group > .setting-items {
+    padding: 0;
+    border: none;
+    background: none;
+    box-shadow: none;
+}
+
+/* Matches Obsidian's `.setting-group .setting-item:not(.setting-item-heading)` row rule, which it must outrank */
+.setting-group.markdownpoint-banner-group .setting-item.markdownpoint-banner-setting {
+    display: block;
+    margin: 0;
+    padding: 0;
+    border: none;
+    background: none;
+}
+
+.markdownpoint-banner-setting > .setting-item-info,
+.markdownpoint-banner-setting > .setting-item-control {
+    display: none;
+}
+
+.markdownpoint-banner {
+    --markdownpoint-banner-paper: linear-gradient(112deg, #f1ebff, #fffbfb 43%, #fff5eb);
+    --markdownpoint-banner-navigator: #6540a0;
+    --markdownpoint-banner-text: #554b5d;
+    --markdownpoint-banner-brand: #aa370b;
+    --markdownpoint-banner-edge: rgba(0, 0, 0, 0.08);
+    container-type: inline-size;
+}
+
+.theme-dark .markdownpoint-banner {
+    --markdownpoint-banner-paper: linear-gradient(113deg, #332947, #292631 46%, #332a27);
+    --markdownpoint-banner-navigator: #cdb4ff;
+    --markdownpoint-banner-text: #e0d9e7;
+    --markdownpoint-banner-brand: #ffa36f;
+    --markdownpoint-banner-edge: rgba(255, 255, 255, 0.1);
+}
+
+a.markdownpoint-banner-strip {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 22px;
+    padding: 13px 22px;
+    border-radius: var(--setting-items-radius);
+    corner-shape: var(--corner-shape);
+    background: var(--markdownpoint-banner-paper);
+    box-shadow: inset 0 0 0 1px var(--markdownpoint-banner-edge);
+    color: var(--markdownpoint-banner-text);
+    font-family: var(--font-interface);
+    line-height: 1.45;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+a.markdownpoint-banner-strip:hover {
+    color: var(--markdownpoint-banner-text);
+    text-decoration: none;
+}
+
+@media (hover: hover) {
+    a.markdownpoint-banner-strip:hover {
+        box-shadow: inset 0 0 0 2px rgba(166, 138, 210, 0.6);
+    }
+}
+
+.markdownpoint-banner-strip:focus-visible {
+    outline: 2px solid var(--interactive-accent);
+    outline-offset: -2px;
+}
+
+.markdownpoint-banner-visual {
+    flex: none;
+    position: relative;
+    width: 109px;
+    aspect-ratio: 109 / 66;
+}
+
+.markdownpoint-banner-visual img {
+    position: absolute;
+    filter: drop-shadow(0 3px 4px rgba(34, 18, 73, 0.15));
+}
+
+.markdownpoint-banner-notebook {
+    top: 0;
+    left: 1%;
+    width: 55%;
+    transform: rotate(-11deg);
+}
+
+.markdownpoint-banner-app {
+    right: 4%;
+    bottom: -1.5%;
+    width: 53%;
+    transform: rotate(9deg);
+}
+
+.markdownpoint-banner-visual::after {
+    content: '';
+    position: absolute;
+    top: -5%;
+    right: -3%;
+    width: 19%;
+    aspect-ratio: 1;
+    background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' stroke='%23eb752f' stroke-width='2.4' stroke-linecap='round' fill='none'%3E%3Cpath d='M3 9 5 2M8 13l7-7m-2 12 8-2'/%3E%3C/svg%3E")
+        no-repeat;
+}
+
+/* The icons respond to the pointer or a press without moving the text or the settings below. */
+@media (prefers-reduced-motion: no-preference) {
+    .markdownpoint-banner-visual img {
+        transition: transform 160ms ease-out;
+    }
+
+    .markdownpoint-banner-strip:active .markdownpoint-banner-visual img {
+        transform: scale(0.92);
+    }
+}
+
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+    .markdownpoint-banner-strip:hover .markdownpoint-banner-notebook {
+        transform: translateX(-2px) rotate(-16deg);
+    }
+
+    .markdownpoint-banner-strip:hover .markdownpoint-banner-app {
+        transform: translateX(2px) rotate(14deg);
+    }
+}
+
+.markdownpoint-banner-copy {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    min-width: 0;
+    font-size: 14px;
+    letter-spacing: -0.01em;
+    overflow-wrap: anywhere;
+}
+
+.markdownpoint-banner-platforms {
+    font-size: max(12px, 0.94em);
+}
+
+.markdownpoint-banner-product {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    color: var(--markdownpoint-banner-brand);
+}
+
+.markdownpoint-banner-link-icon {
+    --icon-size: 1em;
+    --icon-stroke: 2px;
+    display: flex;
+}
+
+.markdownpoint-banner-name {
+    position: relative;
+    font-weight: var(--font-bold);
+}
+
+.markdownpoint-banner-name::after {
+    content: '';
+    position: absolute;
+    left: -2%;
+    bottom: -3px;
+    width: 104%;
+    height: 7px;
+    background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 111 7' preserveAspectRatio='none' stroke='%23f67a2d' fill='none' stroke-width='1.85' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M2 5Q48 0 109 3.5Q85 3.6 68 6'/%3E%3C/svg%3E")
+        center / 100% 100% no-repeat;
+}
+
+.markdownpoint-banner-navigator-name {
+    color: var(--markdownpoint-banner-navigator);
+}
+
+.markdownpoint-banner-navigator-name::after {
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 144 7' preserveAspectRatio='none' fill='%23946bde'%3E%3Cpath d='M1 4.7C22 2.4 47 1.6 74 1.6S126 2.1 142.6 4Q144 4.5 142 5C117 3 98 3.8 74 3.7C44 3.6 22 5 2 6Q0 6 1 4.7Z'/%3E%3C/svg%3E");
+}
+
+/* Keep the artwork on the left without changing the direction of translated text. */
+.mod-rtl a.markdownpoint-banner-strip {
+    flex-direction: row-reverse;
+}
+
+@container (max-width: 530px) {
+    a.markdownpoint-banner-strip {
+        gap: 12px;
+        padding: 10px;
+    }
+
+    /* Allow 226px for the copy and 32px for padding and gap. The icons overlap diagonally as the available width shrinks. */
+    .markdownpoint-banner-visual {
+        width: clamp(42px, 100cqw - 258px, 86px);
+        height: 54px;
+    }
+
+    .markdownpoint-banner-visual img {
+        min-width: 32px;
+    }
+
+    .markdownpoint-banner-copy {
+        gap: 3px;
+        font-size: clamp(12px, 4.2cqw, 13px);
+        text-wrap: balance;
+    }
+}
