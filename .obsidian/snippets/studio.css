@@ -1,12 +1,12 @@
 /* Studio Supplies look. Turn off in Settings > Appearance > CSS snippets. */
 .theme-light{--studio-a:#a4552f;--studio-soft:#f7f1ea;--studio-line:#e2d6c8}
-.theme-dark{--studio-a:#e0926a;--studio-soft:#2a2622;--studio-line:#463d35}
+.theme-dark{--studio-a:var(--ox-sienna,#e0926a);--studio-soft:var(--ox-panel,#2a2622);--studio-line:var(--ox-line,#463d35)}
 .markdown-rendered h1,.HyperMD-header-1{color:var(--studio-a);letter-spacing:-.01em}
 .markdown-rendered h2{border-bottom:1px solid var(--studio-line);padding-bottom:.2em}
 .markdown-rendered img:not(.emoji){border-radius:8px}
 .markdown-rendered table{width:100%}
 .markdown-rendered th{background:var(--studio-soft)}
-.callout[data-callout="calc"]{--callout-color:164,85,47;--callout-icon:lucide-calculator}
+.callout[data-callout="calc"]{--callout-color:#a4552f;--callout-icon:lucide-calculator}
 .calc .markdown-rendered table td{font-size:1.1em;padding:.5em .8em}
 .calc .metadata-container{background:var(--studio-soft);border:1px solid var(--studio-line);border-radius:10px;padding:10px}
 /* Start here */

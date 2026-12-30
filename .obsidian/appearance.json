@@ -2,5 +2,6 @@
   "showRibbon": true,
   "enabledCssSnippets": [
     "studio"
-  ]
+  ],
+  "cssTheme": "Iron Oxide"
 }
