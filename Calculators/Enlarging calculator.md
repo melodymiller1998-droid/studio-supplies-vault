@@ -1,11 +1,12 @@
 ---
 type: calculator
-solves: "Small model to full size"
+solves: Small model to full size
 updated: 2026-12-30
 cssclasses:
   - calc
 tags:
   - calculator
+material: Wax
 ---
 From small model to full size: measurements, weight, surface.
 
