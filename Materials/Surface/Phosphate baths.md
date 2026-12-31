@@ -107,7 +107,7 @@ For real toughness, use [[Toughened plaster]]. For outdoors, use [[Outdoor GFRC]
 
 ![[Prices.base#Phosphate and rust treatment]]
 
-**Prices** were read Dec 31, 2026. Acid shipping is my estimate, and stores may add a hazard fee.
+**Prices** are from Dec 31, 2026. DuraCoat and Palmetto were read on the store page. Home Depot and Northern Brewer came from search results, so confirm them. All shipping is my estimate, and stores may add a hazard fee for acid.
 
 **How sure is this?** The hot-bath steps come from Brownells, and the plaster soak from the study. The cold prep, similar processes and extra safety points are general knowledge, so follow the product's own sheet.
 
