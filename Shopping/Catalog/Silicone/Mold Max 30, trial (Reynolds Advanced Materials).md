@@ -13,6 +13,7 @@ link: "https://www.reynoldsam.com/product/mold-max-30"
 checked: 2026-12-29
 proof: Store page
 status: Maybe
+robot_checked: 2026-12-31
 ---
 For [[Silicone]]. [Open the listing](https://www.reynoldsam.com/product/mold-max-30).
 

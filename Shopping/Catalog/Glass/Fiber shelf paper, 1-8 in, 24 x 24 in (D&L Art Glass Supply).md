@@ -16,6 +16,7 @@ checked: 2026-12-31
 proof: Store page
 warning: "Irritating dust. Wear a P100."
 status: Maybe
+robot_checked: 2026-12-31
 ---
 For [[Glass]]. [Open the listing](https://www.dlartglass.com/product/detail/bullseye-glass-1401-65f-billet-crystal-clear-cathedral).
 

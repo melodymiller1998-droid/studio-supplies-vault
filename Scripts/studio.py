@@ -1,10 +1,10 @@
 #!/usr/bin/env python3
 """studio.py - upkeep for the Studio Supplies vault. Any person, script or AI can run it.
 
-  studio prices [--category C] [--item TEXT] [--stale 30] [--limit 25] [--dry-run]
+  studio prices [--ai] [--category C] [--item TEXT] [--stale 30] [--limit 25] [--dry-run]
       Re-read product pages. Updates a price only when it is certain; the rest goes to review.
   studio set "ITEM" price=12.5 shipping=8     Change a cost by hand (locks it).
-  studio add --item I --category C --price P [--shipping S --qty Q --unit U --supplier N --link URL]
+  studio add --item I --category C --price P [--shipping S | --pickup] [--qty Q --unit U --supplier N --link URL]
   studio sheets [--limit 3]                   Local model fills in new material sheets.
   studio research [--limit 1]                 Free model drafts queued research requests.
   studio draft "TITLE" --out PATH --outline TEXT --sources URL [URL ...]
@@ -98,7 +98,7 @@ def rate(html):
 def decide(d, r):
     """(action, price, reason, extra). Actions: same, update, review."""
     old = d.get("price"); sizes = r.get("sizes") or []; extra = {}
-    if not words(d["item"]) & words(r.get("name")): return "review", r.get("price"), "The page now shows a different product: " + str(r.get("name"))[:60], extra
+    if len(words(d["item"]) & words(r.get("name"))) < min(2, len(words(d["item"]))): return "review", r.get("price"), "The page now shows a different product: " + str(r.get("name"))[:60], extra
     if sizes:
         pick = [s for s in sizes if d.get("variant") and s["size"] == d["variant"]]
         if not pick:
@@ -113,6 +113,16 @@ def decide(d, r):
     if abs(new - old) / old > MAX_JUMP: return "review", new, "Changed by %+.0f%%" % ((new - old) / old * 100), extra
     return "update", new, "%+.1f%%" % ((new - old) / old * 100), extra
 
+def ai_read(d, html):
+    """The local model reads pages without fixed price data. It may only ask for a review, never change a price."""
+    import cheap_read as cr
+    text = cr.to_text(html); no = ("failed", None, "", {})
+    try: r = json.loads(cr.ollama(cr.RULES + "The product wanted: %s\nPage title: %s\nPage text:\n%s" % (d["item"], cr.title(html), cr.around_price(text)), cr.ITEM))
+    except Exception: return no
+    p = r.get("price")
+    if not p or not cr.on_page(p, text) or abs(p - (d.get("price") or 0)) < 0.005: return no
+    return "review", p, "The local model read this price. Check the page and the size", {}
+
 def cmd_prices(a):
     import cheap_read as cr
     run = dt.datetime.now().isoformat(timespec="seconds"); rev = load(REVIEW, {}); count = dict(same=0, update=0, review=0, failed=0, skipped=0); stores, dead, todo = {}, set(), []
@@ -122,7 +132,7 @@ def cmd_prices(a):
         last = str(d.get("robot_checked") or d.get("checked") or "2000-01-01")[:10]
         if not a.item and last > (dt.date.today() - dt.timedelta(days=a.stale)).isoformat(): continue
         todo.append((last, p, d))
-    todo.sort(key=lambda x: x[0]); done = 0
+    todo.sort(key=lambda x: x[0]); done = 0; links = [str(d.get("link")) for _, d in products()]
     for _, p, d in todo:
         if done >= a.limit: break
         url = str(d.get("link") or ""); host = urllib.parse.urlsplit(url).netloc.lower(); k = str(p.relative_to(VAULT))
@@ -137,7 +147,9 @@ def cmd_prices(a):
                 edit(p, failed_reads=n)
                 if n >= 3: rev[k] = dict(item=d["item"], old=d.get("price"), new=None, why="The page failed %d times. Find a new link?" % n, date=TODAY, link=url)
             continue
-        act, new, why, extra = decide(d, r) if r else ("failed", None, "", {})
+        # One link used by several notes says nothing certain about any one of them, unless the page lists sizes.
+        if r and not r.get("sizes") and links.count(url) > 1: count["skipped"] += 1; print("  shared page, check by hand:", d["item"]); continue
+        act, new, why, extra = decide(d, r) if r else ai_read(d, html) if a.ai else ("failed", None, "", {})
         count[act] += 1
         if act == "failed": print("  no certain price on the page:", d["item"])
         if a.dry_run: print("  %s: %s %s -> %s %s" % (act, d["item"], d.get("price"), new, why)); continue
@@ -183,7 +195,7 @@ def cmd_add(a):
     p = CAT / safe(a.category) / (safe("%s (%s)" % (a.item, sup)) + ".md")
     if p.exists(): raise SystemExit("Already there: " + p.name)
     head = ["type: product", "item: " + show(a.item), "category: " + show(a.category), "group: " + show(a.group or "Added by hand"), "lists:\n  - " + show(a.category), "price: %g" % a.price, "shipping: %g" % a.shipping,
-            "delivery: " + ("Shipped (your figure)" if a.shipping else "Pick up"), "supplier: " + json.dumps("[[%s]]" % sup), "checked: " + TODAY, "status: Maybe", "needs_info: true"]
+            "delivery: " + ("Pick up" if a.pickup else "Shipped (estimate)" if a.shipping else "Shipping not known"), "supplier: " + json.dumps("[[%s]]" % sup), "checked: " + TODAY, "status: Maybe", "needs_info: true"]
     if a.qty: head.append("qty: %g" % a.qty)
     if a.unit: head.append("unit: " + show(a.unit))
     if a.link: head.append("link: " + json.dumps(a.link))
@@ -224,15 +236,15 @@ def write_draft(out, title, md, warn, who):
 def cmd_draft(a):
     md, warn = draft(a.title, a.outline, a.sources or wiki(a.title), a.local); write_draft(VAULT / a.out, a.title, md, warn, "a local model" if a.local else "a free online model")
 def cmd_research(a):
-    n = 0
+    n = made = 0
     for p in sorted((VAULT / "Additions/Requests").glob("*.md")):
         t = p.read_text(); d = props(t)
         if d.get("type") != "request" or d.get("status") != "Queued" or n >= a.limit: continue
         n += 1; title = str(d.get("title") or p.stem); urls = re.findall(r"https?://[^\s)>\]]+", split(t)[1]) or wiki(title)
         try: md, warn = draft(title, str(d.get("ask") or "how it works, how to use it, buying, safety"), urls[:8])
         except Exception as e: print("  %s: no draft (%s)" % (title, str(e)[:90])); continue
-        write_draft(VAULT / "Additions/Drafts" / (p.stem + ".md"), title, md, warn, "a free online model"); edit(p, status="Draft ready")
-    print("Research: %d drafted." % n)
+        write_draft(VAULT / "Additions/Drafts" / (p.stem + ".md"), title, md, warn, "a free online model"); edit(p, status="Draft ready"); made += 1
+    print("Research: %d drafted." % made)
 def cmd_sheets(a):
     n = 0
     for p, d in products():
@@ -243,7 +255,7 @@ def cmd_sheets(a):
         try: md, warn = draft(d["item"], "What it is; How to use it; Safety", [d["link"]], local=True)
         except Exception as e: print("  no sheet for", d["item"], str(e)[:80]); continue
         md = re.sub(r"^## .*", lambda m: "#" + m[0], md, flags=re.M)
-        save(p, t.replace("> [!todo] New material: information needed", "> [!warning] Drafted by the local model from the store page. Check before relying on it\n\n" + md, 1)); edit(p, needs_info="drafted"); print("  sheet drafted:", d["item"])
+        save(p, t.replace("> [!todo] New material: information needed", "> [!warning] Drafted by the local model from the store page. Read the product's own safety sheet too\n\n" + md, 1).replace("\n## What it is\n\n## How to use it\n\n## Safety\n", "", 1)); edit(p, needs_info="drafted"); print("  sheet drafted:", d["item"])
     print("Sheets: %d drafted." % n)
 
 # ---------- health check ----------
@@ -274,15 +286,15 @@ def cmd_check(a):
 
 def cmd_daily(a):
     ns = argparse.Namespace
-    for name, f, x in (("prices", cmd_prices, ns(category=None, item=None, stale=30, limit=25, dry_run=False)), ("sheets", cmd_sheets, ns(limit=2)), ("research", cmd_research, ns(limit=1)), ("check", cmd_check, ns())):
+    for name, f, x in (("prices", cmd_prices, ns(category=None, item=None, stale=30, limit=25, dry_run=False, ai=True)), ("sheets", cmd_sheets, ns(limit=2)), ("research", cmd_research, ns(limit=1)), ("check", cmd_check, ns())):
         try: f(x)
         except Exception as e: print("%s stopped: %s" % (name, str(e)[:150]))
 
 if __name__ == "__main__":
     ap = argparse.ArgumentParser(prog="studio", description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter); sp = ap.add_subparsers(dest="c", required=True)
-    x = sp.add_parser("prices"); x.add_argument("--category"); x.add_argument("--item"); x.add_argument("--stale", type=int, default=30); x.add_argument("--limit", type=int, default=25); x.add_argument("--dry-run", action="store_true")
+    x = sp.add_parser("prices"); x.add_argument("--category"); x.add_argument("--item"); x.add_argument("--stale", type=int, default=30); x.add_argument("--limit", type=int, default=25); x.add_argument("--dry-run", action="store_true"); x.add_argument("--ai", action="store_true", help="local model reads pages without fixed data; its prices only go to review")
     x = sp.add_parser("set"); x.add_argument("item"); x.add_argument("changes", nargs="+")
-    x = sp.add_parser("add"); [x.add_argument("--" + k, required=k in ("item", "category")) for k in ("item", "category", "group", "unit", "supplier", "link")]; x.add_argument("--price", type=float, required=True); x.add_argument("--shipping", type=float, default=0); x.add_argument("--qty", type=float)
+    x = sp.add_parser("add"); [x.add_argument("--" + k, required=k in ("item", "category")) for k in ("item", "category", "group", "unit", "supplier", "link")]; x.add_argument("--price", type=float, required=True); x.add_argument("--shipping", type=float, default=0); x.add_argument("--qty", type=float); x.add_argument("--pickup", action="store_true")
     x = sp.add_parser("draft"); x.add_argument("title"); x.add_argument("--out", required=True); x.add_argument("--outline", required=True); x.add_argument("--sources", nargs="*"); x.add_argument("--local", action="store_true")
     for k, n in (("sheets", 3), ("research", 1)): sp.add_parser(k).add_argument("--limit", type=int, default=n)
     for k in ("check", "undo", "daily"): sp.add_parser(k)

@@ -16,6 +16,7 @@ checked: 2026-12-31
 proof: Store page
 warning: "Contains silica. Wear a P100."
 status: Maybe
+robot_checked: 2026-12-31
 ---
 For [[Glass]]. [Open the listing](https://shop.ransom-randolph.com/glass-cast-910).
 

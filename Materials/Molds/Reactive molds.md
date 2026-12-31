@@ -21,6 +21,8 @@ I took "reactive" three ways: molds that **set** by a reaction, molds that **dis
 
 **CO2 sand:** [a 2024 review](https://link.springer.com/10.1007/s40962-024-01277-w) reports good strength with only 2-2.5% binder. Too much CO2 makes the bond weak and crumbly, so gas it in short bursts. Use dry, clean sand. Ask for RU grade; N grade is weak for this. **CO2 can suffocate you:** work outside or with the doors open.
 
+**No CO2?** Published tests also set silicate sand with heat, about 1 hour at 320°F. A little sugar in the mix helps the mold break away afterward.
+
 ## 2. Molds that dissolve or melt
 | Mold | Removed by | Suits | Fails with |
 |---|---|---|---|

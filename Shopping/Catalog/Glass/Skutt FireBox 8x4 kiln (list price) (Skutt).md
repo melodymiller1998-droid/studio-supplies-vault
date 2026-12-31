@@ -15,6 +15,7 @@ link: "https://skutt.com/images/Glass-Kiln-Price-List-2026.pdf"
 proof: Search only
 warning: "Small: check the inside size first. Try D&L's open studio before buying."
 status: Maybe
+robot_checked: 2026-12-31
 ---
 For [[Glass]]. [Open the listing](https://skutt.com/images/Glass-Kiln-Price-List-2026.pdf).
 

@@ -15,6 +15,7 @@ link: "https://www.dlartglass.com/product/detail/oceanside-studio-nugget-96-coe-
 proof: Search only
 warning: "COE 96. Never mix with COE 90. Call for the price."
 status: Maybe
+robot_checked: 2026-12-31
 ---
 For [[Glass]]. [Open the listing](https://www.dlartglass.com/product/detail/oceanside-studio-nugget-96-coe-50-pound-bag).
 

@@ -32,6 +32,8 @@ tags:
 > - [[Studio timer|Timer]]Record a set time
 > - [[Unit converter|Units]]Convert anything
 > - [[Landed cost calculator|Real cost]]Compare offers
+> - [[Project costs|Project costs]]Price a whole piece
+> - [[Ask the vault|Ask the vault]]Local model, private
 
 ## Materials
 ![[Materials.base#Gallery]]
@@ -41,7 +43,7 @@ tags:
 
 ## Shopping
 > [!tiles]
-> - [[Master sheet|Master sheet]]Every material, one table
+> - [[Master sheet|Master sheet]]Change costs, add materials
 > - [[Shopping trip|Shopping trip]]Build a list by store
 > - [[Prices.base|All prices]]Tables you can filter
 > - [[Shopping lists.base|Shopping lists]]One per category
@@ -57,6 +59,10 @@ tags:
 > - [[Pieces.base|My pieces]]Work in progress
 > - [[Safety|Safety]]Read before new materials
 > - [[Chemistry of the studio|Chemistry]]Start of the chemistry notes
+> - [[Pricing artwork|Pricing artwork]]What to charge
+> - [[Schools of sculpture|Schools]]Famous and obscure
+> - [[Research requests|Requests]]Ask for new pages
+> - [[Upkeep|Upkeep]]Update and check prices
 
 ### To do
 From [[To do]]. Tick a box here or there; both update.
