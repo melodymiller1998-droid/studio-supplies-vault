@@ -1,10 +1,10 @@
 ---
 type: inventory
-amount: Fill in
+amount: 3.5 qt
 good_for: Joint compound clay, thin skins
 read: "[[Clay and wax]]"
 running_low: false
-updated: 2026-12-30
+updated: 2026-12-31
 tags:
   - inventory
 ---

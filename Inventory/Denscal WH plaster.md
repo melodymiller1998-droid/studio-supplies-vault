@@ -1,10 +1,10 @@
 ---
 type: inventory
-amount: Fill in
+amount: 100 lbs
 good_for: Every indoor cast
 read: "[[Gypsum]]"
 running_low: false
-updated: 2026-12-30
+updated: 2026-12-31
 tags:
   - inventory
 ---

@@ -1,10 +1,10 @@
 ---
 type: inventory
-amount: Fill in
+amount: 5 lbs
 good_for: Warm red, pinks, browns
 read: "[[Pigments]]"
 running_low: false
-updated: 2026-12-30
+updated: 2026-12-31
 tags:
   - inventory
 ---
