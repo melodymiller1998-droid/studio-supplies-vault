@@ -59,7 +59,7 @@ function catalog() {
   return A.vault.getMarkdownFiles().filter(f => f.path.startsWith("Shopping/Catalog/")).map(f => {
     const d = A.metadataCache.getFileCache(f)?.frontmatter; if (!d || d.type !== "product") return null;
     const total = M.n(d.price) * (1 + M.TAX) + M.n(d.shipping), kg = { lb: 1 }[d.unit];
-    return { file: f, item: d.item ?? f.basename, category: d.category, supplier: String(d.supplier ?? "").replace(/[\[\]]/g, ""), price: M.n(d.price), shipping: M.n(d.shipping), total, qty: M.n(d.qty), unit: d.unit, perLb: kg && M.n(d.qty) ? total / M.n(d.qty) : null, status: d.status, delivery: d.delivery, warning: d.warning, link: d.link, checked: d.checked, group: d.group, priceLocked: !!d.price_locked, shipLocked: !!d.shipping_locked, needsInfo: d.needs_info === true };
+    return { file: f, item: d.item ?? f.basename, category: d.category, supplier: String(d.supplier ?? "").replace(/[\[\]]/g, ""), price: M.n(d.price), shipping: M.n(d.shipping), total, qty: M.n(d.qty), unit: d.unit, perLb: kg && M.n(d.qty) ? total / M.n(d.qty) : null, status: d.status, delivery: d.delivery, warning: d.warning, link: d.link, checked: d.checked, group: d.group, priceLocked: !!d.price_locked, shipLocked: !!d.shipping_locked, needsInfo: d.needs_info === true, priced: M.n(d.price) > 0 || (d.price !== undefined && !d.needs_price) };
   }).filter(Boolean);
 }
 function useCatalog() {
@@ -72,8 +72,8 @@ const best = (c, cat, re) => c.filter(p => p.category === cat && re.test(p.item)
 // The lock tells the price updater to leave it alone.
 const setCost = (p, k, v) => A.fileManager.processFrontMatter(p.file, fm => {
   fm[k] = Math.round(v * 100) / 100; fm[k + "_locked"] = true;
-  if (k === "price") { fm.checked = today(); fm.proof = "You typed it"; }
-  if (k === "shipping") fm.delivery = v ? "Shipped (your figure)" : fm.delivery === "Pick up" ? "Pick up" : "Ships free";
+  if (k === "price") { delete fm.needs_price; fm.checked = today(); fm.proof = "You typed it"; }
+  if (k === "shipping") fm.delivery = v ? "Shipped (your figure)" : fm.delivery === "Pick up" ? "Pick up" : "Ships free"; if (k === "shipping" && fm.warning) { fm.warning = String(fm.warning).replace("Shipping isn't in the total.", "").trim(); if (!fm.warning) delete fm.warning; }
 });
 const unlock = (p) => A.fileManager.processFrontMatter(p.file, fm => { delete fm.price_locked; delete fm.shipping_locked; });
 
@@ -94,12 +94,12 @@ async function addCategory(cat) {
   if (!A.vault.getMarkdownFiles().some(f => f.path.startsWith("Shopping/Lists/") && f.basename.startsWith(c)) && await make(`Shopping/Lists/${c} list.md`, `---\ntype: shopping-list\ncategory: ${JSON.stringify(c)}\nupdated: ${today()}\ntags:\n  - shopping\n---\nBack to [[${c}]].\n\n![[Prices.base#${c}]]\n\n## Notes\n`)) made.push("shopping list");
   return made;
 }
-async function addMaterial(o) {
+async function addMaterial(o, quiet) {
   const c = safe(o.category), sup = safe(o.supplier || "Unknown"), path = `Shopping/Catalog/${c}/${safe(`${o.item} (${sup})`)}.md`, j = JSON.stringify;
   if (A.vault.getAbstractFileByPath(path)) throw Error("That material from that supplier is already there");
-  const made = await addCategory(c), ship = M.n(o.shipping);
-  if (!A.vault.getMarkdownFiles().some(f => f.basename === sup) && await make(`Shopping/Suppliers/${sup}.md`, `---\ntype: supplier\nsells:\n  - ${j(c)}\nvisited: false\nneeds_info: true\nupdated: ${today()}\ntags:\n  - supplier\n---\n## What I priced\n![[Prices.base#From this supplier]]\n\n## Notes\n`)) made.push("supplier page");
-  await make(path, ["---", "type: product", `item: ${j(o.item)}`, `category: ${j(c)}`, `group: ${j(o.group || "Added by you")}`, "lists:", `  - ${j(c)}`, `price: ${M.n(o.price)}`, `shipping: ${ship}`, `delivery: ${o.pickup ? "Pick up" : ship ? "Shipped (your figure)" : "Ships free"}`, `supplier: ${j(`[[${sup}]]`)}`, M.n(o.qty) ? `qty: ${M.n(o.qty)}` : "", M.n(o.qty) && o.unit ? `unit: ${j(o.unit)}` : "", o.link ? `link: ${j(o.link)}` : "", `checked: ${today()}`, "proof: You typed it", "price_locked: true", "shipping_locked: true", "status: Maybe", "needs_info: true", "---", `For [[${c}]].${/^https?:/.test(o.link) ? ` [Open the listing](${o.link}).` : ""}`, "", "> [!todo] New material: information needed", "", "## What it is", "", "## How to use it", "", "## Safety", "", "## Notes", ""].filter((x, i, a) => x !== "" || i > a.indexOf("---", 1)).join("\n"));
+  const made = quiet ? [] : await addCategory(c), blank = o.price === "" || o.price == null || !Number.isFinite(+o.price), ship = M.n(o.shipping), noShip = !o.pickup && (o.shipping === "" || o.shipping == null), warn = [o.page && o.from && !blank ? `This is the lowest price in the line. It runs to $${o.high} by color or size.` : "", noShip && !blank ? "Shipping isn't in the total." : ""].filter(Boolean).join(" ");
+  if (sup !== "Unknown" && !A.vault.getMarkdownFiles().some(f => f.basename === sup) && await make(`Shopping/Suppliers/${sup}.md`, `---\ntype: supplier\nsells:\n  - ${j(c)}\nvisited: false\nneeds_info: true\nupdated: ${today()}\ntags:\n  - supplier\n---\n## What I priced\n![[Prices.base#From this supplier]]\n\n## Notes\n`)) made.push("supplier page");
+  await make(path, ["---", "type: product", `item: ${j(o.item)}`, `category: ${j(c)}`, `group: ${j(o.group || "Added by you")}`, "lists:", `  - ${j(c)}`, blank ? "needs_price: true" : `price: ${M.n(o.price)}`, `shipping: ${ship}`, `delivery: ${o.pickup ? "Pick up" : ship ? "Shipped (your figure)" : noShip ? "Shipping not known" : "Ships free"}`, `supplier: ${sup === "Unknown" ? sup : j(`[[${sup}]]`)}`, M.n(o.qty) ? `qty: ${M.n(o.qty)}` : "", M.n(o.qty) && o.unit ? `unit: ${j(o.unit)}` : "", o.link ? `link: ${j(o.link)}` : "", ...(blank ? [] : o.page ? (o.from ? ["proof: Store page"] : [`checked: ${today()}`, "proof: Store page"]) : [`checked: ${today()}`, "proof: You typed it", "price_locked: true", noShip ? "" : "shipping_locked: true"]), warn ? `warning: ${j(warn)}` : "", o.variant ? `variant: ${j(o.variant)}` : "", o.variant ? "from_page: true" : "", "status: Maybe", quiet ? "" : "needs_info: true", "---", `For [[${c}]].${/^https?:/.test(o.link) ? ` [Open the listing](${o.link}).` : ""}`, "", ...(quiet ? [] : ["> [!todo] New material: information needed", "", "## What it is", "", "## How to use it", "", "## Safety", ""]), "## Notes", ""].filter((x, i, a) => x !== "" || i > a.indexOf("---", 1)).join("\n"));
   return { path, made };
 }
 
@@ -128,4 +128,4 @@ async function saveTest(name, props, body) {
 }
 const today = () => { const d = new Date(); return new Date(d - d.getTimezoneOffset() * 6e4).toISOString().slice(0, 10); };
 const copy = (t) => navigator.clipboard.writeText(t).then(() => say("Copied"), () => say("Couldn't copy"));
-return { M, A, say, useSaved, Row, Num, Pick, Check, Tabs, Text, Panel, App, Big, Table, Notes, Bars, Go, Btn, useCatalog, best, setStatus, setCost, unlock, addMaterial, newProject, projects, SaveTo, make, safe, saveTest, today, copy };
+return { M, A, say, useSaved, Row, Num, Pick, Check, Tabs, Text, Panel, App, Big, Table, Notes, Bars, Go, Btn, useCatalog, best, setStatus, setCost, unlock, addMaterial, addCategory, newProject, projects, SaveTo, make, safe, saveTest, today, copy };

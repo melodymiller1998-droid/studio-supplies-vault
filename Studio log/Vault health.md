@@ -6,8 +6,8 @@ tags:
 ---
 | | |
 |---|---|
-| Products | 528 |
-| Unconfirmed, or older than 60 days | 35 |
+| Products | 574 |
+| Unconfirmed, or older than 60 days | 67 |
 | Prices you typed | 0 |
 | Prices to review | 0 ([[Upkeep]]) |
 | Sheets needing information | 0 |

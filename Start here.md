@@ -19,6 +19,7 @@ return Home;
 > - [[Ask the vault|Ask a question]]Prices and know-how
 > - [[My shelf|My shelf]]Add what I have
 > - [[Master sheet|Costs]]Change a price, add a material
+> - [[Add many|Add many]]Fill a whole category at once
 > - [[How to use this vault|How it all works]]Tutorial and the hard ideas
 
 ## Mix and measure

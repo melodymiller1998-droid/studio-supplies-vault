@@ -12,7 +12,7 @@ Part 1 shows how the tools fit together. Part 2 explains the studio ideas people
 
 ## Try it once: a red plaster tile
 This takes about ten minutes and touches everything.
-1. **Say what you own.** Open [[My shelf]], type it in your own words, press **Read it**, check the rows, save.
+1. **Say what you own.** Open [[My shelf]], type it in your own words, press **Read it**, check the rows, save. For many at once, such as paint tubes, use **Pick from the master list** and tick them.
 2. **See what's possible.** [[What I can make now]] sorts everything into make now, one or two purchases away, and further.
 3. **Work out the mix.** In the [[Plaster batch calculator]], set a box 6 × 6 × 1 in and 1% pigment. It gives about 917 g plaster, 317 g water and 9 g red.
 4. **Price it.** Pick a project beside **Save to project** and press it. The project page shows each ingredient's cost.
@@ -59,6 +59,7 @@ A $30 bag can add $1 to a project and still cost $30 to start.
 ## Keeping it current
 - [[Upkeep]] rereads store pages. Surprises wait there: **Use it** accepts the new price, **Dismiss** keeps yours.
 - [[Research requests]] asks for new pages.
+- To add a whole category, open [[Add many]]. Give it a store page, a pasted list or an idea, check the rows, then add them all.
 - For new features, write a note in the `Additions` folder.
 
 # Part 2: The hard ideas

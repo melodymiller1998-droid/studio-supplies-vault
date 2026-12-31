@@ -222,7 +222,7 @@ def add_note(o):
     ship, price = float(o.get("shipping") or 0), o.get("price")
     h = ["type: product", "item: " + json.dumps(o["item"], ensure_ascii=False), "category: " + show(cat), "group: " + json.dumps(o.get("group") or "Added by hand"), "lists:\n  - " + show(cat)]
     if price is not None: h.append("price: %g" % price)
-    h += ["shipping: %g" % ship, "delivery: " + ("Pick up" if o.get("pickup") else "Shipped (estimate)" if ship else "Shipping not known"), "supplier: " + json.dumps("[[%s]]" % sup, ensure_ascii=False)]
+    h += ["shipping: %g" % ship, "delivery: " + ("Pick up" if o.get("pickup") else "Shipped (estimate)" if ship else "Shipping not known"), "supplier: " + ("Unknown" if sup == "Unknown" else json.dumps("[[%s]]" % sup, ensure_ascii=False))]
     if o.get("qty"): h.append("qty: %g" % float(o["qty"]))
     if o.get("unit"): h.append("unit: " + show(o["unit"]))
     if o.get("link"): h.append("link: " + json.dumps(o["link"]))
@@ -234,7 +234,7 @@ def add_note(o):
     if o.get("info"): h.append("needs_info: true")
     save(p, "---\n" + "\n".join(h) + "\n---\nFor [[%s]].%s\n%s" % (cat, " [Open the listing](%s)." % o["link"] if str(o.get("link", "")).startswith("http") else "", SHEET if o.get("info") else "\n## Notes\n"))
     sp = VAULT / "Shopping/Suppliers" / (safe(sup) + ".md")
-    if not sp.exists(): save(sp, "---\ntype: supplier\nsells:\n  - %s\nvisited: false\nneeds_info: true\nupdated: %s\ntags:\n  - supplier\n---\n## What I priced\n![[Prices.base#From this supplier]]\n\n## Notes\n" % (show(cat), TODAY))
+    if sup != "Unknown" and not sp.exists(): save(sp, "---\ntype: supplier\nsells:\n  - %s\nvisited: false\nneeds_info: true\nupdated: %s\ntags:\n  - supplier\n---\n## What I priced\n![[Prices.base#From this supplier]]\n\n## Notes\n" % (show(cat), TODAY))
     return p
 def cmd_add(a):
     new_category(a.category); p = add_note(dict(vars(a), info=True))
