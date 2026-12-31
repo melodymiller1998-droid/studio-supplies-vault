@@ -7,7 +7,7 @@ set_time: Time your own batch
 uses:
   - "[[Gypsum]]"
   - "[[Polymers and resins]]"
-tried: false
+tried: true
 updated: 2026-12-30
 tags:
   - recipe
