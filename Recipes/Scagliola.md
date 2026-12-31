@@ -9,7 +9,7 @@ uses:
   - "[[Pigments]]"
 tried: false
 photo: "[[Scagliola tabletop.jpg]]"
-updated: 2026-12-30
+updated: 2026-12-31
 tags:
   - recipe
 ---
@@ -21,19 +21,27 @@ Imitation marble: colored plaster doughs kneaded together, cut back and polished
 | Ingredient | Small panel |
 |---|---|
 | Denscal WH | 500 g |
-| Hide glue, dry | 5-15 g |
-| Water | About 170-200 g |
+| Hide glue, dry | 5-15 g. Start with 10 g |
+| Water | About 170-200 g. Start with 180 g |
 | Pigment | 1-10 g per color |
 
-1. Soak the glue in cold water until soft, then warm to about 140°F. Don't boil it.
-2. Mix a 100 g test. Glue slows the set, so more glue means more time but a softer result.
-3. Divide the plaster by color. Knead each with glue water into a firm dough.
-4. Tear, stack and fold the doughs. Brush strong color between lumps for veins.
-5. Slice slabs and press them onto a rough, damp plaster backing.
-6. When hard, scrape level. Fill holes with matching slurry and repeat.
-7. Dry fully. Wet-sand quickly from 120 to 1000, then oil or wax.
+**Makes** a skin about 9 × 9 in and 1/4 in thick, before scraping.
 
-**Start with:** white, pink (red plus titanium dioxide) and dark red veins.
+**A first three-color split** (my starting point; adjust by eye):
+
+| Dough | Plaster | Glue water | Pigment |
+|---|---|---|---|
+| White | 250 g | 95 g | 5 g titanium dioxide |
+| Pink | 150 g | 57 g | 1 g Spanish red + 2 g titanium dioxide |
+| Dark red, for veins | 100 g | 38 g | 5 g Spanish red |
+
+1. Soak the 10 g of glue in the full 180 g of cold water until it's soft jelly, often overnight. Warm it in a hot-water bath to about 140°F until clear. Don't boil it. This is your glue water. Keep it warm.
+2. **Time a test first:** 100 g plaster and 38 g glue water. Knead it and note when it stops bending. You want at least 30 minutes. Too fast: use more glue next time. Still soft tomorrow: use less.
+3. Stir each color's pigment into its dry plaster until there are no streaks. Wear the P100. Add glue water and knead for 1-2 minutes. **Stop when** it feels like firm bread dough: it bends without cracking and doesn't stick. Wrap each dough in damp plastic.
+4. Tear the white and pink into walnut-size lumps. Thin the dark red with a little glue water to a paint, brush it on the lumps, and press them into one block. Fold it once or twice only. More folding turns it muddy.
+5. Slice the block 1/4-3/8 in thick with a wire or wet knife. Press the slices, edges touching, onto a scratched, damp plaster backing at least 1/2 in thick.
+6. Next day, scrape it level with a metal scraper. Rub in a thin mix of plaster, glue water and pigment to fill holes. Let it harden, then scrape and fill again until there are no pits.
+7. Dry it until the weight stops dropping, often 1-2 weeks. Sand with 120, 220, 400, 600, then 1000 grit, barely wet, wiping it dry each time. Finish with thin wax, or oil and then wax. **Oily rags can catch fire: dry them flat outside.**
 
 **Related:** [[Pigments]] · [[Gypsum]] · [[Finishes]] · [[Grinders and abrasives]]
 

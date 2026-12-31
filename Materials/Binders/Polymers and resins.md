@@ -22,12 +22,13 @@ Tiny plastic particles float in water. As the mix dries, they join into films in
 | Plaster | Test 5-12%. Commercial systems go higher |
 | Cement (GFRC) | 5-6% |
 
-- **Solids aren't the same as liquid.** A 50% emulsion is half water, and that water counts. Work it out in [[Mixing math]].
+- **Solids aren't the same as liquid.** A 50% emulsion is half water, and that water counts. Strengths, doses and a worked sum: [[Acrylic solids]].
 - Choose 100% acrylic sold for cement or plaster. House paint and craft glue can stop the set or [set it in minutes](https://davidneat.wordpress.com/materials/casting/polymer-modified-plaster/).
 - Never let it freeze.
 - Quikrete's fortifier is only listed as [30-60% polymer](https://www.quikrete.com/pdfs/sds-a3-concrete-acrylic-fortifier.pdf), so measure yours once.
 
 ## Casting and laminating resins
+
 | Resin | Good for | Watch for |
 |---|---|---|
 | Epoxy | Strong laminates, glue, repairs | Skin allergy; thick pours overheat |
@@ -39,6 +40,7 @@ Tiny plastic particles float in water. As the mix dries, they join into films in
 - **Polyester:** follow the maker's catalyst chart. The peroxide catalyst can blind you, and must never touch the accelerator directly.
 
 ## Compatibility
+
 | | Polystyrene foam | Platinum silicone mold | Damp plaster |
 |---|---|---|---|
 | Epoxy | Fine in thin coats | Test first | No |
@@ -46,6 +48,7 @@ Tiny plastic particles float in water. As the mix dries, they join into films in
 | Urethane | Test first | Release recommended | No |
 
 ## More resins and putties
+
 | Material | Good for | Limit |
 |---|---|---|
 | Epoxy putty | Repairs, small modeling, joins | Expensive in bulk |
@@ -57,6 +60,7 @@ Tiny plastic particles float in water. As the mix dries, they join into films in
 
 ## Fillers
 Mix these into resin **after** measuring the hardener.
+
 | Filler | Effect |
 |---|---|
 | Glass bubbles | Light, easy to sand, weaker |

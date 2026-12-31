@@ -20,6 +20,7 @@ The first product, **C-S-H**, is the glue. The second, **free lime**, is weak an
 | Ferrite (C₄AF) | Slow | The grey color; white cement has almost none |
 
 ## What this explains
+
 | You see | Because |
 |---|---|
 | It must stay damp | No water, no more glue |

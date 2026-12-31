@@ -1,6 +1,6 @@
 filters:
   and:
-    - 'type == "inventory"'
+    - type == "inventory"
 properties:
   file.name:
     displayName: I have

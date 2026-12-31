@@ -16,6 +16,7 @@ return Makes;
 **Best first project: plain and tinted casts, then a thin glass-reinforced shell.** Everything here is for indoors only.
 
 ## What's in the studio
+
 | Item | What it's for | Check first |
 |---|---|---|
 | **Denscal WH** | Main casting plaster: 345 g water per 1 kg | Test-pour it if the bag is over 6 months old |
@@ -47,6 +48,7 @@ To find out, make four tiles with 200 g plaster and 69 g water, replacing 0, 5, 
 
 ## Best next purchases
 Total includes tax and shipping. Prices from Dec 27-29.
+
 | Buy | Price | Shipping | **Total** | Opens up |
 |---|---|---|---|---|
 | [P100 respirator](https://www.homedepot.com/p/3M-OV-P100-Odor-Particulate-Multipurpose-Reusable-Respirator-1-Facepiece-and-1-pair-of-60921-Cartridge-Filter-65021HA1-C/2) | $42.97 | Pick up | **$46.76** | Safe mixing and sanding. Buy first |

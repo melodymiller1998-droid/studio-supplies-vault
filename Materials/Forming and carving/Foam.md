@@ -29,6 +29,7 @@ EPS and XPS still give off styrene. Tests in two large ventilated shops found [l
 4. Add a hard coat, then prime and paint.
 
 ## Hard coats
+
 | Coat | Where | Note |
 |---|---|---|
 | Plaster with fiberglass | Indoors | Works with what you have. Heavy; brush on thin layers |
@@ -53,6 +54,7 @@ More weight per cubic foot means stronger foam, finer detail and a higher price.
 - Vacuum as you go: beads and dust stick to everything.
 
 ## Glue
+
 | Glue | EPS, XPS | Note |
 |---|---|---|
 | Polyurethane (Gorilla type) | Yes | Mist it, clamp it; it expands |

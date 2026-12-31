@@ -23,9 +23,10 @@ Cement reacts with water to form a mineral glue (C-S-H) plus free lime. The lime
 - **Water:** 0.30-0.35 parts per part of cement for GFRC. Less water is stronger. Thin it with superplasticizer, not water.
 - **Curing isn't drying.** It needs moisture and warmth. Below about [62°F it slows to a crawl](https://www.concretedecor.net/departments/concrete-countertops/high-performance-mix-design-understanding-gfrc-mixes/).
 - **Metakaolin** replaces 10-25% of the cement. It uses up free lime, so the mix is denser and has less white bloom.
-- **Acrylic polymer** at 5-6% *solids* holds water in, and can replace a 7-day wet cure. Below that, keep the piece wrapped and damp for a week.
+- **Acrylic polymer** at 5-6% [[Acrylic solids|solids]] holds water in, and can replace a 7-day wet cure. Below that, keep the piece wrapped and damp for a week.
 
 ## Choose a cement
+
 | Type | Why | Watch for |
 |---|---|---|
 | White Portland | Clean color | About $26 per 94 lb |
@@ -41,6 +42,7 @@ Cement reacts with water to form a mineral glue (C-S-H) plus free lime. The lime
 5. Seal outdoor pieces with a penetrating silane or siloxane sealer: [[Finishes]].
 
 ## When it goes wrong
+
 | Problem | Likely cause | Fix |
 |---|---|---|
 | Fine surface cracks | Dried too fast, too much water | Wrap it, use less water |
@@ -51,6 +53,7 @@ Cement reacts with water to form a mineral glue (C-S-H) plus free lime. The lime
 ![[GFRC shell layers.excalidraw|700]]
 
 ## What goes in the mix
+
 | Ingredient | Job | Usual amount |
 |---|---|---|
 | Sand, fine and dry | Bulk, less shrinkage | About equal to the cement, by weight |

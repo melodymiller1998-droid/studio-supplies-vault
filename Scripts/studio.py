@@ -381,6 +381,8 @@ def cmd_check(a):
     skip = ("Welcome.md",)
     for f in VAULT.rglob("*.md"):
         if any(x.startswith(".") for x in f.relative_to(VAULT).parts) or f.name in skip or "excalidraw" in f.name or "Vault health" in f.name or "Templates" in f.parts: continue
+        body = re.sub(r"```.*?```", "", re.sub(r"\A---\n.*?\n---\n", "", f.read_text(), flags=re.S), flags=re.S)
+        if re.search(r"(?m)^[^|\n>][^\n]*\n\|[^\n]*\n\|[ :|-]+\|?$", body): bad.append("Table needs a blank line above it: [[%s]]" % f.stem)
         for m in re.findall(r"\[\[([^\]\n]+)\]\]", re.sub(r"```.*?```|`[^`\n]*`", "", f.read_text(), flags=re.S)):
             t = re.split(r"\\?\||#", m)[0].strip()
             if t and t.split("/")[-1].lower() not in files: bad.append("Broken link in [[%s]]: %s" % (f.stem, t))

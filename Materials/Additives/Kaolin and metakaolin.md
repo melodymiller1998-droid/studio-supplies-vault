@@ -20,6 +20,7 @@ tags:
 ![[Kaolin roasting.svg]]
 
 ## Four things sold as "kaolin"
+
 | Material | Heated to | Reactive in cement? | Use |
 |---|---|---|---|
 | Raw kaolin (EPK, Grolleg, New Zealand, Opticast) | Never | No: it just needs more water | Porcelain, slips, casting clay, kiln wash |
@@ -37,6 +38,7 @@ Cement makes free lime as it hardens. Metakaolin eats that lime and turns it int
 - **Kinder to glass fiber,** for the same reason. Still use AR glass.
 
 ## How to use it
+
 | Mix | Amount |
 |---|---|
 | GFRC and castings | Swap 10-15% of the cement by weight. 20% at most to start |
@@ -67,6 +69,7 @@ Works for small amounts if you can use a kiln. **Test first:** the temperatures 
 Wear goggles and gloves: lime is caustic.
 
 ## If you can't get any
+
 | Substitute | Good for | Limit |
 |---|---|---|
 | Silica fume | Strength | Grey; very fine, hazardous dust |

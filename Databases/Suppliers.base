@@ -1,6 +1,6 @@
 filters:
   and:
-    - 'type == "supplier"'
+    - type == "supplier"
 properties:
   file.name:
     displayName: Supplier
@@ -36,7 +36,7 @@ views:
     name: Call list
     filters:
       and:
-        - 'phone'
+        - phone
     groupBy:
       property: reach
       direction: ASC
@@ -48,7 +48,7 @@ views:
     name: Denver pickup
     filters:
       and:
-        - 'reach == "Denver pickup"'
+        - reach == "Denver pickup"
     order:
       - file.name
       - best_for

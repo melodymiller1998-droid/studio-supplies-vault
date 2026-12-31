@@ -12,6 +12,7 @@ tags:
 With a gallery that keeps 50%, your share is 0.5, so you divide by 0.5. Overhead is rent, power, tools, insurance and photos: monthly total ÷ working hours, then × hours on this piece.
 
 **Example, a plaster cast:**
+
 | | |
 |---|---|
 | Materials | $60 |
@@ -24,6 +25,7 @@ With a gallery that keeps 50%, your share is 0.5, so you divide by 0.5. Overhead
 So the price is $1,100 or more in **both** places. When you sell it yourself, the extra pays for doing the gallery's job. [[Project costs]] works out the materials.
 
 ## 2. Pick a method for the rest
+
 | Method | Formula | Use it when |
 |---|---|---|
 | Cost plus | Your floor, plus a margin | Starting out; commissions |

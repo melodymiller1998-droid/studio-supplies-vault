@@ -16,6 +16,7 @@ tags:
 [Research on PCE](https://pmc.ncbi.nlm.nih.gov/articles/PMC10934894) credits these bristles, and it usually works at lower doses than the charge-only types. In salty, alkaline cement water, charge is largely cancelled out anyway.
 
 ## What this explains
+
 | You see | Because |
 |---|---|
 | Works better added late | Early crystals swallow what's added first |

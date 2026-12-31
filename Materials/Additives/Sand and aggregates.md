@@ -18,6 +18,7 @@ tags:
 *Sand under a microscope: rounded grains flow better than sharp ones. Photo: [NASA](https://commons.wikimedia.org/wiki/File:Sand_under_electron_microscope.jpg), Public domain.*
 
 ## Which sand?
+
 | Job | Sand | Why |
 |---|---|---|
 | GFRC face coat | Fine white silica, 60-100 mesh | Smooth and pale |
@@ -50,6 +51,7 @@ A "30-70" sand holds everything between those two sieves.
 **Skip play sand** for faces: it's dusty, uneven and often damp. It's fine for bases and texture tests.
 
 ## How much?
+
 | Mix | Sand to cement, by weight |
 |---|---|
 | GFRC | About 1 to 1 |
@@ -60,6 +62,7 @@ A "30-70" sand holds everything between those two sieves.
 More sand means cheaper and less shrinkage, but rougher and weaker once there isn't enough paste to coat every grain.
 
 ## Other aggregates
+
 | Aggregate | Gives | Watch for |
 |---|---|---|
 | Marble chips or dust | Sparkle, whiteness; polishes | Acid rain dulls it |

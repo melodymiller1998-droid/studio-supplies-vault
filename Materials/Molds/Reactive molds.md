@@ -11,6 +11,7 @@ tags:
 I took "reactive" three ways: molds that **set** by a reaction, molds that **dissolve or melt** away, and molds that **react with the cast** to mark its surface. The amounts are starting tests unless a source is linked.
 
 ## 1. Molds that set by a reaction
+
 | Mold | What reacts | Start with | Cast in it |
 |---|---|---|---|
 | Alginate | Alginate + calcium makes a gel | The ratio on the bag | Plaster, wax. Within the hour |
@@ -24,6 +25,7 @@ I took "reactive" three ways: molds that **set** by a reaction, molds that **dis
 **No CO2?** Published tests also set silicate sand with heat, about 1 hour at 320°F. A little sugar in the mix helps the mold break away afterward.
 
 ## 2. Molds that dissolve or melt
+
 | Mold | Removed by | Suits | Fails with |
 |---|---|---|---|
 | Gelatin + glycerin | Warm water; remelts | Plaster, a few casts | Heat from thick casts, wet cement |
@@ -38,6 +40,7 @@ I took "reactive" three ways: molds that **set** by a reaction, molds that **dis
 Don't melt foam out near resin or flame. Acetone is very flammable.
 
 ## 3. Molds that mark the cast
+
 | Put on the mold face | Cast | What happens |
 |---|---|---|
 | Sugar water, or a bought retarder | Cement | The skin stays soft. Wash it off to expose sand and stone |

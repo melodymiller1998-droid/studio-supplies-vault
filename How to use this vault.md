@@ -38,6 +38,7 @@ Each material has **one** note holding its price. Everything else reads that not
 - **"Unconfirmed":** the price was only seen in search results. Check before you buy.
 
 ## Four costs that look alike
+
 | Name | Means | Use it to |
 |---|---|---|
 | **Total** | Price + 8.81% tax + shipping. No driving | Compare shops |
@@ -79,7 +80,7 @@ Plaster and cement use only some of the water. The rest dries out and leaves hol
 So don't thin a stiff mix with water. Use a [[Plasticizers|plasticizer]], or change to a thinner-pouring plaster. More: [[Water and strength]].
 
 ## Acrylic: liquid or solids?
-The bottle is part plastic, part water. Recipes often count only the plastic, called **solids**.
+Full page: [[Acrylic solids]]. The bottle is part plastic, part water. Recipes often count only the plastic, called **solids**.
 
 **Example:** 10% solids in 1,000 g plaster, from a 45% liquid:
 - Liquid: 100 ÷ 0.45 = **222 g**
@@ -97,6 +98,7 @@ It's two layers. A thin **face coat** without fiber gives a clean surface. A thi
 More: [[Outdoor GFRC]] · [[GFRC batch calculator]]
 
 ## Setting isn't drying
+
 | Material | Hardens by | So |
 |---|---|---|
 | Plaster | Locking up water, in minutes | Then dry it fully, with moving air |

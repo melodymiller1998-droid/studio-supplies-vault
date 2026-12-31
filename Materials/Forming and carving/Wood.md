@@ -39,6 +39,7 @@ Wood is a bundle of long tubes. It splits along them, cuts cleanly across them, 
 ![[Wood hardness.svg]]
 
 ## More woods
+
 | Wood | Good for | Know first |
 |---|---|---|
 | White pine | Cheap practice, big forms | Knots and sap; dents |
@@ -56,6 +57,7 @@ Wood is a bundle of long tubes. It splits along them, cuts cleanly across them, 
 - For quick shaping: rasp, saw, then an angle grinder with a carving disc. **Never fit a chainsaw-tooth disc without the guard and both hands on the tool.**
 
 ## Finishes
+
 | Finish | Look | Use |
 |---|---|---|
 | Oil | Warm, matte | Easy to renew. Rags can self-ignite |

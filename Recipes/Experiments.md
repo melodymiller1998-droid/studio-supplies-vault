@@ -5,7 +5,20 @@ tags: [recipe]
 ---
 Promising but unproven in a studio. **Lab-only starting tests:** small tiles, full protection, written notes. Amounts are parts by weight. "Estimate" means no source gives that figure.
 
+## Bench amounts
+For the ideas with enough numbers to weigh out. Each fills roughly a 4 × 4 × 1/2 in tile.
+
+| Test | Weigh out | Steps |
+|---|---|---|
+| **Water-resistant plaster** | Plaster 99 g, white Portland 40 g, metakaolin 40 g, water 63 g | Blend the powders dry. Sift into the water, mix 1 minute, cast. Demold when hard, then wrap damp for 7 days |
+| **Lighter plaster** | Denscal WH 180 g, water 62 g, bubbles 4 g (0.125 g/cc grade) | Mix the plaster first, then fold in bubbles by hand. Wear a P100: they float |
+| **Bendable concrete** | White or gray Portland 120 g, very fine sand 120 g, water 52 g, superplasticizer 2.4 g, HPMC 0.2 g, PVA fiber 3.7 g | Blend powders dry, add the liquids, mix until glossy, then work in fiber a pinch at a time. Wrap damp for 28 days |
+| **Sorel cement** | Magnesia 100 g, magnesium chloride flakes 70 g, water 50 g, phosphoric acid 1 g | Dissolve the flakes in the water; it warms up. Add the acid to that brine, then stir in the magnesia. Goggles and acid gloves |
+
+**For every test:** cast a plain tile beside it, write the date and weights in [[Test log]], and compare after 7 days. For water resistance, soak both for 24 hours and scratch them with a nail.
+
 ## Easiest to try
+
 | Idea | Why | Starting point | You'd need |
 |---|---|---|---|
 | Water-resistant plaster | Kept [85% of its strength when wet](https://doi.org/10.3390/infrastructures11050153) in one study | Plaster 55, white Portland 22.5, metakaolin 22.5, water about 35 (estimate). Keep damp for days. Don't cut the metakaolin: too little risks late cracking | Portland, metakaolin |
@@ -16,6 +29,7 @@ Promising but unproven in a studio. **Lab-only starting tests:** small tiles, fu
 | Compo ornament | Pressed relief that bends onto curves; remeltable | Hide glue, rosin, linseed oil, whiting. See [NPS Brief 34](https://www.nps.gov/orgs/1739/upload/preservation-brief-34-composition-ornament.pdf). **Linseed rags can self-ignite** | All four |
 
 ## More care needed
+
 | Idea | Why | Know first |
 |---|---|---|
 | Sorel cement | Very hard and white, for little money | Light-burned magnesia 100, magnesium chloride flakes 70, water 50, phosphoric acid 1 (brine is an estimate). The acid is corrosive: goggles and acid gloves. No plain steel |

@@ -13,6 +13,7 @@ tags: [shopping]
 - **est.** is my guess from weight and distance. Check the cart before paying.
 
 ## Shipping rules I could confirm
+
 | Store | Rule |
 |---|---|
 | [Blick](https://www.dickblick.com/customerservice/shipping/) | $7.95, free from $89. Heavy clay and plaster cost extra |
@@ -25,6 +26,7 @@ tags: [shopping]
 Everything else is an estimate.
 
 ## Is the drive worth it?
+
 | Trip | Round trip | Driving cost |
 |---|---|---|
 | Across Denver | About 12 mi | $3.60 |

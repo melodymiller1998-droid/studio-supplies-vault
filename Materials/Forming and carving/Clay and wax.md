@@ -16,6 +16,7 @@ tags:
 **Calculator:** [[Clay shrinkage calculator]]
 
 ## Which one?
+
 | | Water clay | Oil clay | Microcrystalline wax |
 |---|---|---|---|
 | Dries out? | Yes | No | No |
@@ -42,6 +43,7 @@ Brown sculpture wax bends where candle wax snaps. Victory Brown melts at about [
 - **Wax fire: put the lid on and cut the heat. Never use water.**
 
 ## More modeling materials
+
 | Material | Good for | Limit |
 |---|---|---|
 | Paper clay (water clay with pulp) | Thin forms, repairs, dry joins | Molds in the bag |

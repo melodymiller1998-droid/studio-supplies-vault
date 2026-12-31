@@ -1,6 +1,6 @@
 filters:
   and:
-    - 'type == "recipe"'
+    - type == "recipe"
 properties:
   file.name:
     displayName: Recipe
@@ -33,7 +33,7 @@ views:
     name: Outdoors
     filters:
       and:
-        - 'use == "Outdoors"'
+        - use == "Outdoors"
     order:
       - file.name
       - status
@@ -43,7 +43,7 @@ views:
     name: Uses this material
     filters:
       and:
-        - 'file.hasLink(this.file)'
+        - file.hasLink(this.file)
     order:
       - file.name
       - status

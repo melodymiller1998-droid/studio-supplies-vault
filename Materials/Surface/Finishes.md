@@ -21,6 +21,7 @@ tags:
 **Chemistry:** [[How patinas form]] · [[Efflorescence]]
 
 ## Sealers
+
 | Where | Use | Avoid |
 |---|---|---|
 | Indoor plaster | Shellac or thin acrylic, then paste wax | Sealing it damp |
@@ -35,6 +36,7 @@ tags:
 
 ## Patinas
 These react with real metal: bronze, brass, copper, or metal powder exposed at the surface.
+
 | Chemical | Color | Care |
 |---|---|---|
 | Liver of sulfur | Brown to black | Gives off toxic rotten-egg gas. Outdoors; **never with acid** |
@@ -54,6 +56,7 @@ Metal powder in the face coat, buffed until it shines. Smooth-On's [Forton recip
 Bronze powder is about [$23/lb](https://www.metalpowdersusa.com/) plus $14 shipping. Its dust is harmful to breathe and can burn: P100, no flames. **Cheaper look:** paint dark, dry-brush metallic paint, then wax.
 
 ## More surface effects
+
 | Effect | How | On |
 |---|---|---|
 | Aged stone | Thin dark wash, wipe off the high spots | Plaster, cement |
@@ -82,6 +85,8 @@ Reynolds in Denver sells bronze powder too, but one pound comes to about $69 aga
 Totals include tax and shipping. Set **Status** to Buy or Bought as you go. Tick-off list: [[Finishes list]]. How totals work: [[Prices and shipping]].
 
 **Safety:** oily rags can catch fire by themselves. Dry them flat outdoors or soak them in water. See [[Safety]].
+**Steel:** acid prep, gray or black coats and rust: [[Phosphate baths]].
+
 **Related:** [[Pigments]] · [[Grinders and abrasives]]
 
 ## Notes

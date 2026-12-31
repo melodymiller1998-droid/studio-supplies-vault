@@ -20,6 +20,7 @@ $$\ce{CaSO4.1/2H2O + 3/2 H2O -> CaSO4.2H2O + heat}$$
 4. **Grow.** Needles shoot out and jam together. It thickens, warms and expands slightly.
 
 ## What this explains
+
 | You see | Because |
 |---|---|
 | A dirty bucket sets early | Old gypsum crystals are ready-made seeds |

@@ -48,6 +48,7 @@ Built on ordinary plaster layup practice. I found no test of this mesh with Dens
 If a layer has already hardened, scratch it and wet it before adding more.
 
 ## Telling fiberglass apart
+
 | It looks like | It is | In plaster? | In cement? |
 |---|---|---|---|
 | Woven cloth, edges fray | Cloth | Yes | No |
@@ -60,6 +61,7 @@ If a layer has already hardened, scratch it and wet it before adding more.
 Ordinary glass loses most of its strength in cement within years.
 
 ## Other fibers
+
 | Fiber | Use in | Note |
 |---|---|---|
 | Burlap, sisal, hemp | Plaster | Cheap, traditional, great for mother molds. Coffee sacks are often free |

@@ -53,6 +53,7 @@ Mixes and sources are in [[Experiments]]. Read [[Safety]] first.
 4. Sorel and geopolymer only as tests.
 
 ## More binders worth knowing
+
 | Binder | Made from | Use | Limit |
 |---|---|---|---|
 | Keene's cement | Plaster burned hotter, with alum | Hard, slow-setting polished plaster | Indoors |

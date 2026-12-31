@@ -1,6 +1,6 @@
 filters:
   and:
-    - 'type == "project"'
+    - type == "project"
 properties:
   file.name:
     displayName: Project

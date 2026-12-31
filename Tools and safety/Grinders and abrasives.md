@@ -15,6 +15,7 @@ What to buy, with prices: [[Grinders, abrasives and armature steel]].
 *Angle grinder. Photo: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:AngleGrinder.jpg), CC BY-SA 2.0.*
 
 ## Which tool
+
 | Tool | Best at | Not for |
 |---|---|---|
 | Rotary tool with flex shaft | Detail, small burrs, touch-up | Removing much material |
@@ -23,6 +24,7 @@ What to buy, with prices: [[Grinders, abrasives and armature steel]].
 | Drill | Buffs, felt, mixing paddles | Carbide burrs: too slow, they chatter |
 
 ## Coarse to polished
+
 | Stage | Steel and bronze | Stone and cement | Plaster | Wood |
 |---|---|---|---|---|
 | Hog off | Carbide burr, 40-grit flap disc | Diamond cup wheel | Rasp while damp | Gouge, rasp |
@@ -48,6 +50,7 @@ Roughly double the grit each time. Move on only when every scratch from the last
 - Concrete and stone outdoors: use water feed or a shroud with a vacuum, as in [OSHA's Table 1](https://www.osha.gov/laws-regs/regulations/standardnumber/1926/1926.1153).
 
 ## More abrasives to know
+
 | Abrasive | Best on | Note |
 |---|---|---|
 | Aluminum oxide | Wood, steel | Cheap all-rounder |

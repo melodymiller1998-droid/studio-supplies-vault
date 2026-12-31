@@ -29,6 +29,7 @@ Ask these in order:
 **Find undercuts:** shine a light from the direction the mold will pull off. Anything in shadow is trapped.
 
 ## Choose a mold
+
 | Mold | Casts | Good for | Drawback |
 |---|---|---|---|
 | Plaster waste mold | 1 | One-off from soft clay | Destroyed getting the cast out |
@@ -43,6 +44,7 @@ Ask these in order:
 | Fiberglass shell | Many | Large, rigid molds | Fumes; no undercuts |
 
 ## Parts of a mold
+
 | Part | Job | Tip |
 |---|---|---|
 | Parting line | Where halves meet | Follow edges and hidden sides |
@@ -129,6 +131,7 @@ From [USG's brochure](https://www.usg.com/content/dam/USG_Marketing_Communicatio
 USG thins petroleum jelly with kerosene. That's a fire hazard, so a plain thin film is safer.
 
 ## Release guide
+
 | Casting | Into | Use |
 |---|---|---|
 | Plaster | Plaster | Seal, then soap or thin petroleum jelly |
@@ -159,6 +162,7 @@ USG thins petroleum jelly with kerosene. That's a fire hazard, so a plain thin f
 - Oogoo putty: [[Silicone]].
 
 ## When it goes wrong
+
 | Problem | Likely cause | Next time |
 |---|---|---|
 | Cast locked in | Undercut in a rigid mold | Split it, or use rubber |

@@ -8,6 +8,7 @@ Call before driving. Hours and stock change, especially around New Year.
 Sortable version, with a note for each: [[Suppliers.base]].
 
 ## Main stops
+
 | Who | Go for | Where | Phone |
 |---|---|---|---|
 | Reynolds Advanced Materials | Silicone, resin, Forton, plaster, advice | 3920 Grape St | 303-399-0202 |
@@ -18,6 +19,7 @@ Sortable version, with a note for each: [[Suppliers.base]].
 | Home Depot | Cement, acrylic, wax, respirator | 500 S Santa Fe Dr | - |
 
 ## Cheap and free
+
 | Who | Look for | Where |
 |---|---|---|
 | [Habitat ReStore](https://habitatmetrodenver.org/restore/locations/denver-restore-map/) | Foam board, wood, wire | 70 Rio Grande Blvd, 303-722-5863 |
@@ -35,6 +37,7 @@ Also ask bakeries for buckets, roasters for sacks, cabinet shops for offcuts and
 - About 100 miles round trip, or $30 in driving. Go only with a full list.
 
 ## By mail
+
 | Who | Best for |
 |---|---|
 | [Douglas and Sturgess](https://douglasandsturgess.com) | One box of pigment, wax, patina and wire. $20 minimum |

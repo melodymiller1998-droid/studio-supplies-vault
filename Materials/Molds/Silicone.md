@@ -56,6 +56,7 @@ Platinum silicone stays sticky where it touches:
 **Always test first.** Put a teaspoon on a hidden spot. Gummy after the full cure time means stop. For anything except sulfur, one or more coats of clear acrylic lacquer, fully dry, [usually fixes it](https://www.smooth-on.com/tb/files/MOLD_STAR_15_16_30_TB.pdf). Otherwise use tin silicone.
 
 ## Prepare the original
+
 | Surface | Do this |
 |---|---|
 | Glazed, metal, glass, hard plastic | Clean and dry. Light release if unsure |
@@ -113,6 +114,7 @@ Knead 100% silicone caulk with about the same volume of cornstarch. Press it ove
 - Hot resin wears molds out fastest. Use release for resin.
 
 ## When it goes wrong
+
 | Problem | Likely cause | Fix |
 |---|---|---|
 | Sticky patches | Bad mixing | Scrape and mix twice |

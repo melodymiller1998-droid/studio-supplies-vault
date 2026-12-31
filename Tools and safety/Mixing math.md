@@ -22,6 +22,7 @@ My calculation from its 34.5 water ratio. Mix about 10% extra.
 To find the volume, fill the mold with rice, then measure the rice.
 
 ## Percent of plaster
+
 | | Per 200 g tile | Per 1 kg |
 |---|---|---|
 | 0.05% (citric acid) | 0.1 g | 0.5 g |
@@ -31,6 +32,8 @@ To find the volume, fill the mold with rice, then measure the rice.
 For tiny doses, dissolve 1 g in 99 g water. Each 10 g of that holds 0.1 g. Count it as mix water.
 
 ## Measure an acrylic's solids
+More detail, brand strengths and doses: [[Acrylic solids]].
+
 1. Weigh about 10 g into a foil dish.
 2. Dry it in a well-ventilated toaster oven at about 220°F, one not used for food, until the weight stops changing.
 3. Solids = dry weight ÷ wet weight.

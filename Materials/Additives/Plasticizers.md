@@ -12,6 +12,7 @@ tags:
 **A plasticizer makes a stiff mix flow without extra water.** Less water means a stronger, denser, sharper cast. You need only grams.
 
 ## The types
+
 | Type | How it works | Typical dose | In plaster? |
 |---|---|---|---|
 | Polycarboxylate (PCE) | Bristly molecules hold grains apart | 0.1-0.5% of the binder | Some grades |
@@ -24,6 +25,7 @@ PCE is the strongest per gram. Melamine is the safest first buy here, because it
 **These are not plasticizers:** acrylic fortifier (adds toughness), dish soap (adds foam and weakness), and extra water. **Plasticizers for vinyl** are a different thing with the same name.
 
 ## Which should I buy?
+
 | You use | Buy | Why |
 |---|---|---|
 | Rapid Set Cement All only | Flow Control packets | Made for it. The maker says [Rapid Set only](https://www.ctscement.com/product/flow-control) |
@@ -43,6 +45,7 @@ PCE is the strongest per gram. Melamine is the safest first buy here, because it
 **First test in Denscal:** 0.5 g Melment in 200 g plaster, water cut from 69 g to 62 g. That's my starting guess. Work out others in the [[Plasticizer calculator]].
 
 ## When it goes wrong
+
 | Problem | Cause | Fix |
 |---|---|---|
 | Water and sand separate | Too much | Halve it, or add fine powder |

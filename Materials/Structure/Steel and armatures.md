@@ -30,6 +30,7 @@ Rules of thumb, not engineering. Heavy clay and outstretched limbs need the next
 Anything public, overhead or climbable needs an engineer.
 
 ## Which metal where
+
 | Around it | Use | Avoid |
 |---|---|---|
 | Oil clay | Any steel or aluminum | - |
@@ -48,6 +49,7 @@ Anything public, overhead or climbable needs an engineer.
 
 ## Prices to beat
 Home Depot shelf prices from search results on Dec 29. Confirm for your store.
+
 | Stock | Price | Per foot |
 |---|---|---|
 | 1/4 in rod, 3 ft | $5.64 | $1.88 |
@@ -65,6 +67,7 @@ Home Depot shelf prices from search results on Dec 29. Confirm for your store.
 ![[Steel price per foot.svg]]
 
 ## Metals and shapes
+
 | Stock | Good for | Joins with |
 |---|---|---|
 | Aluminum armature wire | Small figures, reposing | Twist, epoxy putty |
@@ -82,6 +85,8 @@ Home Depot shelf prices from search results on Dec 29. Confirm for your store.
 1. Brush off loose rust and wipe with alcohol.
 2. Prime with metal primer or epoxy.
 3. Let it cure fully before wet plaster touches it.
+
+**Rusty steel, or a dark finish instead of paint:** [[Phosphate baths]].
 
 Cement protects steel only where the cover is thick and uncracked.
 

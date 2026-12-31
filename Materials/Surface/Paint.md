@@ -11,6 +11,7 @@ tags:
 **For most sculpture, start with acrylic.** It sticks to sealed plaster, cured cement, wood and foam, and cleans up with water. To color the material all the way through, use [[Pigments]] instead.
 
 ## Choose a paint
+
 | Paint | Good for | Watch for |
 |---|---|---|
 | **Acrylic** | Nearly everything | Plastic look if thick. Seal plaster first |
@@ -27,6 +28,7 @@ tags:
 | **Craft acrylic** | Tests and base coats | Thin color, may fade |
 
 ## Which paint on what
+
 | Surface | Do this |
 |---|---|
 | **Plaster** | Dry fully. Seal with thin acrylic medium or shellac, then paint. Or stain it bare with ink or watercolor |

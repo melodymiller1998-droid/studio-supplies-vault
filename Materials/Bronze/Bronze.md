@@ -11,6 +11,7 @@ tags:
 **Cheapest look:** cold-cast bronze, which is bronze powder in resin. **Best value in real bronze:** you make the mold or the wax, and a Loveland foundry casts it. Pouring at home is the most dangerous process in this vault. Learn it in a class first.
 
 ## Alloys
+
 | Alloy | Made of | Use |
 |---|---|---|
 | **Silicon bronze (Everdur, C873)** | 95% copper, 4% silicon, 1% manganese | The usual US art bronze. Flows and welds well, no lead |
@@ -35,6 +36,7 @@ tags:
 **Direct** lost wax uses your only original, so a failed pour loses it. **Indirect** uses a mold, so you can repeat it.
 
 ## Which mold
+
 | Mold | For | Drawback |
 |---|---|---|
 | Ceramic shell | Most sculpture. Fine detail, thin walls | Many dips over days; silica |
@@ -61,6 +63,7 @@ Bronze powder in resin takes a real patina and costs little.
 Fine metal powder can burn and irritates lungs: P100, no flames or sparks. See [[Pigments]] and [[Polymers and resins]]. The same idea in plaster is an [[Experiments|experiment]].
 
 ## Patina
+
 | Color | Chemical | Notes |
 |---|---|---|
 | Brown to black | Liver of sulfur | Easiest. Weak, warm and in layers. Never mix with acid: deadly gas |

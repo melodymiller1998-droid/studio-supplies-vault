@@ -44,6 +44,7 @@ Some soapstone contains [asbestos minerals](https://media.clemson.edu/research/o
 - **Cloudy polish:** scratches left from an earlier grit. Go back two steps.
 
 ## More stone to know
+
 | Stone | Character | Good to know |
 |---|---|---|
 | Colorado Yule marble | Fine white marble from Marble, CO | About a 4-hour drive (my estimate). Ask [Colorado Stone Quarries](https://marbleinst.org/suppliers/) for offcuts |

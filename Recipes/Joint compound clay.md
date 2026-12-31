@@ -7,7 +7,7 @@ set_time: Dries over days
 uses:
   - "[[Clay and wax]]"
 tried: false
-updated: 2026-12-30
+updated: 2026-12-31
 tags:
   - recipe
 ---
@@ -22,11 +22,13 @@ Adapted from [Ultimate Paper Mache](https://www.ultimatepapermache.com/paper-mac
 | PVA glue | 3/4 cup |
 | White flour | 1/2-1 cup |
 
-1. Soak the paper in hot water, break it up, and squeeze it out.
-2. Beat the paper, joint compound and glue for several minutes.
-3. Add flour until it holds its shape.
-4. Spread it thin, 1/4 in or less. Dry it with a fan before adding more.
-5. Prime and paint it when fully dry.
+**Makes** about 3 cups: roughly a square foot at 1/4 in thick.
+
+1. Soak the paper in hot water and pull it to shreds. Squeeze out handfuls until they stop dripping but still feel wet. **Measure it now,** pressed lightly into the cup.
+2. Beat the paper, joint compound and glue with a hand mixer for 3-5 minutes, until no paper lumps are left.
+3. Beat in flour 1/4 cup at a time. **Stop when** a peak stands up by itself and the clay no longer sticks to a wet finger. Less flour spreads; more flour models.
+4. Spread it 1/4 in thick or less with a wet knife, over a firm, sealed or taped base. Dry it with a fan, usually 1-3 days, before adding more. **It's dry when** it no longer feels cool.
+5. Seal all sides with primer or acrylic, then paint. Damp trapped inside grows mold.
 
 **Check your brand first.** The author says:
 - **DAP** turns rubbery with Elmer's white glue; use Gorilla Wood Glue with it.

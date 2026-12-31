@@ -20,6 +20,7 @@ Pigments are fine colored minerals trapped in the material. They don't dissolve 
 **Chemistry:** [[Why pigments fade or survive]]
 
 ## How much
+
 | In | Start with | Limit |
 |---|---|---|
 | Plain plaster | 0.25-2% of the plaster weight | No published figure found for Denscal. Test above 2% |
@@ -84,6 +85,7 @@ Small test tiles first. Amounts are per 1 kg of Denscal.
 With only red, yellow, black and white you can reach most stone, clay, skin and rust colors. **Yellow and black oxide are the best next buys.**
 
 ## When it goes wrong
+
 | Problem | Likely cause | Fix |
 |---|---|---|
 | Specks | Dry clumps | Grind with a little water first |

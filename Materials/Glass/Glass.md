@@ -11,6 +11,7 @@ tags:
 **Best way in:** kiln casting or pâte de verre with a rented kiln. Blowing needs a hot shop, so take a class or hire a gaffer.
 
 ## Pick a glass
+
 | Glass | COE | Good for | Watch for |
 |---|---|---|---|
 | Fusing glass, COE 90 (Bullseye) | 90 | Kiln casting, fusing. Tested color range | Price |
@@ -22,6 +23,7 @@ tags:
 **COE** is how much glass grows with heat. Glasses that don't match crack apart, sometimes weeks later. The same COE number still isn't proof of a match: use one maker's tested range.
 
 ## Choose a technique
+
 | Technique | What happens | Needs |
 |---|---|---|
 | Kiln casting | Chunks or billets melt into a plaster-silica mold | Kiln, investment |
@@ -79,6 +81,7 @@ Buy colored frit or powder. Don't add raw oxides to a kiln casting: they don't d
 Source: [glass coloring](https://en.wikipedia.org/wiki/Glass_coloring_and_color_marking). Percentages are for melting glass in a factory or furnace.
 
 ## What additions do
+
 | Addition | Effect |
 |---|---|
 | Soda | Lowers the melting point |

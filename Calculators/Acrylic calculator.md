@@ -18,4 +18,4 @@ const { Acrylic } = await dc.require("Scripts/mixes.jsx");
 return Acrylic;
 ```
 
-**Read:** [[Polymers and resins]] · [[How acrylics form films]]
+**Read:** [[Acrylic solids]] · [[Polymers and resins]] · [[How acrylics form films]]

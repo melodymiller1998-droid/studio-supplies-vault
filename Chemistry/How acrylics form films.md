@@ -20,6 +20,6 @@ Crystals grow first and use up water. Then the beads fuse inside the leftover po
 
 **Why some glues spoil plaster:** acidic or unstable emulsions clump when dissolved calcium appears. The mix goes lumpy, sets in a flash or never sets. Always test a spoonful.
 
-**Next:** [[DIY Jesmonite, indoor]] · [[Toughened plaster]] · [[Acrylic calculator]]
+**Next:** [[Acrylic solids]] · [[DIY Jesmonite, indoor]] · [[Toughened plaster]] · [[Acrylic calculator]]
 
 ## Notes

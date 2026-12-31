@@ -62,6 +62,7 @@ Another [GP listing](https://www.designerpages.com/products/81846-Industrial-Too
 **Faster set:** warm water, or a pinch of ground set plaster.
 
 ## When it goes wrong
+
 | Problem | Likely cause | Fix |
 |---|---|---|
 | Soft or chalky | Too much water, old bag, overheated drying | Weigh the water, test the bag |
@@ -74,6 +75,7 @@ Another [GP listing](https://www.designerpages.com/products/81846-Industrial-Too
 - Keep bags off the floor in a lidded tub. Use within about 6 months, and test-pour older bags.
 
 ## More types
+
 | Plaster | Water per 100 | Strength | Use |
 |---|---|---|---|
 | Plaster of Paris | About 60-70 | Low | Practice, waste molds |

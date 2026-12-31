@@ -7,6 +7,7 @@ tags:
 A quick map, from famous to obscure. Dates are rough. ★ marks the lesser known. Written from general knowledge, so check a school before you quote it.
 
 ## Ancient
+
 | School | When and where | Look for | Materials |
 |---|---|---|---|
 | Egyptian | 3000-30 BC | Frontal, still, made for eternity | Granite, limestone |
@@ -19,6 +20,7 @@ A quick map, from famous to obscure. Dates are rough. ★ marks the lesser known
 | Roman | 100 BC-400 AD | Honest, aging portraits | Marble, bronze |
 
 ## Asia, Africa, Americas, Oceania
+
 | School | When and where | Look for | Materials |
 |---|---|---|---|
 | ★ Olmec | 1200-400 BC, Mexico | Colossal heads | Basalt, jade |
@@ -34,6 +36,7 @@ A quick map, from famous to obscure. Dates are rough. ★ marks the lesser known
 | ★ Shona | 1950s on, Zimbabwe | Fused, polished forms | Serpentine |
 
 ## Medieval to 1900
+
 | School | When and where | Look for | Artists |
 |---|---|---|---|
 | Romanesque | 1000-1200 | Crowded, stretched figures | Gislebertus |
@@ -51,6 +54,7 @@ A quick map, from famous to obscure. Dates are rough. ★ marks the lesser known
 | Impressionist | 1880-1920 | Touch left visible; wax | Rodin, Rosso, Claudel |
 
 ## Modern, 1900-1960
+
 | School | When and where | Look for | Artists |
 |---|---|---|---|
 | Expressionist | 1905-1940 | Distorted feeling, rough wood | Barlach, Lehmbruck, Kollwitz |
@@ -66,6 +70,7 @@ A quick map, from famous to obscure. Dates are rough. ★ marks the lesser known
 | ★ Geometry of Fear | 1950s, Britain | Spiky postwar creatures | Chadwick, Butler |
 
 ## Since 1960
+
 | School | When and where | Look for | Artists |
 |---|---|---|---|
 | Kinetic | 1950s on | Real movement | Calder, Tinguely |

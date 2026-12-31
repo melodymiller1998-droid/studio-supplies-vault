@@ -8,13 +8,15 @@ uses:
   - "[[Gypsum]]"
   - "[[Polymers and resins]]"
 tried: false
-updated: 2026-12-30
+updated: 2026-12-31
 tags:
   - recipe
 ---
 Tough, fine acrylic plaster, like Jesmonite AC100. **Buy:** acrylic fortifier. **Use:** indoors. **Test first:** this is built from published mixes, not a proven copy.
 
-**Measure your acrylic's solids first** ([[Mixing math]]), then use its row. Every row uses 1,000 g Denscal WH.
+**Weigh your acrylic's solids first** ([[Acrylic solids]]), then use its row. Every row uses 1,000 g Denscal WH and makes about 45 cu in: a 12 × 12 in panel, a little under 1/3 in thick.
+
+**For the 100 g test, divide every number by 10.** With a 50% acrylic, that's 100 g plaster, 25 g acrylic and 13 g water.
 
 | Solids | Acrylic | Water to add | Acrylic solids in the mix |
 |---|---|---|---|
@@ -28,11 +30,13 @@ At 30% solids, the full dose would bring more water than the mix can take, so th
 
 **Optional:** citric acid 0.5 g for more working time. Pigment up to about 25 g.
 
-1. Blend acrylic, water, pigment and citric acid.
-2. Sift in the plaster while mixing slowly, at least 90 seconds.
-3. If it's too thick, add 5 g water at a time and write it down.
-4. Brush a face coat, then pour or laminate with [[Reinforcement|fiberglass]].
-5. Leave it about an hour before testing the demold.
+1. Dissolve the citric acid in the water. Blend in the pigment until there are no specks, then the acrylic.
+2. Sift in the plaster while mixing slowly, at least 90 seconds. **Stop when** it's glossy and smooth, like thick paint.
+3. If it won't level when you tap the bucket, add 5 g water at a time, up to 20 g, and write it down.
+4. **Solid cast:** brush on a thin face coat, then pour.
+   **Hollow shell:** brush on 1/16 in. When it's firm but still tacky, press in [[Reinforcement|fiberglass]] wetted with fresh mix. Add layers to about 1/4 in.
+5. Test an edge with a fingernail after about an hour. **Demold when** it won't mark. If it's rubbery, wait longer.
+6. Dry it 3-7 days in warm, moving air before sealing or judging strength.
 
 **This is a high dose.** One commenter on [David Neat's page](https://davidneat.wordpress.com/materials/casting/polymer-modified-plaster/) advises 5-6% acrylic solids and never over 10%. Test half the dose beside it.
 
