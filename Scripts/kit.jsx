@@ -59,7 +59,7 @@ function catalog() {
   return A.vault.getMarkdownFiles().filter(f => f.path.startsWith("Shopping/Catalog/")).map(f => {
     const d = A.metadataCache.getFileCache(f)?.frontmatter; if (!d || d.type !== "product") return null;
     const total = M.n(d.price) * (1 + M.TAX) + M.n(d.shipping), kg = { lb: 1 }[d.unit];
-    return { file: f, item: d.item ?? f.basename, category: d.category, supplier: String(d.supplier ?? "").replace(/[\[\]]/g, ""), price: M.n(d.price), shipping: M.n(d.shipping), total, qty: M.n(d.qty), unit: d.unit, perLb: kg && M.n(d.qty) ? total / M.n(d.qty) : null, status: d.status, delivery: d.delivery, warning: d.warning, link: d.link, checked: d.checked };
+    return { file: f, item: d.item ?? f.basename, category: d.category, supplier: String(d.supplier ?? "").replace(/[\[\]]/g, ""), price: M.n(d.price), shipping: M.n(d.shipping), total, qty: M.n(d.qty), unit: d.unit, perLb: kg && M.n(d.qty) ? total / M.n(d.qty) : null, status: d.status, delivery: d.delivery, warning: d.warning, link: d.link, checked: d.checked, group: d.group, priceLocked: !!d.price_locked, shipLocked: !!d.shipping_locked, needsInfo: d.needs_info === true };
   }).filter(Boolean);
 }
 function useCatalog() {
@@ -68,6 +68,53 @@ function useCatalog() {
   return c;
 }
 const best = (c, cat, re) => c.filter(p => p.category === cat && re.test(p.item) && p.perLb).sort((a, b) => a.perLb - b.perLb)[0];
+// A cost you type is saved in the product's own note, so every table and calculator sees it.
+// The lock tells the price updater to leave it alone.
+const setCost = (p, k, v) => A.fileManager.processFrontMatter(p.file, fm => {
+  fm[k] = Math.round(v * 100) / 100; fm[k + "_locked"] = true;
+  if (k === "price") { fm.checked = today(); fm.proof = "You typed it"; }
+  if (k === "shipping") fm.delivery = v ? "Shipped (your figure)" : fm.delivery === "Pick up" ? "Pick up" : "Ships free";
+});
+const unlock = (p) => A.fileManager.processFrontMatter(p.file, fm => { delete fm.price_locked; delete fm.shipping_locked; });
+
+// ---- new materials, categories and suppliers
+const safe = (x) => String(x).replace(/[\\/:#^\[\]|?*"<>]/g, "-").replace(/^[\s.]+|[\s.]+$/g, "");
+async function make(path, text) {
+  if (A.vault.getAbstractFileByPath(path)) return false;
+  const dir = path.split("/").slice(0, -1); for (let i = 1; i <= dir.length; i++) { const d = dir.slice(0, i).join("/"); if (!A.vault.getAbstractFileByPath(d)) await A.vault.createFolder(d); }
+  await A.vault.create(path, text); return true;
+}
+async function addCategory(cat) {
+  const c = safe(cat), made = [];
+  if (!A.vault.getMarkdownFiles().some(f => f.basename === c && /^(Materials|Tools and safety)\//.test(f.path)) && await make(`Materials/${c}/${c}.md`, `---\ntype: material\ngroup: ${JSON.stringify(c)}\nneeds_info: true\nupdated: ${today()}\ntags:\n  - material\n---\n> [!todo] New category: information needed\n\n## How it works\n\n## How to use it\n\n## Safety\n\n## Buying\n![[Prices.base#${c}]]\n\n## Notes\n`)) made.push("material page");
+  const base = A.vault.getFileByPath("Databases/Prices.base"), b = await A.vault.read(base);
+  if (!b.includes(`lists.contains(${JSON.stringify(c)})`)) {
+    await A.vault.modify(base, b.trimEnd() + `\n  - type: table\n    name: ${JSON.stringify(c)}\n    filters:\n      and:\n        - 'lists.contains(${JSON.stringify(c)})'\n    groupBy:\n      property: group\n      direction: ASC\n    order:\n${["formula.product", "formula.total", "formula.each", "formula.per", "price", "shipping", "delivery", "supplier", "formula.age", "warning", "status"].map(x => "      - " + x).join("\n")}\n    sort:\n      - property: formula.total\n        direction: ASC\n`); made.push("price table");
+  }
+  if (!A.vault.getMarkdownFiles().some(f => f.path.startsWith("Shopping/Lists/") && f.basename.startsWith(c)) && await make(`Shopping/Lists/${c} list.md`, `---\ntype: shopping-list\ncategory: ${JSON.stringify(c)}\nupdated: ${today()}\ntags:\n  - shopping\n---\nBack to [[${c}]].\n\n![[Prices.base#${c}]]\n\n## Notes\n`)) made.push("shopping list");
+  return made;
+}
+async function addMaterial(o) {
+  const c = safe(o.category), sup = safe(o.supplier || "Unknown"), path = `Shopping/Catalog/${c}/${safe(`${o.item} (${sup})`)}.md`, j = JSON.stringify;
+  if (A.vault.getAbstractFileByPath(path)) throw Error("That material from that supplier is already there");
+  const made = await addCategory(c), ship = M.n(o.shipping);
+  if (!A.vault.getMarkdownFiles().some(f => f.basename === sup) && await make(`Shopping/Suppliers/${sup}.md`, `---\ntype: supplier\nsells:\n  - ${j(c)}\nvisited: false\nneeds_info: true\nupdated: ${today()}\ntags:\n  - supplier\n---\n## What I priced\n![[Prices.base#From this supplier]]\n\n## Notes\n`)) made.push("supplier page");
+  await make(path, ["---", "type: product", `item: ${j(o.item)}`, `category: ${j(c)}`, `group: ${j(o.group || "Added by you")}`, "lists:", `  - ${j(c)}`, `price: ${M.n(o.price)}`, `shipping: ${ship}`, `delivery: ${o.pickup ? "Pick up" : ship ? "Shipped (your figure)" : "Ships free"}`, `supplier: ${j(`[[${sup}]]`)}`, M.n(o.qty) ? `qty: ${M.n(o.qty)}` : "", M.n(o.qty) && o.unit ? `unit: ${j(o.unit)}` : "", o.link ? `link: ${j(o.link)}` : "", `checked: ${today()}`, "proof: You typed it", "price_locked: true", "shipping_locked: true", "status: Maybe", "needs_info: true", "---", `For [[${c}]].${/^https?:/.test(o.link) ? ` [Open the listing](${o.link}).` : ""}`, "", "> [!todo] New material: information needed", "", "## What it is", "", "## How to use it", "", "## Safety", "", "## Notes", ""].filter((x, i, a) => x !== "" || i > a.indexOf("---", 1)).join("\n"));
+  return { path, made };
+}
+
+// ---- projects: any calculator can hand its amounts to a project note
+const projects = () => A.vault.getMarkdownFiles().filter(f => f.path.startsWith("Projects/") && A.metadataCache.getFileCache(f)?.frontmatter?.type === "project");
+async function newProject(name) {
+  let base = safe(name) || "Untitled project", p = `Projects/${base}.md`, i = 2; while (A.vault.getAbstractFileByPath(p)) p = `Projects/${base} ${i++}.md`;
+  await make(p, `---\ntype: project\nstage: Idea\nstarted: ${today()}\nmixes: []\ncosts: []\ncssclasses:\n  - calc\ntags:\n  - project\n---\n\`\`\`datacorejsx\nconst { Project } = await dc.require("Scripts/project.jsx");\nreturn Project;\n\`\`\`\n\n## Notes\n`);
+  return A.vault.getFileByPath(p);
+}
+function SaveTo({ mix }) {
+  const [v, setV] = dc.useState(""); const list = projects();
+  const go = async () => { const f = v ? A.vault.getFileByPath(v) : await newProject(mix.title + " project"); if (!f) return; await A.fileManager.processFrontMatter(f, fm => { fm.mixes = [...(fm.mixes ?? []), { copies: 1, ...mix, items: mix.items.filter(x => x.g > 0.01).map(x => ({ ...x, g: Math.round(x.g * 100) / 100 })) }]; }); say("Added to " + f.basename); };
+  return <><select aria-label="Project" value={v} onChange={e => setV(e.target.value)}><option value="">New project</option>{list.map(f => <option value={f.path}>{f.basename}</option>)}</select><Btn on={go}>Save to project</Btn></>;
+}
 const setStatus = (p, v) => A.fileManager.processFrontMatter(p.file, fm => { fm.status = v; });
 
 // ---- test notes
@@ -81,4 +128,4 @@ async function saveTest(name, props, body) {
 }
 const today = () => { const d = new Date(); return new Date(d - d.getTimezoneOffset() * 6e4).toISOString().slice(0, 10); };
 const copy = (t) => navigator.clipboard.writeText(t).then(() => say("Copied"), () => say("Couldn't copy"));
-return { M, A, say, useSaved, Row, Num, Pick, Check, Tabs, Text, Panel, App, Big, Table, Notes, Bars, Go, Btn, useCatalog, best, setStatus, saveTest, today, copy };
+return { M, A, say, useSaved, Row, Num, Pick, Check, Tabs, Text, Panel, App, Big, Table, Notes, Bars, Go, Btn, useCatalog, best, setStatus, setCost, unlock, addMaterial, newProject, projects, SaveTo, make, safe, saveTest, today, copy };

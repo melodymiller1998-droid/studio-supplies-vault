@@ -1,0 +1,17 @@
+filters:
+  and:
+    - 'type == "project"'
+properties:
+  file.name:
+    displayName: Project
+  note.stage:
+    displayName: Stage
+  note.started:
+    displayName: Started
+views:
+  - type: table
+    name: Projects
+    order:
+      - file.name
+      - stage
+      - started

@@ -58,7 +58,7 @@ function Plaster() {
       n(s.acrylic_percent) > 0 && ["tip", "Acrylic mixes are untested with this plaster. Make a 200 g tile first."],
       lots > 1 && ["tip", `Mix ${lots} separate batches. Pour the next one before the last has set, or score and wet the surface.`]]} />
     <div className="sc-actions"><Btn on={() => copy(text)}>Copy recipe</Btn>
-      <Btn on={async () => say("Saved: " + await saveTest(`${s.plaster.replace(" (yours)", "")}, ${w} water, ${K.today()}`, { recipe: "[[Gypsum]]", date: K.today(), plaster_g: r.plaster, water_g: r.totalWater, added: rows.filter(x => !/Water|^Plaster/.test(x[0])).map(([a, b]) => `${a} ${g(b)}`).join(", ") || "Nothing" }, text))}>Save as a test note</Btn></div>
+      <Btn on={async () => say("Saved: " + await saveTest(`${s.plaster.replace(" (yours)", "")}, ${w} water, ${K.today()}`, { recipe: "[[Gypsum]]", date: K.today(), plaster_g: r.plaster, water_g: r.totalWater, added: rows.filter(x => !/Water|^Plaster/.test(x[0])).map(([a, b]) => `${a} ${g(b)}`).join(", ") || "Nothing" }, text))}>Save as a test note</Btn><K.SaveTo mix={{ title: s.plaster.replace(" (yours)", "") + " cast", family: "plaster", items: rows.map(([a, b]) => ({ n: a === "Plaster" ? s.plaster.replace(" (yours)", "") : a, g: b })) }} /></div>
   </App>;
 }
 
@@ -98,6 +98,7 @@ function Gfrc() {
       wt > 100 && ["warn", "Over 100 lb. Cast lifting points into it and get help."],
       ["tip", "Only alkali-resistant glass. Your sticky mesh isn't known to be."]]} />
     <p>Test first. Assumes the mix weighs 2.0 kg per liter. Prices come from <Go to="Prices.base">your price database</Go>.</p>
+  <div className="sc-actions"><K.SaveTo mix={{ title: "GFRC shell", family: "gfrc", items: keys.map(([k, l]) => ({ n: l, g: r.sum[k] })) }} /></div>
   </App>;
 }
 

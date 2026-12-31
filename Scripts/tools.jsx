@@ -42,7 +42,7 @@ function Silicone() {
       n(s.chunk_percent) > 0 && ["tip", "Only chunks of the same type, clean, and kept away from the surface."],
       /BBDINO/.test(s.rubber) && ["warn", "Off-brand. Test a small kit first."],
       k && k.pick.some(([, p]) => p.guess) && ["tip", "I assumed the trial kit is about 2 lb. Check its label."],
-      ["tip", "Mix by the ratio on your own kit. Some go by volume, others by weight."]]} /></App>;
+      ["tip", "Mix by the ratio on your own kit. Some go by volume, others by weight."]]} /><div className="sc-actions"><K.SaveTo mix={{ title: s.rubber + " mold", family: "silicone", items: [{ n: s.rubber, g: need * M.LB }] }} /></div></App>;
 }
 
 // ===== Clay
