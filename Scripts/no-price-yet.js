@@ -323,5 +323,8 @@ return [
   "item": "Titanium dioxide",
   "how": "You have it",
   "flag": "own"
- }
+ },
+ {"category": "Bronze", "item": "Silicon bronze ingot, local", "how": "Call Atlas Metal Sales, Denver", "flag": ""},
+ {"category": "Bronze", "item": "Foundry casting, per piece", "how": "Ask Loveland foundries for a bid", "flag": ""},
+ {"category": "Glass", "item": "Clean bottle glass", "how": "Free. One brand per piece", "flag": "free"}
 ];

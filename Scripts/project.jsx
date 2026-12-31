@@ -36,7 +36,7 @@ function AddMix({ edit }) {
     <div><Pick s={s} set={set} k="add" label="Pigment, aggregate or fiber" options={[...new Set([...R.ADDS, ...s.adds.map(x => x[0])])]} /><Num s={s} set={set} k="pct" label="How much" unit="% of dry" /><div className="sc-actions"><Btn on={() => n(s.pct) > 0 && set("adds", [...s.adds.filter(x => x[0] !== s.add), [s.add, n(s.pct)]])}>Add to this mix</Btn>{s.adds.map(x => <button className="sc-btn" title="Remove" onClick={() => set("adds", s.adds.filter(y => y !== x))}>{x[0]} {x[1]}% ✕</button>)}</div>
       <Table rows={items.map(i => [i.n, g(i.g)])} />
       <Notes items={[s.adds.some(([k, p]) => /oxide|Titanium|red|umber/i.test(k) && p > 5) && ["warn", "Over 5% pigment weakens most mixes."], s.adds.some(([k]) => /^Loose fiber/.test(k)) && /gfrc|terrazzo|exposed|rapid/.test(mx.family) && ["stop", "Only AR glass or PVA fiber in cement. Ordinary fiberglass breaks down."]]} />
-      <Btn on={() => { edit(d => { d.mixes = [...(d.mixes ?? []), { title: s.mix, family: mx.family, copies: 1, items }]; }); say("Added " + s.mix); }}>Add to the project</Btn></div></div></Panel>;
+      <Btn on={() => { edit(d => { d.mixes = [...(d.mixes ?? []), { title: s.mix, family: mx.family, copies: 1, items }]; }); set({ adds: [] }); say("Added " + s.mix); }}>Add to the project</Btn></div></div></Panel>;
 }
 
 function Custom({ c }) {

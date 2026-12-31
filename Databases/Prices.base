@@ -58,7 +58,7 @@ views:
     name: To buy
     filters:
       and:
-        - status == "Buy"
+        - 'status == "Buy"'
     groupBy:
       property: supplier
       direction: ASC
@@ -82,7 +82,7 @@ views:
     name: Bought
     filters:
       and:
-        - status == "Bought"
+        - 'status == "Bought"'
     groupBy:
       property: category
       direction: ASC
@@ -106,7 +106,7 @@ views:
     name: Pick up near Denver
     filters:
       and:
-        - delivery == "Pick up"
+        - 'delivery == "Pick up"'
     groupBy:
       property: supplier
       direction: ASC
@@ -130,7 +130,7 @@ views:
     name: Confirm the price
     filters:
       and:
-        - proof != "Store page"
+        - 'proof != "Store page"'
     groupBy:
       property: category
       direction: ASC
@@ -175,7 +175,7 @@ views:
     name: Gypsum
     filters:
       and:
-        - lists.contains("Gypsum")
+        - 'lists.contains("Gypsum")'
     groupBy:
       property: group
       direction: ASC
@@ -199,7 +199,7 @@ views:
     name: Cement and GFRC
     filters:
       and:
-        - lists.contains("Cement and GFRC")
+        - 'lists.contains("Cement and GFRC")'
     groupBy:
       property: group
       direction: ASC
@@ -223,7 +223,7 @@ views:
     name: Kaolin and metakaolin
     filters:
       and:
-        - lists.contains("Kaolin and metakaolin")
+        - 'lists.contains("Kaolin and metakaolin")'
     groupBy:
       property: group
       direction: ASC
@@ -247,7 +247,7 @@ views:
     name: Sand and aggregates
     filters:
       and:
-        - lists.contains("Sand and aggregates")
+        - 'lists.contains("Sand and aggregates")'
     groupBy:
       property: group
       direction: ASC
@@ -271,7 +271,7 @@ views:
     name: Plasticizers
     filters:
       and:
-        - lists.contains("Plasticizers")
+        - 'lists.contains("Plasticizers")'
     groupBy:
       property: group
       direction: ASC
@@ -295,7 +295,7 @@ views:
     name: Other binders
     filters:
       and:
-        - lists.contains("Other binders")
+        - 'lists.contains("Other binders")'
     groupBy:
       property: group
       direction: ASC
@@ -319,7 +319,7 @@ views:
     name: Polymers and resins
     filters:
       and:
-        - lists.contains("Polymers and resins")
+        - 'lists.contains("Polymers and resins")'
     groupBy:
       property: group
       direction: ASC
@@ -343,7 +343,7 @@ views:
     name: Silicone
     filters:
       and:
-        - lists.contains("Silicone")
+        - 'lists.contains("Silicone")'
     groupBy:
       property: group
       direction: ASC
@@ -367,7 +367,7 @@ views:
     name: Molds and releases
     filters:
       and:
-        - lists.contains("Molds and releases")
+        - 'lists.contains("Molds and releases")'
     groupBy:
       property: group
       direction: ASC
@@ -391,7 +391,7 @@ views:
     name: Clay and wax
     filters:
       and:
-        - lists.contains("Clay and wax")
+        - 'lists.contains("Clay and wax")'
     groupBy:
       property: group
       direction: ASC
@@ -415,7 +415,7 @@ views:
     name: Stone
     filters:
       and:
-        - lists.contains("Stone")
+        - 'lists.contains("Stone")'
     groupBy:
       property: group
       direction: ASC
@@ -439,7 +439,7 @@ views:
     name: Wood
     filters:
       and:
-        - lists.contains("Wood")
+        - 'lists.contains("Wood")'
     groupBy:
       property: group
       direction: ASC
@@ -463,7 +463,7 @@ views:
     name: Foam
     filters:
       and:
-        - lists.contains("Foam")
+        - 'lists.contains("Foam")'
     groupBy:
       property: group
       direction: ASC
@@ -487,7 +487,7 @@ views:
     name: Reinforcement
     filters:
       and:
-        - lists.contains("Reinforcement")
+        - 'lists.contains("Reinforcement")'
     groupBy:
       property: group
       direction: ASC
@@ -511,7 +511,7 @@ views:
     name: Steel and armatures
     filters:
       and:
-        - lists.contains("Steel and armatures")
+        - 'lists.contains("Steel and armatures")'
     groupBy:
       property: group
       direction: ASC
@@ -535,7 +535,7 @@ views:
     name: Pigments
     filters:
       and:
-        - lists.contains("Pigments")
+        - 'lists.contains("Pigments")'
     groupBy:
       property: group
       direction: ASC
@@ -559,7 +559,7 @@ views:
     name: Finishes
     filters:
       and:
-        - lists.contains("Finishes")
+        - 'lists.contains("Finishes")'
     groupBy:
       property: group
       direction: ASC
@@ -583,7 +583,7 @@ views:
     name: Grinders and abrasives
     filters:
       and:
-        - lists.contains("Grinders and abrasives")
+        - 'lists.contains("Grinders and abrasives")'
     groupBy:
       property: group
       direction: ASC
@@ -607,7 +607,55 @@ views:
     name: Safety gear
     filters:
       and:
-        - lists.contains("Safety gear")
+        - 'lists.contains("Safety gear")'
+    groupBy:
+      property: group
+      direction: ASC
+    order:
+      - formula.product
+      - formula.total
+      - formula.each
+      - formula.per
+      - price
+      - shipping
+      - delivery
+      - supplier
+      - proof
+      - formula.age
+      - warning
+      - status
+    sort:
+      - property: formula.total
+        direction: ASC
+  - type: table
+    name: Glass
+    filters:
+      and:
+        - 'lists.contains("Glass")'
+    groupBy:
+      property: group
+      direction: ASC
+    order:
+      - formula.product
+      - formula.total
+      - formula.each
+      - formula.per
+      - price
+      - shipping
+      - delivery
+      - supplier
+      - proof
+      - formula.age
+      - warning
+      - status
+    sort:
+      - property: formula.total
+        direction: ASC
+  - type: table
+    name: Bronze
+    filters:
+      and:
+        - 'lists.contains("Bronze")'
     groupBy:
       property: group
       direction: ASC

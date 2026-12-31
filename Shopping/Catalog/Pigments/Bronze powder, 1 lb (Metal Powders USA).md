@@ -4,6 +4,7 @@ item: Bronze powder, 1 lb
 category: Pigments
 group: Bright and special
 lists:
+  - Bronze
   - Pigments
   - Finishes
 price: 23.0
