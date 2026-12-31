@@ -675,3 +675,27 @@ views:
     sort:
       - property: formula.total
         direction: ASC
+  - type: table
+    name: "Paint"
+    filters:
+      and:
+        - 'lists.contains("Paint")'
+    groupBy:
+      property: group
+      direction: ASC
+    order:
+      - formula.product
+      - formula.total
+      - formula.each
+      - formula.per
+      - price
+      - shipping
+      - delivery
+      - supplier
+      - proof
+      - formula.age
+      - warning
+      - status
+    sort:
+      - property: formula.total
+        direction: ASC

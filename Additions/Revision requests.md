@@ -1,0 +1,1 @@
+It looks like quite a few tables are broken throughout the vault. Additional clarity needed on certain recipes as descriptions are too vague to work with in some cases. 

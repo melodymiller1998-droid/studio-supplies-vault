@@ -5,6 +5,8 @@
       Re-read product pages. Updates a price only when it is certain; the rest goes to review.
   studio set "ITEM" price=12.5 shipping=8     Change a cost by hand (locks it).
   studio add --item I --category C --price P [--shipping S | --pickup] [--qty Q --unit U --supplier N --link URL]
+  studio scan URL                             List every product, size or color on a store page.
+  studio scan URL --category C --group G [--size S] [--only "a;b"] [--label "{color} oil"] [--pickup]   ...and add them.
   studio sheets [--limit 3]                   Local model fills in new material sheets.
   studio research [--limit 1]                 Free model drafts queued research requests.
   studio draft "TITLE" --out PATH --outline TEXT --sources URL [URL ...]
@@ -132,11 +134,25 @@ def cmd_prices(a):
         last = str(d.get("robot_checked") or d.get("checked") or "2000-01-01")[:10]
         if not a.item and last > (dt.date.today() - dt.timedelta(days=a.stale)).isoformat(): continue
         todo.append((last, p, d))
-    todo.sort(key=lambda x: x[0]); done = 0; links = [str(d.get("link")) for _, d in products()]
+    todo.sort(key=lambda x: x[0]); done, pages = 0, {}; links = [str(d.get("link")) for _, d in products()]
     for _, p, d in todo:
         if done >= a.limit: break
         url = str(d.get("link") or ""); host = urllib.parse.urlsplit(url).netloc.lower(); k = str(p.relative_to(VAULT))
         if d.get("price_locked") or not url.startswith("http") or any(x in host for x in BY_HAND) or NOT_PRODUCT.search(url) or host in dead or stores.get(host, 0) >= PER_STORE: count["skipped"] += 1; continue
+        if d.get("from_page"):
+            if url not in pages:
+                stores[host] = stores.get(host, 0) + 1; done += 1
+                try: pages[url] = {x["variant"]: x for x in scan(url)["rows"]}
+                except Exception as e: pages[url] = None; print("  no result:", url, str(e)[:60])
+            x = (pages[url] or {}).get(d.get("variant"))
+            if not x or x.get("from"): count["failed" if not x else "skipped"] += 1; continue
+            r = dict(name=x["item"] + " " + d["item"], price=x["price"]); act, new, why, _ = decide(d, r); count[act] += 1
+            if a.dry_run: print("  %s: %s %s -> %s %s" % (act, d["item"], d.get("price"), new, why)); continue
+            ch = {"robot_checked": TODAY}
+            if act in ("same", "update"): ch.update(checked=TODAY); rev.pop(k, None)
+            if act == "update": ch["price"] = new; log_change(run, p, "price", d["price"], new, why); print("  updated: %s $%g -> $%g" % (d["item"], d["price"], new))
+            if act == "review": rev[k] = dict(item=d["item"], old=d.get("price"), new=new, why=why, date=TODAY, link=url)
+            edit(p, **ch); continue
         stores[host] = stores.get(host, 0) + 1; done += 1
         try:
             html = cr.fetch(url); r = cr.shopify(html, url) or cr.structured(html, url)
@@ -190,19 +206,118 @@ def cmd_set(a):
     edit(p, **ch, checked=TODAY); print("Saved", d["item"], ch)
 
 SHEET = "\n> [!todo] New material: information needed\n\n## What it is\n\n## How to use it\n\n## Safety\n\n## Notes\n"
+safe = lambda s: re.sub(r'[\\/:#^\[\]|?*"<>]', "-", str(s)).strip(" .")
+VIEW = "\n  - type: table\n    name: %s\n    filters:\n      and:\n        - 'lists.contains(%s)'\n    groupBy:\n      property: group\n      direction: ASC\n    order:\n" + "".join("      - %s\n" % x for x in "formula.product formula.total formula.each formula.per price shipping delivery supplier proof formula.age warning status".split()) + "    sort:\n      - property: formula.total\n        direction: ASC\n"
+def new_category(c):
+    """Page, price table and shopping list for a category that doesn't have them."""
+    if not list(VAULT.glob("Materials/*/%s.md" % safe(c))) and c != "Safety gear" and not (VAULT / "Tools and safety" / (safe(c) + ".md")).exists():
+        save(VAULT / "Materials" / safe(c) / (safe(c) + ".md"), "---\ntype: material\ngroup: %s\nneeds_info: true\nupdated: %s\ntags:\n  - material\n---\n> [!todo] New category: information needed\n\n## How it works\n\n## How to use it\n\n## Safety\n\n## Buying\n![[Prices.base#%s]]\n\n## Notes\n" % (show(c), TODAY, c))
+    b = VAULT / "Databases/Prices.base"; x = b.read_text()
+    if 'lists.contains("%s")' % c not in x: save(b, x.rstrip() + VIEW % (json.dumps(c), json.dumps(c)))
+    if not list((VAULT / "Shopping/Lists").glob(safe(c) + "*.md")): save(VAULT / ("Shopping/Lists/%s list.md" % safe(c)), "---\ntype: shopping-list\ncategory: %s\nupdated: %s\ntags:\n  - shopping\n---\nBack to [[%s]].\n\n![[Prices.base#%s]]\n\n## Notes\n" % (show(c), TODAY, c, c))
+def add_note(o):
+    """One product note. o: item, category, and optionally group price shipping pickup qty unit supplier link variant from high info. Returns the path, or None if it exists."""
+    sup, cat = o.get("supplier") or "Unknown", o["category"]; p = CAT / safe(cat) / (safe("%s (%s)" % (o["item"], sup)) + ".md")
+    if p.exists(): return None
+    ship, price = float(o.get("shipping") or 0), o.get("price")
+    h = ["type: product", "item: " + json.dumps(o["item"], ensure_ascii=False), "category: " + show(cat), "group: " + json.dumps(o.get("group") or "Added by hand"), "lists:\n  - " + show(cat)]
+    if price is not None: h.append("price: %g" % price)
+    h += ["shipping: %g" % ship, "delivery: " + ("Pick up" if o.get("pickup") else "Shipped (estimate)" if ship else "Shipping not known"), "supplier: " + json.dumps("[[%s]]" % sup, ensure_ascii=False)]
+    if o.get("qty"): h.append("qty: %g" % float(o["qty"]))
+    if o.get("unit"): h.append("unit: " + show(o["unit"]))
+    if o.get("link"): h.append("link: " + json.dumps(o["link"]))
+    if o.get("variant"): h += ["variant: " + json.dumps(o["variant"], ensure_ascii=False), "from_page: true"]
+    if price is None: h.append("needs_price: true")
+    elif o.get("from"): h += ["proof: Store page", "warning: " + json.dumps("This is the lowest price in the line. It runs to $%s by color or size." % o.get("high"))]
+    else: h += ["checked: " + TODAY, "proof: " + (o.get("proof") or "Store page")]
+    h.append("status: Maybe")
+    if o.get("info"): h.append("needs_info: true")
+    save(p, "---\n" + "\n".join(h) + "\n---\nFor [[%s]].%s\n%s" % (cat, " [Open the listing](%s)." % o["link"] if str(o.get("link", "")).startswith("http") else "", SHEET if o.get("info") else "\n## Notes\n"))
+    sp = VAULT / "Shopping/Suppliers" / (safe(sup) + ".md")
+    if not sp.exists(): save(sp, "---\ntype: supplier\nsells:\n  - %s\nvisited: false\nneeds_info: true\nupdated: %s\ntags:\n  - supplier\n---\n## What I priced\n![[Prices.base#From this supplier]]\n\n## Notes\n" % (show(cat), TODAY))
+    return p
 def cmd_add(a):
-    sup = a.supplier or "Unknown"; safe = lambda s: re.sub(r'[\\/:#^\[\]|?*"<>]', "-", s).strip(" .")
-    p = CAT / safe(a.category) / (safe("%s (%s)" % (a.item, sup)) + ".md")
-    if p.exists(): raise SystemExit("Already there: " + p.name)
-    head = ["type: product", "item: " + show(a.item), "category: " + show(a.category), "group: " + show(a.group or "Added by hand"), "lists:\n  - " + show(a.category), "price: %g" % a.price, "shipping: %g" % a.shipping,
-            "delivery: " + ("Pick up" if a.pickup else "Shipped (estimate)" if a.shipping else "Shipping not known"), "supplier: " + json.dumps("[[%s]]" % sup), "checked: " + TODAY, "status: Maybe", "needs_info: true"]
-    if a.qty: head.append("qty: %g" % a.qty)
-    if a.unit: head.append("unit: " + show(a.unit))
-    if a.link: head.append("link: " + json.dumps(a.link))
-    save(p, "---\n" + "\n".join(head) + "\n---\nFor [[%s]].\n" % a.category + SHEET)
-    if not list(VAULT.glob("Materials/*/%s.md" % safe(a.category))) and a.category != "Safety gear" and not (VAULT / "Tools and safety" / (safe(a.category) + ".md")).exists():
-        save(VAULT / "Materials" / safe(a.category) / (safe(a.category) + ".md"), "---\ntype: material\ngroup: %s\nneeds_info: true\nupdated: %s\ntags:\n  - material\n---\n> [!todo] New category: information needed\n\n## How it works\n\n## How to use it\n\n## Safety\n\n## Buying\n![[Prices.base#This page]]\n\n## Notes\n" % (show(a.category), TODAY))
+    new_category(a.category); p = add_note(dict(vars(a), info=True))
+    if not p: raise SystemExit("Already there.")
     print("Added", p.relative_to(VAULT))
+
+# ---------- whole pages at once ----------
+def scan(url):
+    """Every product, size or color a store page lists: {supplier, title, rows:[{item, price, size, variant, from, high}]}. Prices come from the store's own data."""
+    import cheap_read as cr, urllib.request
+    u = urllib.parse.urlsplit(url); host = u.netloc.lower(); rows = []; html = cr.fetch(url); d = cr.tree(html)
+    sup = (d.xpath('string(//meta[@property="og:site_name"]/@content)') or host.replace("www.", "").split(".")[0].title()).strip(); title = re.sub(r"\s+", " ", d.xpath("string(//h1)")).strip()
+    for f in (VAULT / "Shopping/Suppliers").glob("*.md"):   # use the name already in the vault
+        w = urllib.parse.urlsplit(str(props(f.read_text()).get("website") or "")).netloc.lower().replace("www.", "")
+        if w and w == host.replace("www.", ""): sup = f.stem
+    def get(x, body=None, h={}):
+        r = urllib.request.Request(x, body, {"User-Agent": "Mozilla/5.0", "Accept": "application/json", **h})
+        with urllib.request.urlopen(r, timeout=30) as f: out = json.load(f)
+        time.sleep(3); return out
+    m = re.search(r"/collections/([^/?#]+)/?$", u.path)
+    if m and "shopify" in html.lower():
+        for p in get("https://%s/collections/%s/products.json?limit=250" % (host, m[1])).get("products", []):
+            for v in p["variants"]:
+                one = v["title"] == "Default Title"; rows.append(dict(item=p["title"] + ("" if one else ", " + v["title"]), price=float(v["price"]), size="" if one else v["title"], variant="" if one else v["title"], link="https://%s/products/%s" % (host, p["handle"])))
+        return dict(supplier=sup, title=title, rows=rows)
+    if "/products/" in u.path and "shopify" in html.lower():
+        r = cr.shopify(html, url) or {}
+        for s in r.get("sizes") or []: rows.append(dict(item="%s, %s" % (r["name"], s["size"]), price=s["price"], size=s["size"], variant=str(s["size"]), link=url))
+        if not rows and r.get("price"): rows.append(dict(item=r["name"], price=r["price"], size="", variant="", link=url))
+        return dict(supplier=sup, title=title, rows=rows)
+    pid = d.xpath('//input[@name="product_id"]/@value'); opts = []
+    for o in d.xpath('//*[contains(@class,"productView-options")]//*[@data-product-attribute]'):   # BigCommerce
+        vals = []
+        for i in o.xpath('.//input[@type="radio"]'):
+            l = o.xpath('.//label[@for="%s"]' % i.get("id")); s = [x.get("title") for z in l for x in z.iter() if isinstance(x.tag, str) and x.get("title")] or [z.text_content() for z in l]
+            if s: vals.append((i.get("name"), i.get("value"), re.sub(r"\s+", " ", s[0]).strip()))
+        if vals: opts.append(vals)
+    shown = [float(x.replace(",", "")) for x in re.findall(r"\$([\d,]+\.\d\d)", " ".join(d.xpath('(//*[contains(@class,"productView-price")])[1]//text()')))]
+    if pid and opts and shown:
+        opts.sort(key=len); colors, sizes = opts[-1], opts[0] if len(opts) == 2 else [None]
+        if len(opts) > 2: raise RuntimeError("this page has too many kinds of options to read safely")
+        ref = "https://%s/remote/v1/product-attributes/%s" % (host, pid[0])
+        def ask(sel):
+            j = get(ref, urllib.parse.urlencode([("action", "add"), ("product_id", pid[0]), ("qty[]", "1")] + [(n, v) for n, v, _ in sel]).encode(), {"X-Requested-With": "XMLHttpRequest", "stencil-config": "{}"})["data"]
+            return (j.get("price", {}).get("without_tax") or {}).get("value"), j.get("instock", True)
+        table = []
+        for s in sizes[:4]:
+            known = {}
+            for c in colors:
+                k = (re.search(r"Series (\w+)", c[2]) or [None, "-"])[1]
+                if k not in known: known[k] = ask([c] + ([s] if s else []))
+            table.append((s, known))
+        sold = {x[0] for s, kn in table for x in kn.values() if x[0] is not None and (not s or x[1])}; missing = any(s and not x[1] for s, kn in table for x in kn.values())
+        # if the sizes and series don't explain the page's price range, each color has its own price
+        own = min(shown) not in sold or (max(shown) not in sold and not missing)
+        for n, (s, known) in enumerate(table):
+            if own and n: break
+            for c in colors:
+                k = (re.search(r"Series (\w+)", c[2]) or [None, "-"])[1]; price, _ = known[k]
+                if price is None or (s and not known[k][1]): continue   # a size that isn't sold reports the wrong price
+                vague = own
+                rows.append({"item": "%s, %s%s" % (re.sub(r" Series \w+$", "", c[2]), title, ", " + s[2] if s else ""), "price": min(shown) if vague else price, "size": s[2] if s else "", "variant": c[2] + (" | " + s[2] if s else ""), "link": url, **({"from": True, "high": "%.2f" % max(shown)} if vague else {})})
+        return dict(supplier=sup, title=title, rows=rows)
+    if pid and shown: return dict(supplier=sup, title=title, rows=[dict(item=title, price=min(shown), size="", variant="", link=url, **({"from": True, "high": "%.2f" % max(shown)} if len(set(shown)) > 1 else {}))])
+    for c in d.xpath('//article[contains(@class,"card")]'):
+        a = c.xpath('(.//*[contains(@class,"card-title")])[1]//a'); body = c.xpath('(.//*[contains(@class,"card-text") and .//*[contains(@class,"price")]])[1]') or [c]
+        p = [float(x.replace(",", "")) for x in re.findall(r"\$([\d,]+\.\d\d)", " ".join(body[0].xpath('.//*[contains(@class,"price")]//text()')))]
+        if a and p: rows.append(dict(item=re.sub(r"\s+", " ", a[0].text_content()).strip(), price=p[0], size="", variant="", link=urllib.parse.urljoin(url, a[0].get("href")), **({"from": True, "high": "%.2f" % max(p)} if max(p) > p[0] else {})))
+    if not rows:
+        r = cr.structured(html, url)
+        if r and r.get("price"): rows.append(dict(item=r["name"], price=r["price"], size="", variant="", link=url))
+    seen = set(); rows = [r for r in rows if not (r["item"] in seen or seen.add(r["item"]))]
+    return dict(supplier=sup, title=title, rows=rows)
+def cmd_scan(a):
+    r = scan(a.url)
+    if not a.category: return print(json.dumps(r, ensure_ascii=False))
+    names = [x.strip().lower() for x in a.only.split(";")] if a.only else None; new_category(a.category); n = 0
+    for x in r["rows"]:
+        if a.size and x["size"] != a.size or names and re.sub(r" series \w+$", "", x["variant"].split(" | ")[0].lower()) not in names: continue
+        o = dict(x, category=a.category, group=a.group, supplier=a.supplier or r["supplier"], shipping=a.shipping, pickup=a.pickup, qty=a.qty, unit=a.unit)
+        if a.label: o["item"] = a.label.replace("{color}", re.sub(r" Series \w+$", "", x["variant"].split(" | ")[0])).replace("{item}", x["item"])
+        n += bool(add_note(o))
+    print("Added %d of %d from %s." % (n, len(r["rows"]), r["supplier"]))
 
 # ---------- drafts by free and local models ----------
 STYLE = ("Write for a working sculptor in plain, short English. Markdown only: '## ' headings, short bullets, small tables. No first-level heading, no introduction about yourself, no closing summary. "
@@ -274,7 +389,7 @@ def cmd_check(a):
         k = (str(d.get("item")).lower(), str(d.get("supplier")).lower())
         if k in seen: bad.append("Listed twice: [[%s]]" % p.stem)
         seen[k] = p
-        if not isinstance(d.get("price"), float) or d["price"] < 0: bad.append("No usable price: [[%s]]" % p.stem)
+        if not d.get("needs_price") and (not isinstance(d.get("price"), float) or d["price"] < 0): bad.append("No usable price: [[%s]]" % p.stem)
         if not isinstance(d.get("shipping", 0.0), float): bad.append("Shipping isn't a number: [[%s]]" % p.stem)
         if d.get("category") != p.parent.name: bad.append("Category and folder differ: [[%s]]" % p.stem)
         locked += bool(d.get("price_locked")); noinfo += d.get("needs_info") is True
@@ -295,6 +410,7 @@ if __name__ == "__main__":
     x = sp.add_parser("prices"); x.add_argument("--category"); x.add_argument("--item"); x.add_argument("--stale", type=int, default=30); x.add_argument("--limit", type=int, default=25); x.add_argument("--dry-run", action="store_true"); x.add_argument("--ai", action="store_true", help="local model reads pages without fixed data; its prices only go to review")
     x = sp.add_parser("set"); x.add_argument("item"); x.add_argument("changes", nargs="+")
     x = sp.add_parser("add"); [x.add_argument("--" + k, required=k in ("item", "category")) for k in ("item", "category", "group", "unit", "supplier", "link")]; x.add_argument("--price", type=float, required=True); x.add_argument("--shipping", type=float, default=0); x.add_argument("--qty", type=float); x.add_argument("--pickup", action="store_true")
+    x = sp.add_parser("scan"); x.add_argument("url"); [x.add_argument("--" + k) for k in ("category", "group", "supplier", "size", "only", "label", "unit")]; x.add_argument("--shipping", type=float, default=0); x.add_argument("--qty", type=float); x.add_argument("--pickup", action="store_true")
     x = sp.add_parser("draft"); x.add_argument("title"); x.add_argument("--out", required=True); x.add_argument("--outline", required=True); x.add_argument("--sources", nargs="*"); x.add_argument("--local", action="store_true")
     for k, n in (("sheets", 3), ("research", 1)): sp.add_parser(k).add_argument("--limit", type=int, default=n)
     for k in ("check", "undo", "daily"): sp.add_parser(k)
