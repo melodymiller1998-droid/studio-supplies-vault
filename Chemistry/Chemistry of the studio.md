@@ -9,13 +9,13 @@ tags:
 
 ![[Chemistry map.canvas]]
 
-| Way of hardening | Materials | It needs | It fails when |
-|---|---|---|---|
-| **Takes up water** | Plaster, cement | The right amount of water | Too much water, or it dries too soon |
-| **Takes up air** | Lime | Carbon dioxide, dampness | Too thick, too dry |
-| **Links molecules** | Silicone, epoxy, polyester, urethane | The exact ratio, clean surfaces | Bad mixing, blocked catalyst |
-| **Loses water** | Acrylic, wood glue, joint compound, raw clay | Moving air, warmth | Sealed in, frozen |
-| **Fuses with heat** | Fired clay, wax, metal | Temperature | Heated too fast |
+| Way of hardening    | Materials                                    | It needs                        | It fails when                        |
+| ------------------- | -------------------------------------------- | ------------------------------- | ------------------------------------ |
+| **Takes up water**  | Plaster, cement                              | The right amount of water       | Too much water, or it dries too soon |
+| **Takes up air**    | Lime                                         | Carbon dioxide, dampness        | Too thick, too dry                   |
+| **Links molecules** | Silicone, epoxy, polyester, urethane         | The exact ratio, clean surfaces | Bad mixing, blocked catalyst         |
+| **Loses water**     | Acrylic, wood glue, joint compound, raw clay | Moving air, warmth              | Sealed in, frozen                    |
+| **Fuses with heat** | Fired clay, wax, metal                       | Temperature                     | Heated too fast                      |
 
 ## Read in this order
 1. [[Water and strength]]: the one idea that helps most

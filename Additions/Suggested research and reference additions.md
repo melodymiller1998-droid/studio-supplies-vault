@@ -1,0 +1,9 @@
+Make this table easier to use, read what is there first and act on it, but afterwards delete and create one with better sections, potentially drop-down section. Once items are completed, remove from table
+
+| Title                | Category  | Type          | New section | Depth  | Instructions                                                                                                                                                            |
+| -------------------- | --------- | ------------- | ----------- | ------ | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Glass                | Materials | Full category | Yes         | Medium | Make a new material category for glass, gather information for casting, blowing, forming, color, techniques, variations, additives, prices, sourcing, less common uses  |
+| Bronze               | Material  | Full category | Yes         | Medium | Create a new material category for bronze, gather information for technique, casting, bronze powder, mold making, finishing, and other information useful for sculpture |
+| Reactive molds       | Material  | Sub category  | Maybe       | Lower  | Add information about reactive molds for casting mediums, if possible provide info in a way that could assist creating original recipes                                 |
+| Sculpture techniques | Knowledge | Overview      | Maybe       | Lower  | Make a sheet detailing sculpture schools. Both common and obscure. Only surface level summary, images are nice but if gathering images uses too much resources don't    |
+| Pricing artwork      | Knowledge | Guide         | Yes         | Lower  | Give a terse but robust explanation of how artwork is priced by artists.                                                                                                |

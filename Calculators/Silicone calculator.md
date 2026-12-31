@@ -14,6 +14,14 @@ cssclasses:
   - calc
 tags:
   - calculator
+rubber: BBDINO 30A (off-brand)
+cast: Cement
+obj_l: 12
+obj_w: 6
+obj_h: 13
+object_fill: 80
+waste_percent: 12
+mold: Poured block
 ---
 Pounds, cheapest kits, and what will stop it curing.
 

@@ -1,7 +1,7 @@
 ---
 type: calculator
 solves: Every ingredient for a cement shell
-area_sq_ft: 4
+area_sq_ft: 10
 thickness_in: 0.5
 metakaolin_percent: 15
 water_ratio: 0.32
@@ -14,6 +14,7 @@ cssclasses:
   - calc
 tags:
   - calculator
+sand_ratio: 1.5
 ---
 Face and backing coats, weight and cost.
 

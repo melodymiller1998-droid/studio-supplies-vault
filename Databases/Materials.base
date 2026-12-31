@@ -1,6 +1,6 @@
 filters:
   and:
-    - 'type == "material"'
+    - type == "material"
 properties:
   file.name:
     displayName: Material

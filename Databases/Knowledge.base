@@ -1,6 +1,6 @@
 filters:
   and:
-    - 'type == "chemistry" || type == "calculator"'
+    - type == "chemistry" || type == "calculator"
 properties:
   file.name:
     displayName: Note
@@ -15,8 +15,8 @@ views:
     name: Chemistry
     filters:
       and:
-        - 'type == "chemistry"'
-        - 'topic != "Overview" || file.name != "Chemistry of the studio"'
+        - type == "chemistry"
+        - topic != "Overview" || file.name != "Chemistry of the studio"
     groupBy:
       property: topic
       direction: ASC
@@ -27,7 +27,7 @@ views:
     name: Calculators
     filters:
       and:
-        - 'type == "calculator"'
+        - type == "calculator"
     order:
       - file.name
       - solves
