@@ -6,6 +6,8 @@ cssclasses:
 tags:
   - home
 ---
+# Studio
+
 ```datacorejsx
 const { Home } = await dc.require("Scripts/makes.jsx");
 return Home;

@@ -20,11 +20,10 @@ views:
   - type: table
     name: All recipes
     groupBy:
-      property: status
+      property: use
       direction: ASC
     order:
       - file.name
-      - status
       - use
       - difficulty
       - set_time
