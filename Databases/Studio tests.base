@@ -1,10 +1,10 @@
 filters:
   and:
-    - 'type == "test"'
+    - type == "test"
     - '!file.inFolder("Templates")'
 formulas:
-  ratio: 'if(plaster_g && water_g, (water_g / plaster_g * 100).round(1), "")'
-  soaks: 'if(dry_g && wet_g, ((wet_g - dry_g) / dry_g * 100).round(1), "")'
+  ratio: if(plaster_g && water_g, (water_g / plaster_g * 100).round(1), "")
+  soaks: if(dry_g && wet_g, ((wet_g - dry_g) / dry_g * 100).round(1), "")
 properties:
   file.name:
     displayName: Test
@@ -55,7 +55,7 @@ views:
     name: Best results
     filters:
       and:
-        - 'rating >= 4'
+        - rating >= 4
     order:
       - file.name
       - added

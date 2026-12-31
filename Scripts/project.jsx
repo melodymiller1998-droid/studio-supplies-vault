@@ -1,5 +1,5 @@
 // Project cost. The note keeps the amounts; prices are read live from Shopping/Catalog.
-const K = await dc.require("Scripts/kit.jsx"), R = await dc.require("Scripts/recipes.js");
+const K = await dc.require("Scripts/kit.jsx"), R = await dc.require("Scripts/recipes.js"), L = await dc.require("Scripts/local.js");
 const { Size, sizeVol, SIZE } = await dc.require("Scripts/mixes.jsx");
 const { M, A, say, Num, Pick, Text, Panel, Big, Table, Notes, Btn, Go, useCatalog, copy } = K, { g, lb, usd, n } = M;
 
@@ -26,12 +26,33 @@ function useNote() {
 
 function AddMix({ edit }) {
   const all = { ...R.MIXES, ...own() }, [s, setS] = dc.useState({ ...SIZE, mix: "Plain Denscal cast", by: "Size of the piece", weight_lb: 5, extra: 10, adds: [], add: "Red iron oxide", pct: 1 }), set = (k, v) => setS(o => ({ ...o, ...(typeof k === "object" ? k : { [k]: v }) }));
+  // The local model only fills in this form. Sizes it didn't get from the words typed are dropped.
+  const [words, setWords] = dc.useState(""), [busy, setBusy] = dc.useState(""), [guess, setGuess] = dc.useState("");
+  const describe = async () => {
+    if (!words.trim() || busy) return; setBusy("Reading"); setGuess("");
+    const num = { type: ["number", "null"] }, names = Object.keys(all), adds = R.ADDS;
+    const S = { type: "object", properties: { recipe: { type: "string", enum: names }, shape: { type: "string", enum: ["Box", "Cylinder", "Cone", "Dome", "Ball or egg"] }, length_in: num, width_in: num, height_in: num, wall_in: num, weight_lb: num, organic_figure: { type: "boolean" }, additions: { type: "array", items: { type: "object", properties: { name: { type: "string", enum: adds }, percent: num }, required: ["name", "percent"] } } }, required: ["recipe", "shape", "length_in", "width_in", "height_in", "wall_in", "weight_lb", "organic_figure", "additions"] };
+    try {
+      const r = await L.json("Fill in the form from the description of a cast sculpture. Copy numbers exactly as written, in inches or pounds. Use null for any size not stated. For round things, length is the diameter. Recipe: plaster recipes are for indoors only; for outdoors choose a cement, GFRC or terrazzo recipe. Use GFRC only for thin shells. Choose a silicone only if they describe making a mold. organic_figure is true for people, animals and irregular shapes. additions only if they ask for color, stone, sand or fiber.", words, S);
+      // plain rules beat the model on shape: a named solid is that solid, anything else is a figure in a box
+      const solid = [["Ball or egg", /sphere|\bball\b|\borb\b|\begg|globe/i], ["Dome", /dome|bowl|hemisphere/i], ["Cylinder", /cylind|column|tube|disc|\bround\b|pillar/i], ["Cone", /\bcone/i], ["Box", /box|slab|tile|panel|block|cube|brick|plaque|relief/i]].find(x => x[1].test(words));
+      r.shape = solid ? solid[0] : "Box"; r.organic_figure = !solid;
+      if (r.shape === "Ball or egg" && [r.length_in, r.width_in, r.height_in].filter(Boolean).length === 1) r.length_in = r.width_in = r.height_in = r.length_in || r.width_in || r.height_in;
+      if (/^GFRC/.test(r.recipe)) r.recipe = "GFRC backing coat"; if (r.recipe === "Plaster of Paris" && !/paris/i.test(words)) r.recipe = "Plain Denscal cast";
+      const pct = [...words.matchAll(/(\d*\.?\d+)\s*(?:%|percent)/g)].map(x => +x[1]); if (pct.length === 1 && r.additions.length === 1) r.additions[0].percent = pct[0];
+      const ok = v => v > 0 && L.said(v, words), d = { mix: r.recipe, by: ok(r.weight_lb) && !ok(r.height_in) && !ok(r.length_in) ? "Weight" : "Size of the piece", how: "Shape", shape: r.shape, wall_in: ok(r.wall_in) ? r.wall_in : 0, fill: r.organic_figure ? 40 : 100 }, miss = [];
+      if (d.by === "Weight") d.weight_lb = r.weight_lb; else [["length_in", r.length_in, /Cyl|Cone/.test(r.shape) ? "diameter" : "length"], ["width_in", r.width_in, "width"], ["depth_in", r.height_in, "height"]].forEach(([k, v, l]) => { if (ok(v)) d[k] = v; else if (!(k === "width_in" && /Cyl|Cone/.test(r.shape))) miss.push(l); });
+      d.adds = r.additions.filter(x => adds.includes(x.name)).map(x => [x.name, ok(x.percent) ? x.percent : /oxide|dioxide|umber|red/i.test(x.name) ? 1 : 0]).filter(x => x[1] > 0);
+      setS(o => ({ ...o, ...d })); setGuess(`Filled in: ${d.mix}. ` + (miss.length ? `You didn't give the ${miss.join(" or ")}, so set it below. ` : "") + (/^GFRC/.test(d.mix) ? "This is the fiber coat only. The GFRC calculator works out both coats. " : "") + (r.organic_figure ? "I assumed a figure fills 40% of its box. " : "") + (d.adds.length ? "Check the percentages. " : "") + "Check it all before adding.");
+      if (/outdoor|outside|garden|weather|yard/i.test(words) && /plaster|Denscal|Scagliola/i.test(d.mix)) setGuess("Plaster won't last outdoors. Pick a cement or GFRC recipe below.");
+    } catch (e) { setGuess("The local model isn't reachable. Fill in the form by hand."); } setBusy("");
+  };
   const mx = all[s.mix] ?? R.MIXES["Plain Denscal cast"], total = (s.by === "Weight" ? n(s.weight_lb) * M.LB : sizeVol(s) * mx.rho) * (1 + n(s.extra) / 100), sum = Object.values(mx.parts).reduce((a, b) => a + b, 0);
   const liquid = /^(Water|Acrylic liquid)/, dry = Object.entries(mx.parts).filter(([k]) => !liquid.test(k)).reduce((a, [, v]) => a + v, 0);
   // add-ins are a percent of the dry weight, on top of the recipe
   const parts = { ...mx.parts }; s.adds.forEach(([k, p]) => parts[k] = (parts[k] ?? 0) + dry * p / 100);
   const whole = Object.values(parts).reduce((a, b) => a + b, 0) || sum, items = Object.entries(parts).map(([k, v]) => ({ n: k, g: Math.round(total * v / whole * 100) / 100, ...(mx.as?.[k] ? { as: mx.as[k] } : {}) }));
-  return <Panel title="Add a mix"><div className="sc-cols"><div><Pick s={s} set={set} k="mix" label="Recipe" hint={mx.note} options={Object.keys(all)} /><Pick s={s} set={set} k="by" label="Work out the amount from" options={["Size of the piece", "Weight"]} />
+  return <Panel title="Add a mix"><textarea rows="2" style={{ width: "100%" }} aria-label="Describe the piece" placeholder="Describe it, or skip to the form: a hollow garden sphere, 14 inches across, 3/8 inch wall, light gray" value={words} onInput={e => setWords(e.target.value)} /><div className="sc-actions"><button className="sc-btn" disabled={!!busy} onClick={describe}>{busy || "Fill in the form"}</button></div>{guess && <Notes items={[["tip", guess]]} />}<div className="sc-cols"><div><Pick s={s} set={set} k="mix" label="Recipe" hint={mx.note} options={Object.keys(all)} /><Pick s={s} set={set} k="by" label="Work out the amount from" options={["Size of the piece", "Weight"]} />
     {s.by === "Weight" ? <Num s={s} set={set} k="weight_lb" label="Total weight" unit="lb" /> : <Size s={s} set={set} />}<Num s={s} set={set} k="extra" label="Extra for spills" unit="%" slide max={30} step={5} /></div>
     <div><Pick s={s} set={set} k="add" label="Pigment, aggregate or fiber" options={[...new Set([...R.ADDS, ...s.adds.map(x => x[0])])]} /><Num s={s} set={set} k="pct" label="How much" unit="% of dry" /><div className="sc-actions"><Btn on={() => n(s.pct) > 0 && set("adds", [...s.adds.filter(x => x[0] !== s.add), [s.add, n(s.pct)]])}>Add to this mix</Btn>{s.adds.map(x => <button className="sc-btn" title="Remove" onClick={() => set("adds", s.adds.filter(y => y !== x))}>{x[0]} {x[1]}% ✕</button>)}</div>
       <Table rows={items.map(i => [i.n, g(i.g)])} />
@@ -85,4 +106,4 @@ function Projects() {
   const [name, setName] = dc.useState(""); const go = async () => { const f = await K.newProject(name); A.workspace.openLinkText(f.path, "", false); };
   return <div className="sc"><div className="sc-actions"><input type="text" placeholder="Name of the project" aria-label="Name" value={name} onInput={e => setName(e.target.value)} onKeyDown={e => e.key === "Enter" && name.trim() && go()} /><button className="sc-btn" disabled={!name.trim()} onClick={go}>Start a project</button></div></div>;
 }
-return { Project, Projects };
+return { Project, Projects, price, size };

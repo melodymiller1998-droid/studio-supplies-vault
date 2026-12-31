@@ -1,8 +1,18 @@
 ---
 type: guide
 updated: 2026-12-29
+cssclasses:
+  - calc
 tags: [studio]
 ---
+Worked out from [[My shelf]]. Costs are live from the [[Master sheet]].
+
+```datacorejsx
+const { Makes } = await dc.require("Scripts/makes.jsx");
+return Makes;
+```
+
+## Where to begin
 **Best first project: plain and tinted casts, then a thin glass-reinforced shell.** Everything here is for indoors only.
 
 ## What's in the studio

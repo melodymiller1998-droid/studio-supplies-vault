@@ -1,0 +1,133 @@
+---
+type: guide
+updated: 2026-12-31
+cssclasses:
+  - dashboard
+tags:
+  - home
+---
+Part 1 shows how the tools fit together. Part 2 explains the studio ideas people find hardest. Read what you need.
+
+# Part 1: The tools
+
+## Try it once: a red plaster tile
+This takes about ten minutes and touches everything.
+1. **Say what you own.** Open [[My shelf]], type it in your own words, press **Read it**, check the rows, save.
+2. **See what's possible.** [[What I can make now]] sorts everything into make now, one or two purchases away, and further.
+3. **Work out the mix.** In the [[Plaster batch calculator]], set a box 6 × 6 × 1 in and 1% pigment. It gives about 917 g plaster, 317 g water and 9 g red.
+4. **Price it.** Pick a project beside **Save to project** and press it. The project page shows each ingredient's cost.
+5. **Make a sheet.** On the project page, **Make a project sheet** saves the amounts, shopping list and steps.
+6. **Write down what happened.** **Save as a test note** in the calculator makes a page for the result. Your own results beat anything printed here.
+
+## How the prices connect
+```mermaid
+flowchart LR
+  P[Product note<br>one per material] --> M[Master sheet]
+  P --> C[Calculators]
+  P --> J[Projects]
+  P --> W[What I can make]
+  S[My shelf] --> W
+  U[Upkeep] --> P
+  Y[You] --> P
+```
+Each material has **one** note holding its price. Everything else reads that note, so you change a price once.
+
+- **Change it:** click a price or shipping cost on the [[Master sheet]].
+- **"yours":** you typed that cost, so automatic updates leave it alone. **Unlock** gives it back to them.
+- **"est.":** the shipping is an estimate.
+- **"Unconfirmed":** the price was only seen in search results. Check before you buy.
+
+## Four costs that look alike
+| Name | Means | Use it to |
+|---|---|---|
+| **Total** | Price + 8.81% tax + shipping. No driving | Compare shops |
+| **Project cost** | Only what you use up, plus your extra costs | Price a piece |
+| **To buy it all new** | Whole packages of everything | Know the worst case |
+| **Cost to start** | One package of each thing you *don't* own | Choose what to try next |
+
+A $30 bag can add $1 to a project and still cost $30 to start.
+
+## My shelf and "Counts as"
+**Counts as** tells recipes what an item is. Denscal counts as **Hard plaster**, so it unlocks every plaster recipe. Fix it if it guessed wrong. It checks *what* you own, not whether you have enough.
+
+## Asking questions
+[[Ask the vault]] uses a small model on your computer.
+- **Trust** the price tables: ordinary code works them out.
+- **Check** the sentences: the model can misread. Open the notes it names.
+- **Never rely on it** for safety or exact amounts.
+
+## Keeping it current
+- [[Upkeep]] rereads store pages. Surprises wait there: **Use it** accepts the new price, **Dismiss** keeps yours.
+- [[Research requests]] asks for new pages.
+- For new features, write a note in the `Additions` folder.
+
+# Part 2: The hard ideas
+
+## Parts by weight
+Recipes use 100 parts of the main powder. Everything else is measured against it. "Water 34.5" means 34.5 g of water for every 100 g of plaster, so 1,000 g needs 345 g. **Weigh everything**, water too. More: [[Mixing math]].
+
+## Why less water is stronger
+Plaster and cement use only some of the water. The rest dries out and leaves holes.
+
+| Denscal WH, per 100 g | Water |
+|---|---|
+| Used up by setting | About 19 g |
+| Needed to pour | 34.5 g |
+| Leaves as holes | About 16 g |
+
+So don't thin a stiff mix with water. Use a [[Plasticizers|plasticizer]], or change to a thinner-pouring plaster. More: [[Water and strength]].
+
+## Acrylic: liquid or solids?
+The bottle is part plastic, part water. Recipes often count only the plastic, called **solids**.
+
+**Example:** 10% solids in 1,000 g plaster, from a 45% liquid:
+- Liquid: 100 ÷ 0.45 = **222 g**
+- Water already in it: 222 − 100 = **122 g**
+- Water to add: 345 − 122 = **223 g**
+
+Forgetting that hidden water is the usual reason acrylic mixes turn out weak. The [[Acrylic calculator]] does this.
+
+## GFRC in one minute
+It's two layers. A thin **face coat** without fiber gives a clean surface. A thicker **backing coat** with glass fiber gives strength.
+- **Alkali-resistant fiber only.** Cement eats ordinary glass. [[Why ordinary glass fails in cement|Why]]
+- **Metakaolin** makes it denser and whiter, and reduces white bloom.
+- **Keep it wet for days.** Cement hardens *with* water. Drying early stops it.
+
+More: [[Outdoor GFRC]] · [[GFRC batch calculator]]
+
+## Setting isn't drying
+| Material | Hardens by | So |
+|---|---|---|
+| Plaster | Locking up water, in minutes | Then dry it fully, with moving air |
+| Cement | Reacting with water, for weeks | Keep it damp first |
+| Joint compound, acrylic | Losing water | Thin layers, patience |
+| Silicone, resin | Two parts reacting | Exact ratio, full time |
+
+To check drying, weigh it a day apart. When the weight stops falling, it's dry: [[Drying tracker]].
+
+## Which silicone?
+- **Platinum:** lasts, barely shrinks, but sulfur, tin and some resin prints stop it curing.
+- **Tin:** cheaper and forgiving, but shrinks more and ages.
+- **Not sure?** Test a dab on a hidden spot first.
+
+The [[Silicone calculator]] warns about bad pairings. More: [[Silicone]].
+
+## Will the mold open?
+Shine a light from the way the mold will pull off. Shadows are **undercuts**. Rigid molds lock on them, so add a mold piece or use rubber. More: [[Molds and releases]].
+
+## Glass: why cooling takes days
+Glass cools from the outside in, which traps stress. Holding it hot, then cooling slowly, lets the stress out. Doubling the thickness roughly triples the time. For a sculpture, use the chart row for **twice** the thickest part. More: [[Glass]].
+
+## Indoors or outdoors?
+Plaster slowly dissolves in rain, even when sealed. Outdoors, use cement, stone, bronze, or a polymer plaster whose maker allows it.
+
+## The safety rules that matter most
+- **Powders:** P100 respirator, clean up wet. Silica harms lungs permanently.
+- **Wet cement and lime:** waterproof gloves and goggles. Burns start painlessly.
+- **Never** cast plaster around hands or limbs.
+- **Never** mix acids with bleach or liver of sulfur.
+- **Molten metal** needs a class and a partner.
+
+Read [[Safety]] before any new material.
+
+## Notes

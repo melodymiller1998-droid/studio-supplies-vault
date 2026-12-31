@@ -50,3 +50,4 @@
 .sc-master td.c-price,.sc-master td.c-shipping,.sc-master td.c-total,.sc-master td.c-each,.sc-master td.c-checked{white-space:nowrap}.sc-master td.c-item{min-width:210px}
 .sc button.sc-cost{background:none;box-shadow:none;border:0;border-bottom:1px dashed var(--sc-line);border-radius:0;padding:0 2px;height:auto;color:inherit;font:inherit;cursor:pointer}.sc button.sc-cost:hover,.sc button.sc-cost:focus-visible{border-color:var(--interactive-accent);color:var(--text-accent)}.sc-cost small{color:var(--text-accent)}
 .sc-master td input[type=number]{width:6.5em}.sc pre{max-height:260px;overflow:auto;white-space:pre-wrap}
+.sc td input[type=text]{width:100%;min-width:9em}
