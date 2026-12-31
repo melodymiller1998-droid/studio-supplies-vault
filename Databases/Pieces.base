@@ -1,6 +1,6 @@
 filters:
   and:
-    - 'type == "piece"'
+    - type == "piece"
     - '!file.inFolder("Templates")'
 properties:
   file.name:
