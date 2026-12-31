@@ -60,6 +60,7 @@ A $30 bag can add $1 to a project and still cost $30 to start.
 ## Keeping it current
 - [[Upkeep]] rereads store pages. Surprises wait there: **Use it** accepts the new price, **Dismiss** keeps yours.
 - [[Research requests]] asks for new pages.
+- After a pour, open [[My shelf]] and use **Take off what I used**. It marks an item low when under a fifth is left. Add a **Bought** date to be warned about old plaster, cement, acrylic or silicone.
 - To add a whole category, open [[Add many]]. Give it a store page, a pasted list or an idea, check the rows, then add them all.
 - For new features, write a note in the `Additions` folder.
 
