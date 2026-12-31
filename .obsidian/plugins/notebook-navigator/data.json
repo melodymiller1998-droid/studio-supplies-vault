@@ -5,12 +5,7 @@
       "name": "Default",
       "fileVisibility": "supported",
       "propertyKeys": [],
-      "hiddenFolders": [
-        "/Scripts",
-        "/Templates",
-        "/Assets",
-        "/Databases"
-      ],
+      "hiddenFolders": [],
       "descendantExcludedFolders": [],
       "hiddenTags": [],
       "hiddenFileNames": [],
@@ -18,36 +13,7 @@
       "hiddenFileProperties": [],
       "navigationBanner": null,
       "periodicNotesFolder": "",
-      "shortcuts": [
-        {
-          "type": "note",
-          "path": "Start here.md"
-        },
-        {
-          "type": "note",
-          "path": "Quick tools.md"
-        },
-        {
-          "type": "note",
-          "path": "Inventory/My shelf.md"
-        },
-        {
-          "type": "note",
-          "path": "Shopping/Master sheet.md"
-        },
-        {
-          "type": "note",
-          "path": "Projects/Project costs.md"
-        },
-        {
-          "type": "note",
-          "path": "Tools and safety/Safety.md"
-        },
-        {
-          "type": "note",
-          "path": "How to use this vault.md"
-        }
-      ],
+      "shortcuts": [],
       "navRainbow": {
         "mode": "none",
         "intensity": 100,
@@ -120,8 +86,8 @@
   "startView": "files",
   "showInfoButtons": true,
   "homepage": {
-    "source": "file",
-    "file": "Start here.md",
+    "source": "none",
+    "file": null,
     "createMissingPeriodicNote": true
   },
   "dualPane": true,
