@@ -13,6 +13,7 @@ cssclasses:
   - calc
 tags:
   - calculator
+shape: Dome
 ---
 Weights for any mold, wall or skin. Your settings are remembered.
 

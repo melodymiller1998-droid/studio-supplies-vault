@@ -18,6 +18,7 @@ return Home;
 > - [[Project costs|Plan a project]]Amounts, cost, steps
 > - [[Ask the vault|Ask a question]]Prices and know-how
 > - [[My shelf|My shelf]]Add what I have
+> - [[Quick tools|Quick tools]]Shelf, calculators, projects in one place
 > - [[Master sheet|Costs]]Change a price, add a material
 > - [[Add many|Add many]]Fill a whole category at once
 > - [[How to use this vault|How it all works]]Tutorial and the hard ideas

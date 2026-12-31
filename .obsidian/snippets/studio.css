@@ -53,3 +53,7 @@
 .sc td input[type=text]{width:100%;min-width:9em}
 .sc-picks{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:2px 12px;max-height:340px;overflow:auto;border:1px solid var(--sc-line);border-radius:10px;padding:8px 12px;margin:8px 0}.sc-picks label{display:block;padding:3px 0;font-size:.95em}.sc-picks .got{color:var(--text-faint)}
 .sc-tall{max-height:55vh;overflow:auto}
+.sc button.on{background:var(--interactive-accent);color:var(--text-on-accent)}.sc-quick select,.sc-quick input[type=text]{max-width:100%}
+/* Navigation. Delete this block to see the working folders in the file list again */
+.nav-folder:has(>.nav-folder-title:is([data-path="Scripts"],[data-path="Templates"],[data-path="Assets"],[data-path="Databases"])){display:none}
+.mod-right-split .cg-note-toolbar-container{display:none}

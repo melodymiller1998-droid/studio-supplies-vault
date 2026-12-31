@@ -5,8 +5,9 @@ const { Notice } = (() => { try { return require("obsidian"); } catch (e) { retu
 const say = (t) => Notice ? new Notice(t) : console.log(t);
 
 // Settings are remembered in the note's own properties.
+const Scope = dc.createContext(null); // lets Quick tools run a calculator against its own note
 function useSaved(defaults) {
-  const path = dc.useCurrentPath();
+  const here = dc.useCurrentPath(), path = dc.useContext(Scope) ?? here;
   const start = dc.useMemo(() => {
     const f = A.vault.getFileByPath(path), fm = (f && A.metadataCache.getFileCache(f)?.frontmatter) || {};
     const o = { ...defaults };
@@ -128,4 +129,4 @@ async function saveTest(name, props, body) {
 }
 const today = () => { const d = new Date(); return new Date(d - d.getTimezoneOffset() * 6e4).toISOString().slice(0, 10); };
 const copy = (t) => navigator.clipboard.writeText(t).then(() => say("Copied"), () => say("Couldn't copy"));
-return { M, A, say, useSaved, Row, Num, Pick, Check, Tabs, Text, Panel, App, Big, Table, Notes, Bars, Go, Btn, useCatalog, best, setStatus, setCost, unlock, addMaterial, addCategory, newProject, projects, SaveTo, make, safe, saveTest, today, copy };
+return { M, A, say, Scope, useSaved, Row, Num, Pick, Check, Tabs, Text, Panel, App, Big, Table, Notes, Bars, Go, Btn, useCatalog, best, setStatus, setCost, unlock, addMaterial, addCategory, newProject, projects, SaveTo, make, safe, saveTest, today, copy };

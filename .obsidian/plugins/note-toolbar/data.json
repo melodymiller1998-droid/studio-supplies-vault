@@ -1,6 +1,6 @@
 {
   "debugEnabled": false,
-  "defaultToolbar": null,
+  "defaultToolbar": "c7ffda96-a1b7-4134-8a48-372745a63f8f",
   "editorMenuAsToolbar": false,
   "editorMenuToolbar": null,
   "emptyViewToolbar": null,
@@ -24,8 +24,8 @@
   "showLaunchpad": false,
   "showToolbarIn": {
     "audio": false,
-    "bases": false,
-    "canvas": false,
+    "bases": true,
+    "canvas": true,
     "image": false,
     "kanban": false,
     "pdf": false,
@@ -37,7 +37,324 @@
   "textToolbar": null,
   "textToolbarOnKeyboard": true,
   "toolbarProp": "notetoolbar",
-  "toolbars": [],
+  "toolbars": [
+    {
+      "uuid": "c7ffda96-a1b7-4134-8a48-372745a63f8f",
+      "commandPosition": "float",
+      "customClasses": "",
+      "defaultItem": null,
+      "defaultStyles": [
+        "border",
+        "even",
+        "sticky"
+      ],
+      "description": "The same buttons on every note",
+      "hasCommand": false,
+      "icon": "hammer",
+      "items": [
+        {
+          "uuid": "f5fdbf76-bf9a-4536-95b0-76b05930d0c5",
+          "icon": "house",
+          "label": "Start",
+          "tooltip": "",
+          "hasCommand": false,
+          "inGallery": false,
+          "link": "Start here.md",
+          "linkAttr": {
+            "commandCheck": false,
+            "commandId": "",
+            "hasVars": false,
+            "type": "file"
+          },
+          "visibility": {
+            "desktop": {
+              "components": [
+                "icon",
+                "label"
+              ]
+            },
+            "mobile": {
+              "components": [
+                "label"
+              ]
+            },
+            "tablet": {
+              "components": [
+                "icon",
+                "label"
+              ]
+            },
+            "viewMode": "all"
+          }
+        },
+        {
+          "uuid": "d81b06b9-fc03-4928-bab6-c13967fc66f2",
+          "icon": "zap",
+          "label": "Quick tools",
+          "tooltip": "",
+          "hasCommand": false,
+          "inGallery": false,
+          "link": "Quick tools.md",
+          "linkAttr": {
+            "commandCheck": false,
+            "commandId": "",
+            "hasVars": false,
+            "type": "file"
+          },
+          "visibility": {
+            "desktop": {
+              "components": [
+                "icon",
+                "label"
+              ]
+            },
+            "mobile": {
+              "components": [
+                "label"
+              ]
+            },
+            "tablet": {
+              "components": [
+                "icon",
+                "label"
+              ]
+            },
+            "viewMode": "all"
+          }
+        },
+        {
+          "uuid": "dd130cf2-4c52-4734-b6d5-f0fca21c0088",
+          "icon": "package",
+          "label": "My shelf",
+          "tooltip": "",
+          "hasCommand": false,
+          "inGallery": false,
+          "link": "Inventory/My shelf.md",
+          "linkAttr": {
+            "commandCheck": false,
+            "commandId": "",
+            "hasVars": false,
+            "type": "file"
+          },
+          "visibility": {
+            "desktop": {
+              "components": [
+                "icon",
+                "label"
+              ]
+            },
+            "mobile": {
+              "components": [
+                "label"
+              ]
+            },
+            "tablet": {
+              "components": [
+                "icon",
+                "label"
+              ]
+            },
+            "viewMode": "all"
+          }
+        },
+        {
+          "uuid": "b9ddf55f-e4d0-4abd-a69d-259db5ce0c04",
+          "icon": "folder-kanban",
+          "label": "Projects",
+          "tooltip": "",
+          "hasCommand": false,
+          "inGallery": false,
+          "link": "Projects/Project costs.md",
+          "linkAttr": {
+            "commandCheck": false,
+            "commandId": "",
+            "hasVars": false,
+            "type": "file"
+          },
+          "visibility": {
+            "desktop": {
+              "components": [
+                "icon",
+                "label"
+              ]
+            },
+            "mobile": {
+              "components": [
+                "label"
+              ]
+            },
+            "tablet": {
+              "components": [
+                "icon",
+                "label"
+              ]
+            },
+            "viewMode": "all"
+          }
+        },
+        {
+          "uuid": "baa76521-55a6-4c50-9e98-7943a33860ba",
+          "icon": "flask-conical",
+          "label": "Recipes",
+          "tooltip": "",
+          "hasCommand": false,
+          "inGallery": false,
+          "link": "Databases/Recipes.base",
+          "linkAttr": {
+            "commandCheck": false,
+            "commandId": "",
+            "hasVars": false,
+            "type": "file"
+          },
+          "visibility": {
+            "desktop": {
+              "components": [
+                "icon",
+                "label"
+              ]
+            },
+            "mobile": {
+              "components": [
+                "label"
+              ]
+            },
+            "tablet": {
+              "components": [
+                "icon",
+                "label"
+              ]
+            },
+            "viewMode": "all"
+          }
+        },
+        {
+          "uuid": "bf7ae268-bd32-4e40-93f2-4e4be370b79d",
+          "icon": "calculator",
+          "label": "Plaster",
+          "tooltip": "",
+          "hasCommand": false,
+          "inGallery": false,
+          "link": "Calculators/Plaster batch calculator.md",
+          "linkAttr": {
+            "commandCheck": false,
+            "commandId": "",
+            "hasVars": false,
+            "type": "file"
+          },
+          "visibility": {
+            "desktop": {
+              "components": [
+                "icon",
+                "label"
+              ]
+            },
+            "mobile": {
+              "components": [
+                "label"
+              ]
+            },
+            "tablet": {
+              "components": [
+                "icon",
+                "label"
+              ]
+            },
+            "viewMode": "all"
+          }
+        },
+        {
+          "uuid": "db0d8daa-de80-4807-b315-dfef3a77a748",
+          "icon": "tag",
+          "label": "Prices",
+          "tooltip": "",
+          "hasCommand": false,
+          "inGallery": false,
+          "link": "Shopping/Master sheet.md",
+          "linkAttr": {
+            "commandCheck": false,
+            "commandId": "",
+            "hasVars": false,
+            "type": "file"
+          },
+          "visibility": {
+            "desktop": {
+              "components": [
+                "icon",
+                "label"
+              ]
+            },
+            "mobile": {
+              "components": [
+                "label"
+              ]
+            },
+            "tablet": {
+              "components": [
+                "icon",
+                "label"
+              ]
+            },
+            "viewMode": "all"
+          }
+        },
+        {
+          "uuid": "b6716d75-a0ac-431e-9be6-d986f3df906f",
+          "icon": "message-circle",
+          "label": "Ask",
+          "tooltip": "",
+          "hasCommand": false,
+          "inGallery": false,
+          "link": "Studio log/Ask the vault.md",
+          "linkAttr": {
+            "commandCheck": false,
+            "commandId": "",
+            "hasVars": false,
+            "type": "file"
+          },
+          "visibility": {
+            "desktop": {
+              "components": [
+                "icon",
+                "label"
+              ]
+            },
+            "mobile": {
+              "components": [
+                "label"
+              ]
+            },
+            "tablet": {
+              "components": [
+                "icon",
+                "label"
+              ]
+            },
+            "viewMode": "all"
+          }
+        }
+      ],
+      "mobileStyles": [],
+      "name": "Studio",
+      "position": {
+        "desktop": {
+          "allViews": {
+            "position": "top"
+          }
+        },
+        "mobile": {
+          "allViews": {
+            "position": "top"
+          }
+        },
+        "tablet": {
+          "allViews": {
+            "position": "top"
+          }
+        }
+      },
+      "updated": "2026-12-31T21:34:09.503Z"
+    }
+  ],
   "version": 20260812.1,
   "webviewerToolbar": null,
   "whatsnew_version": "0"

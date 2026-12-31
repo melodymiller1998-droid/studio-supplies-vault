@@ -60,6 +60,8 @@ A $30 bag can add $1 to a project and still cost $30 to start.
 ## Keeping it current
 - [[Upkeep]] rereads store pages. Surprises wait there: **Use it** accepts the new price, **Dismiss** keeps yours.
 - [[Research requests]] asks for new pages.
+- **Getting around:** the buttons at the top of every note go to the main pages. Ctrl+O finds any note by name.
+- [[Quick tools]] sits in the right sidebar and works on whatever note is open. Send a note to a project as reading, add a material as a cost, use the shelf, or run a calculator. On a phone, use the **Quick tools** button.
 - After a pour, open [[My shelf]] and use **Take off what I used**. It marks an item low when under a fifth is left. Add a **Bought** date to be warned about old plaster, cement, acrylic or silicone.
 - To add a whole category, open [[Add many]]. Give it a store page, a pasted list or an idea, check the rows, then add them all.
 - For new features, write a note in the `Additions` folder.
