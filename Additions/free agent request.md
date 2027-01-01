@@ -54,3 +54,41 @@ Per run: `findings.jsonl`, `status.json` (done, stopped or failed, with reason a
 3. Compare Claude's token use with its earlier research on similar items.
 
 Show me a short plan before writing code.
+
+# Request: use Gemini, OpenRouter and Groq together
+
+Add this to the free research agents request (`free-research-agents.md`). Its safety rules and tests apply to every provider.
+
+## Goal
+Spread research across three free quotas, giving each job to the provider that suits it. Code does the routing, so Claude spends no tokens choosing.
+
+## Starting roles (test and adjust)
+| Job | First choice | Fallback |
+|---|---|---|
+| Research agent (search, read, record) | OpenRouter: `z-ai/glm-5.3:free`, `prime-intellect/intellect-4:free` | Gemini 3.8 Flash |
+| Long pages, many sources at once | Gemini 3.8 Flash | OpenRouter: Nemotron 3 Ultra |
+| Short filtering and classification | Groq: `gpt-oss-120b`, `qwen3.8-27b` | OpenRouter: Nemotron 3.5 Lightning |
+| High-volume extraction | Page data without AI, then Gemini Flash-Lite | Local `qwen3.5:4b` |
+| Cross-check of a key fact | A different model family from the one that found it | Leave unverified for Claude |
+
+## Routing
+- Put providers, model IDs, roles and limits in one file, `tools/providers.json`. Check current IDs, tool-calling support and limits on each provider's own pages or API. Don't rely on the table above.
+- Keep a separate limiter per provider for requests and tokens, per minute and per day, shared by all parallel agents and saved between runs.
+- Read rate-limit headers where provided. On a 429, wait as told, then move that job to the fallback. Don't retry in a loop.
+- Groq's token-per-minute limit is small. Estimate each request's size first, including tool definitions and output, and send large ones elsewhere.
+- One agent keeps one model while it works. If it must switch, restart from its saved findings, not its full history.
+- Don't send the same task to several providers, except for the cross-check.
+- When every quota is used up, stop, save and report what remains. Never fall back to a paid model.
+
+## Keys and privacy
+- `GEMINI_API_KEY`, `GROQ_API_KEY` and `OPENROUTER_API_KEY` go in the `env` section of `.claude/settings.local.json`. I will paste them in myself.
+- Keep Gemini on a project with no billing attached, so it can't charge me.
+- Gemini's free tier uses prompts and responses to improve Google's products. Check each provider's current data policy and send only public pages and non-private research tasks.
+- Check that `publish.sh` catches Gemini and Groq key formats too.
+
+## Output and reporting
+- Record the provider and model on every finding.
+- After each batch, write a short table: requests, tokens, accepted findings, rejected findings and errors per model.
+
+## Test
+Run the same 3 researched items through each research model. Rank by correct findings first, then quota used, and update the roles from the result. Show me the plan and any account steps before writing code.
