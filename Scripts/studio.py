@@ -242,17 +242,19 @@ def cmd_add(a):
     print("Added", p.relative_to(VAULT))
 
 # ---------- whole pages at once ----------
-def scan(url):
+def scan(url, fetch=None, send=None):
     """Every product, size or color a store page lists: {supplier, title, rows:[{item, price, size, variant, from, high}]}. Prices come from the store's own data."""
     import cheap_read as cr, urllib.request
-    u = urllib.parse.urlsplit(url); host = u.netloc.lower(); rows = []; html = cr.fetch(url); d = cr.tree(html)
+    u = urllib.parse.urlsplit(url); host = u.netloc.lower(); rows = []; html = (fetch or cr.fetch)(url); d = cr.tree(html)
     sup = (d.xpath('string(//meta[@property="og:site_name"]/@content)') or host.replace("www.", "").split(".")[0].title()).strip(); title = re.sub(r"\s+", " ", d.xpath("string(//h1)")).strip()
     for f in (VAULT / "Shopping/Suppliers").glob("*.md"):   # use the name already in the vault
         w = urllib.parse.urlsplit(str(props(f.read_text()).get("website") or "")).netloc.lower().replace("www.", "")
         if w and w == host.replace("www.", ""): sup = f.stem
     def get(x, body=None, h={}):
-        r = urllib.request.Request(x, body, {"User-Agent": "Mozilla/5.0", "Accept": "application/json", **h})
-        with urllib.request.urlopen(r, timeout=30) as f: out = json.load(f)
+        if send: out = send(x, body, h)
+        else:
+            r = urllib.request.Request(x, body, {"User-Agent": "Mozilla/5.0", "Accept": "application/json", **h})
+            with urllib.request.urlopen(r, timeout=30) as f: out = json.load(f)
         time.sleep(3); return out
     m = re.search(r"/collections/([^/?#]+)/?$", u.path)
     if m and "shopify" in html.lower():
