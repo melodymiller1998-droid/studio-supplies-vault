@@ -136,4 +136,7 @@ Totals include tax and shipping. Set **Status** to Buy or Bought as you go. Tick
 
 **Related:** [[Molds and releases]] · [[Clay and wax]] · [[Polymers and resins]] · [[Gypsum]]
 
+## More (added 2026-12-31)
+Printed masters can stop platinum silicone curing: [[3D printing for sculpture]].
+
 ## Notes

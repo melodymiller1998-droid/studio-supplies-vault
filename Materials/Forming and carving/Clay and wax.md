@@ -77,4 +77,7 @@ Totals include tax and shipping. Set **Status** to Buy or Bought as you go. Tick
 **Safety:** dry clay dust contains silica. Mop or wipe, never sweep. See [[Safety]].
 **Related:** [[Molds and releases]] · [[Steel and armatures]] · [[Joint compound clay]]
 
+## More (added 2026-12-31)
+Homemade: [[Paper clay and paper mache]] · [[Cold porcelain]] · [[Salt dough and soda clay]] · [[Homemade oil clay]] · [[Putties and fillers]]
+
 ## Notes

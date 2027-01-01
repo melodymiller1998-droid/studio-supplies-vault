@@ -1,0 +1,38 @@
+---
+type: material
+group: Canvas and supports
+role: What paintings are made on
+outdoors: No
+hazard: Staples, sanding dust
+tags:
+  - material
+updated: 2026-12-31
+---
+## How it works
+A support must stay flat and not rot the paint. Fabric moves with humidity (Denver is dry, so tighten lightly); panels move much less.
+
+| Support | Why | Watch for |
+|---|---|---|
+| Cotton duck | Cheap, easy to stretch | 10 oz or more for large work; 7 oz sags |
+| Linen | Stronger, moves with humidity | Costs several times more |
+| Birch plywood, cradled | Rigid, takes any ground | Seal both faces |
+| Tempered hardboard | Cheap, smooth | Scuff before priming; brace large sizes |
+| MDF | Flat | Heavy, swells with water |
+| Burlap | Texture; also for [[Reinforcement]] | Weak and acidic as a paint support |
+
+## How to stretch a canvas
+1. Assemble the bars and check the diagonals match, so it's square.
+2. Cut fabric about 3 in larger all round, weave parallel to the bars.
+3. Staple the middle of one side, pull, staple the middle of the opposite side. Repeat on the other two.
+4. Work out from the middles toward the corners, alternating sides. Fold corners last.
+5. Size and prime: [[Gesso and grounds]]. It tightens as it dries.
+
+## Safety
+Keep fingers behind the staple gun. Wet-sand grounds.
+
+## Buying
+![[Prices.base#Canvas and supports]]
+
+*Written from general practice, without a page checked for it. Confirm with the maker's data sheet before relying on a number.*
+
+## Notes

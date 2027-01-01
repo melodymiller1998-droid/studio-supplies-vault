@@ -1,0 +1,35 @@
+---
+type: material
+group: Binders
+role: Making stone from lime and CO2
+outdoors: Test first
+hazard: Caustic lime, CO2 asphyxiation
+tags:
+  - material
+updated: 2026-12-31
+---
+**"Reactive limestone"** gets used for several different things. Here they are, from easiest to most experimental.
+
+## 1. The lime cycle
+Lime putty or hydrated lime slowly takes CO₂ from air and turns back into calcium carbonate. This is lime plaster and fresco. Thin layers, weeks to months: [[The lime cycle]].
+
+## 2. Pressed lime cured in CO₂
+Hydrated lime with a little water (about 1 part water to 4 of lime by weight) is pressed hard in a mold, then held in CO₂. It becomes limestone-like far faster than in air. Research used pressures no studio should attempt; at room pressure, use a loosely closed bag or tub, and expect slow, shallow carbonation.
+
+- **Test:** press small discs, cure some in air and some in CO₂, then break them. Phenolphthalein turns pink where lime is still uncarbonated.
+- CO₂ is heavier than air and can collect in low spaces. Ventilate. Never seal it in a rigid container with dry ice.
+
+## 3. Limestone as a reactive filler
+Ground limestone is not fully inert in cement: with [[Kaolin and metakaolin|metakaolin]] it forms extra binding minerals. This is the idea behind LC3 (limestone calcined clay cement). A starting ratio is about 2 parts metakaolin to 1 part fine limestone, replacing up to 45% of Portland cement (with some gypsum).
+
+## 4. Grown calcite (experimental)
+Urease enzyme or bacteria break down urea in a calcium chloride solution, and calcite precipitates between sand grains. It gives a weak sandstone, needs repeated flushing, and releases ammonium.
+
+**More:** [[Efflorescence]] · [[Pozzolans and metakaolin]] · [[Other binders]]
+
+## Sources
+✓ = the quoted text was found on the page. Unchecked = a lead not yet reread. Amounts and safety notes are general practice, **not tested here**.
+
+- unchecked: [Study on carbonating compacted lime](https://www.sciencedirect.com/science/article/pii/S0958946506000527)
+
+## Notes

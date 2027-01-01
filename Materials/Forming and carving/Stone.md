@@ -71,4 +71,7 @@ Totals include tax and shipping. Set **Status** to Buy or Bought as you go. Tick
 
 **Tools:** [[Grinders and abrasives]] · **Safety:** work wet, P100, goggles: [[Safety]]
 
+## More (added 2026-12-31)
+Tools: [[Hand tools for sculptors]] · [[Power tools and studio equipment]]
+
 ## Notes

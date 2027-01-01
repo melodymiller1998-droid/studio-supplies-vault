@@ -42,4 +42,7 @@ Adapted from [Ultimate Paper Mache](https://www.ultimatepapermache.com/paper-mac
 
 **Related:** [[Foam]] · [[Steel and armatures]] · [[Finishes]]
 
+## More (added 2026-12-31)
+Paper versions and pastes: [[Paper clay and paper mache]].
+
 ## Notes

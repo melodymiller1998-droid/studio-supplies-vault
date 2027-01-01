@@ -88,4 +88,7 @@ Totals include tax and shipping. Set **Status** to Buy or Bought as you go. Tick
 **Recipes:** [[Toughened plaster]] · [[DIY Jesmonite, indoor]] · [[Outdoor GFRC]]
 **Next:** [[Molds and releases]] · [[Reinforcement]] · [[Safety]]
 
+## More (added 2026-12-31)
+[[Polyester resin and fiberglass]] (read its warning first) · [[Thermoplastics for sculptors]]
+
 ## Notes

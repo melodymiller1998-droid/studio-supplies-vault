@@ -76,4 +76,7 @@ Totals include tax and shipping. Set **Status** to Buy or Bought as you go. Tick
 **Safety:** [wood dust](https://www.osha.gov/wood-dust) can cause allergies and cancer. P100 when sanding. See [[Safety]].
 **Tools:** [[Grinders and abrasives]]
 
+## More (added 2026-12-31)
+Gap filling: [[Putties and fillers]].
+
 ## Notes

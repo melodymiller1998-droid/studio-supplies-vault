@@ -73,4 +73,7 @@ Heavy bags are poor value by mail. Lime is the only one here with a cheap local 
 
 Totals include tax and shipping. Set **Status** to Buy or Bought as you go. Tick-off list: [[Other binders list]]. How totals work: [[Prices and shipping]].
 
+## More (added 2026-12-31)
+Own pages: [[Sorel cement]] · [[Reactive limestone and carbonate binders]] · [[Magnesium phosphate cement]] · [[Calcium sulfoaluminate cement]] · [[Sulfur concrete]] · [[Earth, tabby and light cement mixes]]
+
 ## Notes
