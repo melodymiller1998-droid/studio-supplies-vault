@@ -56,6 +56,7 @@ return Home;
 ## Learn
 > [!tiles]
 > - [[Safety|Safety]]Read before new materials
+> - [[Materials A to Z|A to Z]]Find any material or tool
 > - [[Chemistry of the studio|Chemistry]]Why things harden
 > - [[Pricing artwork|Pricing artwork]]What to charge
 > - [[Schools of sculpture|Schools]]Famous and obscure

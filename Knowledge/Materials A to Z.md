@@ -1,0 +1,106 @@
+---
+type: guide
+updated: 2026-12-31
+tags:
+  - guide
+---
+# Materials A to Z
+Every material and tool family with a page. Prices for everything: [[Prices.base|All prices]] · [[Master sheet]].
+
+## Set in a mold or form
+
+| What | Page |
+|---|---|
+| Gypsum plaster and alpha gypsum | [[Gypsum]] |
+| Portland cement, GFRC | [[Cement and GFRC]] |
+| Rapid-set and CSA cement | [[Calcium sulfoaluminate cement]] |
+| Ciment Fondu | [[Cement and GFRC]] |
+| Lime | [[The lime cycle]] |
+| Sorel (magnesia) cement | [[Sorel cement]] |
+| Magnesium phosphate cement | [[Magnesium phosphate cement]] |
+| Carbonated lime, limestone binders | [[Reactive limestone and carbonate binders]] |
+| Geopolymer, water glass | [[Geopolymers and water glass]] |
+| Sulfur concrete | [[Sulfur concrete]] |
+| Cob, tabby, hempcrete, papercrete, hypertufa | [[Earth, tabby and light cement mixes]] |
+
+## Model and build up
+
+| What | Page |
+|---|---|
+| Water clay | [[Clay and wax]] |
+| Oil clay | [[Homemade oil clay]] |
+| Wax | [[Clay and wax]] |
+| Polymer and air-dry clay | [[Clay and wax]] |
+| Paper clay, paper mache | [[Paper clay and paper mache]] |
+| Cold porcelain | [[Cold porcelain]] |
+| Salt dough, soda clay | [[Salt dough and soda clay]] |
+| Joint compound | [[Joint compound clay]] |
+| Epoxy putty, wood filler, body filler | [[Putties and fillers]] |
+
+## Carve
+
+| What | Page |
+|---|---|
+| Stone | [[Stone]] |
+| Wood | [[Wood]] |
+| Foam | [[Foam]] |
+
+## Cast metal and glass
+
+| What | Page |
+|---|---|
+| Bronze and other casting metals | [[Bronze]] |
+| Glass | [[Glass]] |
+
+## Molds
+
+| What | Page |
+|---|---|
+| Silicone | [[Silicone]] |
+| Alginate, plaster molds, releases | [[Molds and releases]] |
+| Reactive and dissolvable molds | [[Reactive molds]] |
+
+## Plastics
+
+| What | Page |
+|---|---|
+| Epoxy, urethane, acrylic polymer | [[Polymers and resins]] |
+| Polyester and fiberglass | [[Polyester resin and fiberglass]] |
+| PCL, Worbla, acrylic sheet, EVA | [[Thermoplastics for sculptors]] |
+| 3D printing filament and resin | [[3D printing for sculpture]] |
+
+## Strength
+
+| What | Page |
+|---|---|
+| Fibers, mesh, burlap | [[Reinforcement]] |
+| Steel, armature wire | [[Steel and armatures]] |
+| Sand and aggregate | [[Sand and aggregates]] |
+| Kaolin, metakaolin | [[Kaolin and metakaolin]] |
+| Plasticizers | [[Plasticizers]] |
+
+## Paint and surface
+
+| What | Page |
+|---|---|
+| Paint types | [[Paint]] |
+| Binders: acrylic, gum, egg, casein, glue, oil, wax | [[Paint binders]] |
+| Retarders, flow aids, driers, extenders | [[Paint additives]] |
+| Gesso, size, grounds | [[Gesso and grounds]] |
+| Canvas, panels, stretchers | [[Canvas and supports]] |
+| Pigments | [[Pigments]] |
+| Sealers, patinas | [[Finishes]] |
+| Phosphate baths | [[Phosphate baths]] |
+
+## Tools and safety
+
+| What | Page |
+|---|---|
+| Hand tools | [[Hand tools for sculptors]] |
+| Power tools, vacuum, pressure, kiln | [[Power tools and studio equipment]] |
+| Grinders, abrasives | [[Grinders and abrasives]] |
+| Safety | [[Safety]] |
+| Mixing math | [[Mixing math]] |
+
+## Recipes
+[[Casein and milk paint]] · [[Cold porcelain]] · [[DIY Jesmonite, indoor]] · [[DIY acrylic gesso]] · [[DIY acrylic paint]] · [[DIY gouache]] · [[Egg tempera]] · [[Encaustic medium]] · [[Experiments]] · [[Fast outdoor cement]] · [[Glue distemper]] · [[Hand-mulled oil paint]] · [[Homemade oil clay]] · [[Joint compound clay]] · [[Outdoor GFRC]] · [[Paper clay and paper mache]] · [[Plain Denscal cast]] · [[Rabbit skin glue gesso]] · [[Salt dough and soda clay]] · [[Scagliola]] · [[Thin plaster]] · [[Toughened plaster]]
