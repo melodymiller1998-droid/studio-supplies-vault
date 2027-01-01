@@ -18,5 +18,12 @@
   "note-toolbar",
   "modules",
   "customjs",
-  "code-runner"
+  "code-runner",
+  "rss-dashboard",
+  "three-d-model-viewer",
+  "advanced-canvas",
+  "maps",
+  "obsidian-charts",
+  "quickadd",
+  "obsidian-kanban"
 ]
