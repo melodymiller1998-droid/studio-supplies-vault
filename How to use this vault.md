@@ -66,6 +66,19 @@ A $30 bag can add $1 to a project and still cost $30 to start.
 - To add a whole category, open [[Add many]]. Give it a store page, a pasted list or an idea, check the rows, then add them all.
 - For new features, write a note in the `Additions` folder.
 
+## Your free agent
+A free online model you can give small jobs. It runs boxed in: it can't touch your files, and anything it writes for the vault waits in `Additions/Drafts`, marked unchecked. Open a terminal:
+
+| Type | It can see | It can use |
+|---|---|---|
+| `~/Projects/claude-price-source/tools/studio agent` | Materials, Recipes, Chemistry, Knowledge, Tools and safety, prices | The web |
+| `~/Projects/claude-price-source/tools/studio agent --private` | All of that, plus Inventory, Projects, Studio log and your own "Notes" sections | No web at all |
+
+- **Research chat:** don't type anything private. The free providers may keep it.
+- **Private chat:** goes only to Cloudflare, which [says it doesn't train on or keep it](https://developers.cloudflare.com/workers-ai/platform/data-usage/). Keep that account on the free plan, so it can never bill you.
+- **To save something,** ask it to "write a draft". Quit OpenCode to finish; drafts arrive then.
+- **Check what it says.** In testing it once claimed a web search it never made, and it turned feet into metres.
+
 # Part 2: The hard ideas
 
 ## Parts by weight

@@ -263,7 +263,7 @@ def scan(url, fetch=None, send=None):
                 one = v["title"] == "Default Title"; rows.append(dict(item=p["title"] + ("" if one else ", " + v["title"]), price=float(v["price"]), size="" if one else v["title"], variant="" if one else v["title"], link="https://%s/products/%s" % (host, p["handle"])))
         return dict(supplier=sup, title=title, rows=rows)
     if "/products/" in u.path and "shopify" in html.lower():
-        r = cr.shopify(html, url) or {}
+        r = cr.shopify(html, url, get=(lambda x: send(x, None, {})) if send else None) or {}
         for s in r.get("sizes") or []: rows.append(dict(item="%s, %s" % (r["name"], s["size"]), price=s["price"], size=s["size"], variant=str(s["size"]), link=url))
         if not rows and r.get("price"): rows.append(dict(item=r["name"], price=r["price"], size="", variant="", link=url))
         return dict(supplier=sup, title=title, rows=rows)
