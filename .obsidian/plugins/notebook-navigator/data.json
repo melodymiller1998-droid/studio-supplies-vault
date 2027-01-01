@@ -5,7 +5,12 @@
       "name": "Default",
       "fileVisibility": "supported",
       "propertyKeys": [],
-      "hiddenFolders": [],
+      "hiddenFolders": [
+        "/Scripts",
+        "/Templates",
+        "/Assets",
+        "/Databases"
+      ],
       "descendantExcludedFolders": [],
       "hiddenTags": [],
       "hiddenFileNames": [],
@@ -13,7 +18,36 @@
       "hiddenFileProperties": [],
       "navigationBanner": null,
       "periodicNotesFolder": "",
-      "shortcuts": [],
+      "shortcuts": [
+        {
+          "type": "note",
+          "path": "Start here.md"
+        },
+        {
+          "type": "note",
+          "path": "Quick tools.md"
+        },
+        {
+          "type": "note",
+          "path": "Inventory/My shelf.md"
+        },
+        {
+          "type": "note",
+          "path": "Shopping/Master sheet.md"
+        },
+        {
+          "type": "note",
+          "path": "Projects/Project costs.md"
+        },
+        {
+          "type": "note",
+          "path": "Tools and safety/Safety.md"
+        },
+        {
+          "type": "note",
+          "path": "How to use this vault.md"
+        }
+      ],
       "navRainbow": {
         "mode": "none",
         "intensity": 100,
@@ -86,8 +120,8 @@
   "startView": "files",
   "showInfoButtons": true,
   "homepage": {
-    "source": "none",
-    "file": null,
+    "source": "file",
+    "file": "Start here.md",
     "createMissingPeriodicNote": true
   },
   "dualPane": true,
@@ -193,7 +227,7 @@
   "showAllPropertiesFolder": true,
   "scopePropertiesToCurrentContext": false,
   "defaultListMode": "standard",
-  "includeDescendantNotes": true,
+  "includeDescendantNotes": false,
   "defaultFolderSort": "modified-desc",
   "defaultFolderSortPropertyKey": "",
   "propertySortKey": "",
