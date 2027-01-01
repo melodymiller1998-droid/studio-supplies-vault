@@ -93,3 +93,36 @@ Spread research across three free quotas, giving each job to the provider that s
 ## Test
 Run the same 3 researched items through each research model. Rank by correct findings first, then quota used, and update the roles from the result. Show me the plan and any account steps before writing code.
 
+# Amendment: OpenCode as a full subagent
+
+Applies to `free-research-agents.md` and `multi-provider-agents.md`.
+
+## What changes
+- Before building a custom agent loop, pilot OpenCode as the agent harness. Keep the custom loop as the alternative until the pilot is compared.
+- Inside the sandbox described below, OpenCode agents may search, fetch, run scripts and edit files. This replaces the "no shell" rule, and any earlier instruction to deny OpenCode shell or file edits, for sandboxed agents only.
+- Everything else still applies: no paid fallback, private data stays out, and findings are checked in code.
+
+## Agents
+- Define a few narrow OpenCode agents (for example price gathering, supplier discovery, cross-checking), each with its own model from `tools/providers.json`.
+- Start them with `opencode run --format json`, and resume the same session for follow-ups.
+- Use OpenCode's free Zen models only through OpenCode itself.
+
+## Sandbox (required before any agent runs)
+- Use bubblewrap or a container with a separate copy of the repo, holding only what research needs. Leave out test logs, memory, `.claude`, git history and remotes.
+- Don't mount my home folder, vault, SSH or GitHub credentials.
+- Allow public internet only. Block localhost and my local network, except a model proxy if you build one.
+- Prefer a small proxy outside the sandbox that holds the provider keys and enforces limits and the daily reserve. If a key must go inside, use a dedicated, revocable one with no billing attached, and assume a hostile page could leak it.
+- Set time, turn and disk limits for each run.
+
+## Getting results out
+- Agents can't commit, push or write to the real repo.
+- Each run writes `findings.jsonl`, `status.json` and a short `summary.md` to one output folder.
+- A script outside the sandbox fetches each cited page itself and checks the quote and price before anything is copied in.
+- Treat returned files as untrusted. Don't run agent-written scripts outside the sandbox without my approval.
+
+## Pilot
+1. Show me the plan and any installs first.
+2. Prove the sandbox: from inside it, try to read my vault and keys, reach localhost and push to git. All must fail.
+3. Run one agent on a supplier already researched in this repo.
+4. Compare with the earlier research, and with the custom loop if built: correct and wrong findings, requests, provider errors, Claude tokens and code to maintain.
+5. Recommend one approach and wait for my decision.
