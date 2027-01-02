@@ -6,7 +6,7 @@ kind: Full category
 depth: Medium
 place: Decide for me
 who: Claude
-status: Queued
+status: "Draft ready"
 ask: Create a metalworking category. Find metals, materials tools. Discuss chemistry, discuss casting blacksmithing, cold working, fabrication.
 added: 2027-01-01
 ---

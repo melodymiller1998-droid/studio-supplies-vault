@@ -324,7 +324,214 @@ return [
   "how": "You have it",
   "flag": "own"
  },
- {"category": "Bronze", "item": "Silicon bronze ingot, local", "how": "Call Atlas Metal Sales, Denver", "flag": ""},
- {"category": "Bronze", "item": "Foundry casting, per piece", "how": "Ask Loveland foundries for a bid", "flag": ""},
- {"category": "Glass", "item": "Clean bottle glass", "how": "Free. One brand per piece", "flag": "free"}
+ {
+  "category": "Bronze",
+  "item": "Silicon bronze ingot, local",
+  "how": "Call Atlas Metal Sales, Denver",
+  "flag": ""
+ },
+ {
+  "category": "Bronze",
+  "item": "Foundry casting, per piece",
+  "how": "Ask Loveland foundries for a bid",
+  "flag": ""
+ },
+ {
+  "category": "Glass",
+  "item": "Clean bottle glass",
+  "how": "Free. One brand per piece",
+  "flag": "free"
+ },
+ {
+  "category": "Additives",
+  "item": "Kaolin and metakaolin",
+  "how": "",
+  "flag": ""
+ },
+ {
+  "category": "Additives",
+  "item": "Plasticizers",
+  "how": "",
+  "flag": ""
+ },
+ {
+  "category": "Additives",
+  "item": "Sand and aggregates",
+  "how": "",
+  "flag": ""
+ },
+ {
+  "category": "Binders",
+  "item": "Calcium sulfoaluminate cement",
+  "how": "",
+  "flag": ""
+ },
+ {
+  "category": "Binders",
+  "item": "Cement and GFRC",
+  "how": "",
+  "flag": ""
+ },
+ {
+  "category": "Binders",
+  "item": "Earth, tabby and light cement mixes",
+  "how": "",
+  "flag": ""
+ },
+ {
+  "category": "Binders",
+  "item": "Gypsum",
+  "how": "",
+  "flag": ""
+ },
+ {
+  "category": "Binders",
+  "item": "Magnesium phosphate cement",
+  "how": "",
+  "flag": ""
+ },
+ {
+  "category": "Binders",
+  "item": "Other binders",
+  "how": "",
+  "flag": ""
+ },
+ {
+  "category": "Binders",
+  "item": "Polymers and resins",
+  "how": "",
+  "flag": ""
+ },
+ {
+  "category": "Binders",
+  "item": "Reactive limestone and carbonate binders",
+  "how": "",
+  "flag": ""
+ },
+ {
+  "category": "Binders",
+  "item": "Sorel cement",
+  "how": "",
+  "flag": ""
+ },
+ {
+  "category": "Binders",
+  "item": "Sulfur concrete",
+  "how": "",
+  "flag": ""
+ },
+ {
+  "category": "Canvas and supports",
+  "item": "Canvas and supports",
+  "how": "",
+  "flag": ""
+ },
+ {
+  "category": "Forming",
+  "item": "Clay and wax",
+  "how": "",
+  "flag": ""
+ },
+ {
+  "category": "Forming and carving",
+  "item": "Putties and fillers",
+  "how": "",
+  "flag": ""
+ },
+ {
+  "category": "Molds",
+  "item": "Molds and releases",
+  "how": "",
+  "flag": ""
+ },
+ {
+  "category": "Molds",
+  "item": "Reactive molds",
+  "how": "",
+  "flag": ""
+ },
+ {
+  "category": "Plastics and 3D printing",
+  "item": "3D printing for sculpture",
+  "how": "",
+  "flag": ""
+ },
+ {
+  "category": "Plastics and 3D printing",
+  "item": "Plastics and 3D printing",
+  "how": "",
+  "flag": ""
+ },
+ {
+  "category": "Plastics and 3D printing",
+  "item": "Polyester resin and fiberglass",
+  "how": "",
+  "flag": ""
+ },
+ {
+  "category": "Plastics and 3D printing",
+  "item": "Thermoplastics for sculptors",
+  "how": "",
+  "flag": ""
+ },
+ {
+  "category": "Structure",
+  "item": "Reinforcement",
+  "how": "",
+  "flag": ""
+ },
+ {
+  "category": "Structure",
+  "item": "Steel and armatures",
+  "how": "",
+  "flag": ""
+ },
+ {
+  "category": "Surface",
+  "item": "Finishes",
+  "how": "",
+  "flag": ""
+ },
+ {
+  "category": "Surface",
+  "item": "Gesso and grounds",
+  "how": "",
+  "flag": ""
+ },
+ {
+  "category": "Surface",
+  "item": "Paint additives",
+  "how": "",
+  "flag": ""
+ },
+ {
+  "category": "Surface",
+  "item": "Paint binders",
+  "how": "",
+  "flag": ""
+ },
+ {
+  "category": "Surface",
+  "item": "Phosphate baths",
+  "how": "",
+  "flag": ""
+ },
+ {
+  "category": "Tools and equipment",
+  "item": "Hand tools for sculptors",
+  "how": "",
+  "flag": ""
+ },
+ {
+  "category": "Tools and equipment",
+  "item": "Power tools and studio equipment",
+  "how": "",
+  "flag": ""
+ },
+ {
+  "category": "Tools and equipment",
+  "item": "Tools and equipment",
+  "how": "",
+  "flag": ""
+ }
 ];
