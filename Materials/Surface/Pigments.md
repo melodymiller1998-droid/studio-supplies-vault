@@ -11,6 +11,8 @@ tags:
 ---
 Pigments are fine colored minerals trapped in the material. They don't dissolve or add strength, and too much weakens a cast.
 
+For CI codes, lightfastness, oil absorption, toxicity and approximate swatches for 57 individual pigments, see [[Pigment database]].
+
 ![[Pigment stall.jpg|420]]
 *Dry pigments. Photo: [Dan Brady](https://commons.wikimedia.org/wiki/File:Indian_pigments.jpg), CC BY 2.0.*
 
@@ -109,7 +111,7 @@ Totals include tax and shipping where known; unknown shipping is excluded and 8.
 
 **Tools:** [[Pigment test calculator]] · [[Landed cost calculator]] · [[Quick tools]]
 
-**Related:** [[Gypsum]] · [[Cement and GFRC]] · [[Scagliola]] · [[Finishes]]
+**Related:** [[Pigment database]] · [[Gypsum]] · [[Cement and GFRC]] · [[Scagliola]] · [[Finishes]]
 
 ## Sources
 ✓ = page read `(f)`; (s) = snippet only; (inf) = inference or untested studio practice.

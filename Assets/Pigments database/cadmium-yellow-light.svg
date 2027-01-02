@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="120" height="64" viewBox="0 0 120 64" role="img" aria-label="Cadmium yellow light approximate swatch">
+  <rect width="120" height="64" rx="6" fill="#ebd132" stroke="#4a4a4a" stroke-width="1"/>
+  <rect x="0" y="46" width="120" height="18" rx="0" fill="#ffffff" fill-opacity="0.82"/>
+  <text x="60" y="59" text-anchor="middle" font-family="sans-serif" font-size="10" fill="#222">PY 35 · #ebd132</text>
+</svg>

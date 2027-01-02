@@ -126,6 +126,7 @@ Local makers: [[Materials produced in Colorado]] · [[Colorado materials.base|Co
 | Gesso, size, grounds | [[Gesso and grounds]] |
 | Canvas, panels, stretchers | [[Canvas and supports]] |
 | Pigments | [[Pigments]] |
+| Pigment database (57 pigments, swatches, properties) | [[Pigment database]] |
 | Sealers, patinas | [[Finishes]] |
 | Wood stains, dyes, oils and finishes | [[Wood stains, dyes, oils and finishes]] |
 | Phosphate baths | [[Phosphate baths]] |

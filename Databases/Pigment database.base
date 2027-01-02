@@ -1,0 +1,144 @@
+filters:
+  and:
+    - type == "pigment"
+properties:
+  file.name:
+    displayName: Pigment
+  note.colour_index:
+    displayName: Colour Index
+  note.colour_family:
+    displayName: Colour family
+  note.color_hex:
+    displayName: Swatch hex
+  note.transparency:
+    displayName: Transparency
+  note.tinting_strength:
+    displayName: Tinting strength (1-5)
+  note.lightfastness:
+    displayName: Lightfastness
+  note.oil_absorption:
+    displayName: Oil absorption (g/100g)
+  note.toxicity:
+    displayName: Toxicity
+  note.price_tier:
+    displayName: Price tier (1-5)
+views:
+  - type: table
+    name: All pigments
+    order:
+      - file.name
+      - colour_index
+      - colour_family
+      - color_hex
+      - transparency
+      - tinting_strength
+      - lightfastness
+      - oil_absorption
+      - toxicity
+      - price_tier
+    sort:
+      - property: colour_family
+        direction: ASC
+      - property: name
+        direction: ASC
+  - type: table
+    name: By colour family
+    groupBy:
+      property: colour_family
+      direction: ASC
+    order:
+      - file.name
+      - colour_index
+      - color_hex
+      - transparency
+      - lightfastness
+      - price_tier
+    sort:
+      - property: colour_family
+        direction: ASC
+      - property: name
+        direction: ASC
+  - type: table
+    name: Best lightfastness
+    filters:
+      and:
+        - lightfastness == "ASTM I"
+    order:
+      - file.name
+      - colour_family
+      - lightfastness
+      - transparency
+      - tinting_strength
+      - price_tier
+    sort:
+      - property: name
+        direction: ASC
+  - type: table
+    name: Cheapest first
+    order:
+      - file.name
+      - price_tier
+      - colour_family
+      - toxicity
+      - lightfastness
+    sort:
+      - property: price_tier
+        direction: ASC
+      - property: name
+        direction: ASC
+  - type: table
+    name: Transparent first
+    filters:
+      and:
+        - transparency == "transparent"
+    order:
+      - file.name
+      - transparency
+      - tinting_strength
+      - lightfastness
+      - colour_family
+    sort:
+      - property: tinting_strength
+        direction: DESC
+      - property: name
+        direction: ASC
+  - type: table
+    name: Opaque first
+    filters:
+      and:
+        - transparency == "opaque"
+    order:
+      - file.name
+      - transparency
+      - tinting_strength
+      - lightfastness
+      - colour_family
+    sort:
+      - property: name
+        direction: ASC
+  - type: table
+    name: Strongest tinting
+    order:
+      - file.name
+      - tinting_strength
+      - transparency
+      - colour_family
+      - toxicity
+    sort:
+      - property: tinting_strength
+        direction: DESC
+      - property: name
+        direction: ASC
+  - type: table
+    name: Toxic and restricted
+    filters:
+      and:
+        - toxicity.contains("not for a home studio") || toxicity.contains("Toxic") || toxicity.contains("Cadmium")
+    order:
+      - file.name
+      - toxicity
+      - colour_index
+      - colour_family
+    sort:
+      - property: name
+        direction: ASC
