@@ -1,7 +1,7 @@
 const K = await dc.require("Scripts/kit.jsx");
 const { M, A, useSaved, Num, Pick, Check, Tabs, Text, Panel, App, Big, Table, Notes, Bars, Go, Btn, useCatalog, best, setStatus, saveTest, today, copy, say } = K;
 const { g, lb, usd, n } = M;
-const { Size, sizeVol, SIZE } = await dc.require("Scripts/mixes.jsx");
+const { Size, sizeVol, SIZE, SaveMix } = await dc.require("Scripts/mixes.jsx");
 
 // ===== Silicone
 const RUB = {
@@ -54,7 +54,8 @@ function Clay() {
     <Panel title="Measure your own clay"><p>Scratch a 100 mm line in a wet tile. Fire it, then measure the line.</p><Num s={s} set={set} k="mark_wet_mm" label="Wet line" unit="mm" /><Num s={s} set={set} k="mark_fired_mm" label="Fired line" unit="mm" /><p><b>{m.toFixed(1)}% shrinkage</b></p><Btn on={() => m > 0 && m < 30 ? set("shrinkage_percent", Math.round(m * 10) / 10) : say("Check the two lines")}>Use this</Btn></Panel></div>
     <Big items={[["Make it", H.toFixed(1) + " in tall", `${W.toFixed(1)} × ${D.toFixed(1)} in`], ["Volume lost", ((1 - k ** 3) * 100).toFixed(0) + "%"], ["Wet clay, hollow", lb(shell), "rough, for a rounded form"]]} />
     <Table head={["Finished", "Make it"]} rows={[1, 2, 4, 6, 12, 24].map(x => [x + " in", up(x).toFixed(2) + " in"])} />
-    <Notes items={[s.armature && ["stop", "Clay shrinks and metal doesn't, so it will crack. Remove the armature before drying, or don't fire it."], n(s.finished_size_in) > n(s.kiln_in) - 1 && ["warn", "Too tall for that kiln with room to spare. Cut it leather-hard and join it after firing."], H > n(s.kiln_in) && n(s.finished_size_in) <= n(s.kiln_in) - 1 && ["warn", "Fits only after shrinking. It must fit when it goes in."], n(s.wall_in) > 1 && ["warn", "Thick walls trap steam and can burst. Dry for weeks and fire slowly."], n(s.shrinkage_percent) > 12 && ["tip", "High shrinkage: dry slowly under plastic, on newspaper so it can slide."]]} /></App>;
+    <Notes items={[s.armature && ["stop", "Clay shrinks and metal doesn't, so it will crack. Remove the armature before drying, or don't fire it."], n(s.finished_size_in) > n(s.kiln_in) - 1 && ["warn", "Too tall for that kiln with room to spare. Cut it leather-hard and join it after firing."], H > n(s.kiln_in) && n(s.finished_size_in) <= n(s.kiln_in) - 1 && ["warn", "Fits only after shrinking. It must fit when it goes in."], n(s.wall_in) > 1 && ["warn", "Thick walls trap steam and can burst. Dry for weeks and fire slowly."], n(s.shrinkage_percent) > 12 && ["tip", "High shrinkage: dry slowly under plastic, on newspaper so it can slide."]]} />
+    {SaveMix("Clay piece", "other", [{ n: "Wet clay", g: shell }])}</App>;
 }
 
 // ===== Landed cost
@@ -75,6 +76,8 @@ function Landed() {
 
 // ===== Resin
 const RES = { "Urethane, 1:1 by volume": { a: 1, b: 1, by: "Volume", da: 1.05, db: 1.05, rho: 1.05, k: "u" }, "Epoxy, 2:1 by volume": { a: 2, b: 1, by: "Volume", da: 1.15, db: 1.0, rho: 1.1, k: "e" }, "Epoxy, 3:1 by volume": { a: 3, b: 1, by: "Volume", da: 1.15, db: 1.0, rho: 1.1, k: "e" }, "Polyester + catalyst": { a: 100, b: 1.5, by: "Weight", da: 1.1, db: 1.1, rho: 1.1, k: "p" }, "My own": { a: 100, b: 50, by: "Weight", da: 1.1, db: 1.1, rho: 1.1, k: "" } };
+const RES_NAME = { u: "Smooth-Cast 300", e: "Epoxy", p: "Polyester resin" };
+const FILLER_NAME = fd => fd >= 8 ? "Bronze powder" : fd >= 2.4 ? "Limestone powder" : fd <= 0.3 ? "Pumice" : "Fine sand";
 function Resin() {
   const [s, set, reset] = useSaved({ ...SIZE, resin: "Urethane, 1:1 by volume", part_a: 1, part_b: 1, ratio_by: "Volume", density_a: 1.05, density_b: 1.05, filler_percent: 0, filler_density: 2.7, extra_percent: 10, room_humidity: 40 });
   const r0 = RES[s.resin] ?? RES["My own"], v = sizeVol(s) * (1 + n(s.extra_percent) / 100), a = n(s.part_a), b = n(s.part_b), da = n(s.density_a, 1.1), db = n(s.density_b, 1.1);
@@ -83,7 +86,8 @@ function Resin() {
   return <App reset={reset}><div className="sc-cols"><Panel title="Mold"><Size s={s} set={set} /><Num s={s} set={set} k="extra_percent" label="Extra" unit="%" slide max={30} step={5} /></Panel><Panel title="Resin">
     <Pick s={s} set={set} k="resin" label="Start from" options={Object.keys(RES)} on={x => { const q = RES[x]; set({ part_a: q.a, part_b: q.b, ratio_by: q.by, density_a: q.da, density_b: q.db }); }} /><Num s={s} set={set} k="part_a" label="Part A" /><Num s={s} set={set} k="part_b" label="Part B" /><Pick s={s} set={set} k="ratio_by" label="Label ratio is by" options={["Volume", "Weight"]} /><Num s={s} set={set} k="density_a" label="A weighs" unit="g/mL" /><Num s={s} set={set} k="density_b" label="B weighs" unit="g/mL" /><Num s={s} set={set} k="filler_percent" label="Filler" hint="Percent of total weight" unit="%" slide max={80} step={5} />{n(s.filler_percent) > 0 && <Num s={s} set={set} k="filler_density" label="Filler weighs" hint="Marble 2.7, bronze 8.8, glass bubbles 0.15" unit="g/mL" />}{r0.k === "u" && <Num s={s} set={set} k="room_humidity" label="Room humidity" unit="%" />}</Panel></div>
     <Big items={[["Part A", g(A_), (A_ / da).toFixed(0) + " mL"], ["Part B", g(B_), (B_ / db).toFixed(r0.k === "p" ? 1 : 0) + " mL"], f > 0 && ["Filler", g(tot * f)], ["Whole mix", g(tot), lb(tot)]]} />
-    <Notes items={[["warn", "The ratio and densities here are typical. Copy yours from the label or datasheet."], r0.k === "u" && n(s.room_humidity) > 50 && ["warn", "Over 50% humidity: expect bubbles and foaming."], r0.k === "u" && ["stop", "Isocyanates. Ventilate, wear gloves and an organic-vapor respirator."], r0.k === "p" && ["stop", "Peroxide catalyst can blind you: goggles. Never let it touch the accelerator directly. Follow the maker's chart for the amount."], r0.k === "e" && res > 500 && ["warn", "Over 500 g of epoxy in one cup or pour can overheat and smoke. Pour in thin layers."], r0.k === "e" && ["tip", "Skin contact builds up an allergy. Gloves every time."], f > 0.6 && ["tip", "Very thick mix. Use it for the face coat, then back it with plain resin."]]} /></App>;
+    <Notes items={[["warn", "The ratio and densities here are typical. Copy yours from the label or datasheet."], r0.k === "u" && n(s.room_humidity) > 50 && ["warn", "Over 50% humidity: expect bubbles and foaming."], r0.k === "u" && ["stop", "Isocyanates. Ventilate, wear gloves and an organic-vapor respirator."], r0.k === "p" && ["stop", "Peroxide catalyst can blind you: goggles. Never let it touch the accelerator directly. Follow the maker's chart for the amount."], r0.k === "e" && res > 500 && ["warn", "Over 500 g of epoxy in one cup or pour can overheat and smoke. Pour in thin layers."], r0.k === "e" && ["tip", "Skin contact builds up an allergy. Gloves every time."], f > 0.6 && ["tip", "Very thick mix. Use it for the face coat, then back it with plain resin."]]} />
+    {SaveMix(s.resin + " cast", "resin", [{ n: RES_NAME[r0.k] ?? "Epoxy", g: res }, ...(f > 0 ? [{ n: FILLER_NAME(fd), g: tot * f }] : [])])}</App>;
 }
 
 // ===== Pigment ladder

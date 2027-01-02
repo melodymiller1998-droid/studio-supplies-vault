@@ -1,6 +1,7 @@
 const K = await dc.require("Scripts/kit.jsx");
 const { M, useSaved, Num, Pick, Check, Tabs, Panel, App, Big, Table, Notes, Go, Btn, useCatalog, best, saveTest, copy, say } = K;
 const { g, lb, usd, n } = M;
+const SaveMix = (title, family, items) => <div className="sc-actions"><K.SaveTo mix={{ title, family, items }} /></div>;
 
 function Size({ s, set, wall = true }) {
   return <>
@@ -112,7 +113,7 @@ function Acrylic() {
     <Panel title="Measure your acrylic's strength"><p>Weigh a little into a foil dish, dry it fully, weigh again. Subtract the dish both times.</p><Num s={s} set={set} k="wet_sample_g" label="Wet" unit="g" /><Num s={s} set={set} k="dry_sample_g" label="Dry" unit="g" /><p><b>{m.toFixed(1)}% plastic</b></p><Btn on={() => m > 0 && m < 100 ? set("acrylic_liquid_strength", Math.round(m * 10) / 10) : say("Check the two weights")}>Use this strength</Btn></Panel></div>
     <Big items={[["Acrylic liquid", g(liq)], ["Water to add", g(Math.max(0, w))], ["Most you could dose", max.toFixed(1) + "%", "with this liquid and water"]]} />
     <Notes items={[w < 0 && ["stop", `Too dilute. This liquid can only reach ${max.toFixed(1)}% solids at that water.`], s.into === "Plaster" && n(s.solids_wanted_percent) > 10 && ["warn", "High dose: slower set and softer when damp. Tile first."], s.into === "Cement" && n(s.solids_wanted_percent) > 7 && ["warn", "GFRC usually uses 5-6%. More costs strength and money."], w >= 0 && w < liq * 0.2 && ["tip", "Little free water: thin the acrylic with all of it before adding powder."]]} />
-  </App>;
+    {SaveMix("Acrylic in " + s.into.toLowerCase(), "other", [{ n: "Acrylic liquid", g: liq }, { n: "Water", g: Math.max(0, w) }])}</App>;
 }
 
 const PL = { "Melment (melamine)": { d: .25, lo: .2, hi: 2, cut: 10, re: /Melment/, use: "Plaster and cement" }, "PCE powder": { d: .1, lo: .05, hi: .5, cut: 15, re: /Supercizer|Water Reducer/, use: "Cement; test in plaster" }, "Another one": { d: .3, lo: 0, hi: 3, cut: 8, re: /$^/, use: "Read its label" } };
@@ -127,7 +128,7 @@ function Plasticizer() {
     <Panel title="Dose test tiles"><p>One tile at zero, then rising steps. Same water in each.</p><Num s={s} set={set} k="tiles" label="Tiles" slide min={3} max={6} step={1} /><Num s={s} set={set} k="tile_g" label="Binder per tile" unit="g" /><Table head={["Tile", "Dose", "Weigh"]} rows={lad.map((d, i) => [i + 1, d.toFixed(2) + "%", (n(s.tile_g) * d / 100).toFixed(2) + " g"])} /></Panel></div>
     <Big items={[["Plasticizer", dose.toFixed(2) + " g"], ["Water", g(w), `instead of ${g(w0)}`], pr && ["Cost of this dose", usd(dose / M.LB * pr.perLb)], pr && ["One pack treats", Math.round(pr.qty / (n(s.dose_percent) / 100)).toLocaleString() + " lb", pr.item]]} />
     <Notes items={[s.binder === "Plaster" && /PCE/.test(s.product) && ["warn", "PCE can delay or upset plaster's set. Test a tile, or use Melment."], s.binder === "Rapid Set" && ["warn", "Use the maker's own Flow Control packets with Rapid Set. Its page and datasheet disagree on the limit (2 or 4 per bag), so start with 1-2."], n(s.dose_percent) > p.hi && ["stop", "Above the usual range: expect bleeding, slow set or weakness."], s.binder === "Plaster" && gain > 3 && ["tip", `Less water could make it very roughly ${gain.toFixed(0)}% stronger. My estimate; snap a tile to check.`], dose < 0.5 && ["tip", "Too small to weigh well. Dissolve 1 g in 99 g water, use 100 g of that per 1 g needed, and count it as mix water."]]} />
-  </App>;
+    {SaveMix(s.product + " dose", "other", [{ n: "Plasticizer", g: dose }, { n: "Water", g: w }])}</App>;
 }
 
 function Roast() {
@@ -139,4 +140,4 @@ function Roast() {
     <Notes items={[T < 600 && ["warn", "Probably too cool: much of it stays raw."], T >= 650 && T <= 780 && n(s.hold_hours) >= 1.5 && ["ok", "In the target range."], T > 800 && T < 950 && ["warn", "Getting hot. Reactivity starts to fall."], T >= 950 && ["stop", "Too hot. New crystals form and it won't react."], n(s.hold_hours) < 1.5 && ["warn", "Short hold. Thick bowls need 2 hours or more."], done > 108 && ["warn", "Lost more than possible: it was damp, or the bowl weight is off."], done >= 92 && done <= 108 && ["ok", "The water is gone. Weight can't show overheating, so do the lime test."], done < 92 && loss > 0 && ["warn", "Not finished. Roast it again."]]} />
     <p>Lime test and sources: <Go to="Kaolin and metakaolin" /></p></App>;
 }
-return { Plaster, Gfrc, Acrylic, Plasticizer, Roast, Size, sizeVol, SIZE };
+return { Plaster, Gfrc, Acrylic, Plasticizer, Roast, Size, sizeVol, SIZE, SaveMix };

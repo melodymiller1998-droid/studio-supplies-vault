@@ -7,11 +7,11 @@ tags:
 | | |
 |---|---|
 | Products | 679 |
-| Unconfirmed, or older than 60 days | 70 |
+| Unconfirmed, or older than 60 days | 68 |
 | Prices you typed | 0 |
 | Prices to review | 2 ([[Upkeep]]) |
-| Sheets needing information | 4 |
-| Drafts to check | 3 |
+| Sheets needing information | 2 |
+| Drafts to check | 5 |
 
 ## Problems
 None found.

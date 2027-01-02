@@ -9,6 +9,7 @@ const PRICE = {
   "Red iron oxide": ["Pigments", /^Red iron oxide/], "Yellow iron oxide": ["Pigments", /^Yellow iron oxide/], "Black iron oxide": ["Pigments", /^Black iron oxide/], "Titanium dioxide": ["Pigments", /^Titanium dioxide/], "Spanish red": ["Pigments", /^Spanish red/], "Burnt umber": ["Pigments", /^Burnt umber/], "Pigment": ["Pigments", /^Red iron oxide/], "Bronze powder": ["Pigments", /^Bronze powder/],
   "Mold Star 30": ["Silicone", /^Mold Star 30/], "Rebound 25": ["Silicone", /^Rebound 25/], "Dragon Skin (soft)": ["Silicone", /^Dragon Skin/], "Mold Max 30": ["Silicone", /^Mold Max 30/], "OOMOO 30": ["Silicone", /^OOMOO/], "BBDINO 30A (off-brand)": ["Silicone", /^BBDINO/], "Alginate": ["Molds and releases", /alginate/], "Smooth-Cast 300": ["Polymers and resins", /^Smooth-Cast 300/],
   "Terrazzo chips": ["Sand and aggregates", /marble chip|terrazzo/i], "Recycled glass": ["Sand and aggregates", /recycled glass/i],
+  "Wet clay": ["Clay and wax", /water clay|clay with grog|moist clay/i], "Epoxy": ["Polymers and resins", /epoxy/i], "Polyester resin": ["Polymers and resins", /polyester/i],
 };
 const FREE = /^(Water|Warm water)/;
 const MIXES = {
