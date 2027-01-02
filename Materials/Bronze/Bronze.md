@@ -4,7 +4,7 @@ group: Bronze
 role: Cast metal
 outdoors: "Yes"
 hazard: Molten metal
-updated: 2026-12-31
+updated: 2027-01-01
 tags:
   - bronze
 ---
@@ -19,6 +19,8 @@ tags:
 | Red brass (85-5-5-5) | Copper with tin, lead and zinc, 5% each | Older castings. **Contains lead; zinc fumes** |
 | "Commercial" and "architectural" bronze | Copper and zinc | Really brass. Sheet and trim |
 
+**Alloy facts (pages read 2027-01-01, f):** tin bronze typically carries about 12-12.5% tin and melts near 950 C / 1742 F ([Wikipedia: Bronze](https://en.wikipedia.org/wiki/Bronze)); copper melts 1084.62 C / 1984.32 F ([Wikipedia: Copper](https://en.wikipedia.org/wiki/Copper)); brass melts 900-940 C / 1650-1720 F and some brass contains lead, with zinc fume if overheated ([Wikipedia: Brass](https://en.wikipedia.org/wiki/Brass)). [Atlas Metal Sales](https://www.atlasmetal.com/silicon-bronze.php) lists both CDA 873 Everdur and 876 Herculoy silicon bronze as ingot, rod, sheet, tube and welding wire.
+
 **Pouring:** art foundries quote about 1,900-2,200°F, and the [Loveland foundry](https://www.bronzeservicesofloveland.com/foundry-process.html) says about 2,000°F. Follow the ingot supplier's data.
 
 ## Lost wax, step by step
@@ -27,9 +29,9 @@ tags:
 3. **Wax copy:** pour wax in and out until it's 3/16 in thick.
 4. **Chase the wax:** remove seams. Fixing wax is far cheaper than fixing bronze.
 5. **Sprue:** add wax rods for metal to enter and air to leave.
-6. **Shell:** dip in silica slurry, coat with sand, dry, repeat.
+6. **Shell coating:** dip in silica slurry, coat with sand, dry, repeat.
 7. **Burnout:** wax runs out and the shell hardens. Foundries quote 1,300-1,750°F.
-8. **Pour** into the hot shell. A cold or damp shell can shatter.
+8. **Pour** into the hot shell. The [Loveland foundry](https://www.bronzeservicesofloveland.com/foundry-process.html) preheats to roughly 1,700°F before the ~2,000°F pour (f, 2027-01-01). A cold or damp shell can shatter.
 9. **Break out, cut, weld** the sections, and **chase** to hide the joins.
 10. **Patina and wax.**
 
@@ -102,10 +104,8 @@ You pay for mold, wax, shell, metal, metal finishing, patina and base. Labor usu
 ## Buying
 Metal for that 17 lb figure is about $160 at $9.50/lb, before the extra for sprues. Atlas Metal Sales in Denver also lists silicon bronze ingot, with no price online: call before you order.
 
-![[Prices.base#Bronze]]
-
 **Sources:** [Getty's bronze guidelines](https://www.getty.edu/publications/bronze-guidelines/vol-1/1/) · [Lost-wax casting](https://en.wikipedia.org/wiki/Lost-wax_casting) · [Patina](https://en.wikipedia.org/wiki/Patina). Shrinkage, wall and powder amounts are common shop figures I didn't source: confirm or test.
 
-**More:** [[Glass]] · [[Molds and releases]] · [[Finishes]] · [[Steel and armatures]]
+**More:** [[Metalworking]] · [[Metalworking#Casting]] · [[Glass]] · [[Molds and releases]] · [[Finishes]] · [[Steel and armatures]]
 
 ## Notes

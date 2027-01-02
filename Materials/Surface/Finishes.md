@@ -5,18 +5,12 @@ role: Seal, polish, patina
 outdoors: Silane, wax
 hazard: Fumes, oily rags
 photo: "[[Bronze patina.jpg]]"
-updated: 2026-12-30
+updated: 2027-01-01
 tags:
   - surface
 ---
 # Finishes: sealers, wax and patinas
 **Dry the piece completely first.** Weigh it daily and wait until the weight stops dropping. Trapped water causes peeling and blisters.
-
-![[Bronze patina.jpg|420]]
-*Patina on bronze. Photo: [MatthiasKabel](https://commons.wikimedia.org/wiki/File:Bronze_head_(Glyptothek_Munich_457)_with_and_without_patina_Bunte_G%C3%B6tter_exhibition_revised.jpg), CC BY-SA 3.0.*
-
-![[Shellac flakes.jpg|420]]
-*Shellac flakes. Photo: [Nuberger13 at en.wikipedia](https://commons.wikimedia.org/wiki/File:Shellac_varities.png), Public domain.*
 
 **Chemistry:** [[How patinas form]] · [[Efflorescence]]
 
@@ -44,6 +38,8 @@ These react with real metal: bronze, brass, copper, or metal powder exposed at t
 | Cupric nitrate | Green to blue | Oxidizer; toxic if swallowed |
 
 Degrease, apply thin, rinse, dry, then wax. Never mix patina chemicals together.
+
+**Why copper alloys change:** they go brown then green as verdigris, a mix of copper chlorides, sulfides, sulfates and carbonates depending on the air; clean air gives a basic copper carbonate ([Wikipedia: Patina](https://en.wikipedia.org/wiki/Patina), [Wikipedia: Copper](https://en.wikipedia.org/wiki/Copper), f, 2027-01-01). Wax slows the change; persistent powdery green on bronze is chloride-driven bronze disease ([[Bronze]]) and needs a conservator.
 
 ## Cold-cast bronze
 Metal powder in the face coat, buffed until it shines. Smooth-On's [Forton recipe](https://www.smooth-on.com/tb/files/FORTON_MG_CASTING_SYSTEM_TB.pdf) uses 150 parts fine bronze powder per 100 plaster, plus polymer. I found no tested recipe for plain Denscal.
@@ -80,13 +76,11 @@ Dry → repair → sand → dust off → seal → color → protect → wax. Tes
 ## Buying
 Reynolds in Denver sells bronze powder too, but one pound comes to about $69 against $39 by mail.
 
-![[Prices.base#Finishes]]
-
-Totals include tax and shipping. Set **Status** to Buy or Bought as you go. Tick-off list: [[Finishes list]]. How totals work: [[Prices and shipping]].
+Tick-off list: [[Finishes list]]. How totals work: [[Prices and shipping]].
 
 **Safety:** oily rags can catch fire by themselves. Dry them flat outdoors or soak them in water. See [[Safety]].
 **Steel:** acid prep, gray or black coats and rust: [[Phosphate baths]].
 
-**Related:** [[Pigments]] · [[Grinders and abrasives]]
+**Related:** [[Metalworking#Chemistry]] · [[Pigments]] · [[Grinders and abrasives]]
 
 ## Notes

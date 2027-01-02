@@ -32,6 +32,7 @@ Every material and tool family with a page. Prices for everything: [[Prices.base
 | Wax | [[Clay and wax]] |
 | Polymer and air-dry clay | [[Clay and wax]] |
 | Paper clay, paper mache | [[Paper clay and paper mache]] |
+| Cardboard, paperboard | [[Cardboard]] |
 | Cold porcelain | [[Cold porcelain]] |
 | Salt dough, soda clay | [[Salt dough and soda clay]] |
 | Joint compound | [[Joint compound clay]] |
@@ -100,6 +101,7 @@ Every material and tool family with a page. Prices for everything: [[Prices.base
 | Brushes | [[Brushes]] |
 | Power tools, vacuum, pressure, kiln | [[Power tools and studio equipment]] |
 | Grinders, abrasives | [[Grinders and abrasives]] |
+| Metalworking, welding | [[Metalworking]] |
 | Safety | [[Safety]] |
 | Mixing math | [[Mixing math]] |
 

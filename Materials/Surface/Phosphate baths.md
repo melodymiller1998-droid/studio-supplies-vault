@@ -4,7 +4,7 @@ group: Surface
 role: Rust-resisting gray or black coat on steel; hardening soak for plaster
 outdoors: Steel, if oiled or painted
 hazard: Hot acid, hydrogen gas
-updated: 2026-12-31
+updated: 2027-01-01
 tags:
   - surface
 ---
@@ -27,6 +27,8 @@ tags:
 3. Metal phosphate can't stay dissolved there, so it settles on the steel as crystals.
 
 The crystals are porous. **That's why bare phosphate still rusts:** oil, wax or paint has to fill them.
+
+**Why steel rusts:** rust is iron's patina in moisture ([Wikipedia: Patina](https://en.wikipedia.org/wiki/Patina), f, 2027-01-01). Galvanic corrosion needs two metals and an electrolyte: the less noble metal becomes the anode and corrodes faster, so zinc coating on steel sacrifices itself while a broken tin coating makes steel rust faster ([Wikipedia: Galvanic corrosion](https://en.wikipedia.org/wiki/Galvanic_corrosion), f, 2027-01-01). A phosphate coat is a base for oil, wax or paint, not an isolator between dissimilar metals.
 
 ## Easy: phosphoric acid prep
 For rust on armatures and bases. Follow the label for strength and time; products differ.
@@ -105,12 +107,10 @@ For real toughness, use [[Toughened plaster]]. For outdoors, use [[Outdoor GFRC]
 ## Buying
 **Start with the cold prep.** A hot setup also needs a tank, burner, thermometer, blaster and safety gear.
 
-![[Prices.base#Phosphate and rust treatment]]
-
-**Prices** are from Dec 31, 2026. DuraCoat and Palmetto were read on the store page. Home Depot and Northern Brewer came from search results, so confirm them. All shipping is my estimate, and stores may add a hazard fee for acid.
+Tracked prices and shipping: [[Prices and shipping]]. Stores may add a hazard fee for acid.
 
 **How sure is this?** The hot-bath steps come from Brownells, and the plaster soak from the study. The cold prep, similar processes and extra safety points are general knowledge, so follow the product's own sheet.
 
-**Related:** [[Finishes]] · [[Paint]] · [[Steel and armatures]] · [[Safety]]
+**Related:** [[Metalworking#Chemistry]] · [[Finishes]] · [[Paint]] · [[Steel and armatures]] · [[Safety]]
 
 ## Notes
