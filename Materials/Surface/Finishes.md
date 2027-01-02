@@ -110,7 +110,7 @@ Prices tracked on [[Master sheet]].
 
 **Tools:** [[Drying tracker]] · [[Pigment test calculator]] · [[Landed cost calculator]] · [[Quick tools]]
 
-**Related:** [[Metalworking#Chemistry]] · [[Pigments]] · [[Grinders and abrasives]]
+**Related:** [[Metalworking chemistry#Chemistry]] · [[Pigments]] · [[Grinders and abrasives]]
 
 ![[Prices.base#Finishes]]
 

@@ -29,7 +29,7 @@ The ten steps below follow the [Loveland foundry process](https://www.bronzeserv
 6. **Build the shell.** Dip in silica slurry, coat with fine sand, dry, and repeat until the shell is thick enough. This is refractory ceramic, not ordinary [[Gypsum]]; plain plaster breaks down at bronze heat. See [[Sand and aggregates]].
 7. **Burn out.** Heat the shell to roughly 1,300–1,750 °F so wax runs out and the shell hardens. Wax is recovered and reused by many foundries (Loveland, f, 2027-01-01).
 8. **Preheat and pour.** Loveland preheats to roughly 1,700 °F before pouring bronze at about 2,000 °F (f, 2027-01-01). A cold or damp shell can shatter. Follow the ingot supplier's data for other alloys, including [[Brass]], [[Copper]] and [[Aluminum]].
-9. **Break out, cut, weld and chase.** Break the shell off, cut away sprues, weld sections together with matching filler and chase the joins to hide them; see [[Metalworking#Welding]] and [[Grinders and abrasives]].
+9. **Break out, cut, weld and chase.** Break the shell off, cut away sprues, weld sections together with matching filler and chase the joins to hide them; see [[Metalworking welding]] and [[Grinders and abrasives]].
 10. **Patina and wax.** Clean to bare metal, test on a scrap of the same alloy, then build color slowly and wax while warm. Chemicals, ventilation and the no-acid-with-liver-of-sulfur rule are in [[Finishes]] and [[How patinas form]].
 
 ## Design for the foundry

@@ -812,6 +812,14 @@ def cmd_project_link(a):
     print(json.dumps({"ok": True, "project": rel, "kind": kind, "saved": True, "line": newline, "path": rel, "obsidian": _obsidian_path(p)}))
 
 
+def yaml_frontmatter_blocks(text):
+    """YAML-like --- ... --- blocks in a note, including misplaced extra frontmatter."""
+    plain = re.sub(r"```.*?```", "", text, flags=re.S)
+    keys = re.compile(r"^[ \t]*(?:[A-Za-z_][\w -]*[ \t]*:|-[ \t]+\S)")
+    return [b for b in re.findall(r"(?ms)^---[ \t]*\r?\n(.*?)^---[ \t]*(?:\r?\n|$)", plain)
+            if any(keys.match(line) for line in b.splitlines())]
+
+
 def cmd_check(a):
     files, bad = {}, []
     for f in VAULT.rglob("*"):
@@ -819,11 +827,18 @@ def cmd_check(a):
     skip = ("Welcome.md",)
     for f in VAULT.rglob("*.md"):
         if any(x.startswith(".") for x in f.relative_to(VAULT).parts) or f.name in skip or "excalidraw" in f.name or "Vault health" in f.name or "Templates" in f.parts: continue
-        body = re.sub(r"```.*?```", "", re.sub(r"\A---\n.*?\n---\n", "", f.read_text(), flags=re.S), flags=re.S)
+        raw = f.read_text()
+        body = re.sub(r"```.*?```", "", re.sub(r"\A---\n.*?\n---\n", "", raw, flags=re.S), flags=re.S)
         if re.search(r"(?m)^[^|\n>][^\n]*\n\|[^\n]*\n\|[ :|-]+\|?$", body): bad.append("Table needs a blank line above it: [[%s]]" % f.stem)
-        for m in re.findall(r"\[\[([^\]\n]+)\]\]", re.sub(r"```.*?```|`[^`\n]*`", "", f.read_text(), flags=re.S)):
+        clean = re.sub(r"```.*?```|`[^`\n]*`", "", raw, flags=re.S)
+        for m in re.findall(r"\[\[([^\]\n]*)\]\]", clean):
             t = re.split(r"\\?\||#", m)[0].strip()
-            if t and t.split("/")[-1].lower() not in files: bad.append("Broken link in [[%s]]: %s" % (f.stem, t))
+            if not t:
+                # [[#heading]] is a valid same-note link; [[]] / [[|alias]] have no target.
+                if not m.lstrip().startswith("#"): bad.append("Empty wikilink target in [[%s]]" % f.stem)
+                continue
+            if t.split("/")[-1].lower() not in files: bad.append("Broken link in [[%s]]: %s" % (f.stem, t))
+        if len(yaml_frontmatter_blocks(raw)) > 1: bad.append("Multiple YAML frontmatter blocks in [[%s]]" % f.stem)
     seen = {}; stale = locked = noinfo = 0
     for p, d in products():
         k = (str(d.get("item")).lower(), str(d.get("supplier")).lower())

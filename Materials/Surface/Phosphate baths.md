@@ -129,7 +129,7 @@ Tracked prices and shipping: [[Prices and shipping]]. Prices tracked on [[Master
 
 **Tools:** [[Unit converter]] · [[Landed cost calculator]] · [[Quick tools]]
 
-**Related:** [[Metalworking#Chemistry]] · [[Finishes]] · [[Paint]] · [[Steel and armatures]] · [[Safety]]
+**Related:** [[Metalworking chemistry#Chemistry]] · [[Finishes]] · [[Paint]] · [[Steel and armatures]] · [[Safety]]
 
 ![[Prices.base#Phosphate and rust treatment]]
 

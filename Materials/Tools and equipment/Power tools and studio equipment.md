@@ -36,7 +36,7 @@ Wet methods beat masks for stone and cement dust. For woodworking machines, keep
 *Typical unmitigated woodworking-machine noise vs 80/85 dB action values, from HSE WIS13 Table 1, read 2027-01-02 `(f)`.*
 
 ## Welding equipment
-For mild-steel armatures and frames, start with flux-core (FCAW) or MIG; TIG is the flexible choice for stainless, aluminum, bronze and fine detail. Process choice, fillers and technique are in [[Metalworking#Welding]]; fire, fume and helmet rules are in [[Safety]].
+For mild-steel armatures and frames, start with flux-core (FCAW) or MIG; TIG is the flexible choice for stainless, aluminum, bronze and fine detail. Process choice, fillers and technique are in [[Metalworking welding]]; fire, fume and helmet rules are in [[Safety]].
 
 | Process | Equipment and shielding | Best for | Watch |
 |---|---|---|---|

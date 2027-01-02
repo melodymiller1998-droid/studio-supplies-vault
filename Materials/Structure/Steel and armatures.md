@@ -86,7 +86,7 @@ Home Depot shelf prices from search results on Dec 29. Confirm for your store.
 
 **Stock facts (pages read 2027-01-01, f):** mild steel A36/1008 is hot-rolled general bar that welds excellent, machines good, bends fair and melts about 2600 F ([MetalsDepot](https://www.metalsdepot.com/steel-products/steel-round-bar)); stainless steel has at least 11% chromium, typically about 18% ([Wikipedia: Steel](https://en.wikipedia.org/wiki/Steel)), and needs matching filler when welded (inf); aluminum melts 660.32 C / 1220.58 F and its ~5 nm natural oxide passivates it ([Wikipedia: Aluminium](https://en.wikipedia.org/wiki/Aluminium)), so isolate it from steel in wet conditions ([Wikipedia: Galvanic corrosion](https://en.wikipedia.org/wiki/Galvanic_corrosion)). Some brass contains lead, and overheating it gives off zinc fume ([Wikipedia: Brass](https://en.wikipedia.org/wiki/Brass), f).
 
-**Welding:** process choice, fillers and technique are in [[Metalworking#Welding]]; stock and buying detail is in [[Metalworking]].
+**Welding:** process choice, fillers and technique are in [[Metalworking welding]]; stock and buying detail is in [[Metalworking]].
 
 ## Rust protection
 1. Brush off loose rust and wipe with alcohol.
@@ -116,7 +116,7 @@ Tick-off list: [[Steel and armatures list]]. How totals work: [[Prices and shipp
 
 Prices tracked on [[Master sheet]].
 
-**Safety:** one vault-wide rule — **never weld, torch, braze or melt galvanized, painted or unknown coated metal in a home studio, even after grinding zinc back 1-4 in around the joint**; zinc oxide fume causes metal fume fever, and local grinding does not verify hidden or heated zones. Mechanical fasteners or cold assembly are the home-studio route ([Wikipedia: Galvanization](https://en.wikipedia.org/wiki/Galvanization), [Wikipedia: Metal fume fever](https://en.wikipedia.org/wiki/Metal_fume_fever), f, 2027-01-01; [[Metalworking#Galvanized and coated metal]], [[Safety]]). Helmet, fire and ventilation rules: [[Metalworking#Welding safety]] and [[Safety]].
+**Safety:** one vault-wide rule — **never weld, torch, braze or melt galvanized, painted or unknown coated metal in a home studio, even after grinding zinc back 1-4 in around the joint**; zinc oxide fume causes metal fume fever, and local grinding does not verify hidden or heated zones. Mechanical fasteners or cold assembly are the home-studio route ([Wikipedia: Galvanization](https://en.wikipedia.org/wiki/Galvanization), [Wikipedia: Metal fume fever](https://en.wikipedia.org/wiki/Metal_fume_fever), f, 2027-01-01; [[Metalworking#Galvanized and coated metal]], [[Safety]]). Helmet, fire and ventilation rules: [[Metalworking welding safety and technique#Welding safety]] and [[Safety]].
 
 **Tools:** [[Will it stand]] · [[Landed cost calculator]] · [[Unit converter]] · [[Quick tools]]
 

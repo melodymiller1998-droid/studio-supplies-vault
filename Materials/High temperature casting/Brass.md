@@ -26,12 +26,12 @@ Brass melts at 900–940 °C (1,650–1,720 °F) depending on composition and fl
 
 | Route | When it fits | Watch |
 |---|---|---|
-| **Fabrication** (saw, file, drill, bend, braze) | Plates, frames, fittings, small architectural pieces | Work hardens; anneal between bends; [[Metalworking#Cold working]] |
+| **Fabrication** (saw, file, drill, bend, braze) | Plates, frames, fittings, small architectural pieces | Work hardens; anneal between bends; [[Metalworking forming and joining#Cold working]] |
 | **Foundry casting** ([[Lost-wax casting]] or sand) | Detailed small bronzes and repeatable parts | Zinc and lead fume; alloy must be identified |
-| **Sheet chasing / repoussé** | Relief and hollow forms | Anneal often; [[Metalworking#Cold working]] |
+| **Sheet chasing / repoussé** | Relief and hollow forms | Anneal often; [[Metalworking forming and joining#Cold working]] |
 | **Cold-cast powder** | Bronze-look surface without melting | See [[Cold-cast bronze]] |
 
-For most studio work, cut and join brass stock from a metal supplier rather than melting it. Use [[Sautering|soft soldering]] for low-stress joints and [[Metalworking#Fabrication and joining|brazing]] for stronger ones; remove flux afterward ([[Metalworking#Flux, pickle and fumes]]). Do not weld unknown brass or use it for structural outdoor load.
+For most studio work, cut and join brass stock from a metal supplier rather than melting it. Use [[Sautering|soft soldering]] for low-stress joints and [[Metalworking forming and joining#Fabrication and joining|brazing]] for stronger ones; remove flux afterward ([[Metalworking chemistry#Flux, pickle and fumes]]). Do not weld unknown brass or use it for structural outdoor load.
 
 ## Safety
 > [!warning] Zinc and lead fume

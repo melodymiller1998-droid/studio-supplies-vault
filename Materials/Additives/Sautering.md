@@ -11,7 +11,7 @@ tags:
   - additive
   - metal
 ---
-**Soldering, the process meant by "sautering," is a metal-joining process filed here for historical reasons, not an additive** (alias *Soldering and brazing*; see [[Metalworking#Fabrication and joining]]). Soft solder is for small, non-structural, electrical and sheet-metal joints. Silver soldering (hard soldering) is an **overlapping/subordinate silver-alloy brazing process**, not a separate rung below brazing: common silver-solder melting ranges (618-740 °C) sit inside the brazing range above 450 °C, so the categories describe filler alloy and working temperature rather than a simple strength ladder. Facts below are from linked pages read 2027-01-01 (f). Read [[Safety]] before torch work, and **never torch, braze or solder galvanized or unknown coated metal** ([[Metalworking#Galvanized and coated metal]]).
+**Soldering, the process meant by "sautering," is a metal-joining process filed here for historical reasons, not an additive** (alias *Soldering and brazing*; see [[Metalworking forming and joining#Fabrication and joining]]). Soft solder is for small, non-structural, electrical and sheet-metal joints. Silver soldering (hard soldering) is an **overlapping/subordinate silver-alloy brazing process**, not a separate rung below brazing: common silver-solder melting ranges (618-740 °C) sit inside the brazing range above 450 °C, so the categories describe filler alloy and working temperature rather than a simple strength ladder. Facts below are from linked pages read 2027-01-01 (f). Read [[Safety]] before torch work, and **never torch, braze or solder galvanized or unknown coated metal** ([[Metalworking#Galvanized and coated metal]]).
 
 ## What it is and what it can do
 

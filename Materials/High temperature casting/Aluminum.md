@@ -17,19 +17,19 @@ tags:
 **Related:** [[High temperature casting]] · [[Bronze]] · [[Steel and armatures]] · [[Metalworking]] · [[Sand and aggregates]] · [[Safety]]
 
 ## What it is
-Pure aluminum melts at 660.32 °C (1,220.58 °F) and forms a natural oxide film about 5 nm thick at room temperature that passivates the surface ([Wikipedia: Aluminium](https://en.wikipedia.org/wiki/Aluminium), f, 2027-01-01). **Casting uses alloys, not pure metal.** The main alloying elements for cast and wrought aluminum are copper, zinc, magnesium, manganese and silicon (Wikipedia: Aluminium, f, 2027-01-02). [Atlas Metal Sales](https://www.atlasmetal.com/silicon-bronze.php) lists 356 aluminum casting ingot (f, 2027-01-01), a common silicon-containing foundry alloy. Do not confuse casting alloy with 6061 or 6063 fabrication stock used in [[Metalworking#Welding]].
+Pure aluminum melts at 660.32 °C (1,220.58 °F) and forms a natural oxide film about 5 nm thick at room temperature that passivates the surface ([Wikipedia: Aluminium](https://en.wikipedia.org/wiki/Aluminium), f, 2027-01-01). **Casting uses alloys, not pure metal.** The main alloying elements for cast and wrought aluminum are copper, zinc, magnesium, manganese and silicon (Wikipedia: Aluminium, f, 2027-01-02). [Atlas Metal Sales](https://www.atlasmetal.com/silicon-bronze.php) lists 356 aluminum casting ingot (f, 2027-01-01), a common silicon-containing foundry alloy. Do not confuse casting alloy with 6061 or 6063 fabrication stock used in [[Metalworking welding]].
 
 ## How it works
-Silicon improves fluidity and reduces shrinkage in casting alloys, while copper and magnesium raise strength. Aluminum pulls heat fast and forms oxide skins that can fold into the pour unless gating is designed well. Its natural oxide passivates in air, but **bare aluminum reacts with wet cement**, and contact with steel in a wet electrolyte sets up galvanic corrosion ([Metalworking#Chemistry], f, 2027-01-01). Isolate it from steel pins and damp cement with a coating or nonconductive barrier; see [[Steel and armatures]] and [[Phosphate baths]].
+Silicon improves fluidity and reduces shrinkage in casting alloys, while copper and magnesium raise strength. Aluminum pulls heat fast and forms oxide skins that can fold into the pour unless gating is designed well. Its natural oxide passivates in air, but **bare aluminum reacts with wet cement**, and contact with steel in a wet electrolyte sets up galvanic corrosion ([[Metalworking chemistry#Chemistry]], f, 2027-01-01). Isolate it from steel pins and damp cement with a coating or nonconductive barrier; see [[Steel and armatures]] and [[Phosphate baths]].
 
 ## Where it is used
-Light large sculptures, relief panels, prototypes, patterns and lightweight armatures or masks. [Colorado School of Mines Hot Shop](https://metallurgy.mines.edu/hot-shop/) casts aluminum, tin and copper alloys in sand, investment and lost-foam molds (f, 2027-01-01). For structural frames choose welded steel ([[Metalworking#Welding]]); for fine art bronze choose [[Bronze]].
+Light large sculptures, relief panels, prototypes, patterns and lightweight armatures or masks. [Colorado School of Mines Hot Shop](https://metallurgy.mines.edu/hot-shop/) casts aluminum, tin and copper alloys in sand, investment and lost-foam molds (f, 2027-01-01). For structural frames choose welded steel ([[Metalworking welding]]); for fine art bronze choose [[Bronze]].
 
 ## Molds and casting routes
 
 | Route | Fit | Watch |
 |---|---|---|
-| **Bonded sand** (cope, drag, gates, risers, cores) | General sculpture and reliefs | Characteristic sand skin; [[Sand and aggregates]], [[Metalworking#Casting]] |
+| **Bonded sand** (cope, drag, gates, risers, cores) | General sculpture and reliefs | Characteristic sand skin; [[Sand and aggregates]], [[Metalworking alloys and casting#Casting]] |
 | **Lost foam** | Quick, rough texture | **Toxic smoke. Foundry only** |
 | **Permanent metal mold** | Repeated simple shapes | Needs release and preheat; [[Molds and releases]] |
 | **Investment / [[Lost-wax casting]]** | Fine detail | Shell must be dry and compatible with aluminum |

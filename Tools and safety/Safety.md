@@ -29,7 +29,7 @@ tags: [safety]
 | Isocyanates | Urethane resin | Ventilation, gloves, organic-vapor respirator |
 | Skin allergy | Epoxy, acrylic fortifier | Nitrile gloves (vinyl for silicone). It can become permanent |
 | Fire | Oily rags, solvents, foam, grinding sparks | Clear the area; keep an extinguisher |
-| Welding arc and fume | Bare, known mild steel or stainless only — never galvanized or coated | ANSI Z87.1 glasses under an auto-dark helmet, flame-resistant clothing, leather gloves and apron, local exhaust, welding screen, fire watch ([[Metalworking#Welding]], [[Metalworking#Galvanized and coated metal]]) |
+| Welding arc and fume | Bare, known mild steel or stainless only — never galvanized or coated | ANSI Z87.1 glasses under an auto-dark helmet, flame-resistant clothing, leather gloves and apron, local exhaust, welding screen, fire watch ([[Metalworking welding]], [[Metalworking#Galvanized and coated metal]]) |
 | Hexavalent chromium, manganese | Stainless and other welding fume | Local exhaust at the plume; P100 for particles, correct cartridge or supplied air for gases; never weld in a closed room |
 
 **A P100 stops dust, not fumes.** Solvents need an organic-vapor cartridge as well. A beard breaks the seal.
@@ -48,7 +48,7 @@ Sources read **2027-01-01** (f) unless marked (s).
 | Gypsum, cement, clay, stone, sanding | Wet method or local exhaust first; P100 particulate (fitted half mask or N95/P100 filtering facepiece) | Dust, including respirable silica |
 | Polyester resin, lacquer, shellac, solvents | Moving air plus black organic-vapor cartridge; add P100 if dust is present too | Vapors pass straight through a P100 |
 | Urethane resin / isocyanates | Moving air first; organic-vapor cartridge; never spray urethane or polyurea at home | P100 does not stop vapor |
-| Welding fume | Local exhaust at the plume; P100 for particles, correct gas cartridge or supplied air for ozone and gases; see [[Metalworking#Welding]] | Welding fume is both particles and gas |
+| Welding fume | Local exhaust at the plume; P100 for particles, correct gas cartridge or supplied air for ozone and gases; see [[Metalworking welding]] | Welding fume is both particles and gas |
 | Confined space, low oxygen, heavy spray or unknown atmosphere | **No air-purifying respirator.** Leave, ventilate, or get supplied air | Cartridges need oxygen and a known contaminant ([OSHA 1910.134](https://ecfr.gov/current/title-29/subtitle-B/chapter-XVII/part-1910/subpart-I/section-1910.134), f) |
 
 - **Fit matters as much as the cartridge.** Use only NIOSH-certified gear. Tight-fitting facepieces need fit testing before first use, whenever the make, model, style or size changes, and at least annually; do a **user seal check every time** you put it on. Facial hair, scars or dental changes can break the seal ([OSHA 1910.134(d),(f)](https://ecfr.gov/current/title-29/subtitle-B/chapter-XVII/part-1910/subpart-I/section-1910.134), f; [UNMC fit-testing guide](https://unmc.edu/publichealth/cscash/_documents/_resources/resources-respirator-fit-testing-guidebook.pdf), s). OSHA's assigned protection factor is 10 for a filtering facepiece or elastomeric half mask and 50 for a full facepiece, provided the wearer is in a proper program ([OSHA 1910.134 Table 1](https://ecfr.gov/current/title-29/subtitle-B/chapter-XVII/part-1910/subpart-I/section-1910.134), f). For a home studio, OSHA's program rules do not apply, but the same fit-check habit does (inf).

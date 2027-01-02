@@ -77,6 +77,6 @@ Totals include tax and shipping where known; unknown shipping is excluded and 8.
 - (f) [Getty's bronze guidelines](https://www.getty.edu/publications/bronze-guidelines/vol-1/1/) and [Bronze Services of Loveland foundry process](https://www.bronzeservicesofloveland.com/foundry-process.html), read 2027-01-01; supports Working with a foundry.
 - (s) [Metal Powders USA](https://www.metalpowdersusa.com/), read 2027-01-01; supports Cold-cast bronze. Catalog price points above, read as dated. `(inf)` Shrinkage, wall and powder amounts are common shop figures not sourced here: confirm or test. Photo credits in [[Photo credits]]. `(f)`
 
-**More:** [[High temperature casting]] · [[Lost-wax casting]] · [[Cold-cast bronze]] · [[Metalworking]] · [[Metalworking#Casting]] · [[Glass]] · [[Molds and releases]] · [[Finishes]] · [[Steel and armatures]] · [[Materials A to Z]]
+**More:** [[High temperature casting]] · [[Lost-wax casting]] · [[Cold-cast bronze]] · [[Metalworking]] · [[Metalworking alloys and casting#Casting]] · [[Glass]] · [[Molds and releases]] · [[Finishes]] · [[Steel and armatures]] · [[Materials A to Z]]
 
 ## Notes
