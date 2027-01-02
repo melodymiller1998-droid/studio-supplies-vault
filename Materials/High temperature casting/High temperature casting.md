@@ -14,6 +14,8 @@ tags:
 
 **Tools:** [[Mold block designer]] · [[Silicone calculator]] · [[Landed cost calculator]] · [[Quick tools]]
 
+**Database:** [[Metal database]] lists 59 base metals and alloys with melting points, hardness, reactivity and fume flags.
+
 **Related:** [[Metalworking]] · [[Molds and releases]] · [[Silicone]] · [[Glass]] · [[Sulfur concrete]] · [[Finishes]] · [[Safety]] · [[Materials A to Z]]
 
 ## What counts as high-temperature casting

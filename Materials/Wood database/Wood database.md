@@ -35,6 +35,9 @@ Click any column header in the table to sort by it, or switch the view in the ta
 - **Photo credit:** wood photos © Eric Meier, The Wood Database — stored locally for personal reference only; each species note carries its source URL. Do not republish.
 - Source pages: [thewooddatabase.com](https://www.wood-database.com). Date read: 2027-01-02.
 
+## Requesting a full page
+Run `hermes-page-request wood "Acacia"` to queue a full page for any species here. See [[Requesting a full page]] for the reusable command and examples.
+
 ## Related
 
 [[Wood]] · [[Wood calculator]] · [[Wood stains, dyes, oils and finishes]] · [[Wood list]] · [[Prices and shipping]] · [[Quick tools]] · [[Materials A to Z]]

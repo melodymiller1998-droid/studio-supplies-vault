@@ -12,7 +12,7 @@ tags:
 
 ## Metals and alloys
 
-Alloy facts from the linked pages (f, 2027-01-01); check the ingot sheet before pouring. Dedicated casting-metal pages are in [[High temperature casting]]: [[Bronze]], [[Iron]], [[Brass]], [[Copper]], [[Aluminum]], [[Pewter and tin alloys]], [[Bismuth]] and [[Zinc]].
+Alloy facts from the linked pages (f, 2027-01-01); check the ingot sheet before pouring. For the full sortable list of base metals and alloys with melting points, hardness, density, reactivity and fume flags, see [[Metal database]]. Dedicated casting-metal pages are in [[High temperature casting]]: [[Bronze]], [[Iron]], [[Brass]], [[Copper]], [[Aluminum]], [[Pewter and tin alloys]], [[Bismuth]] and [[Zinc]].
 
 | Metal | What it is | Working notes | Watch |
 |---|---|---|---|

@@ -80,3 +80,4 @@ All from Wikimedia Commons, resized. Keep the credit if you share a note.
 | [[Brushing varnish.jpg]] | Matt Boulton | CC BY-SA 2.0 | [page](https://commons.wikimedia.org/wiki/File%3AGMFT7-4_applying_varnish.jpg) |
 | [[Waxed wood sample.jpg]] | Simon A. Eugster | CC BY-SA 3.0 | [page](https://commons.wikimedia.org/wiki/File%3APiece03-CarnaubaBeeWax.jpg) |
 | Pigment database swatches (57 SVGs in Assets/Pigments database) and Pigment swatch chart.svg | Generated locally as approximate screen colors (est), not colorimetric matches | Own work | [[Pigment database]] |
+| Metal database photos (59 files in Assets/Metal database) | Wikimedia Commons contributors; creator, license and source URL on each metal note | CC BY, CC BY-SA, CC0, public domain, Free Art License | [[Metal database]] |

@@ -63,4 +63,7 @@ All dry pigments are dust hazards: wet the powder, wear a P100 while weighing, n
 
 **Tools:** [[Pigment test calculator]] · [[Landed cost calculator]] · [[Quick tools]]
 
+## Requesting a full page
+Run `hermes-page-request pigment "NAME"` to queue a full page for a pigment here. See [[Requesting a full page]].
+
 **Related:** [[Pigments]] · [[Why pigments fade or survive]] · [[Paint]] · [[Safety]] · [[Materials A to Z]] · [[Wood database]]

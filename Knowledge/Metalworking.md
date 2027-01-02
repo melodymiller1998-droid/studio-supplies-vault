@@ -18,6 +18,8 @@ tags:
 | [[Bronze]] | Art-casting and silicon-bronze welding standard | Real pours belong at a foundry |
 | [[Pewter and tin alloys]] | Easiest small real-metal pour | Still molten metal; old pewter may contain lead |
 
+For a sortable comparison of 59 base metals and alloys with melting points, hardness, reactivity and safety gates, see [[Metal database]].
+
 Full alloy comparisons and casting routes are in [[Metalworking alloys and casting]]; why metals corrode, harden or give off fumes is in [[Metalworking chemistry]].
 
 ## Where to learn and buy

@@ -31,6 +31,8 @@ Local makers: [[Materials produced in Colorado]] · [[Colorado materials.base|Co
 | Sulfur concrete | [[Sulfur concrete]] |
 | Cob, tabby, hempcrete, papercrete, hypertufa | [[Earth, tabby and light cement mixes]] |
 
+| What | Page |
+|---|---|
 ## Model and build up
 
 | What | Page |
@@ -60,6 +62,7 @@ Local makers: [[Materials produced in Colorado]] · [[Colorado materials.base|Co
 
 | What | Page |
 |---|---|
+| Metal database (59 base metals and alloys, sortable) | [[Metal database]] |
 | High temperature casting, molten-material choices | [[High temperature casting]] |
 | Bronze, silicon bronze | [[Bronze]] |
 | Lost-wax foundry process | [[Lost-wax casting]] |

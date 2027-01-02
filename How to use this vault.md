@@ -59,7 +59,7 @@ A $30 bag can add $1 to a project and still cost $30 to start.
 
 ## Keeping it current
 - [[Upkeep]] rereads store pages. Surprises wait there: **Use it** accepts the new price, **Dismiss** keeps yours.
-- [[Research requests]] asks for new pages.
+- [[Research requests]] asks for new pages. To queue a full page for a database item, run `hermes-page-request wood "Acacia"` or `hermes-page-request metal "Copper"` in a terminal; see [[Requesting a full page]].
 - **Getting around:** the buttons at the top of every note go to the main pages. Ctrl+O finds any note by name. **Canvases:** [[Start here canvas.canvas|Start here canvas]] is a visual home; [[Project canvas template.canvas|Project canvas template]] is a copyable project workflow; [[Test project.canvas|Test project canvas]] is a filled example; [[Vault overview.canvas|Vault overview]] maps the vault.
 - [[Quick tools]] sits in the right sidebar and works on whatever note is open. Send a note to a project as reading, add a material as a cost, use the shelf, or run a calculator. On a phone, use the **Quick tools** button.
 - After a pour, open [[My shelf]] and use **Take off what I used**. It marks an item low when under a fifth is left. Add a **Bought** date to be warned about old plaster, cement, acrylic or silicone.

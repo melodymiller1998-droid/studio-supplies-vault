@@ -1,0 +1,187 @@
+filters:
+  and:
+    - type == "metal-species"
+properties:
+  file.name:
+    displayName: Metal
+  note.name:
+    displayName: Name
+  note.symbol:
+    displayName: Symbol
+  note.class:
+    displayName: Class
+  note.base_metals:
+    displayName: Base metals
+  note.color_family:
+    displayName: Color family
+  note.color_hex:
+    displayName: Color hex
+  note.melting_point_c:
+    displayName: Melting point (°C)
+  note.density_kg_m3:
+    displayName: Density (kg/m³)
+  note.hardness_mohs:
+    displayName: Mohs hardness
+  note.hardness_hv:
+    displayName: Vickers HV (midpoint)
+  note.hardness_bhn:
+    displayName: Brinell HB (midpoint)
+  note.tensile_strength_mpa:
+    displayName: Tensile strength (MPa)
+  note.price_tier:
+    displayName: Price tier 1-5
+  note.cast_friendly:
+    displayName: Casting gate
+  note.safety_gate:
+    displayName: Safety gate
+  note.workability:
+    displayName: Workability
+  note.reactivity:
+    displayName: Reactivity
+  note.fume_flags:
+    displayName: Fume flags
+  note.common_uses:
+    displayName: Common uses
+  note.photo:
+    displayName: Photo
+  note.source_url:
+    displayName: Source URL
+views:
+  - type: table
+    name: All metals
+    order:
+      - file.name
+      - name
+      - symbol
+      - class
+      - color_family
+      - melting_point_c
+      - hardness_hv
+      - density_kg_m3
+      - price_tier
+    sort:
+      - property: class
+        direction: ASC
+      - property: name
+        direction: ASC
+  - type: table
+    name: Lowest melting first
+    order:
+      - file.name
+      - melting_point_c
+      - class
+      - cast_friendly
+      - safety_gate
+      - price_tier
+    sort:
+      - property: melting_point_c
+        direction: ASC
+  - type: table
+    name: Highest melting
+    order:
+      - file.name
+      - melting_point_c
+      - class
+      - hardness_hv
+      - density_kg_m3
+    sort:
+      - property: melting_point_c
+        direction: DESC
+  - type: table
+    name: Hardest
+    order:
+      - file.name
+      - hardness_hv
+      - hardness_mohs
+      - hardness_bhn
+      - melting_point_c
+      - class
+    sort:
+      - property: hardness_hv
+        direction: DESC
+      - property: hardness_mohs
+        direction: DESC
+  - type: table
+    name: Cheapest
+    order:
+      - file.name
+      - price_tier
+      - class
+      - melting_point_c
+      - color_family
+    sort:
+      - property: price_tier
+        direction: ASC
+      - property: name
+        direction: ASC
+  - type: table
+    name: By color
+    order:
+      - file.name
+      - color_family
+      - color_hex
+      - class
+      - melting_point_c
+      - price_tier
+    sort:
+      - property: color_order
+        direction: ASC
+      - property: name
+        direction: ASC
+  - type: table
+    name: By class
+    groupBy:
+      property: class
+      direction: ASC
+    order:
+      - file.name
+      - class
+      - base_metals
+      - melting_point_c
+      - price_tier
+    sort:
+      - property: class
+        direction: ASC
+      - property: name
+        direction: ASC
+  - type: table
+    name: By base metal
+    groupBy:
+      property: base_metals
+      direction: ASC
+    order:
+      - file.name
+      - base_metals
+      - class
+      - melting_point_c
+      - reactivity
+    sort:
+      - property: base_metals
+        direction: ASC
+  - type: table
+    name: Casting-friendly
+    filters:
+      and:
+        - 'cast_friendly != "No"'
+        - 'cast_friendly != "Foundry only"'
+    order:
+      - file.name
+      - melting_point_c
+      - cast_friendly
+      - safety_gate
+      - workability
+      - fume_flags
+    sort:
+      - property: melting_point_c
+        direction: ASC
+  - type: table
+    name: Safety and reactivity
+    order:
+      - file.name
+      - safety_gate
+      - cast_friendly
+      - fume_flags
+      - reactivity
+    sort:
+      - property: safety_gate
+        direction: ASC
