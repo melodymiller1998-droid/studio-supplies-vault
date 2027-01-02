@@ -6,7 +6,7 @@ outdoors: -
 hazard: Cuts
 tags:
   - material
-updated: 2026-12-31
+updated: 2027-01-01
 ---
 | Job | Tools | Start with |
 |---|---|---|
@@ -18,6 +18,8 @@ updated: 2026-12-31
 | Enlarging | Proportional dividers, pointing frame | See [[Enlarging calculator]] |
 
 Keep edges sharp: dull tools slip. Cut away from the holding hand.
+
+**Wood bench basics:** mark from a true face and edge with a square, marking gauge and knife (a knife line is more accurate than pencil). A backsaw or tenon saw cuts small joinery; a hand plane set for a thin shaving flattens and smooths; chisels pare, chop mortises and clean joints — keep the back flat and pare end grain from both faces toward the middle. Use a wood or rawhide mallet on wood chisels, not a metal hammer, and cauls to spread glue pressure evenly. A card scraper gives a fine surface without sanding: file the edge square, burnish a hook, then tilt a light burr. `(inf)` — [Wikipedia: Woodworking](https://en.wikipedia.org/wiki/Woodworking), [Wikipedia: Sharpening](https://en.wikipedia.org/wiki/Sharpening); bevel angles and joinery in [[Wood]].
 
 *Written from general practice, without a page checked for it. Confirm with the maker's data sheet before relying on a number.*
 

@@ -14,6 +14,7 @@ supplier: "[[Heinecke Wood]]"
 link: "https://heineckewood.com/block-wood"
 proof: Search only
 status: Maybe
+robot_checked: 2027-01-01
 ---
 For [[Wood]]. [Open the listing](https://heineckewood.com/block-wood).
 

@@ -97,6 +97,7 @@ Every material and tool family with a page. Prices for everything: [[Prices.base
 | What | Page |
 |---|---|
 | Hand tools | [[Hand tools for sculptors]] |
+| Brushes | [[Brushes]] |
 | Power tools, vacuum, pressure, kiln | [[Power tools and studio equipment]] |
 | Grinders, abrasives | [[Grinders and abrasives]] |
 | Safety | [[Safety]] |

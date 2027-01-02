@@ -14,6 +14,7 @@ supplier: "[[Rocky Top Resources]]"
 link: "http://www.rockytopresources.com/wp-content/uploads/Retail-Price-Guide-Feb-11-Email-1.pdf"
 proof: Old list
 status: Maybe
+failed_reads: 1
 ---
 For [[Stone]]. [Open the listing](http://www.rockytopresources.com/wp-content/uploads/Retail-Price-Guide-Feb-11-Email-1.pdf).
 

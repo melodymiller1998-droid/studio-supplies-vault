@@ -12,8 +12,10 @@ qty: 5.0
 unit: gal
 supplier: "[[The Compleat Sculptor]]"
 link: "https://shop.sculpt.com/products/forton-vf-774-5-gallon"
-proof: Search only
+proof: Store page
 status: Maybe
+robot_checked: 2027-01-01
+checked: 2027-01-01
 ---
 For [[Polymers and resins]]. [Open the listing](https://shop.sculpt.com/products/forton-vf-774-5-gallon).
 

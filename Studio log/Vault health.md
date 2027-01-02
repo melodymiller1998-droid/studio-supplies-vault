@@ -11,7 +11,7 @@ tags:
 | Prices you typed | 0 |
 | Prices to review | 2 ([[Upkeep]]) |
 | Sheets needing information | 2 |
-| Drafts to check | 5 |
+| Drafts to check | 4 |
 
 ## Problems
 None found.
