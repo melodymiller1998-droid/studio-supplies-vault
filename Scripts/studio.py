@@ -7,6 +7,10 @@
   studio add --item I --category C --price P [--shipping S | --pickup] [--qty Q --unit U --supplier N --link URL]
   studio scan URL                             List every product, size or color on a store page.
   studio scan URL --category C --group G [--size S] [--only "a;b"] [--label "{color} oil"] [--pickup]   ...and add them.
+  studio capture                              Browser capture: JSON on stdin and stdout.
+      {"action":"preview","url":"...","html":"..."}   read a page's rows and duplicates (writes nothing)
+      {"action":"save","item":...,"category":...,...}  create one product note
+      {"action":"review","path":...,"new":...}         queue a price review for Upkeep
   studio sheets [--limit 3]                   Local model fills in new material sheets.
   studio research [--limit 1]                 Free model drafts queued research requests.
   studio draft "TITLE" --out PATH --outline TEXT --sources URL [URL ...]
@@ -24,6 +28,7 @@ from pathlib import Path
 VAULT = Path(__file__).resolve().parent.parent
 REPO = Path(os.environ.get("STUDIO_REPO", Path.home() / "Projects/claude-price-source"))
 sys.path.insert(0, str(REPO / "tools"))
+from free_agent import net as fanet, vault as fvault
 CAT, DATA = VAULT / "Shopping/Catalog", VAULT / "Scripts/data"
 REVIEW, HISTORY = DATA / "price-review.json", DATA / "price-history.csv"
 TODAY = dt.date.today().isoformat()
@@ -216,25 +221,41 @@ def new_category(c):
     if 'lists.contains("%s")' % c not in x: save(b, x.rstrip() + VIEW % (json.dumps(c), json.dumps(c)))
     if not list((VAULT / "Shopping/Lists").glob(safe(c) + "*.md")): save(VAULT / ("Shopping/Lists/%s list.md" % safe(c)), "---\ntype: shopping-list\ncategory: %s\nupdated: %s\ntags:\n  - shopping\n---\nBack to [[%s]].\n\n![[Prices.base#%s]]\n\n## Notes\n" % (show(c), TODAY, c, c))
 def add_note(o):
-    """One product note. o: item, category, and optionally group price shipping pickup qty unit supplier link variant from high info. Returns the path, or None if it exists."""
+    """One product note. o: item, category, and optionally group price shipping pickup qty unit supplier link variant from high info typed delivery shipping_locked warning. Returns the path, or None if it exists."""
     sup, cat = o.get("supplier") or "Unknown", o["category"]; p = CAT / safe(cat) / (safe("%s (%s)" % (o["item"], sup)) + ".md")
     if p.exists(): return None
-    ship, price = float(o.get("shipping") or 0), o.get("price")
+    ship_raw = o.get("shipping"); ship, price = float(ship_raw or 0), o.get("price")
+    delivery = o.get("delivery") or ("Pick up" if o.get("pickup") else "Ships free" if ship_raw == 0 else "Shipping not known" if ship_raw is None else "Shipped (estimate)" if ship else "Shipping not known")
     h = ["type: product", "item: " + json.dumps(o["item"], ensure_ascii=False), "category: " + show(cat), "group: " + json.dumps(o.get("group") or "Added by hand"), "lists:\n  - " + show(cat)]
     if price is not None: h.append("price: %g" % price)
-    h += ["shipping: %g" % ship, "delivery: " + ("Pick up" if o.get("pickup") else "Shipped (estimate)" if ship else "Shipping not known"), "supplier: " + ("Unknown" if sup == "Unknown" else json.dumps("[[%s]]" % sup, ensure_ascii=False))]
+    h += ["shipping: %g" % ship, "delivery: " + delivery, "supplier: " + ("Unknown" if sup == "Unknown" else json.dumps("[[%s]]" % sup, ensure_ascii=False))]
+    if o.get("shipping_locked"): h.append("shipping_locked: true")
     if o.get("qty"): h.append("qty: %g" % float(o["qty"]))
     if o.get("unit"): h.append("unit: " + show(o["unit"]))
     if o.get("link"): h.append("link: " + json.dumps(o["link"]))
     if o.get("variant"): h += ["variant: " + json.dumps(o["variant"], ensure_ascii=False), "from_page: true"]
+    warns = []
+    if o.get("from") and not o.get("typed") and price is not None and o.get("high") is not None:
+        warns.append("This is the lowest price in the line. It runs to $%s by color or size." % o.get("high"))
+    if ship_raw is None and not o.get("pickup") and price is not None:
+        warns.append("Shipping isn't in the total.")
+    if o.get("warning"): warns.append(str(o["warning"]))
+    if warns: h.append("warning: " + json.dumps(" ".join(warns), ensure_ascii=False))
     if price is None: h.append("needs_price: true")
-    elif o.get("from"): h += ["proof: Store page", "warning: " + json.dumps("This is the lowest price in the line. It runs to $%s by color or size." % o.get("high"))]
+    elif o.get("typed"): h += ["checked: " + TODAY, "proof: You typed it", "price_locked: true"]
+    elif o.get("from"): h.append("proof: Store page")
     else: h += ["checked: " + TODAY, "proof: " + (o.get("proof") or "Store page")]
     h.append("status: Maybe")
     if o.get("info"): h.append("needs_info: true")
     save(p, "---\n" + "\n".join(h) + "\n---\nFor [[%s]].%s\n%s" % (cat, " [Open the listing](%s)." % o["link"] if str(o.get("link", "")).startswith("http") else "", SHEET if o.get("info") else "\n## Notes\n"))
     sp = VAULT / "Shopping/Suppliers" / (safe(sup) + ".md")
-    if sup != "Unknown" and not sp.exists(): save(sp, "---\ntype: supplier\nsells:\n  - %s\nvisited: false\nneeds_info: true\nupdated: %s\ntags:\n  - supplier\n---\n## What I priced\n![[Prices.base#From this supplier]]\n\n## Notes\n" % (show(cat), TODAY))
+    if sup != "Unknown" and not sp.exists():
+        website = ""
+        try:
+            u, _ = fanet.parse(str(o.get("link") or ""))
+            website = "\nwebsite: " + json.dumps("%s://%s" % (u.scheme, u.netloc))
+        except (fanet.Blocked, ValueError): pass
+        save(sp, "---\ntype: supplier%s\nsells:\n  - %s\nvisited: false\nneeds_info: true\nupdated: %s\ntags:\n  - supplier\n---\n## What I priced\n![[Prices.base#From this supplier]]\n\n## Notes\n" % (website, show(cat), TODAY))
     return p
 def cmd_add(a):
     new_category(a.category); p = add_note(dict(vars(a), info=True))
@@ -348,6 +369,10 @@ def wiki(topic, k=4):
     r = cr.call("https://en.wikipedia.org/w/api.php?" + q, headers={"User-Agent": "studio-vault/1.0 (personal notes)"}, timeout=30)
     return ["https://en.wikipedia.org/wiki/" + urllib.parse.quote(x["title"].replace(" ", "_")) for x in r["query"]["search"]]
 def write_draft(out, title, md, warn, who):
+    why = fvault.unsafe(md)
+    if why: raise RuntimeError("Draft refused (%s)" % why)
+    stem, ext, n = out.with_suffix(""), out.suffix, 2
+    while out.exists(): out = stem.parent / ("%s %d%s" % (stem.name, n, ext)); n += 1
     note = "> [!warning] Draft by %s. Not checked by a person\n" % who + ("> Numbers I couldn't find in the sources:\n" + "".join("> - %s\n" % w for w in warn[:15]) if warn else "> Every number appears in the sources. The meaning still needs a check.\n")
     save(out, "---\ntype: draft\nstage: Needs checking\nupdated: %s\ntags:\n  - draft\n---\n%s\n%s\n\n## Notes\n" % (TODAY, note, md)); print("Draft:", out.relative_to(VAULT), "| numbers to check:", len(warn))
 def cmd_draft(a):
@@ -374,6 +399,273 @@ def cmd_sheets(a):
         md = re.sub(r"^## .*", lambda m: "#" + m[0], md, flags=re.M)
         save(p, t.replace("> [!todo] New material: information needed", "> [!warning] Drafted by the local model from the store page. Read the product's own safety sheet too\n\n" + md, 1).replace("\n## What it is\n\n## How to use it\n\n## Safety\n", "", 1)); edit(p, needs_info="drafted"); print("  sheet drafted:", d["item"])
     print("Sheets: %d drafted." % n)
+
+# ---------- browser capture (JSON on stdin and stdout) ----------
+TRACKING = re.compile(r"^(?:utm_|fbclid$|gclid$|mc_cid$|mc_eid$|ref$|ref_src$|referrer$|source$|campaign$|_ga$|variant$)", re.I)
+CURRENCY = re.compile(r"(?:USD|CAD|AUD|NZD|GBP|EUR|JPY|CNY|CHF|SEK|NOK|DKK|MXN|BRL|INR|ZAR|PLN|KRW)")
+PRICE_SIGN = re.compile(r"(?:CA\$|C\$|A\$|US\$|\$|€|£|¥|₹)\s*\d")
+
+def clean_link(url):
+    """Strip the fragment, variant and tracking parameters."""
+    try: u, _ = fanet.parse(str(url or ""))
+    except (fanet.Blocked, ValueError): return ""
+    q = [(k, v) for k, v in urllib.parse.parse_qsl(u.query, keep_blank_values=True) if not TRACKING.match(k)]
+    return urllib.parse.urlunsplit((u.scheme, u.netloc, u.path or "/", urllib.parse.urlencode(q), ""))
+
+def canonical_link(url, html):
+    """Same-host canonical URL unless it's the homepage; otherwise strip tracking."""
+    base = clean_link(url)
+    try: u0, _ = fanet.parse(str(url or ""))
+    except (fanet.Blocked, ValueError): return base
+    host = (u0.hostname or "").lower().removeprefix("www.")
+    try:
+        d = cheap_read.tree(html)
+        hrefs = d.xpath('//link[@rel="canonical"]/@href') + d.xpath('//meta[@property="og:url"]/@content')
+    except Exception: hrefs = []
+    for href in hrefs:
+        try: u, _ = fanet.parse(str(href).strip())
+        except (fanet.Blocked, ValueError): continue
+        if (u.hostname or "").lower().removeprefix("www.") != host: continue
+        if u.path.rstrip("/") in ("", "index.html"): continue
+        return clean_link(href.strip())
+    return base
+
+def usd_page(html):
+    """False only when the page's own price data states a currency other than USD."""
+    import cheap_read as cr
+    try: d = cr.tree(html)
+    except Exception: return True
+    codes = set()
+    for s in d.xpath('//script[contains(@type,"ld+json")]'):
+        try: j = json.loads(s.text or "", strict=False)
+        except ValueError: continue
+        def walk(x):
+            if isinstance(x, list): [walk(i) for i in x]
+            elif isinstance(x, dict):
+                for k in ("priceCurrency", "currency"):
+                    v = x.get(k)
+                    if isinstance(v, str) and CURRENCY.fullmatch(v.strip().upper()): codes.add(v.strip().upper())
+                [walk(i) for i in x.values()]
+        walk(j)
+    for m in d.xpath('//meta[@property="og:price:currency"]/@content | //meta[@itemprop="priceCurrency"]/@content | //meta[@name="currency"]/@content'):
+        v = m.strip().upper()
+        if CURRENCY.fullmatch(v): codes.add(v)
+    if codes: return "USD" in codes
+    signs = PRICE_SIGN.findall(cr.to_text(html))
+    return not signs or any(s.startswith("$") or s.startswith("US$") for s in signs)
+
+def capture_send(host):
+    """Follow-up requests for scan() go through net.get, to the same host only."""
+    def send(x, body=None, h=None):
+        u, _ = fanet.parse(str(x))
+        if (u.hostname or "").lower().removeprefix("www.") != host:
+            raise RuntimeError("follow-up request to a different host")
+        r = fanet.get(x, body=body, headers=h)
+        if r["status"] != 200: raise RuntimeError("follow-up HTTP %s" % r["status"])
+        return json.loads(r["body"].decode("utf-8", "replace"))
+    return send
+
+def supplier_lookup(host, guess):
+    """(known, name): match a supplier note by website host, else by its name."""
+    host = host.lower().removeprefix("www.")
+    name_hit = None
+    for f in sorted((VAULT / "Shopping/Suppliers").glob("*.md")):
+        d = props(f.read_text())
+        w = urllib.parse.urlsplit(str(d.get("website") or "")).netloc.lower().removeprefix("www.")
+        if w and w == host: return True, f.stem
+        if guess and f.stem.lower() == str(guess).lower(): name_hit = f.stem
+    return (True, name_hit) if name_hit else (False, guess)
+
+def supplier_name(v):
+    return re.sub(r"^\[\[|\]\]$", "", str(v or "").strip())
+
+def category_folders():
+    return sorted(p.name for p in CAT.iterdir() if p.is_dir() and not p.name.startswith("."))
+
+def category_lookup(name):
+    for c in category_folders():
+        if c.lower() == str(name or "").strip().lower(): return c
+    return None
+
+def groups_by_category():
+    g = {c: set() for c in category_folders()}
+    for _, d in products():
+        c = str(d.get("category") or "")
+        if c in g and d.get("group"): g[c].add(str(d["group"]))
+    return {k: sorted(v) for k, v in g.items()}
+
+def match_dict(p, d):
+    return {"path": p.relative_to(VAULT).as_posix(), "item": str(d.get("item") or ""),
+            "supplier": supplier_name(d.get("supplier")), "price": d.get("price"),
+            "shipping": d.get("shipping"), "locked": bool(d.get("price_locked")),
+            "variant": str(d.get("variant") or ""), "link": str(d.get("link") or "")}
+
+def link_possibles(link, exclude=None):
+    link = clean_link(link)
+    if not link: return []
+    out = []
+    for p, d in products():
+        if exclude and p == exclude: continue
+        if clean_link(str(d.get("link") or "")) == link: out.append(p.relative_to(VAULT).as_posix())
+    return out
+
+def exact_product(item, supplier, link, variant):
+    """Same link and non-empty variant, or same item and supplier."""
+    link, variant = clean_link(link), str(variant or "").strip()
+    item, supplier = str(item or "").strip().lower(), supplier_name(supplier).strip().lower()
+    for p, d in products():
+        dv = str(d.get("variant") or "").strip()
+        if link and variant and dv == variant and clean_link(str(d.get("link") or "")) == link: return p, d
+        if item and supplier and str(d.get("item") or "").strip().lower() == item and supplier_name(d.get("supplier")).strip().lower() == supplier: return p, d
+    return None, None
+
+def obsidian_link(path):
+    return "obsidian://open?vault=Studio%20Supplies&file=" + urllib.parse.quote(path)
+
+def capture_preview(req):
+    import cheap_read as cr
+    url, html = str(req.get("url") or ""), str(req.get("html") or "")
+    if len(html) > 5_000_000: return {"ok": False, "error": "HTML is over 5 MB"}
+    u, _ = fanet.parse(url)
+    host = (u.hostname or "").lower().removeprefix("www.")
+    link = canonical_link(url, html)
+    notes = []
+    try: got = scan(link, fetch=lambda _: html, send=capture_send(host))
+    except Exception:
+        try: got = scan(link, fetch=lambda _: html, send=lambda *_a, **_kw: {})
+        except Exception: got = {"supplier": "", "title": "", "rows": []}
+        notes.append("Follow-up product data could not be read; showing only what the page has.")
+    supplier = str(got.get("supplier") or "")
+    known, supplier = supplier_lookup(host, supplier)
+    try: shipping = rate(html)
+    except Exception: shipping = None
+    text, usd = cr.to_text(html), usd_page(html)
+    rows = []
+    for r in got.get("rows") or []:
+        price = r.get("price")
+        price = float(price) if isinstance(price, (int, float)) else None
+        if price is not None and (not usd or (len(got["rows"]) == 1 and not cr.on_page(price, text))): price = None
+        row = {"item": str(r.get("item") or ""), "price": price, "size": str(r.get("size") or ""),
+               "variant": str(r.get("variant") or ""), "from": bool(r.get("from"))}
+        if row["from"] and r.get("high") is not None: row["high"] = str(r["high"])
+        rows.append(row)
+    link_variants = {r["variant"] for r in rows if r["variant"]}
+    item_keys = {(r["item"].strip().lower(), supplier.strip().lower()) for r in rows} if supplier else set()
+    exact, possible = None, []
+    for p, d in products():
+        dl = clean_link(str(d.get("link") or ""))
+        dv = str(d.get("variant") or "").strip()
+        is_link = bool(link and dl and dl == link)
+        is_exact = (is_link and bool(dv) and dv in link_variants) or (
+            bool(item_keys) and str(d.get("item") or "").strip().lower() in {k[0] for k in item_keys}
+            and supplier_name(d.get("supplier")).strip().lower() == supplier.strip().lower())
+        if is_exact and exact is None: exact = match_dict(p, d)
+        elif is_link: possible.append(p.relative_to(VAULT).as_posix())
+    if any(x in host for x in BY_HAND): notes.append("Price can depend on the store you pick.")
+    if shipping is None and any(r["price"] is not None for r in rows): notes.append("Shipping isn't in the total.")
+    if not usd: notes.append("This page isn't in USD; prices were left blank.")
+    if not any(r["price"] is not None for r in rows): notes.append("No price found on the page. Type it yourself.")
+    if len(rows) > 12: notes.append("More than 12 rows: copy the URL and open Shopping/Add many.")
+    if not known: notes.append("Supplier isn't in the vault yet: pick an existing one or add a new supplier.")
+    if any(re.search(r"\boz\b", r["item"], re.I) for r in rows): notes.append("'oz' is ambiguous: use lb for weight or fl oz for liquids.")
+    if exact: notes.append("Already in the vault: %s" % exact["path"])
+    if possible: notes.append("%d other note(s) share this link." % len(possible))
+    return {"ok": True, "link": link, "supplier": supplier, "supplier_known": known,
+            "rows": rows, "shipping": shipping, "categories": category_folders(),
+            "groups": groups_by_category(), "exact": exact, "possible": possible, "notes": notes}
+
+def capture_save(req):
+    cat = category_lookup(req.get("category"))
+    if not cat: return {"ok": False, "error": "Category folder doesn't exist: %s" % req.get("category"), "categories": category_folders()}
+    item = str(req.get("item") or "").strip()
+    if not item or not safe(item): return {"ok": False, "error": "Item name is empty or unusable"}
+    if len(item) > 90: return {"ok": False, "error": "Item name is over 90 characters (max 90)"}
+    if "[[" in item or "]]" in item: return {"ok": False, "error": "Item name may not contain wikilink brackets"}
+    unit = str(req.get("unit") or "").strip()
+    if unit.lower() in ("oz", "ounce", "ounces"): return {"ok": False, "error": "'oz' is ambiguous: use lb for weight or fl oz for liquids"}
+    supplier = str(req.get("supplier") or "").strip() or "Unknown"
+    if not safe(supplier) or "[[" in supplier or "]]" in supplier: return {"ok": False, "error": "Supplier name is unusable"}
+    link, variant = clean_link(req.get("link") or ""), str(req.get("variant") or "")
+    pickup, typed = bool(req.get("pickup")), bool(req.get("typed"))
+    def number(k):
+        v = req.get(k)
+        if v in (None, ""): return None
+        try: return float(v)
+        except (TypeError, ValueError): raise ValueError("%s isn't a number" % k)
+    price, shipping, qty = number("price"), number("shipping"), number("qty")
+    if price is not None and price <= 0: price = None
+    host = urllib.parse.urlsplit(link).netloc.lower()
+    by_hand = any(x in host for x in BY_HAND)
+    exact_p, exact_d = exact_product(item, supplier, link, variant)
+    possible = link_possibles(link, exclude=exact_p)
+    notes = []
+    if exact_p:
+        k = exact_p.relative_to(VAULT).as_posix()
+        res = {"ok": True, "path": k, "created": False, "duplicate": "exact",
+               "exact": match_dict(exact_p, exact_d), "possible": possible,
+               "notes": notes, "review_offer": None, "obsidian": obsidian_link(k)}
+        old = exact_d.get("price")
+        if price is not None and (old is None or abs(float(old) - price) >= 0.005):
+            if exact_d.get("price_locked"):
+                res["locked"] = True
+                notes.append("Price is locked at $%s; page shows $%s. Nothing queued." % (old, price))
+            else:
+                res["review_offer"] = {"path": k, "item": str(exact_d.get("item") or item),
+                                       "old": float(old) if old is not None else None, "new": price,
+                                       "why": "Capture found a different price", "date": TODAY,
+                                       "link": link or str(exact_d.get("link") or ""), "queued": False}
+                notes.append("Different price ($%s -> $%s); queue a review to let Upkeep decide." % (old, price))
+        return res
+    if possible: notes.append("%d other note(s) share this link; check they aren't the same product." % len(possible))
+    if by_hand: notes.append("Price can depend on the store you pick.")
+    if shipping is None and not pickup: notes.append("Shipping isn't in the total.")
+    if price is None: notes.append("No price given; the note needs one typed.")
+    from_rate = req.get("shipping_source") == "rate"
+    if pickup: delivery, ship_locked = "Pick up", False
+    elif from_rate: delivery, ship_locked = ("Ships free" if not shipping else "Shipped (store rate)"), False
+    elif shipping is None: delivery, ship_locked = "Shipping not known", False
+    else:
+        delivery = "Ships free" if shipping == 0 else "Shipped (your figure)"
+        ship_locked = shipping != 0 and req.get("shipping_typed") is not False
+    o = {"item": item, "category": cat, "group": str(req.get("group") or "").strip(),
+         "supplier": supplier, "price": price, "typed": typed, "shipping": shipping,
+         "pickup": pickup, "qty": qty, "unit": unit, "link": link, "variant": variant,
+         "delivery": delivery, "shipping_locked": ship_locked}
+    if req.get("from"): o["from"] = True; o["high"] = req.get("high")
+    if by_hand: o["warning"] = "Price can depend on the store you pick."
+    p = add_note(o)
+    if not p: return {"ok": False, "error": "That note already exists.", "possible": possible}
+    k = p.relative_to(VAULT).as_posix()
+    return {"ok": True, "path": k, "created": True, "duplicate": None,
+            "exact": None, "possible": possible, "notes": notes, "review_offer": None,
+            "obsidian": obsidian_link(k)}
+
+def capture_review(req):
+    path = str(req.get("path") or "")
+    found = [(p, d) for p, d in products() if p.relative_to(VAULT).as_posix() == path]
+    if not found: return {"ok": False, "error": "No product note at %s" % path}
+    p, d = found[0]
+    if d.get("price_locked"): return {"ok": False, "path": path, "locked": True, "error": "Price is locked; nothing queued."}
+    try: new = float(req["new"])
+    except (KeyError, TypeError, ValueError): return {"ok": False, "error": "review needs a numeric new price"}
+    entry = dict(item=str(req.get("item") or d.get("item") or p.stem), old=d.get("price"),
+                 new=new, why=str(req.get("why") or "Capture found a different price"),
+                 date=TODAY, link=str(req.get("link") or d.get("link") or ""))
+    rev = load(REVIEW, {}); rev[path] = entry
+    DATA.mkdir(parents=True, exist_ok=True); save(REVIEW, json.dumps(rev, indent=1, ensure_ascii=False))
+    return {"ok": True, "path": path, "review": entry}
+
+def cmd_capture(a):
+    req = a.req if isinstance(getattr(a, "req", None), dict) else {}
+    act = req.get("action")
+    try:
+        if act == "preview": out = capture_preview(req)
+        elif act == "save": out = capture_save(req)
+        elif act == "review": out = capture_review(req)
+        else: out = {"ok": False, "error": "Unknown capture action: %s" % act}
+    except Exception as e:
+        out = {"ok": False, "error": "%s: %s" % (type(e).__name__, str(e)[:280])}
+    print(json.dumps(out, ensure_ascii=False))
 
 # ---------- health check ----------
 def cmd_check(a):
@@ -413,13 +705,34 @@ if __name__ == "__main__":
     ap = argparse.ArgumentParser(prog="studio", description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter); sp = ap.add_subparsers(dest="c", required=True)
     x = sp.add_parser("prices"); x.add_argument("--category"); x.add_argument("--item"); x.add_argument("--stale", type=int, default=30); x.add_argument("--limit", type=int, default=25); x.add_argument("--dry-run", action="store_true"); x.add_argument("--ai", action="store_true", help="local model reads pages without fixed data; its prices only go to review")
     x = sp.add_parser("set"); x.add_argument("item"); x.add_argument("changes", nargs="+")
-    x = sp.add_parser("add"); [x.add_argument("--" + k, required=k in ("item", "category")) for k in ("item", "category", "group", "unit", "supplier", "link")]; x.add_argument("--price", type=float, required=True); x.add_argument("--shipping", type=float, default=0); x.add_argument("--qty", type=float); x.add_argument("--pickup", action="store_true")
-    x = sp.add_parser("scan"); x.add_argument("url"); [x.add_argument("--" + k) for k in ("category", "group", "supplier", "size", "only", "label", "unit")]; x.add_argument("--shipping", type=float, default=0); x.add_argument("--qty", type=float); x.add_argument("--pickup", action="store_true")
+    x = sp.add_parser("add"); [x.add_argument("--" + k, required=k in ("item", "category")) for k in ("item", "category", "group", "unit", "supplier", "link")]; x.add_argument("--price", type=float, required=True); x.add_argument("--shipping", type=float, default=None); x.add_argument("--qty", type=float); x.add_argument("--pickup", action="store_true")
+    x = sp.add_parser("scan"); x.add_argument("url"); [x.add_argument("--" + k) for k in ("category", "group", "supplier", "size", "only", "label", "unit")]; x.add_argument("--shipping", type=float, default=None); x.add_argument("--qty", type=float); x.add_argument("--pickup", action="store_true")
+    sp.add_parser("capture")
     x = sp.add_parser("draft"); x.add_argument("title"); x.add_argument("--out", required=True); x.add_argument("--outline", required=True); x.add_argument("--sources", nargs="*"); x.add_argument("--local", action="store_true")
     for k, n in (("sheets", 3), ("research", 1)): sp.add_parser(k).add_argument("--limit", type=int, default=n)
     for k in ("check", "undo", "daily"): sp.add_parser(k)
-    a = ap.parse_args(); DATA.mkdir(parents=True, exist_ok=True); lock = open(Path(tempfile.gettempdir()) / "studio-vault.lock", "w")
-    try: fcntl.flock(lock, fcntl.LOCK_EX | fcntl.LOCK_NB)
-    except OSError: raise SystemExit("Another studio job is running. Try again in a minute.")
+    a = ap.parse_args(); req = None
+    if a.c == "capture":
+        try: req = json.loads(sys.stdin.read() or "{}")
+        except ValueError as e:
+            print(json.dumps({"ok": False, "error": "Bad JSON on stdin: %s" % e})); raise SystemExit(0)
+        if not isinstance(req, dict):
+            print(json.dumps({"ok": False, "error": "Capture input must be a JSON object"})); raise SystemExit(0)
+        a.req = req
+    skip_lock = a.c == "capture" and req.get("action") in ("preview", "save")
+    lock = None
+    if not skip_lock:
+        DATA.mkdir(parents=True, exist_ok=True)
+        lock = open(Path(tempfile.gettempdir()) / "studio-vault.lock", "w")
+        try: fcntl.flock(lock, fcntl.LOCK_EX | fcntl.LOCK_NB)
+        except OSError:
+            lock.close()
+            if a.c == "capture":
+                print(json.dumps({"ok": False, "error": "Another studio job is running. Try again in a minute."})); raise SystemExit(0)
+            raise SystemExit("Another studio job is running. Try again in a minute.")
     try: globals()["cmd_" + a.c](a)
-    except (RuntimeError, ValueError) as e: raise SystemExit("studio: " + str(e)[:300])
+    except (RuntimeError, ValueError) as e:
+        if a.c == "capture": print(json.dumps({"ok": False, "error": str(e)[:300]}))
+        else: raise SystemExit("studio: " + str(e)[:300])
+    finally:
+        if lock: lock.close()
