@@ -13,6 +13,9 @@ updated: 2027-01-01
 
 **Related:** [[Molds and releases]] · [[Silicone]] · [[Gypsum]] · [[Safety]]
 
+![[Alginate dental impression.jpg|420]]
+*A set alginate impression, showing the negative detail the gel captures. Photo: [Teemeah](https://commons.wikimedia.org/wiki/File:Dental_impression_upper_teeth.jpg), CC BY-SA 3.0.*
+
 ## What it is
 Alginate is an anionic polysaccharide extracted from brown seaweed (kelp) and some bacteria. Sodium alginate is a linear chain of β-D-mannuronic acid (M) and α-L-guluronic acid (G) units; the M/G ratio and chain length control how stiff and elastic the gel is ([Marine Drugs 2022 review](https://pmc.ncbi.nlm.nih.gov/articles/PMC9225620/), f, 2027-01-01). Lifecasting formulas are sodium alginate blends tuned to set more slowly than dental alginate ([ArtMolds alginate guide](https://www.artmolds.com/collections/alginate), f, 2027-01-01).
 
@@ -32,6 +35,9 @@ Two variables control the set, and both need a thermometer and a scale:
 | Hard or mineral-rich water | Lumpy mix or failure to set; use distilled water if unsure | Alja-Safe TB; ArtMolds (f) |
 
 Maker numbers for [Alja-Safe](https://www.smooth-on.com/products/alja-safe/): 1 part water at 80°F/27°C to 1 part powder by volume (4:1 by weight), 5 min pot life, 8 min cure, 26 cu in/lb (f, 2027-01-01). [Accu-Cast's general guidelines](https://www.smooth-on.com/assets/accu-cast/instructions/General-Alginate-Mixing-Guidelines.pdf) give 4:1 water to powder by weight (3.75:1 for a thicker layup mix) and list setting times from 2 to 10 minutes across their product line at 70-90°F water (f, 2027-01-01). Alja-Safe Acrobat is a fiber-reinforced non-sag version for faces and torsos, with the same 1:1 volume ratio and about 5 min working / 8 min cure at 80°F (s).
+
+![[Alginate setting times.svg|680]]
+*Setting times across the [Accu-Cast alginate line](https://www.smooth-on.com/assets/accu-cast/instructions/General-Alginate-Mixing-Guidelines.pdf) at each product's listed water temperature (f, read 2027-01-01); Alja-Safe adds 5 min working / 8 min cure at 80°F.*
 
 ## Where it is used
 - One-use molds of hands, feet, faces, torsos and other body parts ([Alja-Safe TB](https://www.smooth-on.com/tb/files/Alja-Safe.pdf), f, 2027-01-01). For a face or vertical torso, use a non-sag or thickened formula so it does not run (Alja-Safe TB, f; [FaceGel 590 TB](https://www.smooth-on.com/tb/files/FaceGel_590_TB.pdf), s).
@@ -56,6 +62,12 @@ Maker numbers for [Alja-Safe](https://www.smooth-on.com/products/alja-safe/): 1 
 ## Buying
 [Reynolds Advanced Materials](https://www.reynoldsam.com/product/alja-safe) lists Alja-Safe at $38.68 for 3 lb, $200.30 for 20 lb, $472.92 for 50 lb, and $30.38 for a 1 lb starter kit with 2 lb casting plaster (f, 2027-01-01); [MICA Store](https://shop.mica.edu/alja-safe-alginate-powder-3-lbs.html) lists the 3 lb box at $38.68 before tax (f, 2027-01-01). With 8.81% tax, the 3 lb box is $42.09 plus shipping if shipped (unknown at the product page; local pickup avoids it). Buy small first: the powder has a limited shelf life and must stay dry (Alja-Safe TB, f). Tracked prices: [[Prices and shipping]].
 
+**Non-sag option:** [Reynolds: Alja-Safe Acrobat](https://www.reynoldsam.com/product/alja-safe-acrobat) — 3 lb $35.52, 20 lb $193.30, free shipping, **$38.65 and $210.33 landed with 8.81% tax** (f, 2027-01-02). The fiber-reinforced version holds vertical surfaces for face and torso work.
+
+Prices tracked on [[Master sheet]].
+
+![[Prices.base#Molds and releases]]
+
 ## Sources
 ✓ = opened and read **2027-01-01** (f); (s) = snippet or abstract only; (inf) = inference or general practice, not tested here.
 
@@ -63,5 +75,7 @@ Maker numbers for [Alja-Safe](https://www.smooth-on.com/products/alja-safe/): 1 
 - ✓ [ArtMolds Alginate and Moulage](https://www.artmolds.com/collections/alginate) · ✓ [Structures, Properties and Applications of Alginates (Marine Drugs 2022)](https://pmc.ncbi.nlm.nih.gov/articles/PMC9225620/) · ✓ [USG Pottery Plaster Regular SDS](https://www.usg.com/content/dam/USG_Marketing_Communications/united_states/sds/usg-pottery-plaster-regular-sds-en-52000000002.pdf)
 - ✓ [Reynolds Alja-Safe](https://www.reynoldsam.com/product/alja-safe) · ✓ [MICA Store Alja-Safe](https://shop.mica.edu/alja-safe-alginate-powder-3-lbs.html)
 - (s) [Alja-Safe Acrobat TB](https://www.smooth-on.com/tb/files/ALJA_SAFE_ACROBAT.pdf) · [FaceGel 590 TB](https://www.smooth-on.com/tb/files/FaceGel_590_TB.pdf) · [Body Double TB](https://smooth-on.com/tb/files/BODY_DOUBLE.pdf)
+
+- (f) [Reynolds: Alja-Safe Acrobat](https://www.reynoldsam.com/product/alja-safe-acrobat), prices read 2027-01-02.
 
 ## Notes

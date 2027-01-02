@@ -76,11 +76,14 @@ Buy PPE new; used masks, cartridges and seals are not a bargain `(inf)`. Start w
 
 **Dated price points (catalog, f):**
 - [Clear safety glasses](https://www.harborfreight.com/safety-glasses-clear-99762.html), $2.99, **$3.25 landed** (pickup; 2026-12-27, f).
+- [3M Secure Fit clear anti-fog eyewear](https://www.homedepot.com/p/3M-Secure-Fit-Clear-Anti-Fog-Eyewear-SF200P1-DC/326330293), $8.98, **$9.77 landed** (pickup; catalog date not recorded, f).
+- [Nitrile gloves, 100](https://www.harborfreight.com/5-mil-nitrile-powder-free-gloves-100-pack-large-light-blue-68497.html), $12.99, **$14.13 landed** (pickup; catalog date not recorded, f).
+- [P95 Maintenance-Free Dual-Cartridge Respirator, Large](https://www.harborfreight.com/p95-maintenance-free-dual-cartridge-respirator-large-67727.html), $24.99, **$27.19 landed** (pickup; 2026-12-31, f) — P95, not P100.
 - [N95 dust masks, 20](https://www.homedepot.com/p/3M-Particulate-Respirator-8200-07023-AAD-N95-20-EA-Box-7000052787/338322760), $22.46, **$24.44 landed** (pickup; 2026-12-27, f).
 - [P100 respirator with organic vapor cartridges](https://www.homedepot.com/p/3M-OV-P100-Odor-Particulate-Multipurpose-Reusable-Respirator-1-Facepiece-and-1-pair-of-60921-Cartridge-Filter-65021HA1-C/202080143), $42.97, **$46.76 landed** (pickup; 2026-12-27, f).
 - [Spare P100 cartridges, 1 pair](https://www.homedepot.com/p/3M-OV-P100-Replacement-Cartridges-for-Household-Multi-Purpose-Reusable-Respirator-1-Pair-60921HB1-A/205138958), $24.51, **$26.67 landed** (pickup; 2026-12-27, f).
 
-Note: the $24.99 Harbor Freight P95 dual-cartridge respirator is P95, **not** P100, so it is not the choice for respirable silica. Prices tracked on [[Master sheet]].
+Prices tracked on [[Master sheet]].
 
 ## First aid
 - **Eyes:** rinse with clean running water at once for at least 15 minutes, and get medical care. Never use vinegar.

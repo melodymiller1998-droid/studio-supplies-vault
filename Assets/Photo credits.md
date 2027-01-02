@@ -38,6 +38,13 @@ All from Wikimedia Commons, resized. Keep the credit if you share a note.
 | [[Tadelakt surface.jpg]] | Stéphane Baron | Public domain | [page](https://commons.wikimedia.org/wiki/File:Echantillon_Tadelakt-St%C3%A9phane_Baron.jpg) |
 | [[Basswood leaves.jpg]] | Plant Image Library | CC BY-SA 2.0 | [page](https://commons.wikimedia.org/wiki/File:Tilia_americana_(American_Linden)_(28268263222).jpg) |
 | [[Stone quarry.jpg]] | Wilson44691 at English Wikipedia | Public domain | [page](https://commons.wikimedia.org/wiki/File:PortlandQuarry.jpg) |
+| [[Citric acid crystals.jpg]] | Milda 444 | CC BY-SA 4.0 | [page](https://commons.wikimedia.org/wiki/File:Kyselina_citronov%C3%A1_monohydr%C3%A1t.jpg) |
+| [[Alginate dental impression.jpg]] | Teemeah | CC BY-SA 3.0 | [page](https://commons.wikimedia.org/wiki/File:Dental_impression_upper_teeth.jpg) |
+| [[Carving wax sheets.jpg]] | Mauro Cateb | CC BY-SA 3.0 | [page](https://commons.wikimedia.org/wiki/File:Wax_for_jewellery.jpg) |
+| [[Two-part silicone mold and cast.jpg]] | Alessio | CC BY 2.0 | [page](https://commons.wikimedia.org/wiki/File:Silicone_mold_resin_cast_figure.jpg) |
+| [[Plaster mold parting.jpg]] | Coyau | CC BY-SA 3.0 | [page](https://commons.wikimedia.org/wiki/File:S%C3%A8vres_-_Pl%C3%A2tre_-_fabrication_d%27un_moule_036.jpg) |
+| [[Corrugated flutes B C E F.jpg]] | Pjetter / Londenp | CC BY-SA 3.0 | [page](https://commons.wikimedia.org/wiki/File:Corrugated_board_B_C_E_and_F_flute.JPG) |
+| [[Artist paint brushes.jpg]] | Swathysuren | CC BY-SA 4.0 | [page](https://commons.wikimedia.org/wiki/File:Painting_brushes.jpg) |
 | [[3D printer filament.jpg]] | Korrupt | CC BY 4.0 | [page](https://commons.wikimedia.org/wiki/File:28c3-3ddruck.jpg) |
 | [[Ye'elimite mineral.jpg]] | Thomas Witzke | CC BY-SA 3.0 de | [page](https://commons.wikimedia.org/wiki/File:Ye%27elimite%2C_Hydroxylellestadite%2C_Anhydrite_-_Ronneburg%2C_Thuringia.jpg) |
 | [[Struvite crystals.jpg]] | Mikael Häggström / SuSanA Secretariat | CC BY 4.0 | [page](https://commons.wikimedia.org/wiki/File:Struvite_crystals.jpg) |

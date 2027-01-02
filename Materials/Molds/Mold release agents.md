@@ -14,6 +14,9 @@ updated: 2027-01-01
 
 **Related:** [[Molds and releases]] · [[Silicone]] · [[Gypsum]] · [[Cement and GFRC]] · [[Safety]]
 
+![[Plaster mold parting.jpg|420]]
+*Parting a plaster mold at the Sèvres plaster workshop, where a release film stops sections bonding. Photo: [Coyau](https://commons.wikimedia.org/wiki/File:S%C3%A8vres_-_Pl%C3%A2tre_-_fabrication_d%27un_moule_036.jpg), CC BY-SA 3.0.*
+
 ## What it is
 A **sealer** fills pores so liquid rubber cannot mechanically lock into plaster, wood, stone or concrete; a **release agent** puts a thin barrier film between two surfaces. On nonporous models you only need release ([Smooth-On: Sealers and Release Agents](https://www.smooth-on.com/learning-articles/choosing-release-agents-sealers/), f, 2027-01-01).
 
@@ -30,6 +33,9 @@ ONE STEP combines sealing and release for urethane rubber molds (Smooth-On learn
 
 ## How it works
 Two failure modes drive the choice. Porous masters absorb rubber and grip it like a sponge, even through a release film; nonporous masters need only a barrier (Smooth-On learning article, f). Chemistry matters just as much: **silicone bonds to silicone**, so Universal Mold Release (silicone-based) acts as a bonding primer for fresh silicone, while shellac (alcohol-based) also makes silicone stick (Smooth-On learning article; [Sticking, Release and Bonding Failures](https://www.smooth-on.com/learning-articles/sticking-release-bonding-failures/), f). Ease Release 200 is formulated to release silicone from silicone (ER200 TB, f). For concrete, oils such as vegetable oil or petroleum jelly attack rubber and stain castings; AquaCon contains no oils and helps reduce bug holes (AquaCon TB; Smooth-On learning article, f). Release film thickness also sets surface finish: pooled release blurs detail and can leave glossy spots, while water-based releases tend to look matte (Smooth-On learning article, f).
+
+![[Release compatibility matrix.svg|700]]
+*Studio quick matrix from the [Smooth-On Sealer and Release Agent Reference Guide](https://www.smooth-on.com/assets/pdf/Sealer_and_Release_Agent_Reference_Guide.pdf) (f, read 2027-01-01). Never put Universal Mold Release or shellac under fresh silicone.*
 
 ## Where it is used
 - **Molding a porous master** in silicone or urethane rubber: [[Gypsum|plaster]], cement, stone, raw wood, foam ([Sealer and Release Agent Reference Guide](https://www.smooth-on.com/assets/pdf/Sealer_and_Release_Agent_Reference_Guide.pdf), f).
@@ -52,6 +58,12 @@ SuperSeal contains naphtha, petroleum distillates and isopropanol: flammable, ha
 ## Buying
 Durable priced points checked 2027-01-01 at [Reynolds: Ease Release 200 & 205](https://www.reynoldsam.com/product/ease-release-200): Ease Release 200 aerosol $13.88, Ease Release 205 pint $21.82 and gallon $67.90, SuperSeal + Ease Release 205 combo pack $10.04, all with free shipping; landed with 8.81% tax: $15.10, $23.74, $73.80 and $10.93 (f). Tracked prices: [[Prices and shipping]].
 
+**Sealers and other releases checked 2027-01-02 (f):** [Reynolds: SuperSeal](https://www.reynoldsam.com/product/superseal) pint $20.46 / gallon $45.33, free shipping, landed **$22.26 / $49.32** with 8.81% tax; [Reynolds: Universal Mold Release](https://www.reynoldsam.com/product/universal-mold-release) aerosol $14.54 / gallon $65.23, free shipping, landed **$15.82 / $70.98** (urethane molds only, never under silicone); [Reynolds: AquaCon](https://www.reynoldsam.com/product/aquacon) gallon $22.72 / 5 gal $81.17, free shipping, landed **$24.72 / $88.32**. The SuperSeal + Ease Release 205 combo ($10.04, $10.93 landed) is the cheapest way to test a porous master.
+
+Prices tracked on [[Master sheet]].
+
+![[Prices.base#Molds and releases]]
+
 ## Sources
 ✓ = opened and read **2027-01-01** (f); (s) = snippet or abstract only; (inf) = inference, not studio-tested here.
 
@@ -59,5 +71,7 @@ Durable priced points checked 2027-01-01 at [Reynolds: Ease Release 200 & 205](h
 - ✓ [Smooth-On SuperSeal TB](https://www.smooth-on.com/tb/files/SuperSeal.pdf) · ✓ [Smooth-On Sonite Wax TB](https://www.smooth-on.com/tb/files/SONITE_WAX_TB.pdf) · ✓ [Smooth-On Universal Mold Release TB](https://www.smooth-on.com/tb/files/UNIVERSAL_MOLD_RELEASE.pdf) · ✓ [Smooth-On Ease Release 200 & 205 TB](https://www.smooth-on.com/tb/files/er200.pdf) · ✓ [Smooth-On AquaCon TB](https://www.smooth-on.com/tb/files/AQUACON_TB.pdf) · ✓ [Smooth-On Mold Max 60 TB](https://www.smooth-on.com/tb/files/MOLD_MAX_60_TB.PDF)
 - ✓ [Reynolds: Ease Release 200 & 205](https://www.reynoldsam.com/product/ease-release-200)
 - (s) [Reynolds: SuperSeal](https://www.reynoldsam.com/product/superseal) · [Reynolds: AquaCon](https://www.reynoldsam.com/product/aquacon)
+
+- (f) [Reynolds: SuperSeal](https://www.reynoldsam.com/product/superseal) · [Universal Mold Release](https://www.reynoldsam.com/product/universal-mold-release) · [AquaCon](https://www.reynoldsam.com/product/aquacon), prices read 2027-01-02.
 
 ## Notes

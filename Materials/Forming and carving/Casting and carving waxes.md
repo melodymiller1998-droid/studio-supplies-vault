@@ -14,6 +14,10 @@ updated: 2027-01-01
 
 **Related:** [[Clay and wax]] · [[Molds and releases]] · [[Silicone]] · [[Hand tools for sculptors]] · [[Safety]]
 
+![[Carving wax sheets.jpg|420]]
+*Carving wax sheets, ring blanks and tubing for lost-wax patterns. Photo: [Mauro Cateb](https://commons.wikimedia.org/wiki/File:Wax_for_jewellery.jpg), CC BY-SA 3.0.*
+
+
 ## What it is
 Sculpture wax is a blend of petroleum waxes, natural waxes, resins, polymers and sometimes organic filler. The base families behave very differently ([Blayson: investment casting wax](https://blayson.com/technical/a-short-introduction-to-investment-casting-wax/), f, 2027-01-01):
 
@@ -26,6 +30,9 @@ Sculpture wax is a blend of petroleum waxes, natural waxes, resins, polymers and
 | Investment casting wax | Unfilled, filled or emulsified pattern wax | Morsa MOR-CAST 69-77 °C drop melt; 0.8-1.1% shrinkage (f) | Lost-wax patterns |
 
 **Maker figures:** [Conservation Support Systems: Victory Brown](https://conservationsupportsystems.com/product/show/victory-brown-microcrystalline/waxes-microcrystalline) lists 175 °F/79 °C and penetration 20 (f); [Barnes Waxes TDS, 25 July 2025 rev. 5](https://barnes.com.au/wp-content/uploads/2021/09/Waxes-TDS.pdf) gives brown microcrystalline 68-73 °C and hard red moulding wax 67-72 °C (f); [Freeman File-A-Wax TDS](https://www.freemanwax.com/datasheets/Carving/tds-faw.pdf) lists 240-245 °F, Shore D 52-60, specific gravity 0.92, ash 0.003-0.005%, flash point 465-585 °F (f). Filled waxes use organic filler such as cross-linked polystyrene to reduce cavitation and stabilize thin walls; filler must stay suspended while molten and burn out cleanly (Blayson, f).
+
+![[Wax melting ranges.svg|700]]
+*Maker softening or melting figures from the sources above (f)/(s); °F converted to °C. Blue bars show ranges, orange dots single softening points.*
 
 ## How it works
 Wax is thermoplastic: it softens with heat and stiffens on cooling without losing water, so it does not shrink by drying like water clay. It does contract on cooling, unevenly across phase changes, which is why pattern waxes are formulated for defined, low shrinkage (Blayson, f; [Morsa MOR-CAST brochure](https://morsa-wax.com/files/morsa-casting-wax/Products/Morsa_Mor_Cast_Brosch%C3%BCre_compressed.pdf), f, 2027-01-01). Paraffin sets viscosity and melting behavior, microcrystalline controls hardness, flow and strength, hard wax and resin raise surface hardness and reduce expansion/contraction, and polymers add toughness (Blayson, f). Adding petroleum jelly softens a melted wax; paraffin or rosin hardens it ([Rotblatt Sculpture: Wax, an overview](https://rotblattsculpture.com/Articles/waxanoverview.html), f).
@@ -52,6 +59,10 @@ Wax needs no sealer or release before pouring [[Silicone|silicone rubber]] over 
 
 ## Buying
 Durable priced points checked 2027-01-01: [Victory Brown Sculpting Wax, 1 lb bag](https://shop.sculpt.com/products/victory-brown-sculpting-wax) $15.00 (also 10.5 lb slab and 66 lb case), shipping calculated at checkout (unknown; est), $16.32 with 8.81% tax before shipping (f). [Victory Brown Casting Wax, 1 lb block](https://shop.sculpt.com/products/victory-brown-casting-wax) $16.00/lb, shipping at checkout (unknown; est), $17.41 with tax; 1 lb block was backordered when checked (f). [Ferris File-A-Wax 1 lb carving bars](https://www.ottofrei.com/products/ferris-file-a-wax-carving-wax-bars-1lb-5-3-4x3-1-2x1-3-8) $19.00 (Blue, Purple, Green) to $32.15 (Gold), shipping not stated, $20.67-$34.98 with tax before shipping (f). Larger slabs beat 1 lb blocks on price per pound if you use them steadily (inf).
+
+Prices tracked on [[Master sheet]].
+
+![[Prices.base#Clay and wax]]
 
 ## Sources
 ✓ = opened and read **2027-01-01** (f); (s) = snippet or abstract only; (inf) = inference, not studio-tested here.

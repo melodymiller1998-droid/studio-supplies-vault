@@ -86,6 +86,8 @@ Dry → repair → sand → dust off → seal → color → protect → wax. Tes
 Reynolds in Denver sells bronze powder too, but one pound comes to about $69 against $39 by mail.
 
 **Dated price points (catalog, f):**
+- [Paste wax, 1 lb, Varathane](https://www.homedepot.com/p/Varathane-1-lb-Paste-Finishing-Wax-339837/305626725), $17.98, **$19.56 landed** (pickup; catalog date not recorded, f).
+- [Bronze powder, 1 lb (Reynolds Advanced Materials)](https://www.reynoldsam.com), $62.96, **$68.50 landed** (pickup; catalog date not recorded, f).
 - [Acrylic concrete sealer, 1 gal](https://www.homedepot.com/p/Quikrete-5-lb-Acrylic-Concrete-Cure-and-Sealer-873002/203604218), $24.97, **$27.17 landed** (pickup; 2026-12-27, f).
 - [Clear shellac, 1 qt](https://www.homedepot.com/p/Zinsser-1-qt-Clear-Shellac-Traditional-Interior-Finish-and-Sealer-00304H/100203332), $31.98, **$34.80 landed** (pickup; 2026-12-27, f).
 - [Clear shellac, 1 qt](https://zoro.com/zinsser-1-qt-clear-bulls-eye-3lb-shellac-304/i/G7778656), $24.79 + $10.00 est shipping, **$36.97 landed** (2026-12-29, f).

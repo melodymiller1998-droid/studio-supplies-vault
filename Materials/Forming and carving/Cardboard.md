@@ -12,6 +12,9 @@ tags:
 
 "Cardboard" is a lay term for heavy paper-based board, from solid paperboard to corrugated fiberboard; the packaging industry uses the specific names. `(f)` — [Wikipedia: Cardboard](https://en.wikipedia.org/wiki/Cardboard), [Wikipedia: Paperboard](https://en.wikipedia.org/wiki/Paperboard)
 
+![[Corrugated flutes B C E F.jpg|420]]
+*B, C, E and F flute corrugated board in cross-section. Photo: [Pjetter / Londenp](https://commons.wikimedia.org/wiki/File:Corrugated_board_B_C_E_and_F_flute.JPG), CC BY-SA 3.0.*
+
 ## What cardboard is
 
 - **Paperboard** is thick paper, usually over 0.30 mm (12 points) or 250 g/m², single- or multi-ply. **Chipboard** is a low-grade recycled paperboard; paperboard is also used for sculpture. `(f)` — [Wikipedia: Paperboard](https://en.wikipedia.org/wiki/Paperboard)
@@ -37,6 +40,9 @@ Constructions: [C MIC Packaging](https://cmicpackaging.com/what-is-corrugated-ca
 | F | 125 ± 4 | 1/32 in (0.8 mm) | Very fine, smooth face |
 
 Numbers and "C is most common" from [Wikipedia: Corrugated fiberboard](https://en.wikipedia.org/wiki/Corrugated_fiberboard); character from [C MIC Packaging](https://cmicpackaging.com/what-is-corrugated-cardboard-complete-guide/) and [International Paper](https://www.internationalpaper.com/resources/packaging/blog/what-corrugated-packaging) (2026-09-21) `(f)`. Letters follow invention order, not size; counting flutes per foot is more reliable than measuring thickness. `(f)`
+
+![[Cardboard flute comparison.svg|700]]
+*Nominal flute counts and thickness from [Wikipedia: Corrugated fiberboard](https://en.wikipedia.org/wiki/Corrugated_fiberboard) `(f)`, read 2027-01-01.*
 
 ## Uses in the studio
 
@@ -95,7 +101,11 @@ Historic 18th–19th century panels used linseed oil, varnish and low heat to ma
 
 **Free first (inf):** ask grocery, liquor, appliance and bike shops or offices for clean, dry boxes; flatten for storage. Reject damp, moldy, greasy or waxy board, and strip tape and staples. `(f)` Art of Education; `(inf)` inspection
 
-**Buy (inf):** clean moving boxes or sheets from home centers, chipboard and corrugated sheets from art suppliers, and paperboard tubes from building suppliers. Pick by job: C-flute boxes for general structure, E/F for small neat parts and smooth faces, single-face for curves, double-wall for bases, solid chipboard for plates and backing, tubes for columns. No prices are quoted here.
+**Buy:** clean moving boxes or sheets from home centers, chipboard and corrugated sheets from art suppliers, and paperboard tubes from building suppliers. Pick by job: C-flute boxes for general structure, E/F for small neat parts and smooth faces, single-face for curves, double-wall for bases, solid chipboard for plates and backing, tubes for columns. `(inf)`
+
+**Dated price points (checked 2027-01-02):** [Wholesale Sock Deals: 25 kraft C-flute sheets, 32 × 40 in](https://wholesalesockdeals.com/25-wholesale-32-x-40-kraft-corrugated-sheet-c-flute/p-4017036.asp) $90.00 per case ($3.60/sheet), shipping not quoted (est), **$97.93 with 8.81% tax before shipping** `(f)`; [Blick Corrugated Cardboard, 30 × 40 in](https://www.dickblick.com/products/blick-corrugated-cardboard) $2.73–$5.04 per sheet `(s)`, with a $3.00 per-order handling charge for sheets over 18 × 24 in in quantities under 10 `(f, [item page](https://www.dickblick.com/items/utrecht-corrugated-cardboard-30-x-40))`; [Utrecht Kraft Chipboard, 30 × 40 × 0.04 in](https://www.dickblick.com/items/utrecht-chipboard-kraft-30-x-40-x-004) $2.04–$9.51 across sizes `(s)` plus the same handling fee `(f)`; [Home Depot 16 × 10 × 12 in moving boxes, 40-pack](https://www.homedepot.com/p/The-Home-Depot-16-in-L-x-10-in-W-x-12-in-D-Heavy-Duty-Small-Moving-Shipping-and-Packing-Box-with-Handles-40-Pack-HDSMBOX40/316802657) $111.20 ($2.78/box) `(s)`, **$121.00 with tax** before any delivery charge, local pickup avoids freight. Free boxes still win for practice work `(inf)`.
+
+Prices tracked on [[Master sheet]].
 
 **Related:** [[Paper clay and paper mache]] · [[Clay and wax]] · [[Steel and armatures]] · [[Gesso and grounds]] · [[Paint]] · [[Safety]]
 
@@ -103,4 +113,5 @@ Historic 18th–19th century panels used linseed oil, varnish and low heat to ma
 
 All opened and read **2027-01-01** `(f)`: [Wikipedia: Cardboard](https://en.wikipedia.org/wiki/Cardboard) · [Wikipedia: Paperboard](https://en.wikipedia.org/wiki/Paperboard) · [Wikipedia: Corrugated fiberboard](https://en.wikipedia.org/wiki/Corrugated_fiberboard) · [Wikipedia: Cardboard modeling](https://en.wikipedia.org/wiki/Cardboard_modeling) · [Wikipedia: Papier-mâché](https://en.wikipedia.org/wiki/Papier-m%C3%A2ch%C3%A9) · [Wikipedia: Collagraphy](https://en.wikipedia.org/wiki/Collagraphy) · [Wikipedia: Acid-free paper](https://en.wikipedia.org/wiki/Acid-free_paper) · [Wikipedia: Polyvinyl acetate](https://en.wikipedia.org/wiki/Polyvinyl_acetate) · [Wikipedia: Shellac](https://en.wikipedia.org/wiki/Shellac) · [Wikipedia: Epoxy](https://en.wikipedia.org/wiki/Epoxy) · [C MIC Packaging](https://cmicpackaging.com/what-is-corrugated-cardboard-complete-guide/) · [International Paper](https://www.internationalpaper.com/resources/packaging/blog/what-corrugated-packaging) (2026-09-21) · [Art of Education: 12 uses](https://theartofeducation.edu/2021/12/dec-an-art-teachers-love-letter-to-cardboard-12-uses-for-cardboard/). Studio methods are marked `(inf)`; test on scrap first.
 
+Price checks read **2027-01-02**: (f) [Wholesale Sock Deals C-flute sheets](https://wholesalesockdeals.com/25-wholesale-32-x-40-kraft-corrugated-sheet-c-flute/p-4017036.asp) · [Blick 30 × 40 in corrugated](https://www.dickblick.com/items/utrecht-corrugated-cardboard-30-x-40) · [Utrecht chipboard](https://www.dickblick.com/items/utrecht-chipboard-kraft-30-x-40-x-004); (s) [Blick Corrugated Cardboard range](https://www.dickblick.com/products/blick-corrugated-cardboard) · [Home Depot 40-pack moving boxes](https://www.homedepot.com/p/The-Home-Depot-16-in-L-x-10-in-W-x-12-in-D-Heavy-Duty-Small-Moving-Shipping-and-Packing-Box-with-Handles-40-Pack-HDSMBOX40/316802657).
 ## Notes

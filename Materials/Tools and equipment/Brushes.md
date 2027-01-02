@@ -10,6 +10,9 @@ tags:
 ---
 **For most studio work, buy cheap chip and foam brushes by the box, three or four mid-priced fine brushes, and one hake plus one glaze brush if you paint plaster or slip.** (inf, general practice) Match the brush to the job in [[Paint]], [[Gesso and grounds]] and [[Finishes]]; individual product entries belong in the catalog, not in this page.
 
+![[Artist paint brushes.jpg|420]]
+*Assorted artist brushes showing point, belly, ferrule and handle shapes. Photo: [Swathysuren](https://commons.wikimedia.org/wiki/File:Painting_brushes.jpg), CC BY-SA 4.0.*
+
 ## How it works
 
 Princeton's anatomy guide describes a quality brush as largely hand-built: hair is hand-cupped to shape, up to 25% sits inside the ferrule, the hair is glued and the ferrule crimped, and handles are varnished hardwood. (f, [Princeton anatomy](https://www.princetonbrush.com/about/brush-anatomy), 2027-01-01)
@@ -20,6 +23,9 @@ Princeton's anatomy guide describes a quality brush as largely hand-built: hair 
 | **Ferrule** | Joins head to handle and holds the hair | Usually nickel-plated brass to resist corrosion and splitting; glued and crimped. A loose ferrule or weak glue sheds hairs. (f, Princeton anatomy) |
 | **Handle** | Balance and reach | Varnished hardwood is standard. Short handles, about 5-6 in, suit table work and watercolor; long handles, about 9 in, suit easel oil and acrylic. Cheap handles can be rough or out of balance. (f, Princeton anatomy) |
 | **Size / shape** | Sets mark width and control | Princeton's rule of thumb: under size 4 for detail, 4-6 for small areas, above 6 for broad areas. (f, Princeton anatomy) |
+
+![[Brush anatomy.svg|700]]
+*Anatomy, handle lengths and size guide from [Princeton Brush](https://www.princetonbrush.com/about/brush-anatomy) (f, read 2027-01-01); drawing proportions illustrative (inf).*
 
 ## Cheap vs expensive: what the money buys
 
@@ -93,9 +99,16 @@ Patina and sealer choices belong in [[Finishes]]; release agents for brush-on mo
 ## Buying and safety
 
 - **Shop local first:** Meininger is a Denver pickup supplier, so pickup shipping is $0; online orders ship free over $300 before tax, under 40 lb and 32 x 35 in, otherwise shipping is not quoted here. Call to check stock. (f, [Meininger shipping](https://www.meininger.com/shipping/), 2027-01-01) Freight estimates elsewhere are per order: Douglas & Sturgess $20 minimum and $12 (est), Sheffield free shipping on qualifying items over $89 and $10 (est), Sculpture Supply in Canada and $20 (est), Webstaurant $12 (est). (f supplier policies, 2027-01-01; freight est) Combine items to spread freight; $0.30 per round-trip mile driving is not included. (est)
+- **Prices tracked on [[Master sheet]].**
+
+![[Prices.base#Tools and equipment]]
 - **Individual products and sets** go through tools/studio into the catalog with snapshots, so prices stay maintainable. See [[Prices and shipping]] for landed totals and [[Suppliers around Denver]] for pickup options.
 - **Safety:** mineral spirits and solvent cleaners need ventilation and nitrile gloves; dry oily rags flat outside or in a sealed metal can. Wear goggles and gloves with acid and wire brushes, and keep studio brushes out of kitchens and off food. See [[Safety]].
 
 **Related:** [[Tools and equipment]] · [[Hand tools for sculptors]] · [[Power tools and studio equipment]] · [[Paint]] · [[Finishes]] · [[Gesso and grounds]] · [[Silicone]]
+
+## Sources
+
+All opened and read **2027-01-01 (f)** unless marked (s): [Princeton Brush anatomy](https://www.princetonbrush.com/about/brush-anatomy) · [About Hair](https://www.princetonbrush.com/about/brush-anatomy/about-hair) · [Choose Your Brush](https://www.princetonbrush.com/about/brush-anatomy/choose-your-brush) · [Brush Care and Cleaning](https://www.princetonbrush.com/about/brush-anatomy/brush-care-and-cleaning) · [Meininger shipping](https://www.meininger.com/shipping/) · [Meininger chip brush](https://www.meininger.com/chip-brush/) · [Meininger foam](https://www.meininger.com/foam-poly-brush/) · [Meininger hake](https://www.meininger.com/sheep-hair-hake-brushes/) · [Meininger Heritage](https://www.meininger.com/princeton-heritage-professional-4-brush-set/) · [Meininger Aqua Elite](https://www.meininger.com/princeton-aqua-elite-professional-4-brush-box-set/) · [Meininger Black Velvet](https://www.meininger.com/black-velvet-watercolor-round-7-brush-set/) · [Meininger Princeton Select Artiste](https://www.meininger.com/princeton-select-artiste-mixed-media-3-brush-set-4-filbert-4-flat-shader-6-round-2/) · [Meininger Kuretake](https://www.meininger.com/kuretake-fude-brush-pen-no-22/) · [Douglas chip brush box](https://www.douglasandsturgess.com/products/1-brush-box-of-36) · [Sheffield Xiem glaze brush](https://sheffield-pottery.com/products/xiem-tools-short-cut-glaze-brush-1-high-quality-g-xt10286) · [Sculpture Supply Colour Shapers](https://www.sculpturesupply.com/products/colourshapers-taper-point) · [Webstaurant Carlisle pastry brush](https://www.webstaurantstore.com/carlisle-4040505-sparta-2-3-4w-silicone-bristle-pastry-basting-brush-with-hook/27140405.html) · [Wikipedia: Ink brush](https://en.wikipedia.org/wiki/Ink_brush). Studio use notes are marked (inf).
 
 ## Notes

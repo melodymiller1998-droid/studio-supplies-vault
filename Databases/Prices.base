@@ -795,3 +795,123 @@ views:
     sort:
       - property: formula.total
         direction: ASC
+  - type: table
+    name: "Additives"
+    filters:
+      and:
+        - 'lists.contains("Additives")'
+    groupBy:
+      property: group
+      direction: ASC
+    order:
+      - formula.product
+      - formula.total
+      - formula.each
+      - formula.per
+      - price
+      - shipping
+      - delivery
+      - supplier
+      - proof
+      - formula.age
+      - warning
+      - status
+    sort:
+      - property: formula.total
+        direction: ASC
+  - type: table
+    name: "Molds"
+    filters:
+      and:
+        - 'lists.contains("Molds")'
+    groupBy:
+      property: group
+      direction: ASC
+    order:
+      - formula.product
+      - formula.total
+      - formula.each
+      - formula.per
+      - price
+      - shipping
+      - delivery
+      - supplier
+      - proof
+      - formula.age
+      - warning
+      - status
+    sort:
+      - property: formula.total
+        direction: ASC
+  - type: table
+    name: "Forming and carving"
+    filters:
+      and:
+        - 'lists.contains("Forming and carving")'
+    groupBy:
+      property: group
+      direction: ASC
+    order:
+      - formula.product
+      - formula.total
+      - formula.each
+      - formula.per
+      - price
+      - shipping
+      - delivery
+      - supplier
+      - proof
+      - formula.age
+      - warning
+      - status
+    sort:
+      - property: formula.total
+        direction: ASC
+  - type: table
+    name: "Binders"
+    filters:
+      and:
+        - 'lists.contains("Binders")'
+    groupBy:
+      property: group
+      direction: ASC
+    order:
+      - formula.product
+      - formula.total
+      - formula.each
+      - formula.per
+      - price
+      - shipping
+      - delivery
+      - supplier
+      - proof
+      - formula.age
+      - warning
+      - status
+    sort:
+      - property: formula.total
+        direction: ASC
+  - type: table
+    name: "Surface"
+    filters:
+      and:
+        - 'lists.contains("Surface")'
+    groupBy:
+      property: group
+      direction: ASC
+    order:
+      - formula.product
+      - formula.total
+      - formula.each
+      - formula.per
+      - price
+      - shipping
+      - delivery
+      - supplier
+      - proof
+      - formula.age
+      - warning
+      - status
+    sort:
+      - property: formula.total
+        direction: ASC
