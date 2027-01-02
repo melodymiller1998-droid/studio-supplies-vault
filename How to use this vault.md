@@ -64,7 +64,7 @@ A $30 bag can add $1 to a project and still cost $30 to start.
 - [[Quick tools]] sits in the right sidebar and works on whatever note is open. Send a note to a project as reading, add a material as a cost, use the shelf, or run a calculator. On a phone, use the **Quick tools** button.
 - After a pour, open [[My shelf]] and use **Take off what I used**. It marks an item low when under a fifth is left. Add a **Bought** date to be warned about old plaster, cement, acrylic or silicone.
 - To add a whole category, open [[Add many]]. Give it a store page, a pasted list or an idea, check the rows, then add them all.
-- For new features, write a note in the `Additions` folder.
+- For new features, write a note in the `Additions` folder. From the desktop: **Meta+Shift+N** (`hermes-idea`) adds a suggestion note in `Additions/Suggestions`; **Meta+Shift+L** (`hermes-project-link`) adds a link to a project page (a `[[note]]` to its `reading:` list, or a URL under `## Notes`).
 
 ## Your free agent
 A free online model you can give small jobs. It runs boxed in: it can't touch your files, and anything it writes for the vault waits in `Additions/Drafts`, marked unchecked. Open a terminal:

@@ -193,7 +193,9 @@ def cmd_undo(a):
     for r in rows:
         if r["run"] == run and not r["why"].startswith("undone"):
             p = VAULT / r["note"]
-            if p.exists() and str(props(p.read_text()).get(r["field"])) == str(float(r["new"])): edit(p, **{r["field"]: float(r["old"])}); n += 1
+            try: ok = p.exists() and str(props(p.read_text()).get(r["field"])) == str(float(r["new"]))
+            except (TypeError, ValueError): ok = False
+            if ok: edit(p, **{r["field"]: float(r["old"])}); n += 1
             r["why"] = "undone: " + r["why"]
     with HISTORY.open("w", newline="") as f: w = csv.DictWriter(f, rows[0].keys()); w.writeheader(); w.writerows(rows)
     print("Put back %d values from the run at %s." % (n, run))
@@ -668,6 +670,147 @@ def cmd_capture(a):
     print(json.dumps(out, ensure_ascii=False))
 
 # ---------- health check ----------
+# ---------- suggestions + project links ----------
+
+SUGGEST_DIR = VAULT / "Additions" / "Suggestions"
+SUGGEST_AREAS = ("Shelf", "Recipes", "Projects", "Ask", "Tests", "Other")
+PROJECTS_DIR = VAULT / "Projects"
+
+
+def _clean_title(t):
+    t = " ".join(str(t or "").split())
+    if not t: raise ValueError("Title is empty")
+    if "[[" in t or "]]" in t: raise ValueError("Title must not contain [[ or ]]")
+    if len(t) > 90: raise ValueError("Title is longer than 90 characters")
+    s = safe(t).strip(" .")
+    if not s: raise ValueError("Title has no usable characters")
+    return t, s
+
+
+def _obsidian_path(p):
+    return "obsidian://open?vault=Studio%20Supplies&file=" + urllib.parse.quote(p.relative_to(VAULT).as_posix())
+
+
+def cmd_suggest(a):
+    req = a.req; act = req.get("action")
+    if act not in ("preview", "save"):
+        print(json.dumps({"ok": False, "error": "action must be preview or save"})); return
+    try:
+        title, base = _clean_title(req.get("title"))
+    except ValueError as e:
+        print(json.dumps({"ok": False, "error": str(e)})); return
+    existing = SUGGEST_DIR / (base + ".md")
+    same = existing.relative_to(VAULT).as_posix() if existing.exists() else None
+    target = existing
+    if existing.exists():
+        n = 2
+        while True:
+            target = SUGGEST_DIR / ("%s (%d).md" % (base, n))
+            if not target.exists(): break
+            n += 1
+    rel = target.relative_to(VAULT).as_posix()
+    if act == "preview":
+        print(json.dumps({"ok": True, "path": rel, "exists": bool(same), "same_title": same})); return
+    text = str(req.get("text") or "").strip(); url = str(req.get("url") or "").strip()
+    area = str(req.get("area") or "").strip()
+    if area and area not in SUGGEST_AREAS:
+        print(json.dumps({"ok": False, "error": "area must be one of: " + ", ".join(SUGGEST_AREAS)})); return
+    if not text and not url:
+        print(json.dumps({"ok": False, "error": "text or url is required"})); return
+    fm = ["---", 'type: "suggestion"', "title: " + json.dumps(title, ensure_ascii=False)]
+    if area: fm.append("area: " + json.dumps(area, ensure_ascii=False))
+    fm += ['status: "New"', "added: " + TODAY, 'source: "Hermes desktop"', "---"]
+    body = text + ("\n\n" + url if url else "")
+    md = "\n".join(fm) + "\n" + body.rstrip() + "\n"
+    why = fvault.unsafe(md)
+    if why:
+        print(json.dumps({"ok": False, "error": "unsafe content: %s" % why})); return
+    save(target, md)
+    log_change("suggestion " + dt.datetime.now().isoformat(timespec="seconds"), target, "suggestion", "", rel, "new suggestion")
+    print(json.dumps({"ok": True, "path": rel, "created": True, "obsidian": _obsidian_path(target)}))
+
+
+def cmd_projects(a):
+    out = []
+    for p in sorted(PROJECTS_DIR.glob("*.md")):
+        try: d = props(p.read_text())
+        except Exception: continue
+        if d.get("type") == "project":
+            out.append({"path": p.relative_to(VAULT).as_posix(), "stage": str(d.get("stage") or ""), "title": p.stem})
+    print(json.dumps({"ok": True, "projects": out}))
+
+
+def cmd_project_link(a):
+    req = a.req; act = req.get("action")
+    if act not in ("preview", "save"):
+        print(json.dumps({"ok": False, "error": "action must be preview or save"})); return
+    kind = str(req.get("kind") or "")
+    if kind not in ("note", "url"):
+        print(json.dumps({"ok": False, "error": "kind must be note or url"})); return
+    rel = str(req.get("project") or "").strip().lstrip("/")
+    if not (rel.startswith("Projects/") and rel.endswith(".md") and "/" not in rel[len("Projects/"):]):
+        print(json.dumps({"ok": False, "error": "project must be a note under Projects/<name>.md (not Sheets)"})); return
+    p = VAULT / rel
+    if not p.exists():
+        print(json.dumps({"ok": False, "error": "project note not found: " + rel})); return
+    text = p.read_text(); d = props(text)
+    if d.get("type") != "project":
+        print(json.dumps({"ok": False, "error": "not a project note (type: project)"})); return
+    lines = text.split("\n")
+    if not lines or lines[0].strip() != "---":
+        print(json.dumps({"ok": False, "error": "frontmatter is missing"})); return
+    if kind == "note":
+        tgt = str(req.get("target") or "").strip()
+        mm = re.fullmatch(r"\[\[([^\[\]]+)\]\]", tgt)
+        if not mm:
+            print(json.dumps({"ok": False, "error": "target must look like [[Note]]"})); return
+        wiki = "[[%s]]" % mm.group(1)
+        end = None
+        for i in range(1, len(lines)):
+            if lines[i].strip() == "---": end = i; break
+        if end is None:
+            print(json.dumps({"ok": False, "error": "frontmatter end missing"})); return
+        ri = None
+        for i in range(1, end):
+            if lines[i].startswith("reading:"): ri = i; break
+        if ri is None:
+            print(json.dumps({"ok": False, "error": "this project has no reading: list — not inventing one"})); return
+        if lines[ri].split(":", 1)[1].strip():
+            print(json.dumps({"ok": False, "error": "reading: is not a block list; edit it by hand"})); return
+        j = ri + 1; items = []
+        while j < end and re.match(r"^[ \t]+- ", lines[j]):
+            items.append(lines[j]); j += 1
+        if any(wiki in it for it in items):
+            print(json.dumps({"ok": True, "project": rel, "kind": "note", "already": True, "line": None, "heading": "reading"})); return
+        indent = "  "
+        if items:
+            m = re.match(r"^([ \t]+)", items[0])
+            if m: indent = m.group(1)
+        newline = "%s- %s" % (indent, json.dumps(wiki, ensure_ascii=False))
+        new_text = "\n".join(lines[:j] + [newline] + lines[j:])
+        heading = "reading"
+    else:
+        tgt = str(req.get("target") or "").strip()
+        if not re.match(r"^https?://\S+$", tgt):
+            print(json.dumps({"ok": False, "error": "target must be an http(s) URL"})); return
+        label = str(req.get("label") or "").strip().replace("[", "(").replace("]", ")").replace("\n", " ") or tgt
+        if any(("](%s)" % tgt) in l for l in lines):
+            print(json.dumps({"ok": True, "project": rel, "kind": "url", "already": True, "line": None, "heading": "## Notes"})); return
+        if not any(l.strip() == "## Notes" for l in lines):
+            print(json.dumps({"ok": False, "error": "no '## Notes' section in this project note"})); return
+        newline = "- [%s](%s), added %s" % (label, tgt, TODAY)
+        body = lines[:]
+        if body and body[-1] == "": body = body[:-1]
+        if body and body[-1].strip() != "": body.append("")
+        new_text = "\n".join(body + [newline]) + "\n"
+        heading = "## Notes"
+    if act == "preview":
+        print(json.dumps({"ok": True, "project": rel, "kind": kind, "already": False, "line": newline, "heading": heading})); return
+    save(p, new_text)
+    log_change("project-link " + dt.datetime.now().isoformat(timespec="seconds"), p, "project-link", "", newline.strip()[:80], "added link")
+    print(json.dumps({"ok": True, "project": rel, "kind": kind, "saved": True, "line": newline, "path": rel, "obsidian": _obsidian_path(p)}))
+
+
 def cmd_check(a):
     files, bad = {}, []
     for f in VAULT.rglob("*"):
@@ -708,6 +851,8 @@ if __name__ == "__main__":
     x = sp.add_parser("add"); [x.add_argument("--" + k, required=k in ("item", "category")) for k in ("item", "category", "group", "unit", "supplier", "link")]; x.add_argument("--price", type=float, required=True); x.add_argument("--shipping", type=float, default=None); x.add_argument("--qty", type=float); x.add_argument("--pickup", action="store_true")
     x = sp.add_parser("scan"); x.add_argument("url"); [x.add_argument("--" + k) for k in ("category", "group", "supplier", "size", "only", "label", "unit")]; x.add_argument("--shipping", type=float, default=None); x.add_argument("--qty", type=float); x.add_argument("--pickup", action="store_true")
     sp.add_parser("capture")
+    for k in ("suggest", "project-link"): sp.add_parser(k).add_argument("--req", default=None)
+    sp.add_parser("projects")
     x = sp.add_parser("draft"); x.add_argument("title"); x.add_argument("--out", required=True); x.add_argument("--outline", required=True); x.add_argument("--sources", nargs="*"); x.add_argument("--local", action="store_true")
     for k, n in (("sheets", 3), ("research", 1)): sp.add_parser(k).add_argument("--limit", type=int, default=n)
     for k in ("check", "undo", "daily"): sp.add_parser(k)
@@ -719,6 +864,15 @@ if __name__ == "__main__":
         if not isinstance(req, dict):
             print(json.dumps({"ok": False, "error": "Capture input must be a JSON object"})); raise SystemExit(0)
         a.req = req
+    elif a.c in ("suggest", "project-link"):
+        raw = getattr(a, "req", None)
+        if raw is None: raw = sys.stdin.read()
+        try: req = json.loads(raw or "{}")
+        except ValueError as e:
+            print(json.dumps({"ok": False, "error": "Bad JSON: %s" % e})); raise SystemExit(0)
+        if not isinstance(req, dict):
+            print(json.dumps({"ok": False, "error": "Input must be a JSON object"})); raise SystemExit(0)
+        a.req = req
     skip_lock = a.c == "capture" and req.get("action") in ("preview", "save")
     lock = None
     if not skip_lock:
@@ -727,12 +881,12 @@ if __name__ == "__main__":
         try: fcntl.flock(lock, fcntl.LOCK_EX | fcntl.LOCK_NB)
         except OSError:
             lock.close()
-            if a.c == "capture":
+            if a.c in ("capture", "suggest", "project-link"):
                 print(json.dumps({"ok": False, "error": "Another studio job is running. Try again in a minute."})); raise SystemExit(0)
             raise SystemExit("Another studio job is running. Try again in a minute.")
-    try: globals()["cmd_" + a.c](a)
+    try: globals()["cmd_" + a.c.replace("-", "_")](a)
     except (RuntimeError, ValueError) as e:
-        if a.c == "capture": print(json.dumps({"ok": False, "error": str(e)[:300]}))
+        if a.c in ("capture", "suggest", "project-link"): print(json.dumps({"ok": False, "error": str(e)[:300]}))
         else: raise SystemExit("studio: " + str(e)[:300])
     finally:
         if lock: lock.close()
