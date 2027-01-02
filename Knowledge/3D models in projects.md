@@ -1,11 +1,13 @@
 ---
 type: guide
-updated: 2027-01-01
+updated: 2027-01-02
 tags:
   - guide
   - knowledge
 ---
 **Short version:** the "Embed 3D" plugin (v1.2.2, `.obsidian/plugins/3d_embeds`) shows model files in a note from a `3D` fenced block. Keep the editable OpenSCAD source beside the exported mesh, check that the mesh is watertight and in millimetres, and link both from the project page. See the working demo in [[Test project]].
+
+**Related:** [[3D model tools]] · [[Mold block designer]] · [[3D printing for sculpture]] · [[Molds and releases]]
 
 ## Supported formats
 
@@ -56,4 +58,4 @@ On this machine `openscad` was not on PATH on 2027-01-01 (it is available in `ca
 | Intended fabrication | Printed master (printer, material, layer height), silicone block/brush-on mold, plaster or cement cast, CNC/foam, or direct 3D print |
 | Detail and finish | Minimum feature size, surface texture, tolerances for post-sanding |
 
-Add the checked mesh, its `.scad` source and the `3D` embed to the project page ([[Project costs]] lists project pages), then record the measured dimensions and volume in the same section so the numbers can be verified later.
+Add the checked mesh, its `.scad` source and the `3D` embed to the project page ([[Project costs]] lists project pages), then record the measured dimensions and volume in the same section so the numbers can be verified later. For the planned dimension-to-OpenSCAD calculator and export workflow, see [[3D model tools]].

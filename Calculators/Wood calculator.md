@@ -1,8 +1,8 @@
 ---
 type: calculator
 solves: Board feet, waste, packs and landed wood cost
-dataset: Home Depot (framing / softwood)
-item: SPF / whitewood 2×4×8 stud
+dataset: Woodworkers Source (premium hardwood)
+item: 4/4 Basswood pack, 2 boards, 4×36 in
 thickness_in: 2
 width_in: 4
 length_ft: 8
