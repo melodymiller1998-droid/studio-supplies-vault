@@ -1,9 +1,12 @@
 ---
 type: guide
-updated: 2027-01-01
+updated: 2027-01-02
 tags: [safety]
 ---
 **The basics:** P100 respirator, splash goggles, nitrile gloves, and clean up wet. They cover most of this guide, but not everything.
+
+![[P100 OV respirator.jpg|420]]
+*Reusable half-face respirator with 3M 60921 organic-vapor/P100 cartridges. *Photo: [Jcallah](https://commons.wikimedia.org/wiki/File%3AP100_ovm_respirator.jpg), CC BY-SA 4.0.**
 
 > [!danger] Never
 > - Cast plaster around a hand, foot or any body part. It can cause deep burns; [USG's SDS](https://www.usg.com/content/dam/USG_Marketing_Communications/united_states/sds/usg-pottery-plaster-regular-sds-en-52000000002.pdf) warns of burns needing surgery and even amputation. Use skin-safe [[Alginate and lifecasting|alginate]] or Body Double silicone instead.
@@ -35,6 +38,9 @@ Sources read **2027-01-01** (f) unless marked (s).
 - **Choose by contaminant, not by mask style.** NIOSH particulate filters under 42 CFR 84 are rated N (not oil-resistant), R (oil-resistant for one shift) or P (strongly oil-resistant), at 95% (95) or 99.97% (100, equivalent to HEPA); P100 filters are magenta ([OSHA 1910.134](https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.134), f; [42 CFR 84 Subpart K](https://www.ecfr.gov/current/title-42/chapter-I/subchapter-G/part-84/subpart-K), s). For gypsum, cement, clay and stone dust, use wet methods first and a P100 when dust remains. Oil aerosols such as some mold-release sprays need **P**, not N (42 CFR 84, s).
 - **Cartridge colors** (check the NIOSH approval label on your own cartridge; never remove it — [OSHA 1910.134(j)](https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.134), f): organic vapor = black; acid gas = white; ammonia = bright green; organic vapor + acid gas = yellow; P100 = magenta; organic vapor + P100 = black and magenta ([CDPR/NIOSH color chart](https://www.cdpr.ca.gov/wp-content/uploads/2024/08/niosh_approved_respirator_cartridges.pdf), f).
 
+![[respirator-cartridge-colors.svg|760]]
+*NIOSH cartridge color codes (CDPR/NIOSH chart) and OSHA assigned protection factors, read 2027-01-01 `(f)`.*
+
 | Studio job | Respiratory protection | Why |
 |---|---|---|
 | Gypsum, cement, clay, stone, sanding | Wet method or local exhaust first; P100 particulate (fitted half mask or N95/P100 filtering facepiece) | Dust, including respirable silica |
@@ -65,6 +71,17 @@ Get hands-on instruction before welding anything you care about; process choice 
 - **Ventilation and fumes:** keep the extractor or hood close to the plume and draw fumes away from your face, never across your breathing zone; outdoor work is not automatically adequate ([OSHA welding fact sheet](https://www.osha.gov/sites/default/files/publications/OSHA_FS-3647_Welding.pdf), f). Fume order, most to least: FCAW, SMAW, GMAW, GTAW (same source, f). Stainless fume contains hexavalent chromium, a carcinogen, and welding fume includes metal oxides such as manganese ([OSHA hexavalent chromium](https://www.osha.gov/hexavalent-chromium), [NIOSH](https://www.cdc.gov/niosh/topics/welding/), f). A P100 stops particles, **not** gases or ozone: use local exhaust first, then the right cartridge or supplied air ([Miller garage safety](https://www.millerwelds.com/en-us/resources/knowledge-hub/welding-safety/the-garage-guys-guide-to-welding-welding-safely-in-the-home-shop), f; inf).
 - **Shop setup:** do not weld in damp or wet conditions; make a clean bare-metal work-clamp connection. Chain gas cylinders upright to a fixed support or cart, cap when moving or storing, and check hoses with soapy water ([Miller garage safety](https://www.millerwelds.com/en-us/resources/knowledge-hub/welding-safety/the-garage-guys-guide-to-welding-welding-safely-in-the-home-shop), f).
 
+## Buying
+Buy PPE new; used masks, cartridges and seals are not a bargain `(inf)`. Start with a NIOSH-certified P100/OV half mask, sealed goggles, nitrile gloves and hearing protection.
+
+**Dated price points (catalog, f):**
+- [Clear safety glasses](https://www.harborfreight.com/safety-glasses-clear-99762.html), $2.99, **$3.25 landed** (pickup; 2026-12-27, f).
+- [N95 dust masks, 20](https://www.homedepot.com/p/3M-Particulate-Respirator-8200-07023-AAD-N95-20-EA-Box-7000052787/338322760), $22.46, **$24.44 landed** (pickup; 2026-12-27, f).
+- [P100 respirator with organic vapor cartridges](https://www.homedepot.com/p/3M-OV-P100-Odor-Particulate-Multipurpose-Reusable-Respirator-1-Facepiece-and-1-pair-of-60921-Cartridge-Filter-65021HA1-C/202080143), $42.97, **$46.76 landed** (pickup; 2026-12-27, f).
+- [Spare P100 cartridges, 1 pair](https://www.homedepot.com/p/3M-OV-P100-Replacement-Cartridges-for-Household-Multi-Purpose-Reusable-Respirator-1-Pair-60921HB1-A/205138958), $24.51, **$26.67 landed** (pickup; 2026-12-27, f).
+
+Note: the $24.99 Harbor Freight P95 dual-cartridge respirator is P95, **not** P100, so it is not the choice for respirable silica. Prices tracked on [[Master sheet]].
+
 ## First aid
 - **Eyes:** rinse with clean running water at once for at least 15 minutes, and get medical care. Never use vinegar.
 - **Cement on skin:** wash early. It burns before it hurts.
@@ -72,3 +89,8 @@ Get hands-on instruction before welding anything you care about; process choice 
 
 ## Cleanup
 Never rinse plaster or cement down a drain: it sets in the pipes. Let the bucket settle, pour off the clear water, and bin the solids. Keep studio tools out of the kitchen. None of these materials is food-safe.
+
+## Sources
+- Respirators and fit: [OSHA 1910.134](https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.134), [OSHA change schedules eTool](https://www.osha.gov/etools/respiratory-protection/change-schedules), [NIOSH Science Bulletin](https://www.cdc.gov/niosh/bulletin/2018/vday-respirator.html), [CDPR/NIOSH cartridge color chart](https://www.cdpr.ca.gov/wp-content/uploads/2024/08/niosh_approved_respirator_cartridges.pdf), read 2027-01-01 `(f)`; [42 CFR 84 Subpart K](https://www.ecfr.gov/current/title-42/chapter-I/subchapter-G/part-84/subpart-K) and [NIOSH Guide 87-116](https://www.cdc.gov/niosh/media/pdfs/2026/07/87-116.pdf) `(s)`; [UNMC fit-testing guide](https://unmc.edu/publichealth/cscash/_documents/_resources/resources-respirator-fit-testing-guidebook.pdf) `(s)`.
+- Welding, dust and first aid: [OSHA 1910.133](https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.133), [1910.252](https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.252), [OSHA welding fact sheet](https://www.osha.gov/sites/default/files/publications/OSHA_FS-3647_Welding.pdf), [OSHA hexavalent chromium](https://www.osha.gov/hexavalent-chromium), [NIOSH welding](https://www.cdc.gov/niosh/topics/welding/), [OSHA Wood Dust](https://www.osha.gov/wood-dust), [Miller helmet guide](https://www.millerwelds.com/en-us/resources/knowledge-hub/welding-safety/selecting-the-right-welding-helmet-for-you) and [Miller garage safety](https://www.millerwelds.com/en-us/resources/knowledge-hub/welding-safety/the-garage-guys-guide-to-welding-welding-safely-in-the-home-shop), read 2027-01-01 `(f)`; [USG pottery plaster SDS](https://www.usg.com/content/dam/USG_Marketing_Communications/united_states/sds/usg-pottery-plaster-regular-sds-en-52000000002.pdf) `(f)`.
+- Prices: vault catalog pages checked 2026-12-27 to 2026-12-31 `(f)`; photo credit in [[Photo credits]]. `(f)`

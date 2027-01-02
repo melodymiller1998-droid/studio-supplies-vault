@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 430" width="760" height="430" role="img">
+<title>Organic retarders behave oppositely in different gypsum mortars</title>
+<rect width="760" height="430" fill="#ffffff"/>
+<text x="16.0" y="28.0" font-size="18" fill="#191919" font-family="Liberation Sans,Arial,sans-serif" font-weight="bold">Organic retarders behave oppositely in different gypsum mortars</text>
+<text x="16.0" y="50.0" font-size="13" fill="#666666" font-family="Liberation Sans,Arial,sans-serif">Initial setting time in minutes; 0.05% and 0.1% by gypsum mass (f).</text>
+<text x="16.0" y="76.0" font-size="14" fill="#191919" font-family="Liberation Sans,Arial,sans-serif" font-weight="bold">Clay-gypsum mortar (K-G)</text>
+<text x="410.0" y="76.0" font-size="14" fill="#191919" font-family="Liberation Sans,Arial,sans-serif" font-weight="bold">Air lime-gypsum mortar (CL-G)</text>
+<line x1="112" x2="112" y1="88" y2="296" stroke="#999999"/>
+<text x="102.0" y="106.0" font-size="12.5" fill="#191919" font-family="Liberation Sans,Arial,sans-serif" text-anchor="end">none</text>
+<path d="M112.0,92.0 h36.0 a4,4 0 0 1 4,4 v6.0 a4,4 0 0 1 -4,4 h-36.0 z" fill="#257de0"/>
+<text x="158.0" y="106.0" font-size="12.5" fill="#191919" font-family="Liberation Sans,Arial,sans-serif">10 min</text>
+<text x="102.0" y="146.0" font-size="12.5" fill="#191919" font-family="Liberation Sans,Arial,sans-serif" text-anchor="end">+0.05% citric</text>
+<path d="M112.0,132.0 h68.4 a4,4 0 0 1 4,4 v6.0 a4,4 0 0 1 -4,4 h-68.4 z" fill="#e08a1e"/>
+<text x="190.4" y="146.0" font-size="12.5" fill="#191919" font-family="Liberation Sans,Arial,sans-serif">19 min</text>
+<text x="102.0" y="186.0" font-size="12.5" fill="#191919" font-family="Liberation Sans,Arial,sans-serif" text-anchor="end">+0.1% citric</text>
+<path d="M112.0,172.0 h190.8 a4,4 0 0 1 4,4 v6.0 a4,4 0 0 1 -4,4 h-190.8 z" fill="#e08a1e"/>
+<text x="312.8" y="186.0" font-size="12.5" fill="#191919" font-family="Liberation Sans,Arial,sans-serif">53 min</text>
+<text x="102.0" y="226.0" font-size="12.5" fill="#191919" font-family="Liberation Sans,Arial,sans-serif" text-anchor="end">+0.05% tartaric</text>
+<path d="M112.0,212.0 h28.8 a4,4 0 0 1 4,4 v6.0 a4,4 0 0 1 -4,4 h-28.8 z" fill="#2f9e6f"/>
+<text x="150.8" y="226.0" font-size="12.5" fill="#191919" font-family="Liberation Sans,Arial,sans-serif">8 min</text>
+<text x="102.0" y="266.0" font-size="12.5" fill="#191919" font-family="Liberation Sans,Arial,sans-serif" text-anchor="end">+0.1% tartaric</text>
+<path d="M112.0,252.0 h25.2 a4,4 0 0 1 4,4 v6.0 a4,4 0 0 1 -4,4 h-25.2 z" fill="#2f9e6f"/>
+<text x="147.2" y="266.0" font-size="12.5" fill="#191919" font-family="Liberation Sans,Arial,sans-serif">7 min</text>
+<line x1="480" x2="480" y1="88" y2="296" stroke="#999999"/>
+<text x="470.0" y="106.0" font-size="12.5" fill="#191919" font-family="Liberation Sans,Arial,sans-serif" text-anchor="end">none</text>
+<path d="M480.0,92.0 h43.2 a4,4 0 0 1 4,4 v6.0 a4,4 0 0 1 -4,4 h-43.2 z" fill="#257de0"/>
+<text x="533.2" y="106.0" font-size="12.5" fill="#191919" font-family="Liberation Sans,Arial,sans-serif">12 min</text>
+<text x="470.0" y="146.0" font-size="12.5" fill="#191919" font-family="Liberation Sans,Arial,sans-serif" text-anchor="end">+0.05% citric</text>
+<path d="M480.0,132.0 h36.0 a4,4 0 0 1 4,4 v6.0 a4,4 0 0 1 -4,4 h-36.0 z" fill="#e08a1e"/>
+<text x="526.0" y="146.0" font-size="12.5" fill="#191919" font-family="Liberation Sans,Arial,sans-serif">10 min</text>
+<text x="470.0" y="186.0" font-size="12.5" fill="#191919" font-family="Liberation Sans,Arial,sans-serif" text-anchor="end">+0.1% citric</text>
+<path d="M480.0,172.0 h28.8 a4,4 0 0 1 4,4 v6.0 a4,4 0 0 1 -4,4 h-28.8 z" fill="#e08a1e"/>
+<text x="518.8" y="186.0" font-size="12.5" fill="#191919" font-family="Liberation Sans,Arial,sans-serif">8 min</text>
+<text x="470.0" y="226.0" font-size="12.5" fill="#191919" font-family="Liberation Sans,Arial,sans-serif" text-anchor="end">+0.05% tartaric</text>
+<path d="M480.0,212.0 h144.0 a4,4 0 0 1 4,4 v6.0 a4,4 0 0 1 -4,4 h-144.0 z" fill="#2f9e6f"/>
+<text x="634.0" y="226.0" font-size="12.5" fill="#191919" font-family="Liberation Sans,Arial,sans-serif">40 min</text>
+<text x="470.0" y="266.0" font-size="12.5" fill="#191919" font-family="Liberation Sans,Arial,sans-serif" text-anchor="end">+0.1% tartaric</text>
+<path d="M480.0,252.0 h162.0 a4,4 0 0 1 4,4 v6.0 a4,4 0 0 1 -4,4 h-162.0 z" fill="#2f9e6f"/>
+<text x="652.0" y="266.0" font-size="12.5" fill="#191919" font-family="Liberation Sans,Arial,sans-serif">45 min</text>
+<text x="16.0" y="326.0" font-size="12" fill="#666666" font-family="Liberation Sans,Arial,sans-serif">Initial setting time (Vicat, EN 196-3). Same dose can retard or accelerate depending on mortar pH.</text>
+<text x="16.0" y="350.0" font-size="12" fill="#191919" font-family="Liberation Sans,Arial,sans-serif">Citric acid: 10 → 19 → 53 min in clay-gypsum, but 12 → 10 → 8 min in lime-gypsum.</text>
+<text x="16.0" y="372.0" font-size="12" fill="#191919" font-family="Liberation Sans,Arial,sans-serif">Tartaric acid: 10 → 8 → 7 min in clay-gypsum, but 12 → 40 → 45 min in lime-gypsum.</text>
+<text x="16.0" y="416.0" font-size="11.5" fill="#666666" font-family="Liberation Sans,Arial,sans-serif">Source: Rocha, Faria &amp; Lucas, Heliyon (2026), Table 4 (f), read 2027-01-01. Lab mortars, not pure casting plaster.</text>
+</svg>

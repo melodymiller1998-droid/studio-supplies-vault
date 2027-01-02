@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 360" width="760" height="360" role="img">
+<title>Carving wax melts far hotter than modeling wax</title>
+<rect width="760" height="360" fill="#ffffff"/>
+<text x="16.0" y="28.0" font-size="18" fill="#191919" font-family="Liberation Sans,Arial,sans-serif" font-weight="bold">Carving wax melts far hotter than modeling wax</text>
+<text x="16.0" y="50.0" font-size="13" fill="#666666" font-family="Liberation Sans,Arial,sans-serif">Maker softening or melt figures, °C (°F converted where the maker quotes °F) (f)/(s).</text>
+<line x1="235.0" x2="235.0" y1="64" y2="284" stroke="#dddddd"/>
+<text x="235.0" y="310.0" font-size="11.5" fill="#666666" font-family="Liberation Sans,Arial,sans-serif" text-anchor="middle">25 °C</text>
+<line x1="331.2" x2="331.2" y1="64" y2="284" stroke="#dddddd"/>
+<text x="331.2" y="310.0" font-size="11.5" fill="#666666" font-family="Liberation Sans,Arial,sans-serif" text-anchor="middle">50 °C</text>
+<line x1="427.5" x2="427.5" y1="64" y2="284" stroke="#dddddd"/>
+<text x="427.5" y="310.0" font-size="11.5" fill="#666666" font-family="Liberation Sans,Arial,sans-serif" text-anchor="middle">75 °C</text>
+<line x1="523.8" x2="523.8" y1="64" y2="284" stroke="#dddddd"/>
+<text x="523.8" y="310.0" font-size="11.5" fill="#666666" font-family="Liberation Sans,Arial,sans-serif" text-anchor="middle">100 °C</text>
+<line x1="620.0" x2="620.0" y1="64" y2="284" stroke="#dddddd"/>
+<text x="620.0" y="310.0" font-size="11.5" fill="#666666" font-family="Liberation Sans,Arial,sans-serif" text-anchor="middle">125 °C</text>
+<text x="427.5" y="330.0" font-size="11.5" fill="#666666" font-family="Liberation Sans,Arial,sans-serif" text-anchor="middle">Softening / melting temperature</text>
+<text x="225.0" y="81.0" font-size="12" fill="#191919" font-family="Liberation Sans,Arial,sans-serif" text-anchor="end">Paraffin</text>
+<rect x="261.9" y="71.0" width="130.9" height="12" rx="4" fill="#257de0"/>
+<text x="400.9" y="81.0" font-size="11" fill="#666666" font-family="Liberation Sans,Arial,sans-serif">32–66 °C (s)</text>
+<text x="225.0" y="107.0" font-size="12" fill="#191919" font-family="Liberation Sans,Arial,sans-serif" text-anchor="end">Beeswax (142–150 °F)</text>
+<rect x="374.0" y="97.0" width="17.3" height="12" rx="4" fill="#257de0"/>
+<text x="399.3" y="107.0" font-size="11" fill="#666666" font-family="Liberation Sans,Arial,sans-serif">61.1–65.6 °C (s)</text>
+<text x="225.0" y="133.0" font-size="12" fill="#191919" font-family="Liberation Sans,Arial,sans-serif" text-anchor="end">Barnes red hard moulding</text>
+<rect x="396.7" y="123.0" width="19.2" height="12" rx="4" fill="#257de0"/>
+<text x="423.9" y="133.0" font-size="11" fill="#666666" font-family="Liberation Sans,Arial,sans-serif">67–72 °C (f)</text>
+<text x="225.0" y="159.0" font-size="12" fill="#191919" font-family="Liberation Sans,Arial,sans-serif" text-anchor="end">Barnes brown microcrystalline</text>
+<rect x="400.6" y="149.0" width="19.2" height="12" rx="4" fill="#257de0"/>
+<text x="427.8" y="159.0" font-size="11" fill="#666666" font-family="Liberation Sans,Arial,sans-serif">68–73 °C (f)</text>
+<text x="225.0" y="185.0" font-size="12" fill="#191919" font-family="Liberation Sans,Arial,sans-serif" text-anchor="end">Morsa MOR-CAST drop melt</text>
+<rect x="404.4" y="175.0" width="30.8" height="12" rx="4" fill="#257de0"/>
+<text x="443.2" y="185.0" font-size="11" fill="#666666" font-family="Liberation Sans,Arial,sans-serif">69–77 °C (f)</text>
+<text x="225.0" y="211.0" font-size="12" fill="#191919" font-family="Liberation Sans,Arial,sans-serif" text-anchor="end">Victory Brown Casting (170 °F)</text>
+<circle cx="435.2" cy="207.0" r="6" fill="#e08a1e"/>
+<text x="447.2" y="211.0" font-size="11" fill="#666666" font-family="Liberation Sans,Arial,sans-serif">77 °C (f)</text>
+<text x="225.0" y="237.0" font-size="12" fill="#191919" font-family="Liberation Sans,Arial,sans-serif" text-anchor="end">Victory Brown, CSS (175 °F)</text>
+<circle cx="442.9" cy="233.0" r="6" fill="#e08a1e"/>
+<text x="454.9" y="237.0" font-size="11" fill="#666666" font-family="Liberation Sans,Arial,sans-serif">79 °C (f)</text>
+<text x="225.0" y="263.0" font-size="12" fill="#191919" font-family="Liberation Sans,Arial,sans-serif" text-anchor="end">File-A-Wax (240–245 °F)</text>
+<rect x="583.8" y="253.0" width="10.4" height="12" rx="4" fill="#257de0"/>
+<text x="602.2" y="263.0" font-size="11" fill="#666666" font-family="Liberation Sans,Arial,sans-serif">115.6–118.3 °C (f)</text>
+<text x="16.0" y="346.0" font-size="11.5" fill="#666666" font-family="Liberation Sans,Arial,sans-serif">Sources: Barnes TDS, Freeman File-A-Wax TDS, Conservation Support Systems, Morsa, Compleat Sculptor, Blayson; read 2027-01-01.</text>
+</svg>

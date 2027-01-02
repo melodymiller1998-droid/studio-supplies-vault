@@ -5,7 +5,7 @@ role: Carve with hand tools
 outdoors: With upkeep
 hazard: Wood dust
 photo: "[[Basswood leaves.jpg]]"
-updated: 2027-01-01
+updated: 2027-01-02
 tags:
   - carving
 ---
@@ -44,6 +44,9 @@ Wood is a bundle of long tubes. It splits along them, cuts cleanly across them, 
 | EMC | Equilibrium moisture content with the surrounding air `(f)` | Whether stock is dry enough for its final room |
 
 Sources for the property tests: [Janka](https://www.wood-database.com/wood-articles/janka-hardness/), [Average Dried Weight](https://www.wood-database.com/wood-articles/average-dried-weight/), [MOE](https://www.wood-database.com/wood-articles/modulus-of-elasticity/), [MOR](https://www.wood-database.com/wood-articles/modulus-of-rupture/). `(f)`
+
+![[wood-shrinkage-and-density.svg|760]]
+*Green-to-oven-dry radial and tangential shrinkage plus dried weight, from The Wood Database species profiles, read 2027-01-02 `(f)`.*
 
 ## Species
 
@@ -143,6 +146,15 @@ Mechanical values below are at 12% moisture content from The Wood Database speci
 
 **Board-foot math:** 1 board foot = 144 cubic inches; thickness (in) × width (in) × length (in) ÷ 144, using nominal rough thickness. `(f)` — [Board Foot Calculator](https://www.woodworkerssource.com/how-to-calculate-board-feet/board-foot-calculator.html) For waste, pack rounding and landed cost with Home Depot or Woodworkers Source prices, use [[Wood calculator]].
 
+**More dated price points (from the catalog, f):**
+- [Basswood block, 4 x 4 x 12 in](https://heineckewood.com/block-wood), $15.00 + $12.00 est shipping, **$28.32 landed** (shipping est, f).
+- [Basswood block, 4 x 4 x 12 in](https://www.woodworkingshop.com/product/BAS4412/), $29.95 + $12.00 est shipping, **$44.59 landed** (2026-12-29, f).
+- [Boiled linseed oil, 1 qt](https://www.homedepot.com/p/Klean-Strip-1-qt-Boiled-Linseed-Oil-QLO45/202249497), $15.48, **$16.84 landed** (pickup; 2026-12-27, f).
+- [Boiled linseed oil, 1 qt](https://www.walmart.com/ip/Klean-Strip-Boiled-Linseed-Oil-Qt/914219990), $10.28, **$11.19 landed** (pickup, f).
+- [Flexcut beginner carving set](https://www.woodcraft.com/products/flexcut-beginners-craft-carver-set), $44.95 + $9.00 est shipping, **$57.91 landed** (2026-12-29, f).
+
+Prices tracked on [[Master sheet]].
+
 **Conservation:** some desirable woods are threatened or regulated. Check provenance and prefer reclaimed or documented plantation stock. Brazilian Rosewood is CITES Appendix I; Cocobolo (Critically Endangered), Honduran Mahogany (Endangered), African Padauk and Gaboon Ebony are CITES Appendix II; Wenge is IUCN Endangered and Koa is scarce. `(f)` — [Restricted and Endangered Wood Species](https://www.wood-database.com/wood-articles/restricted-and-endangered-wood-species/)
 
 Shopping: [[Wood list]] · [[Prices and shipping]] · [[Denver Tool Library]].
@@ -183,7 +195,8 @@ Shopping: [[Wood list]] · [[Prices and shipping]] · [[Denver Tool Library]].
 - Gluing, finishes, allergies and conservation: [Gluing Oily Tropical Hardwoods](https://www.wood-database.com/wood-articles/gluing-oily-tropical-hardwoods/) · [Wood Finishes](https://www.wood-database.com/wood-articles/wood-finishes-works/) · [Wood Allergies and Toxicity](https://www.wood-database.com/wood-articles/wood-allergies-and-toxicity/) · [Restricted and Endangered Wood Species](https://www.wood-database.com/wood-articles/restricted-and-endangered-wood-species/) `(f)`
 - Safety: [OSHA: Wood Dust](https://www.osha.gov/wood-dust) · [OSHA Woodworking eTool](https://www.osha.gov/etools/woodworking) `(f)`
 - Techniques: [Wikipedia: Joinery](https://en.wikipedia.org/wiki/Joinery) · [Wood Carving](https://en.wikipedia.org/wiki/Wood_carving) · [Woodturning](https://en.wikipedia.org/wiki/Woodturning) · [Sharpening](https://en.wikipedia.org/wiki/Sharpening) `(f)`
-- Price: [Woodworkers Source 4/4 basswood pack](https://www.woodworkerssource.com/Basswood/Basswood-44-Lumber-Pack.html), checked 2027-01-01. `(f)`
+- Price: [Woodworkers Source 4/4 basswood pack](https://www.woodworkerssource.com/Basswood/Basswood-44-Lumber-Pack.html), checked 2027-01-01; [Heinecke Wood](https://heineckewood.com/block-wood), [Klingspor](https://www.woodworkingshop.com/product/BAS4412/), [Woodcraft Flexcut set](https://www.woodcraft.com/products/flexcut-beginners-craft-carver-set), checked 2026-12-29. `(f)`
+- Shrinkage chart: [The Wood Database](https://www.wood-database.com/) species profiles, read 2027-01-02. `(f)`
 
 ## More (added 2026-12-31)
 Gap filling: [[Putties and fillers]].

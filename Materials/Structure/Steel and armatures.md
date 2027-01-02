@@ -5,7 +5,7 @@ role: Skeletons and bases
 outdoors: Stainless, or sealed
 hazard: Sparks, fumes
 photo: "[[Armature drawing.jpg]]"
-updated: 2027-01-01
+updated: 2027-01-02
 tags:
   - structure
 ---
@@ -28,6 +28,9 @@ Rules of thumb, not engineering. Heavy clay and outstretched limbs need the next
 | Over 4 ft | Welded tube on a base plate | #3 rebar and mesh |
 
 Anything public, overhead or climbable needs an engineer.
+
+![[armature-post-sizing.svg|740]]
+*Main support by finished height (inf, rules of thumb — next size up for heavy clay or outstretched limbs) with dated ready-made price points (s, 2026-12-29).*
 
 ## Which metal where
 
@@ -99,9 +102,30 @@ Call C&M Iron and Metal (303-761-7881; 2333 W Hampden Ave, Sheridan; Mon-Fri 8-4
 
 Tick-off list: [[Steel and armatures list]]. How totals work: [[Prices and shipping]].
 
+**Dated shelf price points (catalog, f):**
+- [Aluminum fence wire, 9 gauge, 1000 ft](https://www.homedepot.com/p/Field-Guardian-1000-ft-9-Gauge-Aluminum-Wire-AF9000/204620699), $86.87, **$94.52 landed** (pickup; 2026-12-27, f).
+- [Aluminum wire, 1/4 in, 10 ft](https://www.texasart.com/products/jack-richeson-armature-wire), $19.80 + $10.00 est shipping, **$31.54 landed** (2026-12-27, f).
+- [Aluminum wire, 1/8 in, 50 ft](https://www.artsupplywarehouse.com/products/armature-wire-1-8--50ft%7CRCH220395.html), $20.69 + $10.00 est shipping, **$32.51 landed** (2026-12-27, f).
+- [Galvanized wire, 16 gauge, 200 ft](https://www.homedepot.com/p/OOK-200-ft-55-lbs-16-Gauge-Galvanized-Steel-Wire-534806/100141392), $9.87, **$10.74 landed** (pickup; 2026-12-27, f).
+- [No. 4 rebar, 10 ft](https://www.homedepot.com/b/Building-Materials-Concrete-Cement-Masonry-Rebar-Accessories-Rebar/10-ft/N-5yc1vZ1z18g8sZ1z116t7), $8.92, **$9.71 landed** (pickup; 2026-12-29, f).
+- [Ready-made backiron](https://truformarmatures.com/TruForm_Backiron), $49.99, **$54.39 landed** (pickup; 2026-12-29, f).
+- [Smooth steel rod, 1/2 in, 3 ft](https://www.homedepot.com/b/Hardware-Metal-Stock-Metal-Rods/Everbilt/N-5yc1vZ2fkos9nZ402), $9.33, **$10.15 landed** (pickup; 2026-12-29, f).
+- [Smooth steel rod, 1/4 in, 3 ft](https://www.homedepot.com/p/Everbilt-1-4-in-x-36-in-Plain-Steel-Round-Rod-48100/202183491), $5.64, **$6.14 landed** (pickup; 2026-12-29, f).
+- [Smooth steel rod, 3/8 in, 3 ft](https://www.homedepot.com/b/Hardware-Metal-Stock-Metal-Rods/Everbilt/N-5yc1vZ2fkos9nZ402), $8.30, **$9.03 landed** (pickup; 2026-12-29, f).
+- [TruForm figure systems](https://truformarmatures.com/TruForm_Figure), $87.99 + tax = $95.74 before shipping (shipping unknown; 2026-12-29, f).
+
+Prices tracked on [[Master sheet]].
+
 **Safety:** never weld or torch galvanized, painted or unknown coated metal; zinc oxide fume causes metal fume fever. Grind zinc back 1-4 in around the joint first ([Wikipedia: Galvanization](https://en.wikipedia.org/wiki/Galvanization), [Wikipedia: Metal fume fever](https://en.wikipedia.org/wiki/Metal_fume_fever), f, 2027-01-01). Helmet, fire and ventilation rules: [[Metalworking#Welding safety]] and [[Safety]].
 **Related:** [[Metalworking]] · [[Grinders and abrasives]] · [[Suppliers around Denver]] · [[Grinders, abrasives and armature steel]]
 
 ![[Prices.base#Steel and armatures]]
+
+## Sources
+- Local yards and ready-made armatures: [C&M Iron and Metal](https://www.candmironandmetal.com/metal-sales), [Metal Supermarkets](https://www.metalsupermarkets.com/location/denver-englewood), [TruForm Armatures](https://truformarmatures.com/TruForm_Backiron), read 2027-01-01; figure-system price from search results 2026-12-29. `(f)/(s)`
+- Stock prices: [Home Depot](https://www.homedepot.com/b/Hardware-Metal-Stock-Metal-Rods/Everbilt/N-5yc1vZ2fkos9nZ402) rod and rebar listings, catalog read 2026-12-27 to 2026-12-29; the price-per-foot table above came from search snippets on 2026-12-29. `(f)/(s)`
+- Metal facts: [MetalsDepot A36 bar](https://www.metalsdepot.com/steel-products/steel-round-bar), [Wikipedia: Steel](https://en.wikipedia.org/wiki/Steel), [Aluminium](https://en.wikipedia.org/wiki/Aluminium), [Galvanic corrosion](https://en.wikipedia.org/wiki/Galvanic_corrosion), [Brass](https://en.wikipedia.org/wiki/Brass), [Galvanization](https://en.wikipedia.org/wiki/Galvanization), [Metal fume fever](https://en.wikipedia.org/wiki/Metal_fume_fever), read 2027-01-01. `(f)`
+- Silicon bronze properties: [Atlas Metal Sales](https://atlasmetal.com/silicon-bronze-everdur.php), read 2027-01-02. `(f)`
+- Photos: [[Armature drawing.jpg]] and [[Rebar.jpg]] credits in [[Photo credits]]. `(f)`
 
 ## Notes

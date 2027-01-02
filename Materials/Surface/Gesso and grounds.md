@@ -20,8 +20,13 @@ updated: 2027-01-01
 ## What it is
 A **size** seals absorbent fibers (canvas, linen, paper) from oil binder, which weakens raw fabric over time ([Painting Best Practices](https://paintingbestpractices.com/canvas-sizing-rabbit-skin-glue-vs-pva-acrylic-alternatives/), f, 2027-01-01). A **ground** gives paint a white or tinted surface with controlled absorbency and tooth ([Natural Pigments: Painting Grounds](https://www.naturalpigments.com/artist-materials/painting-grounds-gesso), f, 2027-01-01). Strictly, *gesso* (Italian for gypsum) is gypsum or chalk bound in animal collagen glue; "acrylic gesso" is an acrylic dispersion, unsuitable for tempera (f). Grounds are **absorbent** (glue or casein with chalk/gypsum) or **semi-absorbent** (oil or half-chalk emulsions), which keeps more oil gloss (f).
 
+![[Acrylic gesso brush.jpg|420]]
+*A brush loaded with acrylic gesso. Photo: [Stickpen](https://commons.wikimedia.org/wiki/File:Gesso_acrylic_brush.jpg), public domain.*
+
 ## How it works
 Rabbit skin glue size tightens canvas strongly as its gel shrinks — a free film can shrink over 70% — but it re-absorbs atmospheric moisture, so repeated swelling and shrinking can crack the oil film above it ([Painting Best Practices](https://paintingbestpractices.com/canvas-sizing-rabbit-skin-glue-vs-pva-acrylic-alternatives/), f; [Gamblin PVA Size](https://gamblincolors.com/pva-size/), f, 2027-01-01). Neutral-pH PVA size seals fibers without re-absorbing moisture, so conservation scientists recommend it (Gamblin, f). Chalk or calcite gives tooth and absorbency; oil grounds are relatively non-absorbent and enhance oil gloss (Natural Pigments, f).
+
+![[grounds-layer-stack.svg|800]]
 
 ## Where it is used
 Prime canvas, linen, panels, heavy paper and plaster or sculpture before [[Paint]]. Size fabric and paper under oil ground; rigid panels take ground directly (Gamblin, f, 2027-01-01). Clear acrylic gesso adds tooth while leaving an underdrawing visible ([Jerry's: Liquitex Clear Gesso](https://www.jerrysartarama.com/liquitex-acrylic-gesso-surface-prep-mediums-clear-1-gallon-61665), f, 2027-01-01). Not waterproof — seal outdoor work separately ([[Finishes]]).
@@ -37,7 +42,7 @@ Prime canvas, linen, panels, heavy paper and plaster or sculpture before [[Paint
 - **Ventilate** oil grounds and mineral spirits; keep from flames. Don't boil collagen glue. Jerry's gesso carries a Prop 65 warning (f). See [[Safety]].
 
 ## Buying
-[Jerry's World's Greatest White Acrylic Gesso Primer, 1 gal](https://www.jerrysartarama.com/jerrys-worlds-greatest-white-acrylic-gesso-primer-1-gallon-pail-63087): $50.89 (f, 2027-01-01), shipping not published (est), $55.37 with 8.81% tax before shipping. [Liquitex Clear Gesso, 1 gal](https://www.jerrysartarama.com/liquitex-acrylic-gesso-surface-prep-mediums-clear-1-gallon-61665): $103.33 (f, 2027-01-01), $112.43 with tax before shipping. [Gamblin PVA Size, 8.5 fl oz](https://bfasupply.com/product-page/pva-size): $16.00 (f, 2027-01-01; out of stock when read), $17.41 with tax before shipping; [Above Ground](https://store.abovegroundartsupplies.com/products/gamblin-pva-size-8oz-19607.html) lists $21.89 (s, 2027-01-01). Tracked totals: [[Prices and shipping]].
+[Jerry's World's Greatest White Acrylic Gesso Primer, 1 gal](https://www.jerrysartarama.com/jerrys-worlds-greatest-white-acrylic-gesso-primer-1-gallon-pail-63087): $50.89 (f, 2027-01-01), shipping not published (est), $55.37 with 8.81% tax before shipping. [Liquitex Clear Gesso, 1 gal](https://www.jerrysartarama.com/liquitex-acrylic-gesso-surface-prep-mediums-clear-1-gallon-61665): $103.33 (f, 2027-01-01), $112.43 with tax before shipping. [Gamblin PVA Size, 8.5 fl oz](https://bfasupply.com/product-page/pva-size): $16.00 (f, 2027-01-01; out of stock when read), $17.41 with tax before shipping; [Above Ground](https://store.abovegroundartsupplies.com/products/gamblin-pva-size-8oz-19607.html) lists $21.89 (s, 2027-01-01). Prices tracked on [[Master sheet]]. Tracked totals: [[Prices and shipping]].
 
 ## Sources
 ✓ = read (f, 2027-01-01); (s) = snippet. Unlinked notes are general practice, **not tested here**.

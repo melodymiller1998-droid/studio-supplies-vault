@@ -49,6 +49,8 @@ Common tin-lead solders show why alloy choice matters ([Wikipedia: Soldering](ht
 | **Tin-zinc, zinc-aluminum** | Aluminum solders | Zinc-aluminum also gives corrosion resistance |
 | **Lead-silver, cadmium-silver** | Higher strength or temperature | Cadmium-bearing alloys exist; treat as toxic and avoid fumes. Old silver solder may contain cadmium. |
 
+![[soldering-temperature-ranges.svg|800]]
+
 Silver solders are graded easy, medium or hard by melting temperature, not by joint strength. For several joints on one piece, start with hard solder and work down to easy. Lead-free solder is now usual for electronics and required for drinking-water piping. Brazing fillers include aluminum-silicon, copper, copper-silver, copper-zinc (brass), copper-tin (bronze), gold-silver, nickel and silver, sold as rod, wire, ribbon, powder, paste or preforms. Phosphorus-bearing brazing alloys self-flux on copper-to-copper, but make brittle phosphides on iron or nickel ([Wikipedia: Soldering](https://en.wikipedia.org/wiki/Soldering), [Wikipedia: Brazing](https://en.wikipedia.org/wiki/Brazing), f, 2027-01-01).
 
 ## Fluxes
@@ -74,6 +76,9 @@ Flux comes as paste, liquid, powder, flux-coated rods or cored wire, and sometim
 
 Copper pipe is usually heated with a propane torch; larger sizes may use MAPP, propylene or acetylene. A soldering iron is fine for electronics but cannot reach silver-soldering or brazing heat. Brazing is done with a torch in the studio and with furnaces, vacuum or dip processes in production ([Wikipedia: Soldering](https://en.wikipedia.org/wiki/Soldering), [Wikipedia: Brazing](https://en.wikipedia.org/wiki/Brazing), f, 2027-01-01).
 
+![[Soldering blowtorch.jpg|380]]
+*A small blowtorch for soldering, plumbing and brazing. Photo: [Alexlangle](https://commons.wikimedia.org/wiki/File:Heavy_duty_micro_blow_torch_flame_forte.jpg), CC BY-SA 4.0.*
+
 ## Safety
 
 - **Acid fluxes** contain hydrochloric acid, zinc chloride or ammonium chloride. Wear gloves and goggles and ventilate. Molten flux sticks to skin and can cause worse burns than a drop of molten metal.
@@ -91,6 +96,16 @@ Safety and fume points: [Wikipedia: Flux (metallurgy)](https://en.wikipedia.org/
 - **Jewelry or small precious-metal work:** silver hard solder in easy/medium/hard grades, boric-acid-and-alcohol or proprietary silver flux, torch, pickling equipment.
 - **Aluminum or stainless:** a flux made for that metal and a matching zinc-based or other suitable filler. Test on scrap first.
 - **Brazing:** brass, silver, bronze, nickel or phosphorus-alloy rod as the metal requires, borax or proprietary brazing flux unless using a self-fluxing phosphorus alloy on copper-to-copper, and a torch or furnace. Metal stock sources are in [[Metalworking]].
+
+## Buying
+
+No dated solder or flux price points were verified for this page, so none are claimed here (f, 2027-01-02). Buy by the job:
+
+- **Hardware and plumbing:** local hardware stores and [Home Depot](https://www.homedepot.com/) for lead-free tin solder, paste flux approved for copper pipe, fittings, emery cloth and propane or MAPP torches. Drinking-water joints need lead-free solder and approved flux.
+- **Jewelry and silver solder:** [Rio Grande](https://www.riogrande.com/) for easy/medium/hard silver solder, boric-acid flux and pickling supplies; local jewelry counters sell small quantities.
+- **Brazing and specialty fluxes:** [McMaster-Carr](https://www.mcmaster.com/) for brass, bronze, nickel and phosphorus-alloy brazing rod and borax flux. Aluminum and stainless need their own corrosive fluxes and matching fillers — test on scrap first.
+
+Metal stock and welding PPE are in [[Metalworking]], armature steel in [[Steel and armatures]], and shipping math in [[Prices and shipping]]. Prices tracked on [[Master sheet]].
 
 ## Sources
 

@@ -4,11 +4,15 @@ group: Bronze
 role: Cast metal
 outdoors: "Yes"
 hazard: Molten metal
-updated: 2027-01-01
+photo: "[[Molten bronze pour.jpg]]"
+updated: 2027-01-02
 tags:
   - bronze
 ---
 **Cheapest look:** cold-cast bronze, which is bronze powder in resin. **Best value in real bronze:** you make the mold or the wax, and a Loveland foundry casts it. Pouring at home is the most dangerous process in this vault. Learn it in a class first.
+
+![[Molten bronze pour.jpg|420]]
+*Pouring molten bronze into investment molds. *Photo: [Takkk](https://commons.wikimedia.org/wiki/File%3ABorn_bronze_-_Bronze_casts.jpg), CC BY-SA 3.0.**
 
 ## Alloys
 
@@ -23,6 +27,9 @@ tags:
 
 **Pouring:** art foundries quote about 1,900-2,200°F, and the [Loveland foundry](https://www.bronzeservicesofloveland.com/foundry-process.html) says about 2,000°F. Follow the ingot supplier's data.
 
+![[bronze-melting-and-pouring.svg|760]]
+*Alloy melting ranges and foundry process temperatures; °C values from Wikipedia and °F from Atlas Metal Sales, read 2027-01-02 `(f)`.*
+
 ## Lost wax, step by step
 1. **Model:** oil clay, wax or a 3D print.
 2. **Mold:** brushed silicone with a plaster or fiberglass shell. See [[Silicone]].
@@ -36,6 +43,9 @@ tags:
 10. **Patina and wax.**
 
 **Direct** lost wax uses your only original, so a failed pour loses it. **Indirect** uses a mold, so you can repeat it.
+
+![[Lost wax bronze casting.jpg|420]]
+*A finished lost-wax bronze apple with its pour funnel and iron cradle. *Photo: [José-Manuel Benito](https://commons.wikimedia.org/wiki/File%3ALost_Wax-Apple_in_bronze.jpg), CC BY-SA 2.5.**
 
 ## Which mold
 
@@ -102,9 +112,20 @@ You pay for mold, wax, shell, metal, metal finishing, patina and base. Labor usu
 > - Grinding bronze: respirator, eye and ear protection.
 
 ## Buying
-Metal for that 17 lb figure is about $160 at $9.50/lb, before the extra for sprues. Atlas Metal Sales in Denver also lists silicon bronze ingot, with no price online: call before you order.
+Metal for that 17 lb figure is about $160 at $9.50/lb list ($190 per 20 lb ingot), before the extra for sprues.
 
-**Sources:** [Getty's bronze guidelines](https://www.getty.edu/publications/bronze-guidelines/vol-1/1/) · [Lost-wax casting](https://en.wikipedia.org/wiki/Lost-wax_casting) · [Patina](https://en.wikipedia.org/wiki/Patina). Shrinkage, wall and powder amounts are common shop figures I didn't source: confirm or test.
+- [SuspendaSlurry FS shell slurry, 60 lb](https://shop.ransom-randolph.com/suspendaslurry-fs-60-insulated), $243.27 + $70.00 est shipping, **$334.70 landed** (2026-12-31, f).
+- [Silicon bronze ingot (Everdur C873), 20 lb](https://shop.clay-planet.com/silicon-bronze-ingots--everdur-c873.aspx), $190.00 + $45.00 est shipping, **$251.74 landed** (2027-01-02, f).
+
+**Call for a bid:** Atlas Metal Sales in Denver lists C873 Everdur ingot with no price online ([properties read 2027-01-02, f](https://atlasmetal.com/silicon-bronze-everdur.php)); Bronze Services of Loveland, Art Castings of Colorado and Madd Castings publish no prices. Local foundry driving from Denver is about an hour north.
+
+Prices tracked on [[Master sheet]].
+
+## Sources
+
+Sources read 2027-01-01 unless noted: [Atlas Metal Sales C873 Everdur](https://atlasmetal.com/silicon-bronze-everdur.php) and [Clay Planet C873 ingots](https://shop.clay-planet.com/silicon-bronze-ingots--everdur-c873.aspx), read 2027-01-02. `(f)` · [Wikipedia: Bronze](https://en.wikipedia.org/wiki/Bronze), [Copper](https://en.wikipedia.org/wiki/Copper), [Brass](https://en.wikipedia.org/wiki/Brass), [Lost-wax casting](https://en.wikipedia.org/wiki/Lost-wax_casting), [Patina](https://en.wikipedia.org/wiki/Patina). `(f)` · [Getty's bronze guidelines](https://www.getty.edu/publications/bronze-guidelines/vol-1/1/) and [Bronze Services of Loveland foundry process](https://www.bronzeservicesofloveland.com/foundry-process.html). `(s)/(f)` · [Metal Powders USA](https://www.metalpowdersusa.com/) and catalog price points above. `(f)` · Wikimedia Commons photo credits in [[Photo credits]]. `(f)`
+
+Shrinkage, wall and powder amounts are common shop figures I didn't source: confirm or test.
 
 **More:** [[Metalworking]] · [[Metalworking#Casting]] · [[Glass]] · [[Molds and releases]] · [[Finishes]] · [[Steel and armatures]]
 

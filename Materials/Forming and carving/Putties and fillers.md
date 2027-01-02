@@ -21,8 +21,13 @@ updated: 2027-01-01
 ## What it is
 Epoxy putty is kneadable resin plus hardener that models like clay and self-cures hard without firing ([Compleat Sculptor: Apoxie Sculpt](https://shop.sculpt.com/products/apoxie-sculpt), f, 2027-01-01). Polyester body filler is a styrene paste cured by benzoyl-peroxide cream hardener ([SDSentry: Bondo SDS guide](https://sdsentry.0xpi.com/guides/bondo-body-filler-sds.html), f, 2027-01-01). Sawdust pastes extend wood glue, epoxy or CA glue (general practice, not tested here).
 
+![[Epoxy putty.jpg|420]]
+*Two-part epoxy putty: base resin and hardener before kneading. Photo: [Salil Kumar Mukherjee](https://commons.wikimedia.org/wiki/File:Epoxy_putty.jpg), CC BY-SA 4.0.*
+
 ## How it works
 - **Epoxy putty:** mix equal parts A and B (1A:1B by volume) until uniform, then shape before set (Compleat Sculptor, f; [Reynolds: Free Form SCULPT](https://www.reynoldsam.com/product/free-form-sculpt), f, 2027-01-01). Apoxie Sculpt gives 1–3 hours working time, a 24-hour cure, minimal shrinkage, waterproofing, and bonds stone, metal, wood, foam and fiberglass (f). Reynolds Free Form: 1.5-hour pot life, Shore D 80, crystalline-silica-free (f).
+
+![[putty-working-time.svg|760]]
 - **Wood-repair epoxy putty:** TotalBoat FixWood kneads equal parts to a light tan, stays put, and cures overnight to a waterproof, sandable repair that holds screws and takes paint ([TotalBoat](https://www.totalboat.com/products/fixwood-wood-repair-epoxy-putty), f, 2027-01-01).
 - **Polyester body filler:** fast-sanding but pungent and flammable; talc and styrene in the filler, 30–60% benzoyl peroxide in the hardener (SDSentry, f). Test on scraps over polystyrene foam (inf).
 
@@ -41,7 +46,7 @@ Hard detail, chips and gaps, bonding ceramic or stone, repairing [[Wood]] and [[
 - **CA glue fumes sting:** ventilate. Never return mixed putty to the tins. See [[Safety]].
 
 ## Buying
-[Apoxie Sculpt, 1 lb](https://shop.sculpt.com/products/apoxie-sculpt): $26.99 at Compleat Sculptor (f, 2027-01-01), shipping at checkout (est $10; $39.37 landed with 8.81% tax, est). [Free Form SCULPT trial, 3 lb](https://www.reynoldsam.com/product/free-form-sculpt): $43.66 with free shipping (f, 2027-01-01), $47.51 landed with tax — best $/lb over 1 lb. [TotalBoat FixWood, 2-pint kit](https://www.totalboat.com/products/fixwood-wood-repair-epoxy-putty): $43.99 (f, 2027-01-01), shipping not published (est), $47.87 with tax before shipping.
+[Apoxie Sculpt, 1 lb](https://shop.sculpt.com/products/apoxie-sculpt): $26.99 at Compleat Sculptor (f, 2027-01-01), shipping at checkout (est $10; $39.37 landed with 8.81% tax, est). [Free Form SCULPT trial, 3 lb](https://www.reynoldsam.com/product/free-form-sculpt): $43.66 with free shipping (f, 2027-01-01), $47.51 landed with tax — best $/lb over 1 lb. [TotalBoat FixWood, 2-pint kit](https://www.totalboat.com/products/fixwood-wood-repair-epoxy-putty): $43.99 (f, 2027-01-01), shipping not published (est), $47.87 with tax before shipping. Prices tracked on [[Master sheet]].
 
 ## Sources
 ✓ = read (f, 2027-01-01); (s) = snippet. Sawdust mixes and foam compatibility are general practice, **not tested here**.

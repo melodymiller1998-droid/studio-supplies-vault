@@ -38,3 +38,19 @@ All from Wikimedia Commons, resized. Keep the credit if you share a note.
 | [[Tadelakt surface.jpg]] | Stéphane Baron | Public domain | [page](https://commons.wikimedia.org/wiki/File:Echantillon_Tadelakt-St%C3%A9phane_Baron.jpg) |
 | [[Basswood leaves.jpg]] | Plant Image Library | CC BY-SA 2.0 | [page](https://commons.wikimedia.org/wiki/File:Tilia_americana_(American_Linden)_(28268263222).jpg) |
 | [[Stone quarry.jpg]] | Wilson44691 at English Wikipedia | Public domain | [page](https://commons.wikimedia.org/wiki/File:PortlandQuarry.jpg) |
+| [[3D printer filament.jpg]] | Korrupt | CC BY 4.0 | [page](https://commons.wikimedia.org/wiki/File:28c3-3ddruck.jpg) |
+| [[Ye'elimite mineral.jpg]] | Thomas Witzke | CC BY-SA 3.0 de | [page](https://commons.wikimedia.org/wiki/File:Ye%27elimite%2C_Hydroxylellestadite%2C_Anhydrite_-_Ronneburg%2C_Thuringia.jpg) |
+| [[Struvite crystals.jpg]] | Mikael Häggström / SuSanA Secretariat | CC BY 4.0 | [page](https://commons.wikimedia.org/wiki/File:Struvite_crystals.jpg) |
+| [[Molten sulfur.jpg]] | TimBomBom1 | CC BY 4.0 | [page](https://commons.wikimedia.org/wiki/File:Molten_Sulfur.jpg) |
+| [[Acrylic gesso brush.jpg]] | Stickpen | Public domain | [page](https://commons.wikimedia.org/wiki/File:Gesso_acrylic_brush.jpg) |
+| [[Epoxy putty.jpg]] | Salil Kumar Mukherjee | CC BY-SA 4.0 | [page](https://commons.wikimedia.org/wiki/File:Epoxy_putty.jpg) |
+| [[Welding arc.jpg]] | TWI Ltd | CC BY-SA 4.0 | [page](https://commons.wikimedia.org/wiki/File:Shielded_metal_arc_welding_at_TWI_Ltd.jpg) |
+| [[Soldering blowtorch.jpg]] | Alexlangle | CC BY-SA 4.0 | [page](https://commons.wikimedia.org/wiki/File:Heavy_duty_micro_blow_torch_flame_forte.jpg) |
+| [[Lost wax bronze casting.jpg]] | José-Manuel Benito | CC BY-SA 2.5 | [page](https://commons.wikimedia.org/wiki/File%3ALost_Wax-Apple_in_bronze.jpg) |
+| [[Molten bronze pour.jpg]] | Takkk | CC BY-SA 3.0 | [page](https://commons.wikimedia.org/wiki/File%3ABorn_bronze_-_Bronze_casts.jpg) |
+| [[P100 OV respirator.jpg]] | Jcallah | CC BY-SA 4.0 | [page](https://commons.wikimedia.org/wiki/File%3AP100_ovm_respirator.jpg) |
+| [[Phosphoric acid rust remover.jpg]] | M_H.DE | CC BY 3.0 | [page](https://commons.wikimedia.org/wiki/File%3AFerrodit_E24%2C_Rostentferner.jpg) |
+| [[Woodcarving workshop.jpg]] | Mojmir Churavy | CC0 | [page](https://commons.wikimedia.org/wiki/File%3ACarpentry_woodcarving_workshop_A.jpg) |
+| [[Woodcarving gouges.jpg]] | Terasaface | CC BY-SA 4.0 | [page](https://commons.wikimedia.org/wiki/File%3AWoodcarving_gouges.jpg) |
+| [[Angle grinder in use.jpg]] | Adygrafix250 | CC BY-SA 4.0 | [page](https://commons.wikimedia.org/wiki/File%3AA_welder_using_an_angle_grinder_to_grind_steel.jpg) |
+| [[Clay modeling tools.jpg]] | Paul Nooncree Hasluck | Public domain | [page](https://commons.wikimedia.org/wiki/File%3A19th_century_knowledge_carpentry_and_woodworking_small_things_to_carve_clay_modelers_tools.PNG) |

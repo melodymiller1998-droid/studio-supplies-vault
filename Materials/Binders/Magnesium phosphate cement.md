@@ -18,6 +18,9 @@ The main reaction forms struvite-K, the crystal that fills space and gives stren
 
 MgO + KH₂PO₄ + 5H₂O → MgKPO₄·6H₂O
 
+![[Struvite crystals.jpg|260]]
+*Struvite crystals, the ammonium analogue of the struvite-K crystal that binds MKPC. Photo: [Mikael Häggström / SuSanA Secretariat](https://commons.wikimedia.org/wiki/File:Struvite_crystals.jpg), CC BY 4.0.*
+
 - **Use dead-burned MgO**, calcined around 1500-2000 °C. Sintering lowers its reactivity so the exotherm and set can be controlled; light-burned magnesia flashes almost instantly (Frontiers, f, 2027-01-01).
 - **Excess magnesia helps** stability, but a large excess can cause later expansion. Most mixes also carry sand or other filler (Frontiers, f, 2027-01-01).
 - **Retarder is essential.** Without it the typical set is about 3 minutes; borax or boric acid slows the reaction, and too much retarder weakens early strength (Frontiers, f, 2027-01-01).
@@ -37,6 +40,8 @@ Bagged mortar is the safe starting point. [SikaQuick Set-45](https://chasephipps
 | Service limit | Ambient and substrate below 85 °F (a separate HT grade covers 85-100 °F) |
 | Curing | Air-cure only; no wet cure or curing compounds |
 
+![[mkpc-strength-vs-age.svg|760]]
+
 Apply at least 1/2 in thick; extend deeper patches with non-calcareous aggregate per the maker's sheet. Mix only what you can place inside the working time.
 
 **Raw-mix starting point (inf):** older studio practice suggests about 3 parts MgO to 1 part phosphate by weight, a few percent borax to slow it, and sand. That proportion is not sourced here and is a long way from the stoichiometric 1:1 molar ratio in the reaction above, so treat it as a lead to test, not a recipe. Use a published formulation or a bagged product.
@@ -48,7 +53,7 @@ Apply at least 1/2 in thick; extend deeper patches with non-calcareous aggregate
 - **Don't count on it to protect rebar:** MKPC is not normally used with steel reinforcement, and early immersion in water can dissolve unreacted phosphate and raise porosity (Frontiers, f, 2027-01-01). See [[Safety]].
 
 ## Buying
-A 50 lb bag of SikaQuick Set-45 is $44.19 at [Chase Phipps](https://chasephipps.com/sikaquick-set-45) (f, 2027-01-01); shipping is not stated on the page, so confirm at checkout (est). Other listed 50 lb prices, checked as snippets only (s, 2027-01-01): [Indcon Supply](https://www.indconsupply.com/sika-sikaquick-set-45-50lb-bag) $75.19, [EMI Supply](https://www.emisupply.com/sika-807965-sikaquick-set-45-very-rapid-setting-chemical-action-mortar-50lb-bag) $90.40, [Best Materials](https://www.bestmaterials.com/detail.aspx?ID=19262) $69.99 but full 60-bag pallet only. Add 8.81% sales tax ($48.08 on $44.19) where tax is not already included. Tracked totals: [[Prices and shipping]].
+A 50 lb bag of SikaQuick Set-45 is $44.19 at [Chase Phipps](https://chasephipps.com/sikaquick-set-45) (f, 2027-01-01); shipping is not stated on the page, so confirm at checkout (est). Other listed 50 lb prices, checked as snippets only (s, 2027-01-01): [Indcon Supply](https://www.indconsupply.com/sika-sikaquick-set-45-50lb-bag) $75.19, [EMI Supply](https://www.emisupply.com/sika-807965-sikaquick-set-45-very-rapid-setting-chemical-action-mortar-50lb-bag) $90.40, [Best Materials](https://www.bestmaterials.com/detail.aspx?ID=19262) $69.99 but full 60-bag pallet only. Add 8.81% sales tax ($48.08 on $44.19) where tax is not already included. Prices tracked on [[Master sheet]]. Tracked totals: [[Prices and shipping]].
 
 ## Sources
 ✓ = page loaded and read (f, 2027-01-01); (s) = snippet only. (inf) = inference or unsourced general practice, **not tested here**.

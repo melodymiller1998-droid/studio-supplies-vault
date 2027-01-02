@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 400" width="760" height="400" role="img">
+<title>Alginate setting times run from 2 to 10 minutes</title>
+<rect width="760" height="400" fill="#ffffff"/>
+<text x="16.0" y="28.0" font-size="18" fill="#191919" font-family="Liberation Sans,Arial,sans-serif" font-weight="bold">Alginate setting times run from 2 to 10 minutes</text>
+<text x="16.0" y="50.0" font-size="13" fill="#666666" font-family="Liberation Sans,Arial,sans-serif">Accu-Cast product line at the listed water temperature, 4:1 water to powder by weight (f).</text>
+<line x1="150" x2="150" y1="66" y2="352" stroke="#999999"/>
+<text x="140.0" y="80.0" font-size="12.5" fill="#191919" font-family="Liberation Sans,Arial,sans-serif" text-anchor="end">270-D</text>
+<path d="M150.0,66.0 h88.0 a4,4 0 0 1 4,4 v6.0 a4,4 0 0 1 -4,4 h-88.0 z" fill="#257de0"/>
+<text x="248.0" y="80.0" font-size="12" fill="#191919" font-family="Liberation Sans,Arial,sans-serif">2 min  (70°F water)</text>
+<text x="140.0" y="108.0" font-size="12.5" fill="#191919" font-family="Liberation Sans,Arial,sans-serif" text-anchor="end">370-SD</text>
+<path d="M150.0,94.0 h132.0 a4,4 0 0 1 4,4 v6.0 a4,4 0 0 1 -4,4 h-132.0 z" fill="#257de0"/>
+<text x="292.0" y="108.0" font-size="12" fill="#191919" font-family="Liberation Sans,Arial,sans-serif">3 min  (70°F water)</text>
+<text x="140.0" y="136.0" font-size="12.5" fill="#191919" font-family="Liberation Sans,Arial,sans-serif" text-anchor="end">380-CC</text>
+<path d="M150.0,122.0 h132.0 a4,4 0 0 1 4,4 v6.0 a4,4 0 0 1 -4,4 h-132.0 z" fill="#257de0"/>
+<text x="292.0" y="136.0" font-size="12" fill="#191919" font-family="Liberation Sans,Arial,sans-serif">3 min  (80°F water)</text>
+<text x="140.0" y="164.0" font-size="12.5" fill="#191919" font-family="Liberation Sans,Arial,sans-serif" text-anchor="end">390-SD</text>
+<path d="M150.0,150.0 h132.0 a4,4 0 0 1 4,4 v6.0 a4,4 0 0 1 -4,4 h-132.0 z" fill="#257de0"/>
+<text x="292.0" y="164.0" font-size="12" fill="#191919" font-family="Liberation Sans,Arial,sans-serif">3 min  (90°F water)</text>
+<text x="140.0" y="192.0" font-size="12.5" fill="#191919" font-family="Liberation Sans,Arial,sans-serif" text-anchor="end">570-PGV</text>
+<path d="M150.0,178.0 h220.0 a4,4 0 0 1 4,4 v6.0 a4,4 0 0 1 -4,4 h-220.0 z" fill="#257de0"/>
+<text x="380.0" y="192.0" font-size="12" fill="#191919" font-family="Liberation Sans,Arial,sans-serif">5 min  (70°F water)</text>
+<text x="140.0" y="220.0" font-size="12.5" fill="#191919" font-family="Liberation Sans,Arial,sans-serif" text-anchor="end">570-GenesisV</text>
+<path d="M150.0,206.0 h242.0 a4,4 0 0 1 4,4 v6.0 a4,4 0 0 1 -4,4 h-242.0 z" fill="#257de0"/>
+<text x="402.0" y="220.0" font-size="12" fill="#191919" font-family="Liberation Sans,Arial,sans-serif">5.5 min  (70°F water)</text>
+<text x="140.0" y="248.0" font-size="12.5" fill="#191919" font-family="Liberation Sans,Arial,sans-serif" text-anchor="end">590-IBG</text>
+<path d="M150.0,234.0 h220.0 a4,4 0 0 1 4,4 v6.0 a4,4 0 0 1 -4,4 h-220.0 z" fill="#257de0"/>
+<text x="380.0" y="248.0" font-size="12" fill="#191919" font-family="Liberation Sans,Arial,sans-serif">5 min  (90°F water)</text>
+<text x="140.0" y="276.0" font-size="12.5" fill="#191919" font-family="Liberation Sans,Arial,sans-serif" text-anchor="end">680-LS</text>
+<path d="M150.0,262.0 h264.0 a4,4 0 0 1 4,4 v6.0 a4,4 0 0 1 -4,4 h-264.0 z" fill="#257de0"/>
+<text x="424.0" y="276.0" font-size="12" fill="#191919" font-family="Liberation Sans,Arial,sans-serif">6 min  (80°F water)</text>
+<text x="140.0" y="304.0" font-size="12.5" fill="#191919" font-family="Liberation Sans,Arial,sans-serif" text-anchor="end">880</text>
+<path d="M150.0,290.0 h352.0 a4,4 0 0 1 4,4 v6.0 a4,4 0 0 1 -4,4 h-352.0 z" fill="#257de0"/>
+<text x="512.0" y="304.0" font-size="12" fill="#191919" font-family="Liberation Sans,Arial,sans-serif">8 min  (80°F water)</text>
+<text x="140.0" y="332.0" font-size="12.5" fill="#191919" font-family="Liberation Sans,Arial,sans-serif" text-anchor="end">1070-GenesisX</text>
+<path d="M150.0,318.0 h440.0 a4,4 0 0 1 4,4 v6.0 a4,4 0 0 1 -4,4 h-440.0 z" fill="#257de0"/>
+<text x="600.0" y="332.0" font-size="12" fill="#191919" font-family="Liberation Sans,Arial,sans-serif">10 min  (70°F water)</text>
+<text x="16.0" y="386.0" font-size="11.5" fill="#666666" font-family="Liberation Sans,Arial,sans-serif">Source: Accu-Cast General Alginate Mixing Guidelines (f), read 2027-01-01. Warmer water or powder speeds set.</text>
+</svg>

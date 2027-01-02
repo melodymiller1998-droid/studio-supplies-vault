@@ -4,11 +4,14 @@ group: Surface
 role: Rust-resisting gray or black coat on steel; hardening soak for plaster
 outdoors: Steel, if oiled or painted
 hazard: Hot acid, hydrogen gas
-updated: 2027-01-01
+updated: 2027-01-02
 tags:
   - surface
 ---
 **A phosphate bath grows a thin mineral skin on steel.** It turns the surface matte gray to black, holds oil or paint well, and slows rust. "Phosphorus bath" usually means this. **Never use elemental phosphorus**: it's poisonous and can catch fire in air.
+
+![[Phosphoric acid rust remover.jpg|420]]
+*A historic phosphoric-acid pickling/derusting agent for unalloyed steel — the same chemistry as today's cold metal prep, shown for identification, not for sale. *Photo: [M_H.DE](https://commons.wikimedia.org/wiki/File%3AFerrodit_E24%2C_Rostentferner.jpg), CC BY 3.0.**
 
 ## Which one do I want?
 
@@ -48,6 +51,9 @@ These figures are from [Brownells' instructions](https://feeds.brownells.com/use
 | Brownells mix for 1 gallon | 14 fl oz in 114 fl oz water | 4 fl oz in 124 fl oz water |
 | Working heat | 190-195°F | 185-190°F |
 | Time | Until fizzing stops: usually 3-10 min, never over 15 | Same |
+
+![[phosphate-bath-ranges.svg|760]]
+*Bath temperatures, mix ratios and soak times from Brownells' instructions (f on this page), with cold-prep and plaster-soak notes.*
 
 1. **Tank:** stainless or unchipped enamel, never aluminum. Put a metal plate between burner and tank. Never use it for food again.
 2. **Season a new Brownells bath once:** hold it at 120-160°F with 0.32 oz powdered iron per gallon for an hour, stirring every 4-5 minutes.
@@ -107,12 +113,24 @@ For real toughness, use [[Toughened plaster]]. For outdoors, use [[Outdoor GFRC]
 ## Buying
 **Start with the cold prep.** A hot setup also needs a tank, burner, thermometer, blaster and safety gear.
 
-Tracked prices and shipping: [[Prices and shipping]]. Stores may add a hazard fee for acid.
+**Dated price points (catalog, f):**
+- [Diammonium phosphate, 1 lb](https://www.northernbrewer.com/products/diammonium-phosphate-yeast-nutrient-dap-1-lb), $16.99 + $10.00 est shipping, **$28.49 landed** (2026-12-31, f).
+- [Manganese phosphate concentrate, 1 pint](https://duracoatfinishes.com/product/manganese-phosphate-parkerizing-solution/), $34.95 + $20.00 est shipping, **$58.03 landed** (2026-12-31, f).
+- [Manganese phosphate solution, 1 qt](https://www.palmettoenterprisesparkerizing.com/product-page/manganese-quart-32oz), $47.00 + $20.00 est shipping, **$71.14 landed** (2026-12-31, f).
+- [Phosphoric acid prep and etch, 1 gal](https://www.homedepot.com/p/Klean-Strip-1-Gal-Concrete-Etch-Metal-Prep-and-Rust-Inhibitor-Outdoor-Cleaner-GKPA30220/100406369), $19.98, **$21.74 landed** (pickup; 2026-12-31, f).
+- [Zinc phosphate concentrate, smallest size](https://duracoatfinishes.com/product/zinc-phosphate-parkerizing-solution/), $39.95 + $20.00 est shipping, **$63.47 landed** (2026-12-31, f).
+
+Tracked prices and shipping: [[Prices and shipping]]. Prices tracked on [[Master sheet]]. Stores may add a hazard fee for acid; a hot bath also needs a stainless or enamelled tank, burner, thermometer and blaster.
 
 **How sure is this?** The hot-bath steps come from Brownells, and the plaster soak from the study. The cold prep, similar processes and extra safety points are general knowledge, so follow the product's own sheet.
 
 **Related:** [[Metalworking#Chemistry]] · [[Finishes]] · [[Paint]] · [[Steel and armatures]] · [[Safety]]
 
 ![[Prices.base#Phosphate and rust treatment]]
+
+## Sources
+- Hot-bath steps and ranges: [Brownells Parkerizing instructions](https://feeds.brownells.com/userdocs/learn/076200482_Parkerizing.pdf) `(f)`; [DuraCoat manganese phosphate](https://duracoatfinishes.com/product/manganese-phosphate-parkerizing-solution/) 1:4 mix and price, checked 2026-12-31 `(f)`.
+- Chemistry: [Wikipedia: Patina](https://en.wikipedia.org/wiki/Patina) and [Galvanic corrosion](https://en.wikipedia.org/wiki/Galvanic_corrosion), read 2027-01-01 `(f)`; [gypsum ammonium-phosphate study](https://amsacta.unibo.it/id/eprint/5872/1/Gypsum%20%28CBM%29.pdf) quoted above `(s)`.
+- Price points: catalog pages checked 2026-12-27 to 2026-12-31 `(f)`; photo credit in [[Photo credits]]. `(f)`
 
 ## Notes

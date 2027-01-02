@@ -6,9 +6,15 @@ outdoors: -
 hazard: Dust, noise, eyes
 tags:
   - material
-updated: 2027-01-01
+updated: 2027-01-02
 ---
 Buy tools by job, not by aisle. Six families cover most work: measuring and layout; hand tools; mixing, pouring and finishing; mold-making and release; dust, ventilation and PPE; power tools and studio equipment. Start with measuring and lung and eye protection. Subpages: [[Hand tools for sculptors]] · [[Power tools and studio equipment]] · [[Grinders and abrasives]].
+
+![[Woodcarving workshop.jpg|420]]
+*A woodcarving workshop: layout, hand and holding tools organized by job. *Photo: [Mojmir Churavy](https://commons.wikimedia.org/wiki/File%3ACarpentry_woodcarving_workshop_A.jpg), CC0.**
+
+![[tool-kit-landed-cost.svg|860]]
+*Starter landed costs across the six families with 8.81% Denver tax and catalog shipping (f, 2026-12-27 to 2026-12-31).*
 
 ## Measuring and layout
 **For:** weighing recipes, aligning molds, checking fit, and scaling a piece. Recipes here are by weight, so use a gram scale: see [[Mixing math]]. Add graduated cups, steel rule, square, calipers, level, and a banding wheel to turn work without losing its axis. Proportional dividers or a pointing frame handle scaling; see [[Enlarging calculator]] and [[Unit converter]].
@@ -43,8 +49,27 @@ Buy tools by job, not by aisle. Six families cover most work: measuring and layo
 **Examples (checked 2026-12-31):** variable-speed rotary tool kit with flex shaft, $79.99 at Harbor Freight ([page](https://www.harborfreight.com/16-amp-heavy-duty-variable-speed-rotary-tool-kit-with-flexible-shaft-21-piece-59488.html), f); electric kilns $1,499–$1,599 at Rocky Mountain Clay ([page](https://rockymountainclay.com/collections/in-stock-kilns), f), pickup. Shipping unknown.
 
 ## Buying
-Live prices: [[Tools and equipment list]]; safety gear: [[Safety gear list]]; totals: [[Master sheet]]. Totals include 8.81% sales tax plus shipping or driving ([[Prices and shipping]], [[Landed cost calculator]]). Many tool listings show shipping as unknown; check the cart. Buy heavy items locally ([[Suppliers around Denver]]) or borrow from the [[Denver Tool Library]] (about $150 a year). Used tools are fine except respirators, masks, cartridges and guards. Track your kit in [[My shelf]].
+**Dated price points (catalog, f):**
+- [Gram scale, 500 g](https://shop.sculpt.com/products/target-500-scale-500g-x-1g), $22.99 + $8.00 est shipping, **$33.02 landed** (2026-12-27, f).
+- [P100 respirator with organic vapor cartridges](https://www.homedepot.com/p/3M-OV-P100-Odor-Particulate-Multipurpose-Reusable-Respirator-1-Facepiece-and-1-pair-of-60921-Cartridge-Filter-65021HA1-C/202080143), $42.97, **$46.76 landed** (pickup; 2026-12-27, f).
+- [Scale, 5 kg by 1 g](https://sculpturesupply.com/products/my-weigh-i5000-black-scale-5000g-x-1), $48.99 + $8.00 est shipping, **$61.31 landed** (2026-12-27, f).
+- [1 Gallon, 135 PSI Ultra Quiet Oil-Free Hand-Carry Jobsite Air Compressor](https://www.harborfreight.com/1-gallon-135-psi-ultra-quiet-oil-free-hand-carry-jobsite-air-compressor-64592.html), $159.99 + tax = $174.09 before shipping (no shipping; 2026-12-31, f).
+- [1.6 Amp Heavy Duty Variable-Speed Rotary Tool Kit with Flexible Shaft, 21-Piece](https://www.harborfreight.com/16-amp-heavy-duty-variable-speed-rotary-tool-kit-with-flexible-shaft-21-piece-59488.html), $79.99 + tax = $87.04 before shipping (no shipping; 2026-12-31, f).
+- [125 Amp Easy Flux-Core Inverter Welder, 120V, 3/16 in. Capacity, 15 lb.](https://www.harborfreight.com/125-amp-easy-flux-core-inverter-welder-120v-316-in-capacity-15-lb-57861.html), $149.99 + tax = $163.20 before shipping (no shipping; 2026-12-31, f).
+- [5 Gallon Steel Pressure Pot for Epoxy Resin Casting](https://www.totalboat.com/products/5-gallon-steel-pressure-pot-for-epoxy-resin-casting), $299.99 + tax = $326.42 before shipping (no shipping; 2026-12-31, f).
+- [Banding Wheel 8.5\" x 2\" (NL273) by Laguna](https://rockymountainclay.com/products/banding-wheel-8-5-x-2-nl273-by-laguna), $95.00 + tax = $103.37 before shipping (no shipping; 2026-12-31, f).
+- [Creative Mark Clay Modeling Tools](https://www.jerrysartarama.com/creative-mark-clay-modeling-tools), $5.39 + tax = $5.86 before shipping (no shipping; 2026-12-31, f).
+- [L&L Plug-n-Fire 120 V test kiln](https://rockymountainclay.com/collections/in-stock-kilns), $1499.00, **$1631.06 landed** (pickup; 2026-12-31, f).
+- [MIG 140 Welder with 120V Input](https://www.harborfreight.com/mig-140-welder-with-120v-input-57863.html), $499.99 + tax = $544.04 before shipping (no shipping; 2026-12-31, f).
+- [Olympic 129E 120 V electric kiln](https://rockymountainclay.com/collections/in-stock-kilns), $1599.00, **$1739.87 landed** (pickup; 2026-12-31, f).
+
+Live prices: [[Tools and equipment list]]; safety gear: [[Safety gear list]]; totals: [[Master sheet]]. Prices tracked on [[Master sheet]]. Totals include 8.81% sales tax plus shipping or driving ([[Prices and shipping]], [[Landed cost calculator]]). Many tool listings show shipping as unknown; check the cart. Buy heavy items locally ([[Suppliers around Denver]]) or borrow from the [[Denver Tool Library]] (about $150 a year). Used tools are fine except respirators, masks, cartridges and guards. Track your kit in [[My shelf]].
 
 *General practice; no single page was checked for every claim. Price examples come from the vault catalog with dates shown: (f) page read, (s) search snippet only. Recheck listings and maker's data sheets before relying on a number.*
+
+## Sources
+- Price points: vault catalog pages checked 2026-12-27 to 2026-12-31 `(f)`; some listings were search snippets and are marked `(s)` in the catalog. Recheck before ordering.
+- Practice: general studio practice `(inf)`; see linked guides for OSHA and manufacturer sources.
+- Photo: [[Woodcarving workshop.jpg]] credit in [[Photo credits]]. `(f)`
 
 ![[Prices.base#Tools and equipment]]

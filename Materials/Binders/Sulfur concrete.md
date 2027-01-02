@@ -16,7 +16,12 @@ Sulfur concrete (thioconcrete, sulfurcrete) is a waterless, thermoplastic compos
 ## How it works
 Elemental sulfur melts at 115.21 °C / 239.38 °F and is mixed near 140 °C; a published mix uses 12-25% sulfur and 75-88% aggregate by weight (Wikipedia, f, 2027-01-01). Another review gives 130-140 °C mixing, roughly 119 °C melting, and warns that above about 159 °C polymerisation and hydrogen sulfide release can occur ([PMC systematic review](https://pmc.ncbi.nlm.nih.gov/articles/PMC12941779), s, 2027-01-01). Unmodified sulfur recrystallises on cooling, which can crack or weaken the cast over time; industrial mixes add modifiers such as dicyclopentadiene, styrene or furfural to control crystal growth (Wikipedia, f, 2027-01-01).
 
+![[Molten sulfur.jpg|420]]
+*A puddle of burning molten sulfur. Photo: [TimBomBom1](https://commons.wikimedia.org/wiki/File:Molten_Sulfur.jpg), CC BY 4.0.*
+
 The payoff is low porosity, low permeability and resistance to acids that attack ordinary concrete, plus no alkali-silica reaction and no white efflorescence (Wikipedia, f, 2027-01-01). The costs are a high thermal expansion, softening above roughly 80 °C, flammability, and poor protection for embedded steel: in fire it gives off toxic, corrosive sulfur dioxide and sulfur trioxide, and moisture can form sulfuric acid (Wikipedia, f, 2027-01-01; PMC review, s, 2027-01-01). Sulfur also reacts with copper and smells when melted (Wikipedia, f, 2027-01-01).
+
+![[sulfur-temperature-windows.svg|800]]
 
 ## Where it is used
 Mainly acid-exposure industrial floors, chemical-resistant pipes and tanks, and recyclable railway sleepers; Belgium has mass-produced sulfur-concrete sleepers and acid-resistant drain pipes (Wikipedia, f, 2027-01-01). It has also been researched as a waterless lunar or Martian building material ([ASCE: waterless concrete](https://ascelibrary.org/doi/10.1061/40988%28323%2946), s, 2027-01-01). For a studio, it is an outdoor experimental material and a way to make a heat-remeltable sand cast, not a general binder.
@@ -34,7 +39,7 @@ Mainly acid-exposure industrial floors, chemical-resistant pipes and tanks, and 
 - **Keep it away from platinum silicone** and sulfur-free clay workflows: sulfur-bearing materials inhibit platinum-cured silicone ([Smooth-On](https://www.smooth-on.com/learning-articles/curing-issues/), f, 2027-01-01). See [[Safety]].
 
 ## Buying
-99% elemental sulfur pastilles, 50 lb, are $56.00 at [Custom Hydro Nutrients](https://customhydronutrients.com/products/pastille-99-elem-sulfur-50-lb) (f, 2027-01-01; sold out when read). [Tractor Supply](https://www.tractorsupply.com/tsc/product/howard-johnsons-enterprises-0-0-0-elemental-sulfur-40-50-lb-100207733-1331827) lists a 50 lb elemental sulfur bag at $49.99 (s, 2027-01-01). Shipping is not published on those pages, so add it at checkout (est); with 8.81% tax the Custom Hydro bag is $60.93 before shipping. Buy dry silica sand or aggregate from [[Sand and aggregates]].
+99% elemental sulfur pastilles, 50 lb, are $56.00 at [Custom Hydro Nutrients](https://customhydronutrients.com/products/pastille-99-elem-sulfur-50-lb) (f, 2027-01-01; sold out when read). [Tractor Supply](https://www.tractorsupply.com/tsc/product/howard-johnsons-enterprises-0-0-0-elemental-sulfur-40-50-lb-100207733-1331827) lists a 50 lb elemental sulfur bag at $49.99 (s, 2027-01-01). Shipping is not published on those pages, so add it at checkout (est); with 8.81% tax the Custom Hydro bag is $60.93 before shipping. Buy dry silica sand or aggregate from [[Sand and aggregates]]. Prices tracked on [[Master sheet]].
 
 ## Sources
 ✓ = page loaded and read (f, 2027-01-01); (s) = snippet or abstract only. Mixing amounts from the literature are **not tested here**.
