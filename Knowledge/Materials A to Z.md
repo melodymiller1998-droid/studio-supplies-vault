@@ -47,6 +47,7 @@ Local makers: [[Materials produced in Colorado]] · [[Colorado materials.base|Co
 |---|---|
 | Stone | [[Stone]] |
 | Wood | [[Wood]] |
+| Wood database (455 species) | [[Wood database]] |
 | Foam | [[Foam]] |
 
 ## Cast metal and glass

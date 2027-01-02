@@ -71,3 +71,5 @@ All from Wikimedia Commons, resized. Keep the credit if you share a note.
 | [[Sharpening stone.jpg]] | bjornfalkevik | CC BY-SA 4.0 | [page](https://commons.wikimedia.org/wiki/File%3AKnife_sharpening_stone.jpg) |
 | [[Plaster bandage face shell.jpg]] | Mattia Luigi Nappi | CC BY-SA 4.0 | [page](https://commons.wikimedia.org/wiki/File%3AFace_casting.jpg) |
 | [[Rotary vane vacuum pump.jpg]] | Gwhite4444 | CC BY-SA 4.0 | [page](https://commons.wikimedia.org/wiki/File%3AFruitland_RCF500_Rotary_Vane_Vacuum_Pump.jpg) |
+
+| Wood database photos (704 files in Assets/Wood database) | Eric Meier, The Wood Database | Personal reference only; source URL on each species note | [wood-database.com](https://www.wood-database.com) |

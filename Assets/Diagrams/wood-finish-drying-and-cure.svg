@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 430" width="900" height="430" role="img">
+<title>Shellac recoats fastest; films and oils cure over days</title>
+<rect width="900" height="430" fill="#ffffff"/>
+<text x="16.0" y="26.0" font-size="18" fill="#191919" font-family="Liberation Sans,Arial,sans-serif" font-weight="bold">Shellac recoats fastest; oils and films cure over days</text>
+<text x="16.0" y="46.0" font-size="12" fill="#666666" font-family="Liberation Sans,Arial,sans-serif">Maker-stated recoat or topcoat wait (hours) and full cure (days). Sources read 2027-01-02 (f).</text>
+<text x="16.0" y="76.0" font-size="13" fill="#191919" font-family="Liberation Sans,Arial,sans-serif" font-weight="bold">Recoat / topcoat wait</text>
+<text x="415.0" y="76.0" font-size="11" fill="#666666" font-family="Liberation Sans,Arial,sans-serif" text-anchor="end">hours →</text>
+<line x1="250.0" x2="250.0" y1="84" y2="184" stroke="#dddddd"/>
+<text x="250.0" y="199.0" font-size="10" fill="#666666" font-family="Liberation Sans,Arial,sans-serif" text-anchor="middle">0</text>
+<line x1="305.0" x2="305.0" y1="84" y2="184" stroke="#dddddd"/>
+<text x="305.0" y="199.0" font-size="10" fill="#666666" font-family="Liberation Sans,Arial,sans-serif" text-anchor="middle">2</text>
+<line x1="360.0" x2="360.0" y1="84" y2="184" stroke="#dddddd"/>
+<text x="360.0" y="199.0" font-size="10" fill="#666666" font-family="Liberation Sans,Arial,sans-serif" text-anchor="middle">4</text>
+<line x1="415.0" x2="415.0" y1="84" y2="184" stroke="#dddddd"/>
+<text x="415.0" y="199.0" font-size="10" fill="#666666" font-family="Liberation Sans,Arial,sans-serif" text-anchor="middle">6</text>
+<text x="240.0" y="105.0" font-size="12" fill="#191919" font-family="Liberation Sans,Arial,sans-serif" text-anchor="end">Dewaxed shellac (SealCoat)</text>
+<rect x="250" y="92" width="20.6" height="16" rx="3" fill="#257de0"/>
+<text x="430.0" y="105.0" font-size="11" fill="#191919" font-family="Liberation Sans,Arial,sans-serif">20–45 min</text>
+<text x="240.0" y="129.0" font-size="12" fill="#191919" font-family="Liberation Sans,Arial,sans-serif" text-anchor="end">Water-based stain (GF)</text>
+<rect x="250" y="116" width="55.0" height="16" rx="3" fill="#257de0"/>
+<text x="311.0" y="129.0" font-size="11" fill="#191919" font-family="Liberation Sans,Arial,sans-serif">2+ h</text>
+<text x="240.0" y="153.0" font-size="12" fill="#191919" font-family="Liberation Sans,Arial,sans-serif" text-anchor="end">Water-based topcoat (GF HP)</text>
+<rect x="250" y="140" width="55.0" height="16" rx="3" fill="#257de0"/>
+<text x="311.0" y="153.0" font-size="11" fill="#191919" font-family="Liberation Sans,Arial,sans-serif">2+ h</text>
+<text x="240.0" y="177.0" font-size="12" fill="#191919" font-family="Liberation Sans,Arial,sans-serif" text-anchor="end">Oil gel stain (Varathane)</text>
+<rect x="250" y="164" width="110.0" height="16" rx="3" fill="#257de0"/>
+<text x="366.0" y="177.0" font-size="11" fill="#191919" font-family="Liberation Sans,Arial,sans-serif">4 h</text>
+<text x="16.0" y="230.0" font-size="13" fill="#191919" font-family="Liberation Sans,Arial,sans-serif" font-weight="bold">Full cure</text>
+<text x="620.0" y="230.0" font-size="11" fill="#666666" font-family="Liberation Sans,Arial,sans-serif" text-anchor="end">days →</text>
+<line x1="250.0" x2="250.0" y1="238" y2="338" stroke="#dddddd"/>
+<text x="250.0" y="353.0" font-size="10" fill="#666666" font-family="Liberation Sans,Arial,sans-serif" text-anchor="middle">0</text>
+<line x1="373.3" x2="373.3" y1="238" y2="338" stroke="#dddddd"/>
+<text x="373.3" y="353.0" font-size="10" fill="#666666" font-family="Liberation Sans,Arial,sans-serif" text-anchor="middle">10</text>
+<line x1="496.7" x2="496.7" y1="238" y2="338" stroke="#dddddd"/>
+<text x="496.7" y="353.0" font-size="10" fill="#666666" font-family="Liberation Sans,Arial,sans-serif" text-anchor="middle">20</text>
+<line x1="620.0" x2="620.0" y1="238" y2="338" stroke="#dddddd"/>
+<text x="620.0" y="353.0" font-size="10" fill="#666666" font-family="Liberation Sans,Arial,sans-serif" text-anchor="middle">30</text>
+<text x="240.0" y="259.0" font-size="12" fill="#191919" font-family="Liberation Sans,Arial,sans-serif" text-anchor="end">Water-based polyurethane</text>
+<rect x="250" y="246" width="24.7" height="16" rx="3" fill="#e08a2e"/>
+<text x="280.7" y="259.0" font-size="11" fill="#191919" font-family="Liberation Sans,Arial,sans-serif">2 d</text>
+<text x="240.0" y="283.0" font-size="12" fill="#191919" font-family="Liberation Sans,Arial,sans-serif" text-anchor="end">Oil-based polyurethane</text>
+<rect x="250" y="270" width="86.3" height="16" rx="3" fill="#e08a2e"/>
+<text x="342.3" y="283.0" font-size="11" fill="#191919" font-family="Liberation Sans,Arial,sans-serif">~7 d</text>
+<text x="240.0" y="307.0" font-size="12" fill="#191919" font-family="Liberation Sans,Arial,sans-serif" text-anchor="end">Pure tung oil</text>
+<rect x="250" y="294" width="370.0" height="16" rx="3" fill="#fde3c4" stroke="#e08a2e"/>
+<rect x="250" y="294" width="61.7" height="16" rx="3" fill="#e08a2e"/>
+<text x="626.0" y="307.0" font-size="11" fill="#191919" font-family="Liberation Sans,Arial,sans-serif">5–30 d</text>
+<text x="240.0" y="331.0" font-size="12" fill="#191919" font-family="Liberation Sans,Arial,sans-serif" text-anchor="end">Water-based urethane (GF HP)</text>
+<rect x="250" y="318" width="259.0" height="16" rx="3" fill="#e08a2e"/>
+<text x="515.0" y="331.0" font-size="11" fill="#191919" font-family="Liberation Sans,Arial,sans-serif">21 d</text>
+<line x1="16" x2="884" y1="374" y2="374" stroke="#dddddd"/>
+<text x="16.0" y="392.0" font-size="11" fill="#666666" font-family="Liberation Sans,Arial,sans-serif">Blue = recoat / topcoat wait; orange = full cure; pale orange = stated range (tung oil 5–30 d).</text>
+<text x="16.0" y="410.0" font-size="10" fill="#666666" font-family="Liberation Sans,Arial,sans-serif">Sources: Woodcraft and Zinsser product pages; Wikipedia Wood finishing and Tung oil; Varathane gel stain label via Woodcraft. (f)</text>
+</svg>

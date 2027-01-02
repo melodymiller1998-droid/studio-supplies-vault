@@ -293,4 +293,300 @@ function woodCost(o = {}, item = null) {
   };
 }
 
-return { IN3, LB, TAX, MILE, n, solid, volume, PLASTERS, plaster, gfrc, kits, landed, STEELS, RODS, rod, tip, drying, steps, g, lb, usd, CM_IN, MM_IN, inToCm, cmToIn, clamp, has, MOLD_DENS, volMl, massLb, moldBlock, shrink, approxArea, blockVsBrush, BD_FT_ML, WOOD_VOL, boardFeet, boardFeetIn, linearFeet, linearCost, volumeConvert, wasteGross, packRound, landedCost, woodCost };
+// ---- 3D model designer: canonical-mm geometry, estimates, OpenSCAD source, export brief
+const MODEL_PRESETS = ["Mold box blank", "Plaque / tile", "Cylinder", "Tapered base"];
+const MODEL_FN = 96;
+const MODEL_EPS = 0.1;
+const MODEL_MAX_DIM = 1e7;
+
+// Lowercase [a-z0-9][a-z0-9-]{0,63}: trim, lowercase, runs of other chars -> '-',
+// strip edge hyphens, truncate, and return "model" when empty.
+function modelSlug(name) {
+  let raw = "";
+  try { raw = name === undefined || name === null ? "" : String(name); } catch (_) { raw = ""; }
+  const s = raw.trim().toLowerCase().replace(/[^a-z0-9]+/g, "-")
+    .replace(/^-+|-+$/g, "").slice(0, 64).replace(/-+$/g, "");
+  return /^[a-z0-9][a-z0-9-]{0,63}$/.test(s) ? s : "model";
+}
+
+const r6 = (x) => {
+  if (!Number.isFinite(x)) return 0;
+  const v = Math.abs(x) < 1e300 ? Math.round(x * 1e6) / 1e6 : x;
+  return Object.is(v, -0) ? 0 : v;
+};
+const modelNum = (v) => has(v) ? n(v, NaN) : NaN;
+const modelFmt = (x) => String(r6(x));
+const modelText = (v, fallback = "not supplied") => {
+  let s = "";
+  try { s = v === undefined || v === null ? "" : String(v); } catch (_) { s = ""; }
+  const clean = s.replace(/[\u0000-\u001f\u007f]/g, " ")
+    .replace(/\s+/g, " ").trim().slice(0, 240).trim();
+  return clean || fallback;
+};
+
+function model3D(options = {}) {
+  const o = options && typeof options === "object" ? options : {};
+  const slug = modelSlug(o.model_name);
+  const preset = typeof o.preset === "string" ? o.preset : "";
+  const unit = o.unit === "in" ? "in" : "mm";
+  const u = unit === "in" ? MM_IN : 1;
+  const errors = [], warnings = [];
+
+  const fail = (errs) => ({
+    valid: false, errors: errs.length ? errs : ["Invalid model input."], warnings: [],
+    slug, preset,
+    dimensionsMm: {}, bboxMm: { min: [0, 0, 0], max: [0, 0, 0], size: [0, 0, 0] },
+    materialVolumeMm3: 0, cavityVolumeMm3: 0, volumeCm3: 0,
+    hasWeight: false, weightG: 0, hasCost: false, cost: 0,
+    expected: {
+      schema: 1, preset, units: "mm", dimensions_mm: {},
+      bbox_mm: { min: [0, 0, 0], max: [0, 0, 0], size: [0, 0, 0] },
+      material_volume_mm3: 0, cavity_volume_mm3: 0, curve_segments: MODEL_FN,
+    },
+  });
+
+  if (!MODEL_PRESETS.includes(preset)) {
+    return fail([`Unknown preset "${modelText(preset, "")}"; choose one of ${MODEL_PRESETS.join(", ")}.`]);
+  }
+
+  const keys = preset === "Mold box blank" ? ["length", "width", "height", "wall", "bottom"]
+    : preset === "Plaque / tile" ? ["length", "width", "height"]
+    : preset === "Cylinder" ? ["diameter", "height"]
+    : ["diameter", "top_diameter", "height"];
+  const dims = {};
+  for (const k of keys) {
+    const v = modelNum(o[k]);
+    if (!Number.isFinite(v)) { errors.push(`${k} must be a finite number in ${unit}.`); continue; }
+    const mm = v * u;
+    if (!Number.isFinite(mm) || Math.abs(mm) > MODEL_MAX_DIM) {
+      errors.push(`${k} is too large for reliable geometry calculation.`); continue;
+    }
+    const nonNegative = (preset === "Mold box blank" && (k === "wall" || k === "bottom"))
+      || (preset === "Tapered base" && (k === "diameter" || k === "top_diameter"));
+    if (nonNegative) {
+      if (mm < 0) { errors.push(`${k} must be 0 or greater in mm.`); continue; }
+    } else if (mm <= 0) {
+      errors.push(`${k} must be greater than 0 in ${unit}.`); continue;
+    }
+    dims[k] = r6(mm);
+  }
+  if (errors.length) return fail(errors);
+
+  if (preset === "Mold box blank") {
+    if (dims.length <= 2 * dims.wall) errors.push("Mold wall consumes X dimension: length must exceed 2 × wall.");
+    if (dims.width <= 2 * dims.wall) errors.push("Mold wall consumes Y dimension: width must exceed 2 × wall.");
+    if (dims.height <= dims.bottom) errors.push("Mold bottom consumes Z dimension: height must exceed bottom.");
+  } else if (preset === "Tapered base") {
+    if (dims.diameter <= 0 && dims.top_diameter <= 0) {
+      errors.push("Tapered base requires at least one positive diameter.");
+    }
+  }
+  if (errors.length) return fail(errors);
+
+  let bbox, materialVolumeMm3, cavityVolumeMm3 = 0;
+  if (preset === "Mold box blank") {
+    const { length: L, width: W, height: H, wall: t, bottom: b } = dims;
+    bbox = { min: [-L / 2, -W / 2, 0], max: [L / 2, W / 2, H], size: [L, W, H] };
+    cavityVolumeMm3 = (L - 2 * t) * (W - 2 * t) * (H - b);
+    materialVolumeMm3 = L * W * H - cavityVolumeMm3;
+  } else if (preset === "Plaque / tile") {
+    const { length: L, width: W, height: H } = dims;
+    bbox = { min: [-L / 2, -W / 2, 0], max: [L / 2, W / 2, H], size: [L, W, H] };
+    materialVolumeMm3 = L * W * H;
+  } else if (preset === "Cylinder") {
+    const { diameter: D, height: H } = dims;
+    bbox = { min: [-D / 2, -D / 2, 0], max: [D / 2, D / 2, H], size: [D, D, H] };
+    materialVolumeMm3 = Math.PI * (D / 2) ** 2 * H;
+  } else {
+    const { diameter: D1, top_diameter: D2, height: H } = dims;
+    const r1 = D1 / 2, r2 = D2 / 2, D = Math.max(D1, D2);
+    bbox = { min: [-D / 2, -D / 2, 0], max: [D / 2, D / 2, H], size: [D, D, H] };
+    materialVolumeMm3 = Math.PI * H * (r1 * r1 + r1 * r2 + r2 * r2) / 3;
+  }
+  const raws = [...bbox.min, ...bbox.max, ...bbox.size, materialVolumeMm3, cavityVolumeMm3];
+  if (!raws.every(Number.isFinite)) return fail(["Calculated geometry is not finite."]);
+  bbox = { min: bbox.min.map(r6), max: bbox.max.map(r6), size: bbox.size.map(r6) };
+  materialVolumeMm3 = r6(materialVolumeMm3);
+  cavityVolumeMm3 = r6(cavityVolumeMm3);
+  const volumeCm3 = r6(materialVolumeMm3 / 1000);
+
+  let density = modelNum(o.density_g_cm3);
+  let price = modelNum(o.price_per_kg);
+  density = Number.isFinite(density) && density > 0 ? density : 0;
+  price = Number.isFinite(price) && price > 0 ? price : 0;
+  let weightRaw = volumeCm3 * density;
+  if (!Number.isFinite(weightRaw)) {
+    warnings.push("Density is too large for a finite weight estimate; estimate omitted.");
+    density = 0; weightRaw = 0;
+  }
+  const hasWeight = density > 0;
+  const weightG = hasWeight ? r6(weightRaw) : 0;
+  let costRaw = hasWeight && price > 0 ? weightG / 1000 * price : 0;
+  if (!Number.isFinite(costRaw)) {
+    warnings.push("Price is too large for a finite material estimate; estimate omitted.");
+    price = 0; costRaw = 0;
+  }
+  const hasCost = hasWeight && price > 0;
+  const cost = hasCost ? r6(costRaw) : 0;
+
+  warnings.push("Geometry only: no draft, parting line, undercut removal or print orientation is derived here.");
+  if (hasWeight) warnings.push(`Weight is a user-entered estimate from density ${modelFmt(density)} g/cm³, not a measured mass.`);
+  if (hasCost) warnings.push("Material estimate uses user-entered price per kg; excludes tax, shipping, print time, supports, failures, and labor.");
+
+  const limitRaw = modelText(o.printer_limit_mm, "");
+  if (limitRaw) {
+    const m = /^(\d+(?:\.\d+)?)\s*[xX×]\s*(\d+(?:\.\d+)?)\s*[xX×]\s*(\d+(?:\.\d+)?)$/.exec(limitRaw);
+    const lim = m ? [Number(m[1]), Number(m[2]), Number(m[3])] : null;
+    if (!lim || !lim.every(x => x > 0 && Number.isFinite(x))) {
+      warnings.push(`Printer limit "${limitRaw}" could not be parsed as positive XxYxZ mm; kept in the brief with no fit claim.`);
+    } else {
+      const sz = bbox.size;
+      const over = sz.some((v, i) => v > lim[i]);
+      warnings.push(over
+        ? `Printer limit ${lim.join("x")} mm exceeded by bounding size ${sz.join("x")} mm in the stated orientation; no auto-rotation.`
+        : `Printer limit ${lim.join("x")} mm: bounding size ${sz.join("x")} mm fits in the stated orientation.`);
+    }
+  }
+
+  return {
+    valid: true, errors: [], warnings, slug, preset,
+    dimensionsMm: dims, bboxMm: bbox,
+    materialVolumeMm3, cavityVolumeMm3, volumeCm3,
+    hasWeight, weightG, hasCost, cost,
+    expected: {
+      schema: 1, preset, units: "mm", dimensions_mm: { ...dims },
+      bbox_mm: { min: [...bbox.min], max: [...bbox.max], size: [...bbox.size] },
+      material_volume_mm3: materialVolumeMm3,
+      cavity_volume_mm3: cavityVolumeMm3,
+      curve_segments: MODEL_FN,
+    },
+  };
+}
+
+function openScad(options = {}, result = null) {
+  const r = result && typeof result === "object" ? result : model3D(options);
+  if (!r || !r.valid || !r.expected) return "";
+  const e = r.expected, d = e.dimensions_mm;
+  const lines = [
+    `// STUDIO_MODEL: ${JSON.stringify(e)}`,
+    `// Model: ${r.slug}`,
+    `// Units: mm (canonical); preset: ${e.preset}.`,
+    `// Editable OpenSCAD source generated by Studio Supplies 3D model designer; this is not an STL.`,
+    `// Fabrication caveats: no draft, parting line, undercut removal or print orientation is derived here.`,
+    ``,
+  ];
+  let body;
+  if (e.preset === "Mold box blank") {
+    body = [
+      `L = ${modelFmt(d.length)};`,
+      `W = ${modelFmt(d.width)};`,
+      `H = ${modelFmt(d.height)};`,
+      `wall = ${modelFmt(d.wall)};`,
+      `bottom = ${modelFmt(d.bottom)};`,
+      `cavity_L = L - 2 * wall;`,
+      `cavity_W = W - 2 * wall;`,
+      `cavity_H = H - bottom + ${MODEL_EPS}; // 0.1 mm Boolean epsilon, top face only`,
+      ``,
+      `difference() {`,
+      `  translate([0, 0, H / 2]) cube([L, W, H], center = true);`,
+      `  translate([0, 0, bottom + cavity_H / 2]) cube([cavity_L, cavity_W, cavity_H], center = true);`,
+      `}`,
+    ];
+  } else if (e.preset === "Plaque / tile") {
+    body = [
+      `L = ${modelFmt(d.length)};`,
+      `W = ${modelFmt(d.width)};`,
+      `H = ${modelFmt(d.height)};`,
+      ``,
+      `translate([0, 0, H / 2]) cube([L, W, H], center = true);`,
+    ];
+  } else if (e.preset === "Cylinder") {
+    body = [
+      `$fn=${MODEL_FN};`,
+      `D = ${modelFmt(d.diameter)};`,
+      `H = ${modelFmt(d.height)};`,
+      ``,
+      `cylinder(h = H, d = D, center = false);`,
+    ];
+  } else if (e.preset === "Tapered base") {
+    body = [
+      `$fn=${MODEL_FN};`,
+      `D1 = ${modelFmt(d.diameter)};`,
+      `D2 = ${modelFmt(d.top_diameter)};`,
+      `H = ${modelFmt(d.height)};`,
+      ``,
+      `cylinder(h = H, d1 = D1, d2 = D2, center = false);`,
+    ];
+  } else return "";
+  return lines.concat(body).join("\n") + "\n";
+}
+
+function modelRequest(options = {}, result = null) {
+  const o = options && typeof options === "object" ? options : {};
+  const r = result && typeof result === "object" ? result : model3D(o);
+  if (!r || !r.valid || !r.expected) return "";
+  const e = r.expected, d = e.dimensions_mm, sz = e.bbox_mm.size;
+  const unit = o.unit === "in" ? "in" : "mm";
+  const purpose = modelText(o.purpose, "not supplied");
+  const material = modelText(o.material, "not supplied");
+  const parting = modelText(o.parting_line, "not supplied");
+  const undercuts = modelText(o.undercuts, "not supplied");
+  const limit = modelText(o.printer_limit_mm, "not supplied");
+  const project = modelText(o.project_path, "not selected");
+  const dimLine = Object.entries(d).map(([k, v]) => `${k}=${modelFmt(v)} mm`).join(", ");
+  const lines = [
+    `# 3D model export request — ${r.slug}`,
+    ``,
+    `Status: source-only brief; no STL, renders, or project embed have been created yet.`,
+    `Purpose: ${purpose}`,
+    `Source path: Assets/Models/${r.slug}.scad`,
+    `Project path: ${project}`,
+    `Preset: ${e.preset} | Input unit: ${unit} | Canonical geometry unit: mm`,
+    `Dimensions (canonical mm): ${dimLine}`,
+    `Bounding size (mm): ${sz.map(modelFmt).join(" x ")}`,
+  ];
+  if (e.preset === "Mold box blank") {
+    lines.push(`Mold wall / bottom: wall=${modelFmt(d.wall)} mm; bottom=${modelFmt(d.bottom)} mm`);
+  }
+  lines.push(
+    `Material / process: ${material}`,
+    `Parting line: ${parting}`,
+    `Undercuts: ${undercuts}`,
+    `Expected analytic material volume: ${modelFmt(e.material_volume_mm3)} mm³ (${modelFmt(r.volumeCm3)} cm³)`,
+  );
+  if (e.preset === "Mold box blank") {
+    lines.push(`Expected analytic cavity capacity: ${modelFmt(e.cavity_volume_mm3)} mm³`);
+  }
+  const density = modelNum(o.density_g_cm3);
+  const price = modelNum(o.price_per_kg);
+  if (r.hasWeight) {
+    lines.push(`Density (user estimate): ${modelFmt(density)} g/cm³; estimated weight: ${modelFmt(r.weightG)} g`);
+  }
+  if (r.hasCost) {
+    lines.push(`Price (user estimate): ${modelFmt(price)} per kg; Material estimate: ${modelFmt(r.cost)} (excludes tax, shipping, print time, supports, failures, and labor)`);
+  }
+  lines.push(`Printer limit: ${limit}`);
+  for (const w of r.warnings) if (w.startsWith("Printer limit")) lines.push(`Printer limit status: ${w}`);
+  lines.push(
+    ``,
+    `Ask before any custom modeling; do not infer missing dimensions or invent material specifications.`,
+    `Required outputs: editable source, checked binary STL, three renders (isometric, front, top), measured mesh size and volume, watertight result, and all output paths.`,
+    `Shell quoting of arbitrary user-supplied paths is left to the caller; this brief does not pre-quote them.`,
+    ``,
+    `Export CLI shape (from working directory /home/jackson/Projects/claude-price-source):`,
+    "```text",
+    'python3 tools/model_export.py \\',
+    '  --vault "/home/jackson/Documents/Art/Studio Supplies" \\',
+    `  --scad "Assets/Models/${r.slug}.scad" \\`,
+    `  --slug ${r.slug} \\`,
+    '  --project "Projects/' + "<" + 'Project>.md" \\',
+    '  [--openscad /path/to/openscad] \\',
+    '  [--build-limit XxYxZ] \\',
+    '  [--replace] [--keep-build]',
+    "```",
+    ``,
+  );
+  return lines.join("\n");
+}
+
+return { IN3, LB, TAX, MILE, n, solid, volume, PLASTERS, plaster, gfrc, kits, landed, STEELS, RODS, rod, tip, drying, steps, g, lb, usd, CM_IN, MM_IN, inToCm, cmToIn, clamp, has, MOLD_DENS, volMl, massLb, moldBlock, shrink, approxArea, blockVsBrush, BD_FT_ML, WOOD_VOL, boardFeet, boardFeetIn, linearFeet, linearCost, volumeConvert, wasteGross, packRound, landedCost, woodCost, modelSlug, model3D, openScad, modelRequest };

@@ -1,0 +1,136 @@
+filters:
+  and:
+    - type == "wood-species"
+properties:
+  file.name:
+    displayName: Species
+  note.scientific_name:
+    displayName: Scientific name
+  note.color_family:
+    displayName: Color
+  note.color_hex:
+    displayName: Color hex
+  note.price_tier:
+    displayName: Price tier 1-5
+  note.janka_lb:
+    displayName: Janka (lbf)
+  note.moe_gpa:
+    displayName: MOE (GPa)
+  note.mor_mpa:
+    displayName: MOR (MPa)
+  note.density_kg_m3:
+    displayName: Density (kg/m³)
+  note.grain_complexity:
+    displayName: Grain complexity 1-5
+  note.shrink_volumetric_pct:
+    displayName: Shrinkage vol %
+  note.shrink_radial_pct:
+    displayName: Shrink radial %
+  note.shrink_tangential_pct:
+    displayName: Shrink tangential %
+  note.specific_gravity:
+    displayName: Specific gravity
+  note.photo_unfinished:
+    displayName: Unfinished photo
+  note.photo_finished:
+    displayName: Finished photo
+  note.source_url:
+    displayName: Source URL
+views:
+  - type: table
+    name: All species
+    order:
+      - file.name
+      - scientific_name
+      - color_family
+      - price_tier
+      - janka_lb
+      - moe_gpa
+      - grain_complexity
+      - density_kg_m3
+    sort:
+      - property: file.name
+        direction: ASC
+  - type: table
+    name: Hardest first
+    order:
+      - file.name
+      - janka_lb
+      - moe_gpa
+      - density_kg_m3
+      - color_family
+      - price_tier
+      - grain_complexity
+    sort:
+      - property: janka_lb
+        direction: DESC
+  - type: table
+    name: Most flexible (MOE)
+    order:
+      - file.name
+      - moe_gpa
+      - janka_lb
+      - mor_mpa
+      - density_kg_m3
+      - price_tier
+    sort:
+      - property: moe_gpa
+        direction: DESC
+  - type: table
+    name: Cheapest first
+    order:
+      - file.name
+      - price_tier
+      - janka_lb
+      - moe_gpa
+      - density_kg_m3
+      - color_family
+    sort:
+      - property: price_tier
+        direction: ASC
+  - type: table
+    name: Most complex grain
+    order:
+      - file.name
+      - grain_complexity
+      - color_family
+      - janka_lb
+      - price_tier
+    sort:
+      - property: grain_complexity
+        direction: DESC
+  - type: table
+    name: By color
+    order:
+      - file.name
+      - color_family
+      - color_order
+      - color_hex
+      - janka_lb
+      - price_tier
+    sort:
+      - property: color_order
+        direction: ASC
+  - type: table
+    name: Softest first
+    order:
+      - file.name
+      - janka_lb
+      - moe_gpa
+      - density_kg_m3
+      - price_tier
+    sort:
+      - property: janka_lb
+        direction: ASC
+  - type: table
+    name: Densest first
+    order:
+      - file.name
+      - density_kg_m3
+      - janka_lb
+      - moe_gpa
+      - shrink_volumetric_pct
+      - price_tier
+    sort:
+      - property: density_kg_m3
+        direction: DESC
