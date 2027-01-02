@@ -15,6 +15,7 @@ link: "https://shop.ransom-randolph.com/ranco-sil-fused-silica/"
 proof: Search only
 warning: "Check the grit. Silica dust: P100."
 status: Maybe
+robot_checked: 2027-01-01
 ---
 For [[Bronze]]. [Open the listing](https://shop.ransom-randolph.com/ranco-sil-fused-silica/).
 
