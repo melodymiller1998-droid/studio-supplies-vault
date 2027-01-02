@@ -188,4 +188,199 @@ function Trip() {
     <Panel title="Driving"><Num s={s} set={set} k="miles_denver" label="Denver loop" unit="miles" /><Num s={s} set={set} k="miles_far" label="Loveland or other day trip" unit="miles" /><Num s={s} set={set} k="cost_per_mile" label="Per mile" unit="$" /></Panel>
     <Notes items={[["tip", "Most shipping is estimated. This never orders anything. Call before driving."]]} /></App>;
 }
-return { Silicone, Clay, Landed, Resin, Pigment, Drying, Enlarge, Stand, Timer, Units, Trip };
+
+// ===== Mold block designer (visual: top-view cross-section + division options)
+function MoldBlock() {
+  const [s, set, reset] = useSaved({ unit: "in", mode: "Box (fill %)", l: 4, w: 3, h: 3, fill: 45, piece_vol: 36, wall: 0.5, divisions: 1, max_divisions: 6, material: "Silicone rubber, mixed (est)", chunks_percent: 0, waste_percent: 12, max_l: "", max_w: "", max_h: "" });
+  const u = s.unit === "cm" ? "cm" : "in", volU = u === "cm" ? "cm³" : "cu in", areaU = u === "cm" ? "cm²" : "sq in";
+  const rho = M.MOLD_DENS[s.material] ?? M.MOLD_DENS["Silicone rubber, mixed (est)"];
+  const r = M.moldBlock({ ...s, unit: u, mode: s.mode === "Measured volume" ? "volume" : "box", rho });
+  const unitSwitch = (to) => {
+    if (to === u) return;
+    const f = to === "cm" ? M.CM_IN : 1 / M.CM_IN;
+    set({ unit: to, l: n(s.l) * f, w: n(s.w) * f, h: n(s.h) * f, wall: n(s.wall) * f, piece_vol: n(s.piece_vol) * f ** 3,
+      max_l: M.has(s.max_l) ? n(s.max_l) * f : "", max_w: M.has(s.max_w) ? n(s.max_w) * f : "", max_h: M.has(s.max_h) ? n(s.max_h) * f : "" });
+  };
+  const W = 540, Hh = 165, sc = Math.min((W - 40) / Math.max(r.outer[0], 0.01), (Hh - 46) / Math.max(r.outer[1], 0.01));
+  const bx = (W - r.outer[0] * sc) / 2, by = 18, wp = r.wall * sc, cw = n(s.l) * sc, ch = n(s.w) * sc;
+  const fitsAny = r.options.some(o => o.fits);
+  return <App reset={reset}>
+    <div className="sc-cols">
+      <Panel title="Piece">
+        <Tabs s={s} set={(k, v) => unitSwitch(v)} k="unit" options={["in", "cm"]} />
+        <Pick s={s} set={set} k="mode" label="How to size it" options={["Box (fill %)", "Measured volume"]} />
+        <Num s={s} set={set} k="l" label="Length" unit={u} />
+        <Num s={s} set={set} k="w" label="Width" unit={u} />
+        <Num s={s} set={set} k="h" label="Height" unit={u} />
+        {s.mode === "Measured volume"
+          ? <Num s={s} set={set} k="piece_vol" label="Piece volume" hint="Water displacement" unit={volU} />
+          : <Num s={s} set={set} k="fill" label="How full is that box?" hint="30-50 for a rounded form, 100 for a brick" unit="%" slide min={10} max={100} step={5} />}
+      </Panel>
+      <Panel title="Block and mix">
+        <Num s={s} set={set} k="wall" label="Wall around every side" hint="Also between cavities" unit={u} slide min={0.125} max={2} step={0.125} />
+        <Num s={s} set={set} k="divisions" label="Pieces in one block" hint="One row, wall between" slide min={1} max={6} step={1} />
+        <Pick s={s} set={set} k="material" label="Mold material" hint="Density is an estimate (g/mL)" options={Object.keys(M.MOLD_DENS)} />
+        <Num s={s} set={set} k="chunks_percent" label="Old chunks inside" hint="Displace mix for free" unit="%" slide max={40} step={5} />
+        <Num s={s} set={set} k="waste_percent" label="Left in the cup" unit="%" slide max={30} step={1} />
+      </Panel>
+    </div>
+    <Panel title="Top view of the mold block">
+      <svg viewBox={`0 0 ${W} ${Hh}`} role="img" aria-label="Mold block top view with wall and cavities" style={{ width: "100%", maxWidth: "620px", display: "block", margin: "0 auto" }}>
+        <rect x={bx} y={by} width={Math.max(1, r.outer[0] * sc)} height={Math.max(1, r.outer[1] * sc)} rx="4" fill="var(--interactive-accent)" fillOpacity="0.18" stroke="var(--interactive-accent)" strokeWidth="2" />
+        {Array.from({ length: r.divisions }, (_, i) => cw > 0 && ch > 0 && <rect key={i} x={bx + wp + i * (cw + wp)} y={by + wp} width={cw} height={ch} rx="2" fill="var(--background-primary)" stroke="var(--color-orange)" strokeWidth="1.5" />)}
+        <text x={W / 2} y={11} textAnchor="middle" fontSize="12" fill="var(--text-normal)">{`Outer block: ${r.outer.map(x => x.toFixed(1)).join(" × ")} ${u}`}</text>
+        <text x={W / 2} y={Hh - 6} textAnchor="middle" fontSize="12" fill="var(--text-muted)">{`Wall ${r.wall.toFixed(2)} ${u} · ${r.divisions} ${r.divisions === 1 ? "cavity" : "cavities"} in a row`}</text>
+      </svg>
+    </Panel>
+    <Big items={[
+      ["Mold mix", `${r.mixVol.toFixed(r.mixVol < 10 ? 1 : 0)} ${volU}`, `${r.volumeIn3.toFixed(0)} cu in · ${r.volumeCm3.toFixed(0)} cm³`],
+      ["Weigh out", lb(r.grams), g(r.grams)],
+      ["Per cavity", lb(r.perPieceLb), `${r.perPieceVol.toFixed(0)} ${volU} of mold`],
+      ["In cm", r.outerCm.map(x => x.toFixed(1)).join(" × ") + " cm", `about ${r.outerIn.map(x => x.toFixed(1)).join(" × ")} in`],
+    ]} />
+    <Table head={[`Pieces (${u === "cm" ? "cm" : "in"})`, "Outer block", `Mix (${volU})`, "cu in / cm³", "Weight"]}
+      rows={r.options.map(o => [`${o.divisions}×`, o.outer.map(x => x.toFixed(1)).join(" × ") + (o.fits ? "" : " (too big)"), o.mixVol.toFixed(o.mixVol < 10 ? 1 : 0), `${(o.mixMl / M.IN3).toFixed(0)} / ${o.mixMl.toFixed(0)}`, lb(o.grams)])} />
+    <Notes items={[
+      r.overloaded && ["stop", "The pieces take up more room than the block. Check the dimensions or the measured volume."],
+      u === "in" && r.wall < 0.375 && ["warn", "Under 3/8 in of rubber tears easily."],
+      u === "cm" && r.wall < 0.95 && ["warn", "Under 2.4 cm of rubber tears easily."],
+      r.grams / M.LB > 40 && ["warn", "Over 40 lb of mix: split the block, or pour in batches before it gels."],
+      M.has(s.max_l) || M.has(s.max_w) || M.has(s.max_h) ? (fitsAny ? null : ["stop", "No division fits inside the box limit you set."]) : null,
+      r.divisions > 1 && ["tip", "Wall between cavities stops thin spots. Leave a gap for pour sprues if you need them."],
+      ["tip", "Density is an estimate for " + s.material + ". Weigh your own kit for exact amounts."],
+      ["tip", "Need surface area instead? See Block vs brush-on calculator."],
+    ]} />
+  </App>;
+}
+
+// ===== Linear shrinkage (visual: wet vs fired outline)
+function Shrinkage() {
+  const [s, set, reset] = useSaved({ unit: "in", direction: "Wet → fired", percent: 8, dry_percent: 0, fire_percent: 0, dimension: 20, mark_wet: 100, mark_fired: 92 });
+  const u = s.unit === "cm" ? "cm" : "in";
+  const r = M.shrink(s), staged = n(s.dry_percent) > 0 || n(s.fire_percent) > 0;
+  const scale = staged ? r.stageScale : r.scale, pct = staged ? r.stagePercent : r.percent;
+  const basis = M.shrink({ percent: pct, dimension: n(s.dimension) }), before = basis.beforeShrink;
+  const wet = s.direction === "Finished → wet" ? before : n(s.dimension), after = wet * scale;
+  const unitSwitch = (to) => { if (to !== u) set({ unit: to, dimension: n(s.dimension) * (to === "cm" ? M.CM_IN : 1 / M.CM_IN) }); };
+  const W = 460, Hh = 175, ow = 280, oh = 112, x0 = (W - ow) / 2, y0 = 30, iw = ow * scale, ih = oh * scale;
+  const useMark = () => r.measuredPercent > 0 && r.measuredPercent < 60 ? set({ percent: Math.round(r.measuredPercent * 10) / 10, dry_percent: 0, fire_percent: 0 }) : say("Check the two marks");
+  return <App reset={reset}>
+    <div className="sc-cols">
+      <Panel title="Shrinkage">
+        <Tabs s={s} set={(k, v) => unitSwitch(v)} k="unit" options={["in", "cm"]} />
+        <Pick s={s} set={set} k="direction" label="What you know" options={["Wet → fired", "Finished → wet"]} />
+        <Num s={s} set={set} k="dimension" label={s.direction === "Finished → wet" ? "Finished size wanted" : "Wet size now"} unit={u} />
+        <Num s={s} set={set} k="percent" label="Total linear shrinkage" hint="Wet to fired, or wet to dry" unit="%" slide max={20} step={0.5} />
+      </Panel>
+      <Panel title="Two stages, and your own tile">
+        <Num s={s} set={set} k="dry_percent" label="Drying shrinkage" hint="0 if you only know the total" unit="%" slide max={20} step={0.5} />
+        <Num s={s} set={set} k="fire_percent" label="Firing shrinkage" hint="0 if you only know the total" unit="%" slide max={20} step={0.5} />
+        <p>Scratch a line on a wet tile, then measure it after firing.</p>
+        <Num s={s} set={set} k="mark_wet" label="Wet line" unit="mm" />
+        <Num s={s} set={set} k="mark_fired" label="Fired line" unit="mm" />
+        <p><b>{r.measuredPercent.toFixed(1)}% measured</b></p>
+        <Btn on={useMark}>Use this %</Btn>
+      </Panel>
+    </div>
+    <Panel title="Before and after">
+      <svg viewBox={`0 0 ${W} ${Hh}`} role="img" aria-label="Wet and fired outline comparison" style={{ width: "100%", maxWidth: "620px", display: "block", margin: "0 auto" }}>
+        <rect x={x0} y={y0} width={ow} height={oh} rx="4" fill="none" stroke="var(--text-faint)" strokeWidth="1.5" strokeDasharray="6 4" />
+        <rect x={x0 + (ow - iw) / 2} y={y0 + (oh - ih) / 2} width={iw} height={ih} rx="4" fill="var(--interactive-accent)" fillOpacity="0.2" stroke="var(--interactive-accent)" strokeWidth="2" />
+        <text x={W / 2} y={16} textAnchor="middle" fontSize="12" fill="var(--text-normal)">{`Wet ${wet.toFixed(1)} ${u} → after ${after.toFixed(1)} ${u}`}</text>
+        <text x={W / 2} y={Hh - 8} textAnchor="middle" fontSize="12" fill="var(--text-muted)">{`Scale ${scale.toFixed(4)}× · ${pct.toFixed(1)}% linear`}</text>
+      </svg>
+    </Panel>
+    <Big items={[
+      ["Scale factor", scale.toFixed(4) + "×", "multiply wet by this"],
+      ["Wet → fired", (n(s.dimension) * scale).toFixed(2) + " " + u, "for a " + n(s.dimension).toFixed(1) + " " + u + " wet piece"],
+      ["Finished → wet", before.toFixed(2) + " " + u, "make it this big"],
+      ["Volume lost", r.volumeLost.toFixed(1) + "%", "from " + r.percent.toFixed(1) + "% linear"],
+    ]} />
+    <Table head={["Finished", "Make it (wet)", "After drying only", "After firing only"]}
+      rows={[1, 2, 4, 6, 12, 24].map(x => {
+        const d = M.shrink({ percent: pct, dimension: x }).beforeShrink;
+        return [x + " " + u, d.toFixed(2) + " " + u, (x * (1 - n(s.dry_percent) / 100)).toFixed(2) + " " + u, (x * (1 - n(s.fire_percent) / 100)).toFixed(2) + " " + u];
+      })} />
+    <Notes items={[
+      staged && ["tip", `Drying ${r.dryPercent.toFixed(1)}% then firing ${r.firePercent.toFixed(1)}% compound to ${r.stagePercent.toFixed(1)}% total (scale ${r.stageScale.toFixed(4)}×).`],
+      r.percent > 12 && ["warn", "High shrinkage: dry slowly under plastic, on newspaper so it can slide."],
+      r.percent >= 60 && ["stop", "That much shrinkage is not realistic. Check the percent."],
+      ["tip", "Percent is linear, not volume: 10% linear loses about 27% of the volume."],
+      ["tip", "Clay and kiln fit: see Clay shrinkage calculator."],
+    ]} />
+  </App>;
+}
+
+// ===== Block vs brush-on (visual: volume and weight bars + layer build-up)
+function BlockVsBrush() {
+  const [s, set, reset] = useSaved({ unit: "in", l: 8, w: 6, h: 6, fill: 45, wall: 0.5, area: "", layers: 4, coat_thickness: 0.1, waste_percent: 12, material: "Silicone rubber, mixed (est)", cost_per_lb: 14.25 });
+  const u = s.unit === "cm" ? "cm" : "in", volU = u === "cm" ? "cm³" : "cu in", areaU = u === "cm" ? "cm²" : "sq in";
+  const rho = M.MOLD_DENS[s.material] ?? M.MOLD_DENS["Silicone rubber, mixed (est)"];
+  const r = M.blockVsBrush({ ...s, area: M.has(s.area) ? n(s.area) : undefined, rho });
+  const unitSwitch = (to) => {
+    if (to === u) return;
+    const f = to === "cm" ? M.CM_IN : 1 / M.CM_IN;
+    set({ unit: to, l: n(s.l) * f, w: n(s.w) * f, h: n(s.h) * f, wall: n(s.wall) * f,
+      area: M.has(s.area) ? n(s.area) * f ** 2 : "", coat_thickness: n(s.coat_thickness) * f });
+  };
+  const mx = Math.max(r.block.vol, r.brush.vol, 1e-6), bars = [["Poured block", r.block], ["Brush-on coats", r.brush]];
+  const thick = Math.max(r.brush.thickness, r.block.wall, 0.01), bandH = Math.min(60, r.brush.thickness / thick * 60), wallH = Math.min(60, r.block.wall / thick * 60);
+  return <App reset={reset}>
+    <div className="sc-cols">
+      <Panel title="Same piece">
+        <Tabs s={s} set={(k, v) => unitSwitch(v)} k="unit" options={["in", "cm"]} />
+        <Num s={s} set={set} k="l" label="Length" unit={u} />
+        <Num s={s} set={set} k="w" label="Width" unit={u} />
+        <Num s={s} set={set} k="h" label="Height" unit={u} />
+        <Num s={s} set={set} k="fill" label="How full is that box?" unit="%" slide min={10} max={100} step={5} />
+        <Num s={s} set={set} k="wall" label="Block wall" unit={u} slide min={0.125} max={2} step={0.125} />
+      </Panel>
+      <Panel title="Brush-on and cost">
+        <Num s={s} set={set} k="area" label="Surface area" hint={`Blank = ${M.approxArea(s).toFixed(0)} ${areaU} (est)`} unit={areaU} />
+        <Btn on={() => set("area", Math.round(M.approxArea(s) * 10) / 10)}>Use that estimate</Btn>
+        <Num s={s} set={set} k="layers" label="Coats" slide min={1} max={8} step={1} />
+        <Num s={s} set={set} k="coat_thickness" label="Thickness per coat" unit={u} />
+        <Num s={s} set={set} k="waste_percent" label="Left in the cup" unit="%" slide max={30} step={1} />
+        <Pick s={s} set={set} k="material" label="Material" hint="Density is an estimate" options={Object.keys(M.MOLD_DENS)} />
+        <Num s={s} set={set} k="cost_per_lb" label="Your price" hint="Enter $/lb to compare; 0 hides cost" unit="$/lb" />
+      </Panel>
+    </div>
+    <Panel title="How much rubber?">
+      <svg viewBox="0 0 640 150" role="img" aria-label="Block versus brush-on volume and weight" style={{ width: "100%", maxWidth: "620px", display: "block", margin: "0 auto" }}>
+        {bars.map(([label, v], i) => {
+          const y = 24 + i * 58, bw = Math.max(2, v.vol / mx * 270);
+          return <g key={label}>
+            <text x="8" y={y + 19} fontSize="12" fill="var(--text-normal)">{label}</text>
+            <rect x="110" y={y} width={bw} height="26" rx="5" fill="var(--interactive-accent)" fillOpacity={i ? 0.45 : 0.85} />
+            <text x="395" y={y + 18} fontSize="12" fill="var(--text-normal)">{`${v.vol.toFixed(0)} ${volU} · ${lb(v.lb)}`}</text>
+          </g>;
+        })}
+        <text x="8" y="144" fontSize="11" fill="var(--text-muted)">{`Area ${r.area.toFixed(0)} ${areaU} · ${r.layers} × ${r.coat.toFixed(2)} ${u} = ${r.totalThick.toFixed(2)} ${u} of coats`}</text>
+      </svg>
+    </Panel>
+    <Panel title="Cross-section of the build-up">
+      <svg viewBox="0 0 560 110" role="img" aria-label="Block wall versus brush-on coat thickness" style={{ width: "100%", maxWidth: "620px", display: "block", margin: "0 auto" }}>
+        <text x="8" y="18" fontSize="12" fill="var(--text-normal)">Block wall</text>
+        <rect x="120" y="6" width="180" height={wallH} rx="3" fill="var(--interactive-accent)" fillOpacity="0.6" stroke="var(--interactive-accent)" />
+        <text x="310" y={6 + wallH / 2 + 4} fontSize="11" fill="var(--text-muted)">{`${r.block.wall.toFixed(2)} ${u}`}</text>
+        <text x="8" y="70" fontSize="12" fill="var(--text-normal)">Brush coats</text>
+        {Array.from({ length: Math.round(r.layers) }, (_, i) => <rect key={i} x="120" y={64 + i * bandH / Math.max(1, Math.round(r.layers))} width="180" height={Math.max(2, bandH / Math.max(1, Math.round(r.layers)) - 1)} fill="var(--color-orange)" fillOpacity={0.35 + i * 0.12} />)}
+        <text x="310" y={64 + bandH / 2 + 4} fontSize="11" fill="var(--text-muted)">{`${r.totalThick.toFixed(2)} ${u} total`}</text>
+      </svg>
+    </Panel>
+    <Big items={[
+      ["Poured block", lb(r.block.lb), `${r.block.vol.toFixed(0)} ${volU}` + (n(s.cost_per_lb) > 0 ? ` · ${usd(r.block.cost)}` : "")],
+      ["Brush-on", lb(r.brush.lb), `${r.brush.vol.toFixed(0)} ${volU}` + (n(s.cost_per_lb) > 0 ? ` · ${usd(r.brush.cost)}` : "")],
+      ["Less material", r.cheaper, Math.abs(r.diffLb).toFixed(1) + " lb difference"],
+      ["Per lb price", n(s.cost_per_lb) > 0 ? usd(n(s.cost_per_lb)) : "Not set", "Your figure, not a quoted price"],
+    ]} />
+    <Notes items={[
+      u === "in" && r.block.wall < 0.375 && ["warn", "Under 3/8 in of block wall tears easily."],
+      ["tip", "Surface area is an estimate from the bounding box unless you type a measured value. Foil wrap gives a better number."],
+      ["tip", "Brush-on saves rubber on big pieces, but usually needs a rigid plaster mother mold behind it."],
+      ["tip", "Both columns include the same cup waste. Block volume subtracts the piece's displacement."],
+      ["tip", "Density is an estimate for " + s.material + ". Cost uses the $/lb you type, with no tax or shipping."],
+    ]} />
+  </App>;
+}
+return { Silicone, Clay, Landed, Resin, Pigment, Drying, Enlarge, Stand, Timer, Units, Trip, MoldBlock, Shrinkage, BlockVsBrush };

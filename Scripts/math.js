@@ -114,4 +114,106 @@ const steps = (lo, hi, k) => Array.from({ length: k }, (_, i) => k < 2 ? lo : lo
 const g = (x) => { x = n(x); const a = Math.abs(x); return a >= 1000 ? Math.round(x).toLocaleString("en-US") + " g" : (a >= 100 ? x.toFixed(0) : a >= 1 ? x.toFixed(1) : x.toFixed(2)) + " g"; };
 const lb = (x) => { x = n(x) / LB; return x >= 1 ? x.toFixed(x >= 10 ? 0 : 1) + " lb" : (x * 16).toFixed(x * 16 >= 1 ? 1 : 2) + " oz"; };
 const usd = (x) => "$" + n(x).toLocaleString("en-US", { minimumFractionDigits: 2, maximumFractionDigits: 2 });
-return { IN3, LB, TAX, MILE, n, solid, volume, PLASTERS, plaster, gfrc, kits, landed, STEELS, RODS, rod, tip, drying, steps, g, lb, usd };
+
+// ---- visual tools: mold block division, linear shrinkage, block vs brush-on
+const CM_IN = 2.54, MM_IN = 25.4;
+const inToCm = x => n(x) * CM_IN;
+const cmToIn = x => n(x) / CM_IN;
+const clamp = (v, lo = 0, hi = 100) => Math.min(hi, Math.max(lo, n(v)));
+const has = v => v !== undefined && v !== null && v !== "";
+// g/mL estimates, labelled as such in the calculators. 1 cu in = IN3 mL, 1 cm3 = 1 mL.
+const MOLD_DENS = {
+  "Silicone rubber, mixed (est)": 1.12,
+  "Set plaster / dental stone (est)": 1.68,
+  "Wet plaster mix (est)": 1.9,
+  "Epoxy or urethane resin (est)": 1.1,
+  "Wax (est)": 0.93,
+};
+const volMl = (v, unit) => Math.max(0, n(v)) * (unit === "cm" ? 1 : IN3);
+const massLb = (v, unit, rho) => volMl(v, unit) * Math.max(0, n(rho)) / LB;
+
+// Pieces sit in one row inside a shared box; wall surrounds all six faces and separates cavities.
+function moldBlock(o = {}) {
+  const unit = o.unit === "cm" ? "cm" : "in";
+  const l = Math.max(0, n(o.l)), w = Math.max(0, n(o.w)), h = Math.max(0, n(o.h));
+  const wall = clamp(o.wall, 0, Math.max(l, w, h, 1));
+  const fill = clamp(o.fill, 0, 100) / 100;
+  const pieceVol = o.mode === "volume" ? Math.max(0, n(o.piece_vol)) : l * w * h * fill;
+  const chunks = clamp(o.chunks_percent) / 100, waste = clamp(o.waste_percent) / 100;
+  const rho = Math.max(0, n(o.rho, MOLD_DENS["Silicone rubber, mixed (est)"]));
+  const maxDiv = Math.min(12, Math.max(1, Math.round(n(o.max_divisions, 6))));
+  const div = Math.min(maxDiv, Math.max(1, Math.round(n(o.divisions, 1))));
+  const options = Array.from({ length: maxDiv }, (_, i) => {
+    const d = i + 1;
+    const innerL = d * l + (d - 1) * wall;
+    const outer = [innerL + 2 * wall, w + 2 * wall, h + 2 * wall];
+    const blockVol = outer[0] * outer[1] * outer[2];
+    const displaced = d * pieceVol;
+    const moldVol = Math.max(0, blockVol - displaced);
+    const mixVol = moldVol * (1 - chunks) * (1 + waste);
+    const mixMl = volMl(mixVol, unit), grams = mixMl * rho;
+    return {
+      divisions: d, outer, inner: [innerL, w, h], blockVol, displaced, moldVol, mixVol, mixMl, grams,
+      lb: grams / LB, perPieceVol: moldVol / d, perPieceLb: grams / LB / d,
+      fits: (!has(o.max_l) || outer[0] <= n(o.max_l)) && (!has(o.max_w) || outer[1] <= n(o.max_w)) && (!has(o.max_h) || outer[2] <= n(o.max_h)),
+      overloaded: displaced > blockVol,
+    };
+  });
+  const pick = options[div - 1];
+  return {
+    unit, wall, divisions: div, pieceVol, rho, ...pick, options,
+    outerCm: pick.outer.map(x => unit === "cm" ? x : inToCm(x)),
+    outerIn: pick.outer.map(x => unit === "cm" ? cmToIn(x) : x),
+    volumeIn3: pick.mixMl / IN3, volumeCm3: pick.mixMl,
+  };
+}
+
+// Linear shrinkage p% means fired = wet * (1 - p/100); inverse gives wet needed for a target fired size.
+function shrink(o = {}) {
+  const percent = clamp(o.percent, 0, 60);
+  const scale = 1 - percent / 100;
+  const inverse = scale > 0 ? 1 / scale : 0;
+  const dimension = Math.max(0, n(o.dimension));
+  const dry = clamp(o.dry_percent, 0, 60), fire = clamp(o.fire_percent, 0, 60);
+  const stageScale = (1 - dry / 100) * (1 - fire / 100);
+  const markWet = Math.max(0, n(o.mark_wet)), markFired = Math.max(0, n(o.mark_fired));
+  return {
+    percent, scale, inverse, dimension,
+    afterShrink: dimension * scale, beforeShrink: dimension * inverse,
+    areaFactor: scale * scale, volumeLost: (1 - scale ** 3) * 100,
+    dryPercent: dry, firePercent: fire, stageScale, stagePercent: (1 - stageScale) * 100,
+    stageAfter: dimension * stageScale, stageBefore: stageScale > 0 ? dimension / stageScale : 0,
+    measuredPercent: markWet > 0 ? clamp((1 - markFired / markWet) * 100, 0, 100) : 0,
+  };
+}
+
+// Rough surface area of a rounded/imperfect piece from its bounding box: (est)
+function approxArea(o = {}) {
+  const l = Math.max(0, n(o.l)), w = Math.max(0, n(o.w)), h = Math.max(0, n(o.h));
+  return 2 * (l * w + l * h + w * h) * Math.sqrt(clamp(o.fill, 0, 100) / 100);
+}
+
+// Same piece, same wall and density: one solid block vs layers brushed over a surface area.
+function blockVsBrush(o = {}) {
+  const b = moldBlock({ ...o, divisions: 1, max_divisions: 1 });
+  const unit = b.unit;
+  const area = Math.max(0, has(o.area) ? n(o.area) : approxArea(o));
+  const layers = clamp(o.layers, 1, 12);
+  const coat = clamp(o.coat_thickness, 0, 5);
+  const waste = clamp(o.waste_percent) / 100;
+  const costPerLb = Math.max(0, n(o.cost_per_lb));
+  const totalThick = layers * coat;
+  const brushVol = area * totalThick * (1 + waste);
+  const brushLb = massLb(brushVol, unit, b.rho), blockLb = b.lb;
+  const blockCost = blockLb * costPerLb, brushCost = brushLb * costPerLb;
+  return {
+    unit, area, layers, coat, totalThick, rho: b.rho,
+    block: { vol: b.mixVol, volIn3: b.volumeIn3, volCm3: b.volumeCm3, lb: blockLb, cost: blockCost, outer: b.outer, wall: b.wall },
+    brush: { vol: brushVol, volIn3: volMl(brushVol, unit) / IN3, volCm3: volMl(brushVol, unit), lb: brushLb, cost: brushCost, thickness: totalThick },
+    diffLb: blockLb - brushLb, diffCost: blockCost - brushCost,
+    cheaper: Math.abs(blockLb - brushLb) < 0.01 ? "About the same" : blockLb > brushLb ? "Brush-on" : "Block",
+    ratio: brushLb > 0 ? blockLb / brushLb : 0,
+  };
+}
+
+return { IN3, LB, TAX, MILE, n, solid, volume, PLASTERS, plaster, gfrc, kits, landed, STEELS, RODS, rod, tip, drying, steps, g, lb, usd, CM_IN, MM_IN, inToCm, cmToIn, clamp, has, MOLD_DENS, volMl, massLb, moldBlock, shrink, approxArea, blockVsBrush };

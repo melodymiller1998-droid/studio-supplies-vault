@@ -15,7 +15,8 @@ tags:
 *A silicone mold with its cast. Photo: [DoctorVonDrake](https://commons.wikimedia.org/wiki/File:Miniature_sarcophagus_with_silicone_mold.jpg), CC BY 4.0.*
 
 **Chemistry:** [[How silicone cures]]  
-**Calculator:** [[Silicone calculator]]
+**Calculator:** [[Silicone calculator]]  
+**Visual tools:** [[Mold block designer]] · [[Block vs brush-on calculator]]
 
 ## How it works
 Two liquids join into a stretchy rubber network. Almost nothing sticks to it except more silicone, so plaster and wax release by themselves.

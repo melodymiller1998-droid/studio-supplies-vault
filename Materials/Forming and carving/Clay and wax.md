@@ -13,7 +13,8 @@ tags:
 *Wax pellets. Photo: [Simon A. Eugster](https://commons.wikimedia.org/wiki/File:Melting_beeswax.jpg), CC BY-SA 3.0.*
 
 **Chemistry:** [[Clay minerals and firing]]  
-**Calculator:** [[Clay shrinkage calculator]]
+**Calculator:** [[Clay shrinkage calculator]]  
+**Visual tool:** [[Linear shrinkage calculator]]
 
 ## Which one?
 
