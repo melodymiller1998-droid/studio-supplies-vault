@@ -4,6 +4,8 @@
   studio prices [--ai] [--category C] [--item TEXT] [--stale 30] [--limit 25] [--dry-run]
       Re-read product pages. Updates a price only when it is certain; the rest goes to review.
   studio set "ITEM" price=12.5 shipping=8     Change a cost by hand (locks it).
+  studio new-category --name C [--preview | --apply --manifest PATH]
+      Preview or apply an approved category manifest; default is flag-only.
   studio add --item I --category C --price P [--shipping S | --pickup] [--qty Q --unit U --supplier N --link URL]
   studio scan URL                             List every product, size or color on a store page.
   studio scan URL --category C --group G [--size S] [--only "a;b"] [--label "{color} oil"] [--pickup]   ...and add them.
@@ -29,6 +31,10 @@ VAULT = Path(__file__).resolve().parent.parent
 REPO = Path(os.environ.get("STUDIO_REPO", Path.home() / "Projects/claude-price-source"))
 sys.path.insert(0, str(REPO / "tools"))
 from free_agent import net as fanet, vault as fvault
+DESKTOP = Path.home() / ".local/share/hermes-desktop"
+if str(DESKTOP) not in sys.path:
+    sys.path.insert(0, str(DESKTOP))
+import category_planner
 CAT, DATA = VAULT / "Shopping/Catalog", VAULT / "Scripts/data"
 REVIEW, HISTORY = DATA / "price-review.json", DATA / "price-history.csv"
 TODAY = dt.date.today().isoformat()
@@ -215,13 +221,41 @@ def cmd_set(a):
 SHEET = "\n> [!todo] New material: information needed\n\n## What it is\n\n## How to use it\n\n## Safety\n\n## Notes\n"
 safe = lambda s: re.sub(r'[\\/:#^\[\]|?*"<>]', "-", str(s)).strip(" .")
 VIEW = "\n  - type: table\n    name: %s\n    filters:\n      and:\n        - 'lists.contains(%s)'\n    groupBy:\n      property: group\n      direction: ASC\n    order:\n" + "".join("      - %s\n" % x for x in "formula.product formula.total formula.each formula.per price shipping delivery supplier proof formula.age warning status".split()) + "    sort:\n      - property: formula.total\n        direction: ASC\n"
-def new_category(c):
-    """Page, price table and shopping list for a category that doesn't have them."""
-    if not list(VAULT.glob("Materials/*/%s.md" % safe(c))) and c != "Safety gear" and not (VAULT / "Tools and safety" / (safe(c) + ".md")).exists():
-        save(VAULT / "Materials" / safe(c) / (safe(c) + ".md"), "---\ntype: material\ngroup: %s\nneeds_info: true\nupdated: %s\ntags:\n  - material\n---\n> [!todo] New category: information needed\n\n## How it works\n\n## How to use it\n\n## Safety\n\n## Buying\n![[Prices.base#%s]]\n\n## Notes\n" % (show(c), TODAY, c))
-    b = VAULT / "Databases/Prices.base"; x = b.read_text()
-    if 'lists.contains("%s")' % c not in x: save(b, x.rstrip() + VIEW % (json.dumps(c), json.dumps(c)))
-    if not list((VAULT / "Shopping/Lists").glob(safe(c) + "*.md")): save(VAULT / ("Shopping/Lists/%s list.md" % safe(c)), "---\ntype: shopping-list\ncategory: %s\nupdated: %s\ntags:\n  - shopping\n---\nBack to [[%s]].\n\n![[Prices.base#%s]]\n\n## Notes\n" % (show(c), TODAY, c, c))
+def new_category(c, provider="studio"):
+    """Unified preview/apply category planner.
+
+    Default: flag-only. An unrecognized category never silently creates vault
+    content; it emits a category_setup flag unless an approved manifest with
+    mode "scaffold" exists.
+    """
+    return category_planner.ensure_category(VAULT, c, provider=provider)
+
+
+def cmd_new_category(a):
+    """studio new-category --name X [--preview | --apply --manifest PATH]."""
+    m = None
+    if a.manifest:
+        try:
+            m = json.loads(Path(a.manifest).read_text(encoding="utf-8"))
+        except (OSError, ValueError) as e:
+            raise SystemExit("studio new-category: bad manifest: %s" % e)
+    try:
+        p = category_planner.plan(VAULT, a.name, manifest=m)
+    except (category_planner.PlanError, ValueError) as e:
+        raise SystemExit("studio new-category: %s" % e)
+    if not a.apply:
+        print(json.dumps(p, indent=2, ensure_ascii=False))
+        return
+    if p["mode"] != "scaffold":
+        print(json.dumps({"ok": False, "error": "apply requires an approved manifest with mode scaffold",
+                          "mode": p["mode"], "reason": p.get("reason")}, indent=2))
+        raise SystemExit(1)
+    res = category_planner.apply(VAULT, p)
+    print(json.dumps(res, indent=2, ensure_ascii=False))
+    if not (res["applied"] or res["no_op"]):
+        raise SystemExit(1)
+
+
 def add_note(o):
     """One product note. o: item, category, and optionally group price shipping pickup qty unit supplier link variant from high info typed delivery shipping_locked warning. Returns the path, or None if it exists."""
     sup, cat = o.get("supplier") or "Unknown", o["category"]; p = CAT / safe(cat) / (safe("%s (%s)" % (o["item"], sup)) + ".md")
@@ -260,7 +294,7 @@ def add_note(o):
         save(sp, "---\ntype: supplier%s\nsells:\n  - %s\nvisited: false\nneeds_info: true\nupdated: %s\ntags:\n  - supplier\n---\n## What I priced\n![[Prices.base#From this supplier]]\n\n## Notes\n" % (website, show(cat), TODAY))
     return p
 def cmd_add(a):
-    new_category(a.category); p = add_note(dict(vars(a), info=True))
+    new_category(a.category, provider="studio-add"); p = add_note(dict(vars(a), info=True))
     if not p: raise SystemExit("Already there.")
     print("Added", p.relative_to(VAULT))
 
@@ -336,7 +370,7 @@ def scan(url, fetch=None, send=None):
 def cmd_scan(a):
     r = scan(a.url)
     if not a.category: return print(json.dumps(r, ensure_ascii=False))
-    names = [x.strip().lower() for x in a.only.split(";")] if a.only else None; new_category(a.category); n = 0
+    names = [x.strip().lower() for x in a.only.split(";")] if a.only else None; new_category(a.category, provider="studio-scan"); n = 0
     for x in r["rows"]:
         if a.size and x["size"] != a.size or names and re.sub(r" series \w+$", "", x["variant"].split(" | ")[0].lower()) not in names: continue
         o = dict(x, category=a.category, group=a.group, supplier=a.supplier or r["supplier"], shipping=a.shipping, pickup=a.pickup, qty=a.qty, unit=a.unit)
@@ -864,6 +898,7 @@ if __name__ == "__main__":
     ap = argparse.ArgumentParser(prog="studio", description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter); sp = ap.add_subparsers(dest="c", required=True)
     x = sp.add_parser("prices"); x.add_argument("--category"); x.add_argument("--item"); x.add_argument("--stale", type=int, default=30); x.add_argument("--limit", type=int, default=25); x.add_argument("--dry-run", action="store_true"); x.add_argument("--ai", action="store_true", help="local model reads pages without fixed data; its prices only go to review")
     x = sp.add_parser("set"); x.add_argument("item"); x.add_argument("changes", nargs="+")
+    x = sp.add_parser("new-category"); x.add_argument("--name", required=True); x.add_argument("--preview", action="store_true"); x.add_argument("--apply", action="store_true"); x.add_argument("--manifest", type=Path, help="approved JSON manifest file")
     x = sp.add_parser("add"); [x.add_argument("--" + k, required=k in ("item", "category")) for k in ("item", "category", "group", "unit", "supplier", "link")]; x.add_argument("--price", type=float, required=True); x.add_argument("--shipping", type=float, default=None); x.add_argument("--qty", type=float); x.add_argument("--pickup", action="store_true")
     x = sp.add_parser("scan"); x.add_argument("url"); [x.add_argument("--" + k) for k in ("category", "group", "supplier", "size", "only", "label", "unit")]; x.add_argument("--shipping", type=float, default=None); x.add_argument("--qty", type=float); x.add_argument("--pickup", action="store_true")
     sp.add_parser("capture")
