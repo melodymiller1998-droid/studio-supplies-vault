@@ -2,13 +2,13 @@ filters:
   and:
     - type == "product"
 formulas:
-  shipping_unknown: 'delivery == "Shipping not known" || (!warning.isEmpty() && warning.contains("Shipping isn''t in the total"))'
+  shipping_unknown: delivery == "Shipping not known" || (!warning.isEmpty() && warning.contains("Shipping isn't in the total"))
   shipping_known: '!formula.shipping_unknown && !price.isEmpty() && !shipping.isEmpty() && (delivery == "Pick up" || delivery == "Ships free" || (!delivery.isEmpty() && delivery.startsWith("Shipped")))'
-  total: 'if(formula.shipping_known, (price * 1.0881 + shipping).round(2), if(!price.isEmpty() && !shipping.isEmpty(), "shipping unknown", ""))'
-  each: 'if(formula.shipping_known && qty, ((price * 1.0881 + shipping) / qty).round(2), "")'
+  total: if(formula.shipping_known, (price * 1.0881 + shipping).round(2), if(!price.isEmpty() && !shipping.isEmpty(), "shipping unknown", ""))
+  each: if(formula.shipping_known && qty, ((price * 1.0881 + shipping) / qty).round(2), "")
   per: if(unit, "per " + unit, "")
   age: if(checked, if((today() - date(checked)).days > 60, "Recheck", "OK"), "Confirm first")
-  needs_confirm: 'proof != "Store page" || formula.age != "OK"'
+  needs_confirm: proof != "Store page" || formula.age != "OK"
   product: link(file, item)
 properties:
   formula.product:
@@ -733,10 +733,10 @@ views:
       - property: formula.total
         direction: ASC
   - type: table
-    name: "Phosphate and rust treatment"
+    name: Phosphate and rust treatment
     filters:
       and:
-        - 'group == "Phosphate and rust treatment"'
+        - group == "Phosphate and rust treatment"
     groupBy:
       property: group
       direction: ASC
@@ -758,10 +758,10 @@ views:
       - property: formula.total
         direction: ASC
   - type: table
-    name: "Canvas and supports"
+    name: Canvas and supports
     filters:
       and:
-        - 'lists.contains("Canvas and supports")'
+        - lists.contains("Canvas and supports")
     groupBy:
       property: group
       direction: ASC
@@ -783,10 +783,10 @@ views:
       - property: formula.total
         direction: ASC
   - type: table
-    name: "Plastics and 3D printing"
+    name: Plastics and 3D printing
     filters:
       and:
-        - 'lists.contains("Plastics and 3D printing")'
+        - lists.contains("Plastics and 3D printing")
     groupBy:
       property: group
       direction: ASC
@@ -808,10 +808,10 @@ views:
       - property: formula.total
         direction: ASC
   - type: table
-    name: "Tools and equipment"
+    name: Tools and equipment
     filters:
       and:
-        - 'lists.contains("Tools and equipment")'
+        - lists.contains("Tools and equipment")
     groupBy:
       property: group
       direction: ASC
@@ -833,10 +833,10 @@ views:
       - property: formula.total
         direction: ASC
   - type: table
-    name: "Additives"
+    name: Additives
     filters:
       and:
-        - 'lists.contains("Additives")'
+        - lists.contains("Additives")
     groupBy:
       property: group
       direction: ASC
@@ -858,10 +858,10 @@ views:
       - property: formula.total
         direction: ASC
   - type: table
-    name: "Molds"
+    name: Molds
     filters:
       and:
-        - 'lists.contains("Molds")'
+        - lists.contains("Molds")
     groupBy:
       property: group
       direction: ASC
@@ -883,10 +883,10 @@ views:
       - property: formula.total
         direction: ASC
   - type: table
-    name: "Forming and carving"
+    name: Forming and carving
     filters:
       and:
-        - 'lists.contains("Forming and carving")'
+        - lists.contains("Forming and carving")
     groupBy:
       property: group
       direction: ASC
@@ -908,10 +908,10 @@ views:
       - property: formula.total
         direction: ASC
   - type: table
-    name: "Binders"
+    name: Binders
     filters:
       and:
-        - 'lists.contains("Binders")'
+        - lists.contains("Binders")
     groupBy:
       property: group
       direction: ASC
@@ -933,10 +933,10 @@ views:
       - property: formula.total
         direction: ASC
   - type: table
-    name: "Surface"
+    name: Surface
     filters:
       and:
-        - 'lists.contains("Surface")'
+        - lists.contains("Surface")
     groupBy:
       property: group
       direction: ASC
@@ -958,10 +958,10 @@ views:
       - property: formula.total
         direction: ASC
   - type: table
-    name: "High temperature casting"
+    name: High temperature casting
     filters:
       and:
-        - 'lists.contains("High temperature casting")'
+        - lists.contains("High temperature casting")
     groupBy:
       property: group
       direction: ASC

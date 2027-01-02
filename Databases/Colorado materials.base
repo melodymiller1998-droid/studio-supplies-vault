@@ -22,15 +22,15 @@ properties:
 views:
   - type: map
     name: Colorado producers
-    coordinates: note.coordinates
-    markerIcon: note.icon
-    markerColor: note.color
-    defaultZoom: 7
     order:
       - file.name
       - producer_categories
       - materials
       - where
+    coordinates: note.coordinates
+    markerIcon: note.icon
+    markerColor: note.color
+    defaultZoom: 7
   - type: table
     name: Producer list
     order:
