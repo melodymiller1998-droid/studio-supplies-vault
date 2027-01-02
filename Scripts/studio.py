@@ -27,7 +27,7 @@ drafts; they never change a price. Only public web pages go to online models, ne
 import argparse, csv, datetime as dt, difflib, fcntl, json, os, re, sys, tempfile, time, urllib.parse
 from pathlib import Path
 
-VAULT = Path(__file__).resolve().parent.parent
+VAULT = Path(os.environ.get("STUDIO_VAULT") or str(Path(__file__).resolve().parent.parent)).expanduser().resolve()
 REPO = Path(os.environ.get("STUDIO_REPO", Path.home() / "Projects/claude-price-source"))
 sys.path.insert(0, str(REPO / "tools"))
 from free_agent import net as fanet, vault as fvault
