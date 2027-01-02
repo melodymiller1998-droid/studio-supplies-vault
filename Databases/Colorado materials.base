@@ -2,6 +2,9 @@ filters:
   and:
     - type == "supplier"
     - file.hasTag("colorado-material")
+summaries:
+  Filled: values.filter(!value.isType("null")).length
+  Unique: values.unique().length
 properties:
   file.name:
     displayName: Producer or site
@@ -40,3 +43,8 @@ views:
       - location_status
       - where
       - checked
+    sort:
+      - property: checked
+        direction: ASC
+    summaries:
+      where: new summary

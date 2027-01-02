@@ -1,297 +1,41 @@
 {
-	"nodes": [
-		{
-			"id": "title",
-			"type": "text",
-			"text": "# Vault overview\nHow the vault is organized. Start with [[Start here canvas.canvas|Start here canvas]] or [[Start here]].",
-			"x": 40,
-			"y": -150,
-			"width": 860,
-			"height": 100,
-			"color": "3"
-		},
-		{
-			"id": "g_start",
-			"type": "group",
-			"label": "Start and navigation",
-			"x": 40,
-			"y": 0,
-			"width": 640,
-			"height": 420,
-			"color": "3"
-		},
-		{
-			"id": "shcanvas",
-			"type": "file",
-			"file": "Maps/Start here canvas.canvas",
-			"x": 70,
-			"y": 50,
-			"width": 280,
-			"height": 190,
-			"color": "3"
-		},
-		{
-			"id": "start",
-			"type": "file",
-			"file": "Start here.md",
-			"x": 370,
-			"y": 50,
-			"width": 280,
-			"height": 190,
-			"color": "3"
-		},
-		{
-			"id": "how",
-			"type": "file",
-			"file": "How to use this vault.md",
-			"x": 70,
-			"y": 260,
-			"width": 280,
-			"height": 130
-		},
-		{
-			"id": "quick",
-			"type": "file",
-			"file": "Quick tools.md",
-			"x": 370,
-			"y": 260,
-			"width": 280,
-			"height": 130,
-			"color": "6"
-		},
-		{
-			"id": "g_know",
-			"type": "group",
-			"label": "Knowledge hubs",
-			"x": 720,
-			"y": 0,
-			"width": 660,
-			"height": 420,
-			"color": "4"
-		},
-		{
-			"id": "az",
-			"type": "file",
-			"file": "Knowledge/Materials A to Z.md",
-			"x": 750,
-			"y": 50,
-			"width": 290,
-			"height": 190,
-			"color": "4"
-		},
-		{
-			"id": "matmap",
-			"type": "file",
-			"file": "Maps/Material map.canvas",
-			"x": 1060,
-			"y": 50,
-			"width": 290,
-			"height": 190,
-			"color": "4"
-		},
-		{
-			"id": "chemmap",
-			"type": "file",
-			"file": "Maps/Chemistry map.canvas",
-			"x": 750,
-			"y": 260,
-			"width": 290,
-			"height": 130,
-			"color": "1"
-		},
-		{
-			"id": "style",
-			"type": "file",
-			"file": "Knowledge/Style guide.md",
-			"x": 1060,
-			"y": 260,
-			"width": 290,
-			"height": 130,
-			"color": "6"
-		},
-		{
-			"id": "g_bases",
-			"type": "group",
-			"label": "Data Bases",
-			"x": 40,
-			"y": 460,
-			"width": 640,
-			"height": 420,
-			"color": "2"
-		},
-		{
-			"id": "bases",
-			"type": "text",
-			"text": "## Structured data\n[[Prices.base|Prices]] · [[Master sheet]]\n[[Wood database.base|Wood database]] · [[Inventory.base|Inventory]]\n[[Colorado materials.base|Colorado]] · [[Projects.base|Projects]]\n[[Recipes.base|Recipes]] · [[Studio tests.base|Tests]]\n[[Shopping lists.base|Shopping lists]] · [[Suppliers.base|Suppliers]]",
-			"x": 70,
-			"y": 510,
-			"width": 580,
-			"height": 340,
-			"color": "2"
-		},
-		{
-			"id": "g_tools",
-			"type": "group",
-			"label": "Tools and calculators",
-			"x": 720,
-			"y": 460,
-			"width": 660,
-			"height": 420,
-			"color": "5"
-		},
-		{
-			"id": "calc",
-			"type": "text",
-			"text": "## Calculators\n[[Plaster batch calculator]] · [[GFRC batch calculator]] · [[Silicone calculator]]\n[[Drying tracker]] · [[Wood calculator]] · [[Linear shrinkage calculator]]\n[[Block vs brush-on calculator]] · [[Mold block designer]]",
-			"x": 750,
-			"y": 510,
-			"width": 290,
-			"height": 340,
-			"color": "5"
-		},
-		{
-			"id": "model3d",
-			"type": "file",
-			"file": "Knowledge/3D model tools.md",
-			"x": 1060,
-			"y": 510,
-			"width": 290,
-			"height": 190,
-			"color": "6"
-		},
-		{
-			"id": "projcanv",
-			"type": "text",
-			"text": "## Project canvases\n[[Project canvas template.canvas]]\n[[Test project.canvas|Worked example]]",
-			"x": 1060,
-			"y": 720,
-			"width": 290,
-			"height": 130,
-			"color": "5"
-		},
-		{
-			"id": "g_auto",
-			"type": "group",
-			"label": "Automation and upkeep",
-			"x": 1420,
-			"y": 0,
-			"width": 620,
-			"height": 880,
-			"color": "6"
-		},
-		{
-			"id": "flags",
-			"type": "file",
-			"file": "Studio log/Update flags.md",
-			"x": 1450,
-			"y": 50,
-			"width": 560,
-			"height": 170,
-			"color": "6"
-		},
-		{
-			"id": "upkeep",
-			"type": "file",
-			"file": "Studio log/Upkeep.md",
-			"x": 1450,
-			"y": 240,
-			"width": 560,
-			"height": 170,
-			"color": "6"
-		},
-		{
-			"id": "testlog",
-			"type": "file",
-			"file": "Studio log/Test log.md",
-			"x": 1450,
-			"y": 430,
-			"width": 560,
-			"height": 170,
-			"color": "4"
-		},
-		{
-			"id": "auto",
-			"type": "text",
-			"text": "## Automation, undo and policy\n[[Ask the vault]] · [[Upkeep]] · [[Research requests]]\nFree agent and studio-auto lanes: [[Style guide#Policy boundary: who writes where]]\nDesktop: `hermes-flags` · `hermes-esc` · `vault_change.py undo` / `undo-last`\nMeta+Shift+N vault idea, Meta+Shift+L project link.",
-			"x": 1450,
-			"y": 620,
-			"width": 560,
-			"height": 240,
-			"color": "1"
-		}
+	"nodes":[
+		{"id":"title","type":"text","text":"# Vault overview\nHow the vault is organized. Start with [[Start here canvas.canvas|Start here canvas]] or [[Start here]].","x":40,"y":-150,"width":860,"height":100,"color":"3"},
+		{"id":"g_start","type":"group","label":"Start and navigation","x":40,"y":0,"width":640,"height":420,"color":"3"},
+		{"id":"shcanvas","type":"file","file":"Maps/Start here canvas.canvas","x":70,"y":50,"width":280,"height":190,"color":"3"},
+		{"id":"start","type":"file","file":"Start here.md","x":370,"y":50,"width":280,"height":190,"color":"3"},
+		{"id":"how","type":"file","file":"How to use this vault.md","x":70,"y":260,"width":280,"height":130},
+		{"id":"quick","type":"file","file":"Quick tools.md","x":370,"y":260,"width":280,"height":130,"color":"6"},
+		{"id":"g_know","type":"group","label":"Knowledge hubs","x":720,"y":0,"width":660,"height":420,"color":"4"},
+		{"id":"az","type":"file","file":"Knowledge/Materials A to Z.md","x":750,"y":50,"width":290,"height":190,"color":"4"},
+		{"id":"matmap","type":"file","file":"Maps/Material map.canvas","x":1060,"y":50,"width":290,"height":190,"color":"4"},
+		{"id":"chemmap","type":"file","file":"Maps/Chemistry map.canvas","x":750,"y":260,"width":290,"height":130,"color":"1"},
+		{"id":"style","type":"file","file":"Knowledge/Style guide.md","x":1060,"y":260,"width":290,"height":130,"color":"6"},
+		{"id":"g_bases","type":"group","label":"Data Bases","x":40,"y":460,"width":640,"height":420,"color":"2"},
+		{"id":"bases","type":"text","text":"## Structured data\n[[Prices.base|Prices]] · [[Master sheet]]\n[[Wood database.base|Wood database]] · [[Inventory.base|Inventory]]\n[[Colorado materials.base|Colorado]] · [[Projects.base|Projects]]\n[[Recipes.base|Recipes]] · [[Studio tests.base|Tests]]\n[[Shopping lists.base|Shopping lists]] · [[Suppliers.base|Suppliers]]","x":70,"y":510,"width":580,"height":340,"color":"2"},
+		{"id":"g_tools","type":"group","label":"Tools and calculators","x":720,"y":460,"width":660,"height":420,"color":"5"},
+		{"id":"calc","type":"text","text":"## Calculators\n[[Plaster batch calculator]] · [[GFRC batch calculator]] · [[Silicone calculator]]\n[[Drying tracker]] · [[Wood calculator]] · [[Linear shrinkage calculator]]\n[[Block vs brush-on calculator]] · [[Mold block designer]]","x":750,"y":510,"width":290,"height":340,"color":"5"},
+		{"id":"model3d","type":"file","file":"Knowledge/3D model tools.md","x":1060,"y":510,"width":290,"height":190,"color":"6"},
+		{"id":"projcanv","type":"text","text":"## Project canvases\n[[Project canvas template.canvas]]\n[[Test project.canvas|Worked example]]","x":1060,"y":720,"width":290,"height":130,"color":"5"},
+		{"id":"g_auto","type":"group","label":"Automation and upkeep","x":1420,"y":0,"width":620,"height":880,"color":"6"},
+		{"id":"flags","type":"file","file":"Studio log/Update flags.md","x":1450,"y":50,"width":560,"height":170,"color":"6"},
+		{"id":"upkeep","type":"file","file":"Studio log/Upkeep.md","x":1450,"y":240,"width":560,"height":170,"color":"6"},
+		{"id":"testlog","type":"file","file":"Studio log/Test log.md","x":1450,"y":430,"width":560,"height":170,"color":"4"},
+		{"id":"auto","type":"text","text":"## Automation, undo and policy\n[[Ask the vault]] · [[Upkeep]] · [[Research requests]]\nFree agent and studio-auto lanes: [[Style guide#Policy boundary: who writes where]]\nDesktop: `hermes-flags` · `hermes-esc` · `vault_change.py undo` / `undo-last`\nMeta+Shift+N vault idea, Meta+Shift+L project link.","x":1450,"y":620,"width":560,"height":240,"color":"1"}
 	],
-	"edges": [
-		{
-			"id": "e0",
-			"fromNode": "title",
-			"fromSide": "bottom",
-			"toNode": "shcanvas",
-			"toSide": "top",
-			"label": "home"
-		},
-		{
-			"id": "e1",
-			"fromNode": "shcanvas",
-			"fromSide": "bottom",
-			"toNode": "start",
-			"toSide": "top",
-			"label": "notes"
-		},
-		{
-			"id": "e2",
-			"fromNode": "shcanvas",
-			"fromSide": "right",
-			"toNode": "az",
-			"toSide": "left",
-			"label": "browse"
-		},
-		{
-			"id": "e3",
-			"fromNode": "shcanvas",
-			"fromSide": "bottom",
-			"toNode": "bases",
-			"toSide": "top",
-			"label": "data"
-		},
-		{
-			"id": "e4",
-			"fromNode": "quick",
-			"fromSide": "bottom",
-			"toNode": "calc",
-			"toSide": "top",
-			"label": "run"
-		},
-		{
-			"id": "e5",
-			"fromNode": "az",
-			"fromSide": "right",
-			"toNode": "matmap",
-			"toSide": "left",
-			"label": "map"
-		},
-		{
-			"id": "e6",
-			"fromNode": "start",
-			"fromSide": "right",
-			"toNode": "flags",
-			"toSide": "left",
-			"label": "upkeep"
-		},
-		{
-			"id": "e7",
-			"fromNode": "model3d",
-			"fromSide": "bottom",
-			"toNode": "projcanv",
-			"toSide": "top",
-			"label": "projects"
-		},
-		{
-			"id": "e8",
-			"fromNode": "upkeep",
-			"fromSide": "bottom",
-			"toNode": "testlog",
-			"toSide": "top",
-			"label": "log"
-		}
-	]
+	"edges":[
+		{"id":"e0","fromNode":"title","fromSide":"bottom","toNode":"shcanvas","toSide":"top","label":"home"},
+		{"id":"e1","fromNode":"shcanvas","fromSide":"bottom","toNode":"start","toSide":"top","label":"notes"},
+		{"id":"e2","fromNode":"shcanvas","fromSide":"right","toNode":"az","toSide":"left","label":"browse"},
+		{"id":"e3","fromNode":"shcanvas","fromSide":"bottom","toNode":"bases","toSide":"top","label":"data"},
+		{"id":"e4","fromNode":"quick","fromSide":"bottom","toNode":"calc","toSide":"top","label":"run"},
+		{"id":"e5","fromNode":"az","fromSide":"right","toNode":"matmap","toSide":"left","label":"map"},
+		{"id":"e6","fromNode":"start","fromSide":"right","toNode":"flags","toSide":"left","label":"upkeep"},
+		{"id":"e7","fromNode":"model3d","fromSide":"bottom","toNode":"projcanv","toSide":"top","label":"projects"},
+		{"id":"e8","fromNode":"upkeep","fromSide":"bottom","toNode":"testlog","toSide":"top","label":"log"}
+	],
+	"metadata":{
+		"version":"1.0-1.0",
+		"frontmatter":{}
+	}
 }
