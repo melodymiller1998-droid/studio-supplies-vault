@@ -1,0 +1,290 @@
+{
+	"nodes": [
+		{
+			"id": "title",
+			"type": "text",
+			"text": "# Project canvas template\nDuplicate this file to `Projects/NAME.canvas`, then link your project note and fill in real mixes, costs and test results.",
+			"x": 40,
+			"y": -160,
+			"width": 980,
+			"height": 110,
+			"color": "3"
+		},
+		{
+			"id": "g_plan",
+			"type": "group",
+			"label": "1. Plan the brief",
+			"x": 40,
+			"y": 0,
+			"width": 880,
+			"height": 420,
+			"color": "3"
+		},
+		{
+			"id": "how",
+			"type": "text",
+			"text": "## How to use this canvas\n1. Copy the file beside your project note.\n2. Replace the project link in step 1.\n3. Keep the stages; add one card per mix and one per test.\n4. Link [[Projects.base#Projects]] and [[Project costs]].",
+			"x": 70,
+			"y": 50,
+			"width": 400,
+			"height": 340,
+			"color": "3"
+		},
+		{
+			"id": "brief",
+			"type": "text",
+			"text": "## Step 1: Idea and brief\nLink the project note here.\nSize, indoors or out, copies, deadline, safety gate: [[Safety]].",
+			"x": 490,
+			"y": 50,
+			"width": 400,
+			"height": 140,
+			"color": "3"
+		},
+		{
+			"id": "questions",
+			"type": "text",
+			"text": "## Step 2: Questions\n- What size and how many?\n- Indoors or outdoors?\n- Which mold and release?\n- What can we make now: [[What I can make now]]?\n- Ask: [[Ask the vault]]",
+			"x": 490,
+			"y": 210,
+			"width": 400,
+			"height": 180,
+			"color": "6"
+		},
+		{
+			"id": "g_price",
+			"type": "group",
+			"label": "2. Materials and costs",
+			"x": 960,
+			"y": 0,
+			"width": 880,
+			"height": 420,
+			"color": "4"
+		},
+		{
+			"id": "materials",
+			"type": "text",
+			"text": "## Step 3: Materials\n[[Materials A to Z]] · [[Choose a material.canvas]]\n[[Choose a mold.canvas]] · [[Wood database]]",
+			"x": 990,
+			"y": 50,
+			"width": 390,
+			"height": 160,
+			"color": "4"
+		},
+		{
+			"id": "master",
+			"type": "file",
+			"file": "Shopping/Master sheet.md",
+			"x": 1400,
+			"y": 50,
+			"width": 410,
+			"height": 160,
+			"color": "2"
+		},
+		{
+			"id": "costs",
+			"type": "text",
+			"text": "## Step 4: Costs\nProject fields `mixes` and `costs` · [[Project costs]] · [[Projects.base#Projects]]\nSheets in `Projects/Sheets` · [[Prices.base]] · [[Shopping trip]]\nPrices come from [[Master sheet]], so change them once.",
+			"x": 990,
+			"y": 230,
+			"width": 390,
+			"height": 170,
+			"color": "2"
+		},
+		{
+			"id": "projcosts",
+			"type": "file",
+			"file": "Projects/Project costs.md",
+			"x": 1400,
+			"y": 230,
+			"width": 410,
+			"height": 170,
+			"color": "5"
+		},
+		{
+			"id": "g_build",
+			"type": "group",
+			"label": "3. Build",
+			"x": 40,
+			"y": 460,
+			"width": 880,
+			"height": 420,
+			"color": "5"
+		},
+		{
+			"id": "build",
+			"type": "text",
+			"text": "## Step 5: Build steps\n[[Idea to finished piece.canvas]] · [[Plaster batch calculator]] · [[GFRC batch calculator]] · [[Silicone calculator]]\n[[3D model tools]] for modeled masters.",
+			"x": 70,
+			"y": 510,
+			"width": 400,
+			"height": 330,
+			"color": "5"
+		},
+		{
+			"id": "safety",
+			"type": "file",
+			"file": "Tools and safety/Safety.md",
+			"x": 490,
+			"y": 510,
+			"width": 400,
+			"height": 160,
+			"color": "1"
+		},
+		{
+			"id": "dry",
+			"type": "file",
+			"file": "Calculators/Drying tracker.md",
+			"x": 490,
+			"y": 690,
+			"width": 400,
+			"height": 160,
+			"color": "4"
+		},
+		{
+			"id": "g_finish",
+			"type": "group",
+			"label": "4. Test and finish",
+			"x": 960,
+			"y": 460,
+			"width": 880,
+			"height": 420,
+			"color": "6"
+		},
+		{
+			"id": "testlog",
+			"type": "file",
+			"file": "Studio log/Test log.md",
+			"x": 990,
+			"y": 510,
+			"width": 410,
+			"height": 160,
+			"color": "6"
+		},
+		{
+			"id": "finish",
+			"type": "text",
+			"text": "## Step 7: Finish and price\n[[Finishes]] · [[Grinders and abrasives]]\n[[Pricing artwork]] · [[Studio tests.base]]",
+			"x": 1420,
+			"y": 510,
+			"width": 390,
+			"height": 160,
+			"color": "1"
+		},
+		{
+			"id": "notes",
+			"type": "text",
+			"text": "## Step 6: Tests and notes\nChange one thing at a time. Copy [[New test]] into `Studio log/Tests`.\nWeigh dry, then a day apart: [[Drying tracker]].",
+			"x": 990,
+			"y": 690,
+			"width": 820,
+			"height": 160,
+			"color": "6"
+		}
+	],
+	"edges": [
+		{
+			"id": "e0",
+			"fromNode": "title",
+			"fromSide": "bottom",
+			"toNode": "brief",
+			"toSide": "top",
+			"label": "begin"
+		},
+		{
+			"id": "e1",
+			"fromNode": "brief",
+			"fromSide": "bottom",
+			"toNode": "questions",
+			"toSide": "top",
+			"label": "check"
+		},
+		{
+			"id": "e2",
+			"fromNode": "questions",
+			"fromSide": "right",
+			"toNode": "materials",
+			"toSide": "left",
+			"label": "choose"
+		},
+		{
+			"id": "e3",
+			"fromNode": "materials",
+			"fromSide": "bottom",
+			"toNode": "costs",
+			"toSide": "top",
+			"label": "weigh"
+		},
+		{
+			"id": "e4",
+			"fromNode": "costs",
+			"fromSide": "left",
+			"toNode": "build",
+			"toSide": "right",
+			"label": "mix and pour"
+		},
+		{
+			"id": "e5",
+			"fromNode": "build",
+			"fromSide": "right",
+			"toNode": "notes",
+			"toSide": "left",
+			"label": "inspect"
+		},
+		{
+			"id": "e6",
+			"fromNode": "notes",
+			"fromSide": "right",
+			"toNode": "finish",
+			"toSide": "left",
+			"label": "seal and price"
+		},
+		{
+			"id": "e7",
+			"fromNode": "build",
+			"fromSide": "right",
+			"toNode": "safety",
+			"toSide": "left",
+			"label": "PPE"
+		},
+		{
+			"id": "e8",
+			"fromNode": "build",
+			"fromSide": "bottom",
+			"toNode": "dry",
+			"toSide": "top",
+			"label": "drying"
+		},
+		{
+			"id": "e9",
+			"fromNode": "notes",
+			"fromSide": "bottom",
+			"toNode": "testlog",
+			"toSide": "top",
+			"label": "record"
+		},
+		{
+			"id": "e10",
+			"fromNode": "costs",
+			"fromSide": "right",
+			"toNode": "projcosts",
+			"toSide": "left",
+			"label": "steps"
+		},
+		{
+			"id": "e11",
+			"fromNode": "materials",
+			"fromSide": "right",
+			"toNode": "master",
+			"toSide": "left",
+			"label": "prices"
+		},
+		{
+			"id": "e12",
+			"fromNode": "how",
+			"fromSide": "right",
+			"toNode": "brief",
+			"toSide": "left",
+			"label": "start"
+		}
+	]
+}

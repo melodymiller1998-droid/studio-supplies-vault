@@ -7,7 +7,7 @@ tags:
 ---
 # Materials produced in Colorado
 
-**Short version:** Use the map below to find materials actually made in Colorado, not just sold here. Active producers carry an amber, green, red or blue pin; historic and uncertain sites are labeled in the note and shown in gray or amber. Call before visiting: most quarries, mills and chemical plants do not sell to walk-in artists.
+**Short version:** Use the map below to find materials actually made in Colorado, not just sold here. Active producers carry a colored pin (amber, green, red or blue) with no status prefix; **historic** sites are gray and tagged `HISTORIC`; **uncertain** sites are amber and tagged `UNCERTAIN`. Amber is shared by some active and uncertain pins, so **read the status label, not the pin color**. Call before visiting: most quarries, mills and chemical plants do not sell to walk-in artists.
 
 **Related:** [[Materials A to Z]] · [[Suppliers around Denver]] · [[Suppliers.base|All suppliers]] · [[Prices and shipping]] · [[Safety]]
 
@@ -64,6 +64,14 @@ These Colorado businesses are useful buying stops, but they resell or distribute
 - **active** — the producer's own page or a current government record lists operations at the mapped address.
 - **historic** — a former site with no current production, marked plainly in the note.
 - **uncertain** — a site with dated or incomplete evidence; call before relying on it.
+
+| Status | Map pin | Label in this note |
+|---|---|---|
+| active | amber, green, red or blue (base category/source color) | no prefix |
+| historic | gray | `HISTORIC` |
+| uncertain | amber | `UNCERTAIN` |
+
+Pin color alone cannot distinguish an active amber pin from an uncertain one; the `Producer list` table in the base and the labels here are authoritative.
 - **(f)** means the page was loaded and read; **(s)** means a search snippet or derived government-data listing only. Read dates and linked sources sit in `## Sources` on each location note.
 - Quarry and plant coordinates are not visitor instructions. MSHA bars public quarry tours at the Yule marble mine, and private industrial sites may be closed to the public. Wear a P100 for mineral dust and follow [[Safety]] for silica, lime, solvents and molten metal.
 

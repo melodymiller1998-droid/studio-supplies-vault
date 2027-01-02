@@ -2,10 +2,11 @@
 type: project
 stage: Idea
 started: 2026-12-31
+demo: true
 mixes:
   - title: GFRC face coat
     family: gfrc
-    copies: 1
+    copies: 2
     items:
       - n: White Portland
         g: 731.49
@@ -27,24 +28,6 @@ mixes:
     items:
       - n: Mold Max 30
         g: 1865.66
-  - title: GFRC face coat
-    family: gfrc
-    copies: 1
-    items:
-      - n: White Portland
-        g: 731.49
-      - n: Metakaolin
-        g: 182.87
-      - n: Fine sand
-        g: 914.36
-      - n: Acrylic liquid
-        g: 122.52
-      - n: Water
-        g: 224.93
-      - n: Plasticizer
-        g: 5.49
-      - n: Titanium dioxide
-        g: 18.34
 costs:
   - what: Pencil Grinder
     amount: 1
@@ -78,6 +61,11 @@ reading:
 const { Project } = await dc.require("Scripts/project.jsx");
 return Project;
 ```
+
+**Canvas:** [[Test project.canvas|Test project canvas]] — mixes, costs, 3D model and build flow on one board.
+
+> [!info] Demo fixture
+> This note is a **demo** for the 3D viewer and project-cost workflows (`demo: true`), not a real sculpture or a tested production plan. Its duplicate face coat is now one 2-layer mix (`copies: 2`), and Mold Max 30 still has no used-price figure.
 
 ## 3D model
 

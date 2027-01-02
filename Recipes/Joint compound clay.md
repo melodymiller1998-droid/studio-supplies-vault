@@ -38,7 +38,11 @@ Adapted from [Ultimate Paper Mache](https://www.ultimatepapermache.com/paper-mac
 **Yours is premixed, which is the right kind.** Powder that you mix with water (often labeled 20, 45 or 90) sets chemically. It isn't right for this recipe.
 
 - Refrigerate leftovers sealed and labeled **not food**. Throw it out if it grows mold.
-- Smooth it with a damp finger instead of sanding. The dust can contain silica, so wear a P100 if you must sand.
+- Smooth it with a damp finger or damp cloth instead of sanding.
+
+> [!warning] Dust control (shared studio rule)
+> Prefer wet smoothing or wet sanding; avoid making dust. If material is old, discolored, or may predate 1980, **stop and test for asbestos** before sanding or scraping. When dust is unavoidable, follow [[Safety]]: wet method or local exhaust first, then a fitted **P100** respirator, goggles and gloves. A P100 filters particles, not fumes.
+
 
 **Related:** [[Foam]] · [[Steel and armatures]] · [[Finishes]]
 

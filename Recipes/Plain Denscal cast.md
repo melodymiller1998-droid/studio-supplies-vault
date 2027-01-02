@@ -11,7 +11,7 @@ updated: 2026-12-31
 tags:
   - recipe
 ---
-**Have:** everything except a mold. **Use:** indoors. **Confidence:** maker's figures.
+**Have:** everything except a mold. **Use:** indoors. **Confidence:** the 34.5 g water per 100 g Denscal WH figure comes from the crystal-density calculation in [[Water and strength]], **not** a cited maker datasheet; set/demold times and yield are studio estimates, so time your own batch and record it in [[Test log]].
 
 | Ingredient | Test tile | 1 kg batch |
 |---|---|---|

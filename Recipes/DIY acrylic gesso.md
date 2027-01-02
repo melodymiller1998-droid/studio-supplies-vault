@@ -19,7 +19,11 @@ updated: 2026-12-31
 | Titanium dioxide | 1/4 to 1/2 |
 | Water | To thin cream |
 
-Wet the powders to a lump-free paste first (mask on), then fold in medium. Rest an hour so bubbles leave. Brush 2-3 coats.
+Wet the powders with water to a lump-free paste first, then fold in medium. Rest an hour so bubbles leave. Brush 2-3 coats.
+
+> [!warning] Dust control (shared studio rule)
+> Prefer wet smoothing or wet sanding; avoid making dust. If material is old, discolored, or may predate 1980, **stop and test for asbestos** before sanding or scraping. When dust is unavoidable, follow [[Safety]]: wet method or local exhaust first, then a fitted **P100** respirator, goggles and gloves. A P100 filters particles, not fumes.
+
 
 **Test:** bend a primed scrap of canvas; cracking or chalking means more medium. Wood glue or joint compound versions are common studio hacks, but yellow or crack, so keep them for practice.
 

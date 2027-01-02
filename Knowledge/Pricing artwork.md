@@ -2,16 +2,21 @@
 type: guide
 updated: 2026-12-31
 tags:
+  - guide
   - knowledge
 ---
 **Short version:** work out the lowest price you can afford, check it against similar artists, then charge the same price everywhere.
 
-## 1. Find your floor
-> **Floor = (materials + casting + your hours × your rate + a share of overhead) ÷ your share of the sale**
+## 1. Find your floor: two different contracts
 
-With a gallery that keeps 50%, your share is 0.5, so you divide by 0.5. Overhead is rent, power, tools, insurance and photos: monthly total ÷ working hours, then × hours on this piece.
+Pick the model that matches the written agreement **before** doing the arithmetic. Overhead is rent, power, tools, insurance and photos: monthly total ÷ working hours, then × hours on this piece. In both models your share is 1 − the gallery's cut, so a 50% gallery means 0.5. [[Project costs]] works out the materials.
 
-**Example, a plaster cast:**
+| Model | Retail floor formula | Cash-flow assumption |
+|---|---|---|
+| **A. Gross commission** | **(materials + casting + your hours × your rate + overhead) ÷ your share** | You advance *all* costs, including casting, shipping, sales tax and any failed casts; the gallery splits the gross sale and takes its share of everything |
+| **B. Cost-first casting reimbursement** | **reimbursed casting + (unreimbursed costs ÷ your share)** | You advance casting but the gallery repays it in full from the sale *before* splitting the remainder; you still carry unreimbursed costs and cash-flow risk on failed casts |
+
+**Model A example, a plaster cast (you pay for everything):**
 
 | | |
 |---|---|
@@ -22,20 +27,22 @@ With a gallery that keeps 50%, your share is 0.5, so you divide by 0.5. Overhead
 | Floor if you sell it yourself | $550 |
 | Floor through a 50% gallery | $1,100 |
 
-So the price is $1,100 or more in **both** places. When you sell it yourself, the extra pays for doing the gallery's job. [[Project costs]] works out the materials.
+So the price is $1,100 or more in **both** places. When you sell it yourself, the extra pays for doing the gallery's job.
+
+**Model B example, a $3,000 bronze casting:** if the gallery takes 50% of the gross $6,100 sale, you get $3,050 and keep only **$50** after paying the foundry. If instead the agreement repays the $3,000 casting first and splits the remaining $3,100, you get $3,000 back plus **$1,550** before any other costs. Under model B the break-even retail price with $550 of other costs is $3,000 + ($550 ÷ 0.5) = **$4,100**; under model A the same costs need ($3,000 + $550) ÷ 0.5 = **$7,100**. Mixing the two formulas either double-counts casting in the retail floor or leaves you underpaid.
+
+**State in writing:** who advances casting, who pays outbound/return shipping, insurance and sales tax, who absorbs a failed cast, and when reimbursement happens. Under either model, a failed cast still costs you unless the gallery explicitly shares that risk.
 
 ## 2. Pick a method for the rest
 
 | Method | Formula | Use it when |
 |---|---|---|
-| Cost plus | Your floor, plus a margin | Starting out; commissions |
-| By size | (Height + width + depth) × your number + production costs | A steady body of similar work |
+| Cost plus | Your model-A or model-B floor, plus a margin | Starting out; commissions |
+| By size | **(Height + width + depth) × your number + production costs = direct (studio-sale) price**; through a gallery, divide by your share for model A, or add reimbursed casting + (direct other costs ÷ your share) for model B | A steady body of similar work |
 | Comparables | Match artists with a similar record, size, material and city | Always, as a check |
 | Demand | Raise when work sells quickly | You have a sales history |
 
-**By size:** take three pieces priced to feel right, solve for your number, then use it for all. Adding the dimensions stops large work becoming absurdly expensive.
-
-**Watch the trap:** casting costs must come out *before* the split. A $6,100 bronze that cost $3,000 to cast leaves a 50% artist about **$50** if the gallery takes half of everything. Ask the gallery to repay casting first and split the rest. That would leave you $1,550.
+**By size:** take three pieces priced to feel right, solve for your number, then use it for all. Adding the dimensions stops large work becoming absurdly expensive. Keep the by-size result on the **direct-price** side of the commission convention so you don't quietly sell the same work for less through a gallery.
 
 ## 3. Check it
 - Would you be content to sell it at this price?

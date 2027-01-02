@@ -4,18 +4,19 @@ project: "[[Plaster figure]]"
 tags:
   - project
 ---
-**Materials used:** $49.85. **Other costs:** $0.00. **Project cost:** $49.85. **To buy everything new:** $213.44. Prices as of 2026-12-31.
+**Materials used:** $49.85. **Other costs:** $21.53 (includes linked catalog costs). **Project cost:** $71.38. **To buy everything new:** $234.97. Snapshot updated 2027-01-02 from [[Plaster figure]] frontmatter and catalog landed prices checked 2026-12-31 (see [[Master sheet]]). All ingredients priced; **Denscal WH is priced via the stand-in Hard casting plaster (Hydro-Stone type)**, so confirm its real price before ordering.
 
 ## Costs
 
-| Part | Ingredient | Amount | Cost |
-|---|---|---|---|
-| Toughened plaster | Water | 339 g | $0.00 |
-|  | Acrylic liquid | 106 g | $1.51 |
-|  | Denscal WH | 1,060 g | $4.44 |
-|  | Spanish red | 10.6 g | $0.35 |
-|  | Titanium dioxide | 10.6 g | $0.19 |
-| Mold Star 30 | Mold Star 30 | 969 g | $43.37 |
+| Part | Ingredient | Amount | Cost | Priced from |
+|---|---|---|---|---|
+| Toughened plaster | Water | 339 g | $0.00 | Free |
+|  | Acrylic liquid | 106 g | $1.51 | [[Acrylic fortifier, 1 qt (Home Depot)]] |
+|  | Denscal WH | 1,060 g | $4.44 | [[Hard casting plaster (Hydro-Stone type), 50 lb (Evans Ceramic Supply)]] (stand-in) |
+|  | Spanish red | 10.6 g | $0.35 | [[Spanish red, 1 lb (New Mexico Clay)]] |
+|  | Titanium dioxide | 10.6 g | $0.19 | [[Titanium dioxide, 1 lb (Rocky Mountain Clay)]] |
+| Mold Star 30 | Mold Star 30 | 969 g | $43.37 | [[Mold Star 30, 2 lb (pour only) (Reynolds Advanced Materials)]] |
+| Other | Wet-dry paper 80-3000 grit, 30 sheets | 1 | $21.53 | [[Wet-dry paper 80-3000 grit, 30 sheets (eBay)]] |
 
 ## Buy
 

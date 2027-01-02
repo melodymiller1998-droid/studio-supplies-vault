@@ -2,6 +2,7 @@
 type: guide
 updated: 2026-12-31
 tags:
+  - guide
   - knowledge
 ---
 A quick map, from famous to obscure. Dates are rough. ★ marks the lesser known. Written from general knowledge, so check a school before you quote it.

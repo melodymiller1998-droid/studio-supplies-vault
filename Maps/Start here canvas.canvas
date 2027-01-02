@@ -1,0 +1,402 @@
+{
+	"nodes": [
+		{
+			"id": "title",
+			"type": "text",
+			"text": "# Studio — start here\nOpen a card to read it. Follow the arrows for the build flow.",
+			"x": 40,
+			"y": -150,
+			"width": 700,
+			"height": 100,
+			"color": "3"
+		},
+		{
+			"id": "g_start",
+			"type": "group",
+			"label": "Start and tools",
+			"x": 40,
+			"y": 0,
+			"width": 620,
+			"height": 480,
+			"color": "3"
+		},
+		{
+			"id": "start",
+			"type": "file",
+			"file": "Start here.md",
+			"x": 70,
+			"y": 50,
+			"width": 270,
+			"height": 190,
+			"color": "3"
+		},
+		{
+			"id": "quick",
+			"type": "file",
+			"file": "Quick tools.md",
+			"x": 360,
+			"y": 50,
+			"width": 270,
+			"height": 190,
+			"color": "3"
+		},
+		{
+			"id": "model3d",
+			"type": "file",
+			"file": "Knowledge/3D model tools.md",
+			"x": 360,
+			"y": 260,
+			"width": 270,
+			"height": 190,
+			"color": "6"
+		},
+		{
+			"id": "g_know",
+			"type": "group",
+			"label": "Knowledge and maps",
+			"x": 700,
+			"y": 0,
+			"width": 620,
+			"height": 480,
+			"color": "4"
+		},
+		{
+			"id": "az",
+			"type": "file",
+			"file": "Knowledge/Materials A to Z.md",
+			"x": 730,
+			"y": 50,
+			"width": 270,
+			"height": 190,
+			"color": "4"
+		},
+		{
+			"id": "molds",
+			"type": "file",
+			"file": "Materials/Molds/Molds.md",
+			"x": 1020,
+			"y": 50,
+			"width": 270,
+			"height": 190,
+			"color": "4"
+		},
+		{
+			"id": "hot",
+			"type": "file",
+			"file": "Materials/High temperature casting/High temperature casting.md",
+			"x": 730,
+			"y": 260,
+			"width": 270,
+			"height": 190,
+			"color": "1"
+		},
+		{
+			"id": "wood",
+			"type": "file",
+			"file": "Materials/Wood database/Wood database.md",
+			"x": 1020,
+			"y": 260,
+			"width": 270,
+			"height": 190,
+			"color": "2"
+		},
+		{
+			"id": "g_build",
+			"type": "group",
+			"label": "Recipes, tests and projects",
+			"x": 1360,
+			"y": 0,
+			"width": 620,
+			"height": 480,
+			"color": "5"
+		},
+		{
+			"id": "recipes",
+			"type": "text",
+			"text": "## Recipes and experiments\n[[Recipes.base#All recipes]] · [[Studio tests.base]]\n[[Test log]] — change one thing at a time.",
+			"x": 1390,
+			"y": 50,
+			"width": 270,
+			"height": 190,
+			"color": "5"
+		},
+		{
+			"id": "projcosts",
+			"type": "file",
+			"file": "Projects/Project costs.md",
+			"x": 1680,
+			"y": 50,
+			"width": 270,
+			"height": 190,
+			"color": "5"
+		},
+		{
+			"id": "projects",
+			"type": "text",
+			"text": "## My projects\n[[Projects.base#Projects]] · [[Project costs]]\n[[Project canvas template.canvas|Project canvas]] · [[Test project.canvas|Worked example]]",
+			"x": 1390,
+			"y": 260,
+			"width": 270,
+			"height": 190,
+			"color": "5"
+		},
+		{
+			"id": "projtpl",
+			"type": "file",
+			"file": "Projects/Project canvas template.canvas",
+			"x": 1680,
+			"y": 260,
+			"width": 270,
+			"height": 190,
+			"color": "5"
+		},
+		{
+			"id": "g_shop",
+			"type": "group",
+			"label": "Shopping and prices",
+			"x": 40,
+			"y": 520,
+			"width": 620,
+			"height": 470,
+			"color": "2"
+		},
+		{
+			"id": "master",
+			"type": "file",
+			"file": "Shopping/Master sheet.md",
+			"x": 70,
+			"y": 570,
+			"width": 270,
+			"height": 190,
+			"color": "2"
+		},
+		{
+			"id": "prices",
+			"type": "text",
+			"text": "## Prices and shopping\n[[Prices.base|All prices]] · [[Shopping trip]] · [[My shelf]]\n[[Suppliers.base|Suppliers]] · [[Shopping lists.base|Lists]]",
+			"x": 360,
+			"y": 570,
+			"width": 270,
+			"height": 190,
+			"color": "2"
+		},
+		{
+			"id": "g_setup",
+			"type": "group",
+			"label": "Setup, upkeep and maps",
+			"x": 700,
+			"y": 520,
+			"width": 680,
+			"height": 470,
+			"color": "6"
+		},
+		{
+			"id": "flags",
+			"type": "file",
+			"file": "Studio log/Update flags.md",
+			"x": 730,
+			"y": 570,
+			"width": 300,
+			"height": 190,
+			"color": "6"
+		},
+		{
+			"id": "style",
+			"type": "text",
+			"text": "## Upkeep and rules\n[[Update flags]] · [[Upkeep]] · [[Style guide]]\n[[How to use this vault]]",
+			"x": 1050,
+			"y": 570,
+			"width": 300,
+			"height": 190,
+			"color": "6"
+		},
+		{
+			"id": "overview",
+			"type": "file",
+			"file": "Maps/Vault overview.canvas",
+			"x": 730,
+			"y": 780,
+			"width": 300,
+			"height": 190,
+			"color": "6"
+		},
+		{
+			"id": "flow",
+			"type": "file",
+			"file": "Maps/Idea to finished piece.canvas",
+			"x": 1050,
+			"y": 780,
+			"width": 300,
+			"height": 190,
+			"color": "6"
+		},
+		{
+			"id": "g_flow",
+			"type": "group",
+			"label": "The build flow",
+			"x": 40,
+			"y": 1040,
+			"width": 1740,
+			"height": 220,
+			"color": "5"
+		},
+		{
+			"id": "f1",
+			"type": "text",
+			"text": "## 1. Idea\n[[What I can make now|Make something]] · [[Start here|Dashboard]]",
+			"x": 70,
+			"y": 1090,
+			"width": 250,
+			"height": 140,
+			"color": "3"
+		},
+		{
+			"id": "f2",
+			"type": "text",
+			"text": "## 2. Materials\n[[Materials A to Z]] · [[Choose a material.canvas]]",
+			"x": 360,
+			"y": 1090,
+			"width": 250,
+			"height": 140,
+			"color": "4"
+		},
+		{
+			"id": "f3",
+			"type": "text",
+			"text": "## 3. Costs\n[[Project costs]] · [[Master sheet]]",
+			"x": 650,
+			"y": 1090,
+			"width": 250,
+			"height": 140,
+			"color": "2"
+		},
+		{
+			"id": "f4",
+			"type": "text",
+			"text": "## 4. Build\n[[Idea to finished piece.canvas]] · [[Project canvas template.canvas]]",
+			"x": 940,
+			"y": 1090,
+			"width": 250,
+			"height": 140,
+			"color": "5"
+		},
+		{
+			"id": "f5",
+			"type": "text",
+			"text": "## 5. Test\n[[Test log]] · [[Drying tracker]]",
+			"x": 1230,
+			"y": 1090,
+			"width": 250,
+			"height": 140,
+			"color": "6"
+		},
+		{
+			"id": "f6",
+			"type": "text",
+			"text": "## 6. Finish\n[[Finishes]] · [[Pricing artwork]]",
+			"x": 1520,
+			"y": 1090,
+			"width": 230,
+			"height": 140,
+			"color": "1"
+		}
+	],
+	"edges": [
+		{
+			"id": "e0",
+			"fromNode": "title",
+			"fromSide": "bottom",
+			"toNode": "start",
+			"toSide": "top",
+			"label": "Home"
+		},
+		{
+			"id": "e1",
+			"fromNode": "title",
+			"fromSide": "bottom",
+			"toNode": "quick",
+			"toSide": "top",
+			"label": "Tools"
+		},
+		{
+			"id": "e2",
+			"fromNode": "quick",
+			"fromSide": "bottom",
+			"toNode": "model3d",
+			"toSide": "top",
+			"label": "Setup"
+		},
+		{
+			"id": "e3",
+			"fromNode": "az",
+			"fromSide": "right",
+			"toNode": "molds",
+			"toSide": "left",
+			"label": "Browse"
+		},
+		{
+			"id": "e4",
+			"fromNode": "master",
+			"fromSide": "right",
+			"toNode": "prices",
+			"toSide": "left",
+			"label": "Tables"
+		},
+		{
+			"id": "e5",
+			"fromNode": "flags",
+			"fromSide": "right",
+			"toNode": "style",
+			"toSide": "left",
+			"label": "Rules"
+		},
+		{
+			"id": "e6",
+			"fromNode": "projtpl",
+			"fromSide": "top",
+			"toNode": "projcosts",
+			"toSide": "bottom",
+			"label": "Price it"
+		},
+		{
+			"id": "e7",
+			"fromNode": "f1",
+			"fromSide": "right",
+			"toNode": "f2",
+			"toSide": "left",
+			"label": "choose"
+		},
+		{
+			"id": "e8",
+			"fromNode": "f2",
+			"fromSide": "right",
+			"toNode": "f3",
+			"toSide": "left",
+			"label": "weigh"
+		},
+		{
+			"id": "e9",
+			"fromNode": "f3",
+			"fromSide": "right",
+			"toNode": "f4",
+			"toSide": "left",
+			"label": "mix and pour"
+		},
+		{
+			"id": "e10",
+			"fromNode": "f4",
+			"fromSide": "right",
+			"toNode": "f5",
+			"toSide": "left",
+			"label": "check"
+		},
+		{
+			"id": "e11",
+			"fromNode": "f5",
+			"fromSide": "right",
+			"toNode": "f6",
+			"toSide": "left",
+			"label": "seal and price"
+		}
+	]
+}

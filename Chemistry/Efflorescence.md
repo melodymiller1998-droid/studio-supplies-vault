@@ -15,8 +15,11 @@ tags:
 | Type | Looks | Cure |
 |---|---|---|
 | Lime bloom on cement | Thin haze, won't rinse off | Very weak acid cleaner made for concrete, then rinse. Test first |
-| Soluble salts | Fluffy, sits at the water line, brushes off | Dry-brush. Find the water source |
-| Gypsum bloom on plaster | Hard white crust | Sand it. Dry faster next time |
+| Soluble salts | Fluffy, sits at the water line, brushes off | Brush off while slightly damp or wipe with a damp cloth; avoid dust. Find the water source |
+| Gypsum bloom on plaster | Hard white crust | Wet-sand or carefully scrape damp; avoid making dust. Dry faster next time |
+
+> [!warning] Dust control (shared studio rule)
+> Prefer wet smoothing or wet sanding; avoid making dust. If material is old, discolored, or may predate 1980, **stop and test for asbestos** before sanding or scraping. When dust is unavoidable, follow [[Safety]]: wet method or local exhaust first, then a fitted **P100** respirator, goggles and gloves. A P100 filters particles, not fumes.
 
 $$\ce{Ca(OH)2 + CO2 -> CaCO3 + H2O}$$
 

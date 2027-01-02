@@ -20,7 +20,7 @@ tags:
 | Method | Acts on | Best for | Limit |
 |---|---|---|---|
 | Bubble suppression | Mix and pour | Routine plaster, low-viscosity silicone | Cannot clear air in a thick mix |
-| Vacuum degassing | Liquid, before pouring | High-viscosity [[Silicone]], clear or filled resin | Needs 29 inHg and 3–4× headroom |
+| Vacuum degassing | Liquid, before pouring | High-viscosity [[Silicone]], clear or filled resin | Needs 29 inHg vacuum (gauge) and 3–4× headroom |
 | Pressure casting | Assembly, during cure | Clear [[Polymers and resins|urethane]], residual bubbles | Rated vessel; hold for full cure |
 | Both | Liquid, then assembly | Highest-clarity castings | Two machines, longer cycle |
 
@@ -35,9 +35,9 @@ From Smooth-On (f, 2027-01-02):
 - Low-viscosity silicones (Mold Star, Ecoflex) and OOMOO usually skip vacuum; Smooth-Sil and Dragon Skin need it ([[Silicone]], [[Silicone additives]]).
 
 ## Degassing: chamber and pump
-Smooth-On's minimum is a **rotary vane pump, 8 CFM (13.6 m³/h), pulling 29 inHg (1 bar / 100 kPa)** into a leak-free chamber (f). At 25–27 inHg degassing is slow and fine bubbles remain (f). A venturi on a small compressor reaches only ~26 inHg and cannot supply 8 CFM ([Infinity Tools Q&A](https://infinitytools.com/a/answers/5214542/Can-your-venturi-work-with-a-Husky-Air-Compressor-for-silicone-degassing-Smooth-on-requires-29-in-mercury-and-8-CFM), s).
+Smooth-On's minimum is a **rotary vane pump, 8 CFM (13.6 m³/h), pulling 29 inHg vacuum (gauge)** into a leak-free chamber (f). **Gauge vs absolute:** a vacuum gauge reads the drop *below* atmosphere. At sea level atmosphere is about 29.9 inHg / 14.7 psi / 101 kPa **absolute**; 29 inHg gauge is about 98 kPa of differential vacuum, leaving roughly **3 kPa (0.03 bar) absolute** in the chamber — *not* 1 bar absolute. An unqualified "1 bar / 100 kPa" can be read as residual pressure, which is the opposite of the intended near-full vacuum; label both numbers when converting. A gauge at 0 inHg is ambient (~101 kPa absolute). At 25–27 inHg gauge degassing is slow and fine bubbles remain (f). A venturi on a small compressor reaches only ~26 inHg and cannot supply 8 CFM ([Infinity Tools Q&A](https://infinitytools.com/a/answers/5214542/Can-your-venturi-work-with-a-Husky-Air-Compressor-for-silicone-degassing-Smooth-on-requires-29-in-mercury-and-8-CFM), s).
 
-Use a container three to four times the mix volume: the liquid rises two to three times. Pull 29 inHg, watch the rise–break–fall cycle, hold **1 min after it falls**, release slowly and pour immediately (Smooth-On, f). Alcohol, acetone and stabilizing resins crack acrylic lids; check compatibility ([BACOENG listing](https://aero-i.com/Vacuum-Chamber-With-4-5-CFM-Vacuum-Pump-Degassing-Kit-For-a-508776), s).
+Use a container three to four times the mix volume: the liquid rises two to three times. Pull 29 inHg gauge, watch the rise–break–fall cycle, hold **1 min after it falls**, release slowly and pour immediately (Smooth-On, f). Alcohol, acetone and stabilizing resins crack acrylic lids; check compatibility ([BACOENG listing](https://aero-i.com/Vacuum-Chamber-With-4-5-CFM-Vacuum-Pump-Degassing-Kit-For-a-508776), s).
 
 ## Pressure casting: rating and cycle
 Place the filled, closed mold in a rated chamber. Smooth-On specifies **60 psi (4.14 bar)** working and **80 psi maximum**, held for the full cure ([Blue Pressure Chamber Guide](https://www.smooth-on.com/tb/files/BLUE%20Pressure_Chamber_Guide_2021.pdf), f; [eCatalog p. 47](https://www.smooth-on.com/ecatalog/files/basic-html/page47.html), f). TotalBoat recommends 45–50 psi for its epoxies in a pot rated 60 psi operating / 80 psi tank ([page](https://www.totalboat.com/products/5-gallon-steel-pressure-pot-for-epoxy-resin-casting), f). At 60 psig, Boyle's law gives an ideal bubble volume of 14.7 / (14.7 + 60) = 0.197, about 20% of starting volume or 58% of diameter `(inf)`; release early and it expands back.
@@ -49,7 +49,7 @@ Place the filled, closed mold in a rated chamber. Smooth-On specifies **60 psi (
 
 | Item | Check for | Example |
 |---|---|---|
-| Pump | Rotary vane, ≥8 CFM, ≥29 inHg; oil, exhaust | [VEVOR 8 CFM two-stage, 0.3 Pa](https://www.vevor.com/vacuum-pump-c_11109/vacumaster-economy-vacuum-pump-2-stage-8-cfm-rotary-vane-1-2acme-inlet-p_010222503746), f; variants may be out of stock |
+| Pump | Rotary vane, ≥8 CFM, ≥29 inHg vacuum (gauge); oil, exhaust | [VEVOR 8 CFM two-stage, 0.3 Pa](https://www.vevor.com/vacuum-pump-c_11109/vacumaster-economy-vacuum-pump-2-stage-8-cfm-rotary-vane-1-2acme-inlet-p_010222503746), f; variants may be out of stock |
 | Small kit | 3–3.6 CFM: below the 8 CFM silicone minimum | [VEVOR 1.5 gal + 3.6 CFM](https://www.vevor.com/vacuum-pump-c_11109/3-6cfm-vacuum-pump-1-5-gallon-vacuum-chamber-refrigerant-1-stage-hvac-tool-p_010352876938), s |
 | Vacuum chamber | Vacuum-rated, sealed gasket, lid retention, headroom | [Reynolds 5 gal aluminum, acrylic lid](https://reynoldsam.com/product/vacuum-chambers), f; pump extra |
 | Pressure chamber | Rated working/max pressure, regulator, relief valve, gauge, gasket; 60 psi air supply | [Reynolds 12.5 × 15.25 in](https://reynoldsam.com/product/pressure-chamber), f; compressor extra |
@@ -74,7 +74,7 @@ Prices tracked on [[Master sheet]].
 Totals include tax and shipping. Set **Status** to Buy or Bought as you go. Tick-off list: [[Tools and equipment list]]. How totals work: [[Prices and shipping]].
 
 ## Sources
-- (f) [Smooth-On: Bubbles, Voids and Degassing](https://www.smooth-on.com/learning-articles/bubbles-voids-degassing/), [Blue Pressure Chamber Guide](https://www.smooth-on.com/tb/files/BLUE%20Pressure_Chamber_Guide_2021.pdf), [eCatalog p. 47](https://www.smooth-on.com/ecatalog/files/basic-html/page47.html) — read 2027-01-02; bubble/void causes, suppression, 8 CFM / 29 inHg, 60 psi working / 80 psi maximum, relief valve, no-modification rules.
+- (f) [Smooth-On: Bubbles, Voids and Degassing](https://www.smooth-on.com/learning-articles/bubbles-voids-degassing/), [Blue Pressure Chamber Guide](https://www.smooth-on.com/tb/files/BLUE%20Pressure_Chamber_Guide_2021.pdf), [eCatalog p. 47](https://www.smooth-on.com/ecatalog/files/basic-html/page47.html) — read 2027-01-02; bubble/void causes, suppression, 8 CFM / 29 inHg vacuum (gauge), 60 psig working / 80 psig maximum, relief valve, no-modification rules.
 - (f) [Reynolds vacuum chambers](https://reynoldsam.com/product/vacuum-chambers), [Reynolds pressure chamber](https://reynoldsam.com/product/pressure-chamber), [VEVOR 8 CFM pump](https://www.vevor.com/vacuum-pump-c_11109/vacumaster-economy-vacuum-pump-2-stage-8-cfm-rotary-vane-1-2acme-inlet-p_010222503746), [TotalBoat pot](https://www.totalboat.com/products/5-gallon-steel-pressure-pot-for-epoxy-resin-casting) — read 2027-01-02; ratings and Buying.
 - (s) [Infinity Tools venturi Q&A](https://infinitytools.com/a/answers/5214542/Can-your-venturi-work-with-a-Husky-Air-Compressor-for-silicone-degassing-Smooth-on-requires-29-in-mercury-and-8-CFM), [penturners pressure-pot warning](https://penturners.org/threads/casting-with-a-pressure-pot.132342), [VEVOR 3.6 CFM kit](https://www.vevor.com/vacuum-pump-c_11109/3-6cfm-vacuum-pump-1-5-gallon-vacuum-chamber-refrigerant-1-stage-hvac-tool-p_010352876938) — snippets only, 2027-01-02; other (s) links are cited inline above.
 - Photo: [[Rotary vane vacuum pump.jpg]] credit in [[Photo credits]]. (f)

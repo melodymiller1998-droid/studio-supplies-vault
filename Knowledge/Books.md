@@ -1,18 +1,12 @@
 ---
 type: guide
-updated: 2027-01-01
+updated: 2027-01-02
 tags:
   - guide
----
-# Books
-
----
-type: guide
-updated: 2027-01-01
-tags:
   - knowledge
   - books
 ---
+# Books
 
 Buy used first. Most of these are older technique books that cost less used than one new how-to title. All prices below were checked **2027-01-01** (f) and are **item + shipping, before sales tax**. Listing pages do not show whether Colorado sales tax is collected; if it is, 8.81% is about $1 per $11 (est).
 

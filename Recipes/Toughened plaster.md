@@ -7,12 +7,12 @@ set_time: Time your own batch
 uses:
   - "[[Gypsum]]"
   - "[[Polymers and resins]]"
-tried: true
+tried: false
 updated: 2026-12-31
 tags:
   - recipe
 ---
-Plaster that chips less. **Buy:** acrylic fortifier, about $12.98 a quart. **Use:** indoors. **Test first.**
+Plaster that chips less. **Buy:** acrylic fortifier, about $12.98 a quart. **Use:** indoors. **Test first.** **Status:** the ingredients are on hand, but this exact Quikrete/Denscal formula has not been made or performance-tested here (`tried: false` until a dated batch, measured acrylic solids, set/demold time and a control-tile result are logged in [[Test log]]).
 
 | Ingredient | Test tile | 1 kg batch |
 |---|---|---|

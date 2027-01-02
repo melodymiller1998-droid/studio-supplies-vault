@@ -28,7 +28,7 @@ Studies identify the products as [aluminum-bearing C-S-H, strätlingite and simi
 | Needs damp curing | It waits for cement to make lime first |
 | Useless in pure plaster | No lime to react with |
 
-**How much?** The lime in cement runs out at roughly 15-25% metakaolin. Beyond that, the extra is just filler.
+**How much?** In ordinary Portland cement, replacing roughly **15-25% of the cement** (denominator = cement only) uses up the free lime; beyond that the extra is filler. That rule does **not** set the dose in a plaster–cement–metakaolin ternary blend such as the water-resistant plaster in [[Experiments]], where metakaolin equals 100% of the Portland portion (~22.5% of total dry solids) and mineral balance is different. That blend is an untested lab starting point, not a proven field formula.
 
 **Next:** [[Kaolin and metakaolin]] · [[Geopolymers and water glass]] · [[Clay minerals and firing]]
 

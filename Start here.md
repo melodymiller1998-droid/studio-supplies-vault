@@ -8,6 +8,8 @@ tags:
 ---
 # Studio
 
+**Visual home:** [[Start here canvas.canvas|Start here canvas]] · [[Vault overview.canvas|Vault overview]]
+
 ```datacorejsx
 const { Home } = await dc.require("Scripts/makes.jsx");
 return Home;
@@ -67,7 +69,7 @@ Plan amounts and costs in [[Project costs]]. Project sheets live under `Projects
 > - [[Pricing artwork|Pricing artwork]]What to charge
 > - [[Schools of sculpture|Schools]]Famous and obscure
 
-**Maps:** [[Choose a material.canvas|Choose a material]] · [[Choose a mold.canvas|Choose a mold]] · [[Idea to finished piece.canvas|Idea to finished piece]] · [[Material map.canvas|Materials]] · [[Chemistry map.canvas|Chemistry]]
+**Maps:** [[Start here canvas.canvas|Start here canvas]] · [[Vault overview.canvas|Vault overview]] · [[Project canvas template.canvas|Project canvas template]] · [[Test project.canvas|Worked project canvas]] · [[Choose a material.canvas|Choose a material]] · [[Choose a mold.canvas|Choose a mold]] · [[Idea to finished piece.canvas|Idea to finished piece]] · [[Material map.canvas|Materials]] · [[Chemistry map.canvas|Chemistry]]
 **Drawings:** [[Waste mold steps.excalidraw|Waste mold]] · [[Mesh shell layers.excalidraw|Mesh shell]] · [[GFRC shell layers.excalidraw|Outdoor shell]] · [[Brush-on silicone mold.excalidraw|Silicone mold]] · [[Two-part block mold.excalidraw|Block mold]] · [[Undercuts and parting lines.excalidraw|Undercuts]] · [[Armature anatomy.excalidraw|Armature]]
 
 ## To do

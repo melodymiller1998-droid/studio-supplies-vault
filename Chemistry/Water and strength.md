@@ -20,7 +20,7 @@ My calculation from crystal densities, ignoring trapped air.
 
 ![[Plaster porosity.svg]]
 
-So pottery plaster is half air. That's why it soaks up slip so well, and why it's weak.
+So pottery plaster is half air. That's why it soaks up slip so well, and why it's weak. **Deliberate high-water slurries** such as [[Thin plaster]] (45 parts water to 55 parts plaster = 81.8 parts per 100 plaster) are in the same weak, porous range on purpose for saturating cloth or paper forms; they are not dense casting mixes and need their own test before any load-bearing use.
 
 ## Same rule in cement
 - Cement binds water at about 0.23 of its weight and traps about 0.19 more in its glue. **About 0.42 lets it all react.**

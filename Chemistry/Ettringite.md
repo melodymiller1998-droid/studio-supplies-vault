@@ -22,7 +22,7 @@ tags:
 | Late, once hard | Pushes from inside: swelling, cracks, crumbling |
 
 ## The exception
-Add enough metakaolin and the lime that keeps this going is used up. That's the idea behind the water-resistant plaster in [[Experiments]]. **Cutting the metakaolin brings the danger back.**
+Add enough metakaolin and the lime that keeps this going is used up. That's the idea behind the water-resistant plaster in [[Experiments]], a ternary plaster–Portland–metakaolin mix where metakaolin equals the Portland weight (not a 15–25% cement replacement as in [[Pozzolans and metakaolin]]). It is an untested starting test, not a proven fix. **Cutting the metakaolin brings the danger back.**
 
 ## In practice
 - Wash plaster off tools before mixing cement.

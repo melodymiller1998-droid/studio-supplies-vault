@@ -1,0 +1,236 @@
+{
+	"nodes": [
+		{
+			"id": "title",
+			"type": "text",
+			"text": "# Test project — canvas\nStage: Idea · started 2026-12-31 · Project cost $46.63 (materials $16.63, other $30.00); to buy all new $219.95. Sheet prices as of 2026-12-31.",
+			"x": 40,
+			"y": -150,
+			"width": 1180,
+			"height": 110,
+			"color": "3"
+		},
+		{
+			"id": "g_brief",
+			"type": "group",
+			"label": "Brief and reading",
+			"x": 40,
+			"y": 0,
+			"width": 880,
+			"height": 420,
+			"color": "3"
+		},
+		{
+			"id": "project",
+			"type": "file",
+			"file": "Projects/Test project.md",
+			"x": 70,
+			"y": 50,
+			"width": 400,
+			"height": 210,
+			"color": "3"
+		},
+		{
+			"id": "sheet",
+			"type": "file",
+			"file": "Projects/Sheets/Test project sheet 2026-12-31.md",
+			"x": 490,
+			"y": 50,
+			"width": 400,
+			"height": 210,
+			"color": "3"
+		},
+		{
+			"id": "reading",
+			"type": "text",
+			"text": "## Reading list (from project note)\n[[Cement and GFRC]] · [[How cement hardens]] · [[How silicone cures]]\n[[3D models in projects]]",
+			"x": 70,
+			"y": 280,
+			"width": 820,
+			"height": 110,
+			"color": "6"
+		},
+		{
+			"id": "g_mix",
+			"type": "group",
+			"label": "Mixes and costs",
+			"x": 960,
+			"y": 0,
+			"width": 900,
+			"height": 420,
+			"color": "4"
+		},
+		{
+			"id": "gfrc",
+			"type": "text",
+			"text": "## GFRC face coat — two copies (from frontmatter)\nPer copy: White Portland 731.49 g · Metakaolin 182.87 g · Fine sand 914.36 g · Acrylic liquid 122.52 g · Water 224.93 g · Plasticizer 5.49 g · Titanium dioxide 18.34 g\nSheet cost per coat: $8.30",
+			"x": 990,
+			"y": 50,
+			"width": 420,
+			"height": 340,
+			"color": "5"
+		},
+		{
+			"id": "silicone",
+			"type": "text",
+			"text": "## Mold Max 30 — 1 copy\nMold Max 30: 1,865.66 g\nSheet: no price (not in catalog)",
+			"x": 1430,
+			"y": 50,
+			"width": 400,
+			"height": 150,
+			"color": "6"
+		},
+		{
+			"id": "costs",
+			"type": "text",
+			"text": "## Other costs (frontmatter)\nPencil Grinder ×1 @ $30.00 · Polishing kit ×1 @ $25.32 · Galvanized wire, 16 gauge, 200 ft ×2 @ $10.74 · Diamond points, 50 pieces ×1 @ $21.75 · Wet-dry paper 80–3000 grit, 30 sheets ×1 @ $21.53\nSheet lists Pencil Grinder $30.00 as Other.",
+			"x": 1430,
+			"y": 220,
+			"width": 400,
+			"height": 170,
+			"color": "2"
+		},
+		{
+			"id": "g_model",
+			"type": "group",
+			"label": "3D model",
+			"x": 40,
+			"y": 460,
+			"width": 880,
+			"height": 350,
+			"color": "6"
+		},
+		{
+			"id": "model",
+			"type": "text",
+			"text": "## 3D model (from project note)\nDemo: flat-backed stepped relief tile blank for a mold or cast master.\nSource: [[relief-tile-demo.scad]] · Mesh: [[relief-tile-demo.stl]]\n60 × 60 × 10 mm, 25.924 cm³, watertight (404 triangles, 204 vertices, 606 edges, V−E+F = 2). Flat back at z = 0, no undercuts;\nPLA master boxed in platinum silicone. See [[3D model tools]] and [[3D models in projects]].",
+			"x": 70,
+			"y": 510,
+			"width": 820,
+			"height": 270,
+			"color": "6"
+		},
+		{
+			"id": "g_do",
+			"type": "group",
+			"label": "Build, test and finish",
+			"x": 960,
+			"y": 460,
+			"width": 900,
+			"height": 350,
+			"color": "5"
+		},
+		{
+			"id": "build",
+			"type": "text",
+			"text": "## Build steps (from project sheet)\n1. P100 for dry powders; wet cleanup; gloves and goggles for wet cement.\n2. Release the mold. Mix liquids, then powders; add plasticizer, not extra water.\n3. Face coat about 1/8 in, no fiber; backing 3/8 in or more when thumbprint-firm.\n4. Wrap 24 h above 62 °F, demold, keep damp 7 days, then dry and seal.\nMold Max 30: check cure inhibition first; seal and release; mix by kit ratio; full cure before demold.",
+			"x": 990,
+			"y": 510,
+			"width": 550,
+			"height": 270,
+			"color": "5"
+		},
+		{
+			"id": "testlog",
+			"type": "file",
+			"file": "Studio log/Test log.md",
+			"x": 1560,
+			"y": 510,
+			"width": 270,
+			"height": 120,
+			"color": "6"
+		},
+		{
+			"id": "finish",
+			"type": "text",
+			"text": "## Test and finish\n[[Drying tracker]] · [[Test log]]\n[[Finishes]] · [[Pricing artwork]]",
+			"x": 1560,
+			"y": 650,
+			"width": 270,
+			"height": 130,
+			"color": "1"
+		}
+	],
+	"edges": [
+		{
+			"id": "e0",
+			"fromNode": "title",
+			"fromSide": "bottom",
+			"toNode": "project",
+			"toSide": "top",
+			"label": "open"
+		},
+		{
+			"id": "e1",
+			"fromNode": "project",
+			"fromSide": "right",
+			"toNode": "sheet",
+			"toSide": "left",
+			"label": "sheet"
+		},
+		{
+			"id": "e2",
+			"fromNode": "project",
+			"fromSide": "bottom",
+			"toNode": "reading",
+			"toSide": "top",
+			"label": "reading"
+		},
+		{
+			"id": "e3",
+			"fromNode": "project",
+			"fromSide": "right",
+			"toNode": "gfrc",
+			"toSide": "left",
+			"label": "mixes"
+		},
+		{
+			"id": "e4",
+			"fromNode": "gfrc",
+			"fromSide": "right",
+			"toNode": "silicone",
+			"toSide": "left",
+			"label": "mold"
+		},
+		{
+			"id": "e5",
+			"fromNode": "silicone",
+			"fromSide": "bottom",
+			"toNode": "costs",
+			"toSide": "top",
+			"label": "extras"
+		},
+		{
+			"id": "e6",
+			"fromNode": "project",
+			"fromSide": "bottom",
+			"toNode": "model",
+			"toSide": "top",
+			"label": "master"
+		},
+		{
+			"id": "e7",
+			"fromNode": "model",
+			"fromSide": "right",
+			"toNode": "build",
+			"toSide": "left",
+			"label": "cast"
+		},
+		{
+			"id": "e8",
+			"fromNode": "build",
+			"fromSide": "right",
+			"toNode": "testlog",
+			"toSide": "left",
+			"label": "log"
+		},
+		{
+			"id": "e9",
+			"fromNode": "testlog",
+			"fromSide": "bottom",
+			"toNode": "finish",
+			"toSide": "top",
+			"label": "price"
+		}
+	]
+}

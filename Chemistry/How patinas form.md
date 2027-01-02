@@ -24,7 +24,7 @@ tags:
 - **Clean metal first.** Oil blocks the reaction and leaves blotches.
 - **Thin coats grip.** Thick ones flake.
 - **Wax stops it,** by keeping out water and air.
-- **Bronze disease:** pale green powder that keeps coming back. Chloride salt is feeding it. Remove it, rinse well with clean water, dry and wax.
+- **Bronze disease is active corrosion, not a routine patina:** pale green powder that keeps returning, fed by chloride salt. Do not promise a cure from rinsing and waxing — isolate the piece in dry storage and have active or valuable work assessed by a qualified conservator, since household treatment can spread chlorides. The routine patinas below assume clean, stable metal.
 - **Metal powder casts** need metal showing. Plastic-coated grains can't react, so buff first.
 
 **Liver of sulfur plus acid makes poisonous gas.** Keep them apart.

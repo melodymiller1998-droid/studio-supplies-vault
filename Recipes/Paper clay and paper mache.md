@@ -20,7 +20,11 @@ updated: 2026-12-31
 ## Paste for strips
 1 part flour to 2 parts water, with a little salt. Or 1:1 white glue and water.
 
-**Dry** thin layers over an [[Steel and armatures|armature]] or crumpled paper; thick lumps mold. Refrigerate leftovers about a week. Don't dry-sand old joint compound or anything that may predate 1980 without testing for asbestos.
+**Dry** thin layers over an [[Steel and armatures|armature]] or crumpled paper; thick lumps mold. Refrigerate leftovers about a week.
+
+> [!warning] Dust control (shared studio rule)
+> Prefer wet smoothing or wet sanding; avoid making dust. If material is old, discolored, or may predate 1980, **stop and test for asbestos** before sanding or scraping. When dust is unavoidable, follow [[Safety]]: wet method or local exhaust first, then a fitted **P100** respirator, goggles and gloves. A P100 filters particles, not fumes.
+
 
 ## Sources
 ✓ = the quoted text was found on the page. Unchecked = a lead not yet reread. Amounts and safety notes are general practice, **not tested here**.

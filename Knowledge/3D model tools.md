@@ -15,7 +15,7 @@ tags:
 
 The Embed 3D plugin, version 1.2.2, displays a mesh inside a project note. The working [[Test project]] shows the required `3D` block and links both `relief-tile-demo.scad` and `relief-tile-demo.stl`. OpenSCAD source is editable text; it is not a mesh and cannot appear in that viewer.
 
-For a manually supplied mesh, copy a supported file into `Assets/Models/`, follow [[3D models in projects]] for embed syntax and checks, and link the mesh and its source when source exists. Record the real dimensions and unit. Say “watertight” only after checking the mesh. STL files do not carry a unit tag, so use millimetres and keep `scale`: 1 for a 1:1 model.
+For a manually supplied mesh, copy a supported file into `Assets/Models/`, follow [[3D models in projects]] for embed syntax and the **canonical fabrication checklist** (watertight, units, dimensions and project brief), and link the mesh and its source when source exists.
 
 ## Design from dimensions
 Open [[3D model designer]] from Quick tools ("3D model") or the Calculators folder. It saves 18 fields in the note frontmatter: model name, preset, unit, length, width, height, wall, bottom, diameter, top_diameter, density_g_cm3, price_per_kg, purpose, material, parting_line, undercuts, printer_limit_mm, and project_path.
@@ -48,18 +48,7 @@ Existing destinations or a matching managed project block are refused unless `--
 **Status:** calculator math (19 tests), JSX smoke tests, and exporter/project/undo unit tests (36 tests, 1 skipped) pass offline with a controlled fake OpenSCAD. OpenSCAD is not installed on this machine, so T6 end-to-end acceptance is blocked: real STL export, real renders, watertight checking on a generated mesh, and Obsidian interaction are implemented but NOT manually verified.
 
 ## Request a custom model
-Use a request when a preset is too simple. Supply this brief before the agent models anything:
-
-- Purpose: pattern, mold box, jig, display base, or another use.
-- Overall dimensions and unit, plus critical fits and tolerances.
-- Front, side, and top photos with a ruler in frame when photos are needed.
-- Casting material, mold material, and mold wall thickness.
-- Undercuts, draft, and the intended parting line.
-- Required output: STL plus editable source.
-- Printer or build limit, if printing.
-- Destination project and a simple unique asset name.
-
-Ask about missing or conflicting information before modeling; never infer absolute scale from pixels alone. Afterwards, expect three renders, measured mesh size and volume, the source and mesh paths, and a watertight report. Do not approve a model from a screenshot alone.
+Use a request when a preset is too simple. Fill in the canonical [[3D models in projects#Project brief template|project brief template]] before the agent models anything; ask about missing or conflicting dimensions, undercuts, draft, parting line and intended fabrication, and never infer absolute scale from pixels alone. Afterwards, expect three renders, measured mesh size and volume, the source and mesh paths, and a watertight report. Do not approve a model from a screenshot alone.
 
 ## Limits and later work
 The calculator makes simple solids only. It does not infer a parting line, remove undercuts, choose draft, engineer an armature, or guarantee printability. A closed mesh can still have thin walls, bad tolerances, trapped air, or an unsuitable orientation. Weight and material estimates come only from entered values. For mold sizing, carry the dimensions into [[Mold block designer]] separately; a printable box or master does not prove the mold will release.
