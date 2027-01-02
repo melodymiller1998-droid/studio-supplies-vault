@@ -7,11 +7,11 @@ tags:
 | | |
 |---|---|
 | Products | 679 |
-| Unconfirmed, or older than 60 days | 71 |
+| Unconfirmed, or older than 60 days | 70 |
 | Prices you typed | 0 |
-| Prices to review | 0 ([[Upkeep]]) |
-| Sheets needing information | 6 |
-| Drafts to check | 1 |
+| Prices to review | 2 ([[Upkeep]]) |
+| Sheets needing information | 4 |
+| Drafts to check | 3 |
 
 ## Problems
-- Table needs a blank line above it: [[free agent request]]
+None found.

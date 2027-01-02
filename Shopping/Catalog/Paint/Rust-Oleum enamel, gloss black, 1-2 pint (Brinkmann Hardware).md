@@ -12,8 +12,10 @@ supplier: "[[Brinkmann Hardware]]"
 qty: 8
 unit: fl oz
 link: "https://brinkmannhardware.com/p/stops-rust-gloss-black-enamel-020066777975-354829"
-proof: Search only
+proof: Store page
 status: Maybe
+robot_checked: 2027-01-01
+checked: 2027-01-01
 ---
 For [[Paint]]. [Open the listing](https://brinkmannhardware.com/p/stops-rust-gloss-black-enamel-020066777975-354829).
 

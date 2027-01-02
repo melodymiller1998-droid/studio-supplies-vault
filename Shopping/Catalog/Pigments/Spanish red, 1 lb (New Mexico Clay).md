@@ -14,6 +14,7 @@ supplier: "[[New Mexico Clay]]"
 link: "https://nmclay.com/feoxcl-iron-oxide-red-spanish"
 proof: Search only
 status: Maybe
+robot_checked: 2027-01-01
 ---
 For [[Pigments]]. [Open the listing](https://nmclay.com/feoxcl-iron-oxide-red-spanish).
 
