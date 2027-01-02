@@ -88,6 +88,14 @@ Local makers: [[Materials produced in Colorado]] · [[Colorado materials.base|Co
 | PCL, Worbla, acrylic sheet, EVA | [[Thermoplastics for sculptors]] |
 | 3D printing filament and resin | [[3D printing for sculpture]] |
 
+## Adhesives and glues
+
+| What | Page |
+|---|---|
+| Adhesives and glues: choose by substrate, flexibility, outdoors and cure | [[Adhesives and glues]] |
+| Epoxy structural adhesives, polyurethane sealant, exotherm | [[Epoxy and structural adhesives]] |
+| PVA wood glue, cyanoacrylate, contact cement | [[Cyanoacrylate and PVA glues]] |
+
 ## Strength
 
 | What | Page |
@@ -115,7 +123,10 @@ Local makers: [[Materials produced in Colorado]] · [[Colorado materials.base|Co
 
 | What | Page |
 |---|---|
-| Hand tools | [[Hand tools for sculptors]] |
+| Hand tools, starter choices | [[Hand tools for sculptors]] |
+| Carving gouges, chisels, rasps, rifflers | [[Carving and riffling tools]] |
+| Clay and wax modeling tools, loops, ribs, wire | [[Clay and wax modeling tools]] |
+| Sharpening stones, slips, strops | [[Sharpening and maintenance]] |
 | Brushes | [[Brushes]] |
 | Power tools, vacuum, pressure, kiln | [[Power tools and studio equipment]] |
 | Grinders, abrasives | [[Grinders and abrasives]] |

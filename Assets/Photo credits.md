@@ -61,3 +61,11 @@ All from Wikimedia Commons, resized. Keep the credit if you share a note.
 | [[Woodcarving gouges.jpg]] | Terasaface | CC BY-SA 4.0 | [page](https://commons.wikimedia.org/wiki/File%3AWoodcarving_gouges.jpg) |
 | [[Angle grinder in use.jpg]] | Adygrafix250 | CC BY-SA 4.0 | [page](https://commons.wikimedia.org/wiki/File%3AA_welder_using_an_angle_grinder_to_grind_steel.jpg) |
 | [[Clay modeling tools.jpg]] | Paul Nooncree Hasluck | Public domain | [page](https://commons.wikimedia.org/wiki/File%3A19th_century_knowledge_carpentry_and_woodworking_small_things_to_carve_clay_modelers_tools.PNG) |
+| [[Wood glue bottle.jpg]] | Cjp24 | CC BY-SA 3.0 | [page](https://commons.wikimedia.org/wiki/File:Wood_glue.jpg) |
+| [[Cyanoacrylate bottle.jpg]] | Glsysrp | CC BY-SA 4.0 | [page](https://commons.wikimedia.org/wiki/File:Akfix_303_Super_Glue.jpg) |
+| [[Woodcarving gouges.jpg]] | Terasaface | CC BY-SA 4.0 | [page](https://commons.wikimedia.org/wiki/File%3AWoodcarving_gouges.jpg) |
+| [[Angle grinder in use.jpg]] | Adygrafix250 | CC BY-SA 4.0 | [page](https://commons.wikimedia.org/wiki/File%3AA_welder_using_an_angle_grinder_to_grind_steel.jpg) |
+| [[Clay modeling tools.jpg]] | Paul Nooncree Hasluck | Public domain | [page](https://commons.wikimedia.org/wiki/File%3A19th_century_knowledge_carpentry_and_woodworking_small_things_to_carve_clay_modelers_tools.PNG) |
+| [[Riffler files.jpg]] | Glenn McKechnie | CC BY-SA 3.0 | [page](https://commons.wikimedia.org/wiki/File%3ARifflerFiles.jpg) |
+| [[Wax carving tools.jpg]] | Mauro Cateb | CC BY-SA 3.0 | [page](https://commons.wikimedia.org/wiki/File%3ATools_for_wax_carving.JPG) |
+| [[Sharpening stone.jpg]] | bjornfalkevik | CC BY-SA 4.0 | [page](https://commons.wikimedia.org/wiki/File%3AKnife_sharpening_stone.jpg) |

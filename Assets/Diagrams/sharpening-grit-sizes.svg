@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 375" width="800" height="375" role="img">
+<title>Higher grit means smaller abrasive particles</title>
+<rect width="800" height="375" fill="#ffffff"/>
+<text x="16.0" y="28.0" font-size="18" fill="#191919" font-family="Liberation Sans,Arial,sans-serif" font-weight="bold">Higher grit means smaller abrasive particles</text>
+<text x="16.0" y="50.0" font-size="12.5" fill="#666666" font-family="Liberation Sans,Arial,sans-serif">Approximate particle diameter by grit for sharpening stones; a coarser side reshapes, a finer side refines.</text>
+<text x="300.0" y="68.0" font-size="10" fill="#666666" font-family="Liberation Sans,Arial,sans-serif" text-anchor="middle">0</text>
+<text x="388.0" y="68.0" font-size="10" fill="#666666" font-family="Liberation Sans,Arial,sans-serif" text-anchor="middle">20 µm</text>
+<text x="476.0" y="68.0" font-size="10" fill="#666666" font-family="Liberation Sans,Arial,sans-serif" text-anchor="middle">40 µm</text>
+<text x="564.0" y="68.0" font-size="10" fill="#666666" font-family="Liberation Sans,Arial,sans-serif" text-anchor="middle">60 µm</text>
+<text x="652.0" y="68.0" font-size="10" fill="#666666" font-family="Liberation Sans,Arial,sans-serif" text-anchor="middle">80 µm</text>
+<line x1="300.0" x2="300.0" y1="74" y2="288" stroke="#dddddd"/>
+<line x1="388.0" x2="388.0" y1="74" y2="288" stroke="#dddddd"/>
+<line x1="476.0" x2="476.0" y1="74" y2="288" stroke="#dddddd"/>
+<line x1="564.0" x2="564.0" y1="74" y2="288" stroke="#dddddd"/>
+<line x1="652.0" x2="652.0" y1="74" y2="288" stroke="#dddddd"/>
+<text x="290.0" y="94.0" font-size="12.5" fill="#191919" font-family="Liberation Sans,Arial,sans-serif" text-anchor="end">200 grit</text>
+<path d="M300.0,80.0 h352.0 a4,4 0 0 1 4,4 v8.0 a4,4 0 0 1 -4,4 h-352.0 z" fill="#257de0"/>
+<text x="660.0" y="94.0" font-size="12" fill="#191919" font-family="Liberation Sans,Arial,sans-serif">~80 µm</text>
+<text x="290.0" y="128.0" font-size="12.5" fill="#191919" font-family="Liberation Sans,Arial,sans-serif" text-anchor="end">500 grit</text>
+<path d="M300.0,114.0 h132.0 a4,4 0 0 1 4,4 v8.0 a4,4 0 0 1 -4,4 h-132.0 z" fill="#257de0"/>
+<text x="440.0" y="128.0" font-size="12" fill="#191919" font-family="Liberation Sans,Arial,sans-serif">~30 µm</text>
+<text x="290.0" y="162.0" font-size="12.5" fill="#191919" font-family="Liberation Sans,Arial,sans-serif" text-anchor="end">1,000–2,000 grit</text>
+<path d="M300.0,148.0 h35.2 a4,4 0 0 1 4,4 v8.0 a4,4 0 0 1 -4,4 h-35.2 z" fill="#2f9e6f"/>
+<text x="343.2" y="162.0" font-size="12" fill="#191919" font-family="Liberation Sans,Arial,sans-serif">~8 µm</text>
+<text x="290.0" y="196.0" font-size="12.5" fill="#191919" font-family="Liberation Sans,Arial,sans-serif" text-anchor="end">4,000 grit</text>
+<path d="M300.0,182.0 h17.6 a4,4 0 0 1 4,4 v8.0 a4,4 0 0 1 -4,4 h-17.6 z" fill="#2f9e6f"/>
+<text x="325.6" y="196.0" font-size="12" fill="#191919" font-family="Liberation Sans,Arial,sans-serif">~4 µm</text>
+<text x="290.0" y="230.0" font-size="12.5" fill="#191919" font-family="Liberation Sans,Arial,sans-serif" text-anchor="end">8,000 grit</text>
+<path d="M300.0,216.0 h8.8 a4,4 0 0 1 4,4 v8.0 a4,4 0 0 1 -4,4 h-8.8 z" fill="#2f9e6f"/>
+<text x="316.8" y="230.0" font-size="12" fill="#191919" font-family="Liberation Sans,Arial,sans-serif">~2 µm</text>
+<text x="290.0" y="264.0" font-size="12.5" fill="#191919" font-family="Liberation Sans,Arial,sans-serif" text-anchor="end">10,000 grit</text>
+<path d="M300.0,250.0 h2.2 a4,4 0 0 1 4,4 v8.0 a4,4 0 0 1 -4,4 h-2.2 z" fill="#2f9e6f"/>
+<text x="310.2" y="264.0" font-size="12" fill="#191919" font-family="Liberation Sans,Arial,sans-serif">~0.5 µm</text>
+<text x="16.0" y="312.0" font-size="12" fill="#191919" font-family="Liberation Sans,Arial,sans-serif">Norton India IB6 combination stone: coarse 150 / fine 400 grit (f); maker page does not state particle size.</text>
+<text x="16.0" y="332.0" font-size="12" fill="#191919" font-family="Liberation Sans,Arial,sans-serif">A 150/400 oil stone sets and refines a bevel; a charged strop removes the burr (inf).</text>
+<text x="16.0" y="361.0" font-size="11" fill="#666666" font-family="Liberation Sans,Arial,sans-serif">Sources: Wikipedia: Sharpening stone grit table (f, 2027-01-02); Knife Merchant Norton IB6 specs (f, 2027-01-02).</text>
+</svg>

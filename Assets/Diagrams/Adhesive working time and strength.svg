@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 500" width="960" height="500" role="img">
+<title>Adhesive working times and 3M 5200 bond strength by substrate</title>
+<rect width="960" height="500" fill="#ffffff"/>
+<text x="16.0" y="28.0" font-size="18" fill="#191919" font-family="Liberation Sans,Arial,sans-serif" font-weight="bold">Choose glue by working time and substrate</text>
+<text x="16.0" y="50.0" font-size="13" fill="#666666" font-family="Liberation Sans,Arial,sans-serif">Maker data sheets read 2027-01-02; test methods differ, so do not compare strength bars across brands.</text>
+<text x="16.0" y="76.0" font-size="14" fill="#191919" font-family="Liberation Sans,Arial,sans-serif" font-weight="bold">Working or pot time (minutes)</text>
+<text x="16.0" y="96.0" font-size="11.5" fill="#666666" font-family="Liberation Sans,Arial,sans-serif">Maker figures at the stated test mass and temperature (f).</text>
+<line x1="178" x2="178" y1="106" y2="292" stroke="#999999"/>
+<text x="170.0" y="122.0" font-size="12" fill="#191919" font-family="Liberation Sans,Arial,sans-serif" text-anchor="end">Super Instant epoxy</text>
+<path d="M178.0,108.0 h5.0 a4,4 0 0 1 4,4 v6.0 a4,4 0 0 1 -4,4 h-5.0 z" fill="#e08a1e"/>
+<text x="191.0" y="122.0" font-size="11.5" fill="#191919" font-family="Liberation Sans,Arial,sans-serif">2.5 min pot</text>
+<text x="170.0" y="152.0" font-size="12" fill="#191919" font-family="Liberation Sans,Arial,sans-serif" text-anchor="end">Titebond III PVA</text>
+<path d="M178.0,138.0 h18.0 a4,4 0 0 1 4,4 v6.0 a4,4 0 0 1 -4,4 h-18.0 z" fill="#2f9e6f"/>
+<text x="204.0" y="152.0" font-size="11.5" fill="#191919" font-family="Liberation Sans,Arial,sans-serif">8–10 min open</text>
+<text x="170.0" y="182.0" font-size="12" fill="#191919" font-family="Liberation Sans,Arial,sans-serif" text-anchor="end">PC-3 epoxy cement</text>
+<path d="M178.0,168.0 h40.0 a4,4 0 0 1 4,4 v6.0 a4,4 0 0 1 -4,4 h-40.0 z" fill="#257de0"/>
+<text x="226.0" y="182.0" font-size="11.5" fill="#191919" font-family="Liberation Sans,Arial,sans-serif">20 min pot</text>
+<text x="170.0" y="212.0" font-size="12" fill="#191919" font-family="Liberation Sans,Arial,sans-serif" text-anchor="end">MT-13 epoxy</text>
+<path d="M178.0,198.0 h70.0 a4,4 0 0 1 4,4 v6.0 a4,4 0 0 1 -4,4 h-70.0 z" fill="#257de0"/>
+<text x="256.0" y="212.0" font-size="11.5" fill="#191919" font-family="Liberation Sans,Arial,sans-serif">35 min pot</text>
+<text x="170.0" y="242.0" font-size="12" fill="#191919" font-family="Liberation Sans,Arial,sans-serif" text-anchor="end">G/flex 650 epoxy</text>
+<path d="M178.0,228.0 h90.0 a4,4 0 0 1 4,4 v6.0 a4,4 0 0 1 -4,4 h-90.0 z" fill="#257de0"/>
+<text x="276.0" y="242.0" font-size="11.5" fill="#191919" font-family="Liberation Sans,Arial,sans-serif">45 min pot; 75 min film</text>
+<text x="170.0" y="272.0" font-size="12" fill="#191919" font-family="Liberation Sans,Arial,sans-serif" text-anchor="end">EA-40 epoxy</text>
+<path d="M178.0,258.0 h240.0 a4,4 0 0 1 4,4 v6.0 a4,4 0 0 1 -4,4 h-240.0 z" fill="#257de0"/>
+<text x="426.0" y="272.0" font-size="11.5" fill="#191919" font-family="Liberation Sans,Arial,sans-serif">120 min pot</text>
+<text x="16.0" y="304.0" font-size="11.5" fill="#666666" font-family="Liberation Sans,Arial,sans-serif">CA glue: 5–10 seconds (Bob Smith Insta-Cure+); 3M 5200: 12 h tack-free.</text>
+<text x="16.0" y="322.0" font-size="11.5" fill="#666666" font-family="Liberation Sans,Arial,sans-serif">Pot life measures a contained mass; thin-film open time runs longer.</text>
+<text x="500.0" y="76.0" font-size="14" fill="#191919" font-family="Liberation Sans,Arial,sans-serif" font-weight="bold">3M 5200 overlap shear by substrate (psi)</text>
+<text x="500.0" y="96.0" font-size="11.5" fill="#666666" font-family="Liberation Sans,Arial,sans-serif">25 mm overlap, 2.4 mm bond thickness, 23 °C (f).</text>
+<line x1="660" x2="660" y1="106" y2="474" stroke="#999999"/>
+<text x="652.0" y="120.0" font-size="11.5" fill="#191919" font-family="Liberation Sans,Arial,sans-serif" text-anchor="end">Fir</text>
+<path d="M660.0,106.0 h210.0 a4,4 0 0 1 4,4 v6.0 a4,4 0 0 1 -4,4 h-210.0 z" fill="#257de0"/>
+<text x="878.0" y="120.0" font-size="11.5" fill="#191919" font-family="Liberation Sans,Arial,sans-serif">700</text>
+<text x="652.0" y="146.0" font-size="11.5" fill="#191919" font-family="Liberation Sans,Arial,sans-serif" text-anchor="end">Pine</text>
+<path d="M660.0,132.0 h204.0 a4,4 0 0 1 4,4 v6.0 a4,4 0 0 1 -4,4 h-204.0 z" fill="#257de0"/>
+<text x="872.0" y="146.0" font-size="11.5" fill="#191919" font-family="Liberation Sans,Arial,sans-serif">680</text>
+<text x="652.0" y="172.0" font-size="11.5" fill="#191919" font-family="Liberation Sans,Arial,sans-serif" text-anchor="end">Maple</text>
+<path d="M660.0,158.0 h196.5 a4,4 0 0 1 4,4 v6.0 a4,4 0 0 1 -4,4 h-196.5 z" fill="#257de0"/>
+<text x="864.5" y="172.0" font-size="11.5" fill="#191919" font-family="Liberation Sans,Arial,sans-serif">655</text>
+<text x="652.0" y="198.0" font-size="11.5" fill="#191919" font-family="Liberation Sans,Arial,sans-serif" text-anchor="end">Oak</text>
+<path d="M660.0,184.0 h163.5 a4,4 0 0 1 4,4 v6.0 a4,4 0 0 1 -4,4 h-163.5 z" fill="#257de0"/>
+<text x="831.5" y="198.0" font-size="11.5" fill="#191919" font-family="Liberation Sans,Arial,sans-serif">545</text>
+<text x="652.0" y="224.0" font-size="11.5" fill="#191919" font-family="Liberation Sans,Arial,sans-serif" text-anchor="end">Teak</text>
+<path d="M660.0,210.0 h150.0 a4,4 0 0 1 4,4 v6.0 a4,4 0 0 1 -4,4 h-150.0 z" fill="#257de0"/>
+<text x="818.0" y="224.0" font-size="11.5" fill="#191919" font-family="Liberation Sans,Arial,sans-serif">500</text>
+<text x="652.0" y="250.0" font-size="11.5" fill="#191919" font-family="Liberation Sans,Arial,sans-serif" text-anchor="end">Galvanized steel</text>
+<path d="M660.0,236.0 h144.0 a4,4 0 0 1 4,4 v6.0 a4,4 0 0 1 -4,4 h-144.0 z" fill="#257de0"/>
+<text x="812.0" y="250.0" font-size="11.5" fill="#191919" font-family="Liberation Sans,Arial,sans-serif">480</text>
+<text x="652.0" y="276.0" font-size="11.5" fill="#191919" font-family="Liberation Sans,Arial,sans-serif" text-anchor="end">Brass</text>
+<path d="M660.0,262.0 h141.0 a4,4 0 0 1 4,4 v6.0 a4,4 0 0 1 -4,4 h-141.0 z" fill="#257de0"/>
+<text x="809.0" y="276.0" font-size="11.5" fill="#191919" font-family="Liberation Sans,Arial,sans-serif">470</text>
+<text x="652.0" y="302.0" font-size="11.5" fill="#191919" font-family="Liberation Sans,Arial,sans-serif" text-anchor="end">Aluminum</text>
+<path d="M660.0,288.0 h117.0 a4,4 0 0 1 4,4 v6.0 a4,4 0 0 1 -4,4 h-117.0 z" fill="#257de0"/>
+<text x="785.0" y="302.0" font-size="11.5" fill="#191919" font-family="Liberation Sans,Arial,sans-serif">390</text>
+<text x="652.0" y="328.0" font-size="11.5" fill="#191919" font-family="Liberation Sans,Arial,sans-serif" text-anchor="end">FRP</text>
+<path d="M660.0,314.0 h108.0 a4,4 0 0 1 4,4 v6.0 a4,4 0 0 1 -4,4 h-108.0 z" fill="#257de0"/>
+<text x="776.0" y="328.0" font-size="11.5" fill="#191919" font-family="Liberation Sans,Arial,sans-serif">360</text>
+<text x="652.0" y="354.0" font-size="11.5" fill="#191919" font-family="Liberation Sans,Arial,sans-serif" text-anchor="end">Stainless steel</text>
+<path d="M660.0,340.0 h105.0 a4,4 0 0 1 4,4 v6.0 a4,4 0 0 1 -4,4 h-105.0 z" fill="#257de0"/>
+<text x="773.0" y="354.0" font-size="11.5" fill="#191919" font-family="Liberation Sans,Arial,sans-serif">350</text>
+<text x="652.0" y="380.0" font-size="11.5" fill="#191919" font-family="Liberation Sans,Arial,sans-serif" text-anchor="end">Bronze</text>
+<path d="M660.0,366.0 h75.0 a4,4 0 0 1 4,4 v6.0 a4,4 0 0 1 -4,4 h-75.0 z" fill="#7a5cc4"/>
+<text x="743.0" y="380.0" font-size="11.5" fill="#191919" font-family="Liberation Sans,Arial,sans-serif">250</text>
+<text x="652.0" y="406.0" font-size="11.5" fill="#191919" font-family="Liberation Sans,Arial,sans-serif" text-anchor="end">ABS</text>
+<path d="M660.0,392.0 h69.0 a4,4 0 0 1 4,4 v6.0 a4,4 0 0 1 -4,4 h-69.0 z" fill="#7a5cc4"/>
+<text x="737.0" y="406.0" font-size="11.5" fill="#191919" font-family="Liberation Sans,Arial,sans-serif">230</text>
+<text x="652.0" y="432.0" font-size="11.5" fill="#191919" font-family="Liberation Sans,Arial,sans-serif" text-anchor="end">Acrylic (PMMA)</text>
+<path d="M660.0,418.0 h64.5 a4,4 0 0 1 4,4 v6.0 a4,4 0 0 1 -4,4 h-64.5 z" fill="#7a5cc4"/>
+<text x="732.5" y="432.0" font-size="11.5" fill="#191919" font-family="Liberation Sans,Arial,sans-serif">215</text>
+<text x="652.0" y="458.0" font-size="11.5" fill="#191919" font-family="Liberation Sans,Arial,sans-serif" text-anchor="end">Copper</text>
+<path d="M660.0,444.0 h60.0 a4,4 0 0 1 4,4 v6.0 a4,4 0 0 1 -4,4 h-60.0 z" fill="#7a5cc4"/>
+<text x="728.0" y="458.0" font-size="11.5" fill="#191919" font-family="Liberation Sans,Arial,sans-serif">200</text>
+<text x="16.0" y="486.0" font-size="10.5" fill="#666666" font-family="Liberation Sans,Arial,sans-serif">Sources: Titebond III product sheet; WEST SYSTEM G/flex TDS; Smooth-On/Reynolds EA-40, MT-13, PC-3, Super Instant; Bob Smith Insta-Cure+; 3M 5200 TDS (f).</text>
+</svg>

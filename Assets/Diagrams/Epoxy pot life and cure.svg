@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 370" width="760" height="370" role="img">
+<title>Two-part epoxy pot life runs from 2.5 to 120 minutes</title>
+<rect width="760" height="370" fill="#ffffff"/>
+<text x="16.0" y="28.0" font-size="18" fill="#191919" font-family="Liberation Sans,Arial,sans-serif" font-weight="bold">Two-part epoxy pot life runs from 2.5 to 120 minutes</text>
+<text x="16.0" y="50.0" font-size="12.5" fill="#666666" font-family="Liberation Sans,Arial,sans-serif">Maker technical data and Reynolds Quick Tech Specs, read 2027-01-02 (f).</text>
+<text x="16.0" y="76.0" font-size="13.5" fill="#191919" font-family="Liberation Sans,Arial,sans-serif" font-weight="bold">Pot life (minutes, contained mass at maker-stated temperature)</text>
+<line x1="140" x2="140" y1="88" y2="268" stroke="#999999"/>
+<text x="132.0" y="104.0" font-size="12" fill="#191919" font-family="Liberation Sans,Arial,sans-serif" text-anchor="end">Super Instant</text>
+<path d="M140.0,90.0 h9.2 a4,4 0 0 1 4,4 v6.0 a4,4 0 0 1 -4,4 h-9.2 z" fill="#e08a1e"/>
+<text x="157.2" y="104.0" font-size="11.5" fill="#191919" font-family="Liberation Sans,Arial,sans-serif">2.5 min (5–10 min handling)</text>
+<text x="132.0" y="133.0" font-size="12" fill="#191919" font-family="Liberation Sans,Arial,sans-serif" text-anchor="end">PC-3</text>
+<path d="M140.0,119.0 h74.0 a4,4 0 0 1 4,4 v6.0 a4,4 0 0 1 -4,4 h-74.0 z" fill="#257de0"/>
+<text x="222.0" y="133.0" font-size="11.5" fill="#191919" font-family="Liberation Sans,Arial,sans-serif">20 min</text>
+<text x="132.0" y="162.0" font-size="12" fill="#191919" font-family="Liberation Sans,Arial,sans-serif" text-anchor="end">Metalset A4</text>
+<path d="M140.0,148.0 h81.4 a4,4 0 0 1 4,4 v6.0 a4,4 0 0 1 -4,4 h-81.4 z" fill="#257de0"/>
+<text x="229.4" y="162.0" font-size="11.5" fill="#191919" font-family="Liberation Sans,Arial,sans-serif">22 min</text>
+<text x="132.0" y="191.0" font-size="12" fill="#191919" font-family="Liberation Sans,Arial,sans-serif" text-anchor="end">MT-13</text>
+<path d="M140.0,177.0 h129.5 a4,4 0 0 1 4,4 v6.0 a4,4 0 0 1 -4,4 h-129.5 z" fill="#257de0"/>
+<text x="277.5" y="191.0" font-size="11.5" fill="#191919" font-family="Liberation Sans,Arial,sans-serif">35 min</text>
+<text x="132.0" y="220.0" font-size="12" fill="#191919" font-family="Liberation Sans,Arial,sans-serif" text-anchor="end">G/flex 650</text>
+<path d="M140.0,206.0 h166.5 a4,4 0 0 1 4,4 v6.0 a4,4 0 0 1 -4,4 h-166.5 z" fill="#257de0"/>
+<text x="314.5" y="220.0" font-size="11.5" fill="#191919" font-family="Liberation Sans,Arial,sans-serif">45 min (100 g at 25 °C)</text>
+<text x="132.0" y="249.0" font-size="12" fill="#191919" font-family="Liberation Sans,Arial,sans-serif" text-anchor="end">EA-40</text>
+<path d="M140.0,235.0 h444.0 a4,4 0 0 1 4,4 v6.0 a4,4 0 0 1 -4,4 h-444.0 z" fill="#2f9e6f"/>
+<text x="592.0" y="249.0" font-size="11.5" fill="#191919" font-family="Liberation Sans,Arial,sans-serif">120 min</text>
+<text x="16.0" y="296.0" font-size="12" fill="#191919" font-family="Liberation Sans,Arial,sans-serif">Cure: Super Instant, MT-13, Metalset A4, PC-3 and EA-40 cure in 16–24 h;</text>
+<text x="16.0" y="316.0" font-size="12" fill="#191919" font-family="Liberation Sans,Arial,sans-serif">G/flex 650 is solid in 3–4 h but needs 5–7 days for working strength; 3M 5200 is tack-free in 12 h.</text>
+<text x="16.0" y="336.0" font-size="12" fill="#666666" font-family="Liberation Sans,Arial,sans-serif">Warmer epoxy or a larger contained mass shortens pot life and raises exotherm risk.</text>
+<text x="16.0" y="356.0" font-size="10.5" fill="#666666" font-family="Liberation Sans,Arial,sans-serif">Sources: Smooth-On/Reynolds Super Instant, PC-3, Metalset A4, MT-13, EA-40; WEST SYSTEM G/flex TDS; 3M 5200 TDS (f).</text>
+</svg>

@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" width="800" height="440" role="img">
+<title>Vacuum and pressure targets from equipment makers</title>
+<rect width="800" height="440" fill="#ffffff"/>
+<text x="16.0" y="28.0" font-size="17" fill="#191919" font-family="Liberation Sans,Arial,sans-serif" font-weight="bold">Vacuum and pressure targets from equipment makers</text>
+<text x="16.0" y="48.0" font-size="12" fill="#666666" font-family="Liberation Sans,Arial,sans-serif">Smooth-On degassing and pressure-chamber guides; TotalBoat 5 gal steel pot (f, read 2027-01-02).</text>
+<text x="16.0" y="78.0" font-size="13" fill="#191919" font-family="Liberation Sans,Arial,sans-serif" font-weight="bold">A. Vacuum level (inHg)</text>
+<text x="430.0" y="78.0" font-size="13" fill="#191919" font-family="Liberation Sans,Arial,sans-serif" font-weight="bold">B. Working pressure (psig)</text>
+<rect x="45" y="100" width="275.6" height="54" fill="#fde8ea"/>
+<rect x="330.5" y="100.0" width="29.5" height="54" rx="4" fill="#2f9e6f"/>
+<line x1="330.5" y1="94" x2="330.5" y2="166" stroke="#2f9e6f" stroke-width="2"/>
+<text x="45.0" y="172.0" font-size="11" fill="#666666" font-family="Liberation Sans,Arial,sans-serif" text-anchor="middle">0</text>
+<text x="330.5" y="172.0" font-size="11" fill="#2f9e6f" font-family="Liberation Sans,Arial,sans-serif" text-anchor="middle">29</text>
+<text x="360.0" y="172.0" font-size="11" fill="#666666" font-family="Liberation Sans,Arial,sans-serif" text-anchor="middle">32</text>
+<text x="45.0" y="192.0" font-size="11.5" fill="#d1495b" font-family="Liberation Sans,Arial,sans-serif">25–27 inHg: too slow, small bubbles remain (f)</text>
+<text x="45.0" y="212.0" font-size="11.5" fill="#2f9e6f" font-family="Liberation Sans,Arial,sans-serif">29 inHg (1 bar / 100 kPa): Smooth-On minimum</text>
+<text x="45.0" y="232.0" font-size="11.5" fill="#191919" font-family="Liberation Sans,Arial,sans-serif">Rotary vane pump, 8 CFM (13.6 m³/h) minimum</text>
+<line x1="440.0" y1="96" x2="440.0" y2="242" stroke="#eeeeee"/>
+<text x="440.0" y="258.0" font-size="11" fill="#666666" font-family="Liberation Sans,Arial,sans-serif" text-anchor="middle">0</text>
+<line x1="550.0" y1="96" x2="550.0" y2="242" stroke="#eeeeee"/>
+<text x="550.0" y="258.0" font-size="11" fill="#666666" font-family="Liberation Sans,Arial,sans-serif" text-anchor="middle">30</text>
+<line x1="660.0" y1="96" x2="660.0" y2="242" stroke="#eeeeee"/>
+<text x="660.0" y="258.0" font-size="11" fill="#666666" font-family="Liberation Sans,Arial,sans-serif" text-anchor="middle">60</text>
+<line x1="770.0" y1="96" x2="770.0" y2="242" stroke="#eeeeee"/>
+<text x="770.0" y="258.0" font-size="11" fill="#666666" font-family="Liberation Sans,Arial,sans-serif" text-anchor="middle">90</text>
+<text x="605.0" y="276.0" font-size="11" fill="#666666" font-family="Liberation Sans,Arial,sans-serif" text-anchor="middle">Gauge pressure (psi)</text>
+<text x="440.0" y="100.0" font-size="11.5" fill="#191919" font-family="Liberation Sans,Arial,sans-serif">TotalBoat epoxy recommendation</text>
+<rect x="605.0" y="108.0" width="18.3" height="18" rx="4" fill="#257de0"/>
+<text x="631.3" y="122.0" font-size="11.5" fill="#191919" font-family="Liberation Sans,Arial,sans-serif">45–50 psi</text>
+<text x="440.0" y="148.0" font-size="11.5" fill="#191919" font-family="Liberation Sans,Arial,sans-serif">Smooth-On chamber working pressure</text>
+<rect x="440.0" y="156.0" width="220.0" height="18" rx="4" fill="#2f9e6f"/>
+<text x="668.0" y="170.0" font-size="11.5" fill="#191919" font-family="Liberation Sans,Arial,sans-serif">60 psi (4.14 bar)</text>
+<text x="440.0" y="196.0" font-size="11.5" fill="#191919" font-family="Liberation Sans,Arial,sans-serif">Maximum tank / relief limit</text>
+<rect x="440.0" y="204.0" width="293.3" height="18" rx="4" fill="#e08a1e"/>
+<text x="741.3" y="218.0" font-size="11.5" fill="#191919" font-family="Liberation Sans,Arial,sans-serif">80 psi</text>
+<text x="16.0" y="310.0" font-size="12.5" fill="#191919" font-family="Liberation Sans,Arial,sans-serif" font-weight="bold">Calculated bubble compression at 60 psig (inf):</text>
+<text x="16.0" y="330.0" font-size="12" fill="#191919" font-family="Liberation Sans,Arial,sans-serif">Ambient 14.7 psi / (14.7 + 60 psi) = 0.197, so an ideal air bubble shrinks to</text>
+<text x="16.0" y="350.0" font-size="12" fill="#191919" font-family="Liberation Sans,Arial,sans-serif">about 20% of its starting volume (about 58% of its diameter) while pressurized.</text>
+<text x="16.0" y="374.0" font-size="11.5" fill="#666666" font-family="Liberation Sans,Arial,sans-serif">Pressure holds that size only until cure; release early and bubbles expand back.</text>
+<text x="16.0" y="426.0" font-size="10.5" fill="#666666" font-family="Liberation Sans,Arial,sans-serif">Boyle's-law figure is a calculation (inf), not a studio measurement. Never exceed the vessel's rated maximum.</text>
+</svg>

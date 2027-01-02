@@ -8,6 +8,8 @@ tags:
 ---
 > [!todo] New category: information needed
 
+**Adhesives and glues:** [[Adhesives and glues]] · [[Epoxy and structural adhesives]] · [[Cyanoacrylate and PVA glues]]
+
 ## How it works
 
 ## How to use it
