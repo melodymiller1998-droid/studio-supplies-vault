@@ -10,8 +10,10 @@ shipping: 0.0
 delivery: Pick up
 supplier: "[[Home Depot]]"
 link: "https://ryobitools.com/products/details/33287167708"
-proof: Search only
+proof: Store page
 status: Maybe
+robot_checked: 2027-01-01
+checked: 2027-01-01
 ---
 For [[Grinders and abrasives]]. [Open the listing](https://ryobitools.com/products/details/33287167708).
 

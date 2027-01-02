@@ -14,6 +14,7 @@ supplier: "[[Reynolds Advanced Materials]]"
 link: "https://www.reynoldsam.com"
 proof: Search only
 status: Maybe
+robot_checked: 2027-01-01
 ---
 For [[Finishes]]. [Open the listing](https://www.reynoldsam.com).
 

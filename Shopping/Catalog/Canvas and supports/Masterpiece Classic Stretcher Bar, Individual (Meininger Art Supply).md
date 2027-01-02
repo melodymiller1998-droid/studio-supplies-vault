@@ -13,6 +13,7 @@ link: "https://www.meininger.com/masterpiece-classic-stretcher-bar-individual/"
 proof: Store page
 warning: "This is the lowest price in the line. It runs to $8.99 by color or size."
 status: Maybe
+robot_checked: 2027-01-01
 ---
 For [[Canvas and supports]]. [Open the listing](https://www.meininger.com/masterpiece-classic-stretcher-bar-individual/).
 
