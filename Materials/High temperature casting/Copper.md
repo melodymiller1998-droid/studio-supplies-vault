@@ -49,4 +49,6 @@ Totals include tax and shipping where known; unknown shipping is excluded and 8.
 - (f) [Wikipedia: Copper](https://en.wikipedia.org/wiki/Copper) — read 2027-01-01; supports identity, melting and boiling points, patina and history.
 - (f) [[Metalworking]], [[Bronze]], [C&M Iron and Metal](https://www.candmironandmetal.com/metal-sales), [Metal Supermarkets](https://www.metalsupermarkets.com/location/denver-englewood), [Atlas Metal Sales](https://www.atlasmetal.com/silicon-bronze.php) — read 2027-01-01 to 2027-01-02; supports work hardening, corrosion and sourcing.
 
+*Optional photo: no licensed body image is embedded here yet; add one only when a licensed, credited asset is available.*
+
 ## Notes

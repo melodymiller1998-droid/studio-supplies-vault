@@ -26,7 +26,10 @@ The payoff is low porosity, low permeability and resistance to acids that attack
 ## Where it is used
 Mainly acid-exposure industrial floors, chemical-resistant pipes and tanks, and recyclable railway sleepers; Belgium has mass-produced sulfur-concrete sleepers and acid-resistant drain pipes (Wikipedia, f, 2027-01-01). It has also been researched as a waterless lunar or Martian building material ([ASCE: waterless concrete](https://ascelibrary.org/doi/10.1061/40988%28323%2946), s, 2027-01-01). For a studio, it is an outdoor experimental material and a way to make a heat-remeltable sand cast, not a general binder. Compare the molten-material gates in [[High temperature casting]] and, for a different salt process, [[Salt]].
 
-## How to use it
+> [!warning] Literature summary only — no studio procedure established
+> The bullets below summarise literature mix ranges and hazards for **qualified industrial or supervised hot-shop work only**. No home-studio melting, pouring or mold procedure is provided here; see [[Safety]] and [[High temperature casting]].
+
+## What the literature says
 - **Dry the aggregate completely.** Any moisture turns to steam in a 130-140 °C mix and ruins the cast (PMC review, s, 2027-01-01).
 - **Published mixes:** 12-22% sulfur with 78-88% aggregate mixed at 130-140 °C (ASCE, s, 2027-01-01); one commercial-style system uses 22% modified sulfur and 78% graded silica aggregate mixed near 135 °C (PMC review, s, 2027-01-01). Earlier notes giving 12-25% sulfur at 130-140 °C agree with Wikipedia (f, 2027-01-01). These are literature starting points, **not tested here**.
 - Heat sulfur and aggregate separately in dedicated metal pots, never a food oven; pour into a warm metal mold and cool slowly. Strength comes within about 24 hours of cooling, not 28 days (Wikipedia, f, 2027-01-01).

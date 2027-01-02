@@ -10,7 +10,8 @@ tags:
 ---
 **Best way in:** kiln casting or pâte de verre with a rented kiln. Blowing needs a hot shop, so take a class or hire a gaffer.
 
-## Pick a glass
+> [!warning] Overview, not a tested studio recipe
+> The kiln-cast sequence below is an **overview** adapted from maker guidance for specific glasses and mold systems. The plaster/silica investment test mix and firing/annealing rates are **untested here**; use a tested schedule for your glass and mold (Bullseye's chart applies to its clear glass in flat, even slabs), and see [[Safety]].
 
 | Glass | COE | Good for | Watch for |
 |---|---|---|---|
@@ -111,7 +112,7 @@ Source: [glass coloring](https://en.wikipedia.org/wiki/Glass_coloring_and_color_
 ## Buying
 **Near you:** [[D&L Art Glass Supply]] in Denver sells casting glass and holds classes. It lists open studio kiln time at $10 an hour with a 2 hour minimum, plus firing (seen in search, so call).
 
-**Example:** a casting that holds 635 g of water needs about 3.5 lb of glass: one billet, about $66 with tax.
+**Example:** a casting that holds 635 g of water needs 635 × 2.5 × 1.05 ≈ 1,667 g, about **3.7 lb** of glass: one billet, about $66 with tax.
 
 ![[Prices.base#Glass]]
 
@@ -124,5 +125,7 @@ Source: [glass coloring](https://en.wikipedia.org/wiki/Glass_coloring_and_color_
 - (f) [Bullseye: annealing thick slabs (°C)](https://www.bullseyeglass.com/wp-content/uploads/2023/02/annealing_thick_slabs_celsius.pdf) — applies to **Bullseye clear glass in flat, even slabs only**; not a universal glass schedule.
 - (f) [Wikipedia: Glass coloring and color marking](https://en.wikipedia.org/wiki/Glass_coloring_and_color_marking) — factory/furnace coloring percentages, not a studio glass recipe.
 - (s)/(inf) Kiln-cast workflow, the plaster/silica investment test mix and the 635 g water-displacement example are **untested overview guidance**, not a verified studio recipe; confirm an investment and annealing schedule with the maker of your glass and mold. See [[Safety]] and [[High temperature casting]].
+
+*Optional photo: no licensed body image is embedded here yet; add one only when a licensed, credited asset is available.*
 
 ## Notes

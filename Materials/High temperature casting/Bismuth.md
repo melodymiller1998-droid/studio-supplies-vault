@@ -10,7 +10,7 @@ tags:
   - metal
   - casting
 ---
-**Bismuth is the lowest-melt casting metal here, but it is brittle.** Pure bismuth melts near 271.5 °C (520.7 °F) and expands as it freezes, which makes crisp small casts and hopper crystals. It belongs in [[High temperature casting]] because it is still a molten pour with dry-mold, burn, fume and alloy-identity controls, not a room-temperature resin or plaster.
+**Bismuth is a low-melting pure casting metal (271.5 °C / 520.7 °F), but it is brittle.** Lead-free tin pewter in [[High temperature casting]] starts lower at 466 °F, so this is not a category-wide minimum. Pure bismuth melts near 271.5 °C (520.7 °F) and expands as it freezes, which makes crisp small casts and hopper crystals. It belongs in [[High temperature casting]] because it is still a molten pour with dry-mold, burn, fume and alloy-identity controls, not a room-temperature resin or plaster.
 
 **Tools:** [[Mold block designer]] · [[Landed cost calculator]] · [[Quick tools]]
 
@@ -49,5 +49,7 @@ Totals include tax and shipping where known; unknown shipping is excluded and 8.
 ## Sources
 - (s) [Wikipedia: Bismuth](https://en.wikipedia.org/wiki/Bismuth), [RSC: Bismuth](https://periodic-table.rsc.org/element/83/bismuth), [Britannica: Bismuth](https://britannica.com/science/bismuth) — read 2027-01-02; supports melting point, brittleness and expansion on solidification.
 - (f) [[Metalworking]], [[High temperature casting]] — read 2027-01-01 to 2027-01-02; supports shared molten-metal and fume controls.
+
+*Optional photo: no licensed body image is embedded here yet; add one only when a licensed, credited asset is available.*
 
 ## Notes

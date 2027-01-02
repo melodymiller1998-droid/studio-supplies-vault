@@ -53,4 +53,6 @@ Totals include tax and shipping where known; unknown shipping is excluded and 8.
 - (f) [Loveland foundry process](https://www.bronzeservicesofloveland.com/foundry-process.html), [Mines Hot Shop](https://metallurgy.mines.edu/hot-shop/), [Aluminum Association safety](https://aluminum.org/resources/electrical-faqs-and-handbooks/safety) — read 2027-01-01 to 2027-01-02; supports gates and safety.
 - (s) [Hackaday: NaCl casting](https://hackaday.com/2026/02/28/nacl-casting-technique-really-earns-its-salt), [IEEE cast iron overview](http://technav.ieee.org/topic/cast-iron), [RotoMetals pewter alloys](https://www.rotometals.com/pewter-alloys/) — read 2027-01-02; supports salt, iron and pewter rows.
 
+*Optional photo: no licensed body image is embedded here yet; add one only when a licensed, credited asset is available.*
+
 ## Notes

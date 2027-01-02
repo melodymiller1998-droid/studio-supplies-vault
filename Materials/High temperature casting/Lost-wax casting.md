@@ -56,7 +56,7 @@ The ten steps below follow the [Loveland foundry process](https://www.bronzeserv
 > - Face shield, aluminized or leather gear, spats, hearing protection, trained partner, dry sand bed and a dry-metal fire plan for the pour.
 > - Patina chemicals on hot metal make toxic corrosive fumes; never mix liver of sulfur with acid ([[Finishes]]).
 
-## Buying and sourcing
+## Buying
 Find a foundry first, then match the alloy to its furnace. [Bronze Services of Loveland](https://www.bronzeservicesofloveland.com/foundry-process.html) (140 2nd St SE, Loveland; 970-667-2723) lists the full process and quotes jobs with no published prices (f, 2027-01-01). Art Castings of Colorado and Madd Castings are the other local bids. For metal and shell supplies, see [[Bronze#Buying]] and [[Master sheet]]; local stock is listed in [[Metalworking#Where to learn and buy]].
 
 ![[Prices.base#High temperature casting]]
@@ -67,5 +67,7 @@ Totals include tax and shipping where known; unknown shipping is excluded and 8.
 - (f) [Bronze Services of Loveland foundry process](https://www.bronzeservicesofloveland.com/foundry-process.html) and [Wikipedia: Lost-wax casting](https://en.wikipedia.org/wiki/Lost-wax_casting) — read 2027-01-01; supports How it works, Design and Buying.
 - (f) [Wikipedia: Bronze](https://en.wikipedia.org/wiki/Bronze), [Getty's bronze guidelines](https://www.getty.edu/publications/bronze-guidelines/vol-1/1/) — read 2027-01-01; supports alloys and surface preparation.
 - (inf) Wall thickness, shrinkage and shell-thickness figures are common shop practice, not tested here: confirm with your foundry.
+
+*Optional photo: no licensed body image is embedded here yet; add one only when a licensed, credited asset is available.*
 
 ## Notes

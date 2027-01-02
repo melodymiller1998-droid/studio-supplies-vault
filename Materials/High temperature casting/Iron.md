@@ -53,4 +53,6 @@ Totals include tax and shipping where known; unknown shipping is excluded and 8.
 - (s) [Foseco Ferrous Foundryman's Handbook](https://www.iqytechnicalcollege.com/Foseco_Ferrous_Foundrymans_Handbook.pdf) and [IEEE Technology Navigator: cast iron](http://technav.ieee.org/topic/cast-iron) — read 2027-01-02; supports melting range and foundry behavior.
 - (f) [C&M Iron and Metal](https://www.candmironandmetal.com/metal-sales), [Metal Supermarkets Denver-Englewood](https://www.metalsupermarkets.com/location/denver-englewood), and [[Metalworking]] — read 2027-01-01; supports sourcing and joining limits.
 
+*Optional photo: no licensed body image is embedded here yet; add one only when a licensed, credited asset is available.*
+
 ## Notes

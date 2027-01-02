@@ -47,4 +47,6 @@ Totals include tax and shipping where known; unknown shipping is excluded and 8.
 ## Sources
 - Choice rules and dosing caveats are summarised from the linked child pages and their cited maker bulletins; see each child's Sources for read dates and evidence labels. General dosing workflow `(inf)`; confirm every number on the product data sheet before mixing.
 
+*Optional photo: no licensed body image is embedded here yet; add one only when a licensed, credited asset is available.*
+
 ## Notes

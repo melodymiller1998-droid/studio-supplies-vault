@@ -84,4 +84,6 @@ Totals include tax and shipping where known; unknown shipping is excluded and 8.
 - (s) [Universal Foam: styrofoam for sculpture](https://univfoam.com/projects/styrofoam-for-sculpture/) — supplier lead for delivered quotes.
 - (inf) Hot-wire and hard-coat workflow is general practice; see [[Safety]].
 
+*Optional photo: no licensed body image is embedded here yet; add one only when a licensed, credited asset is available.*
+
 ## Notes

@@ -18,7 +18,7 @@ function Silicone() {
   const c = useCatalog(), r = RUB[s.rubber] ?? RUB["Mold Star 30"], pour = s.mold !== "Brushed skin", m = n(s.margin_in);
   const box = (n(s.obj_l) + 2 * m) * (n(s.obj_w) + 2 * m) * (n(s.obj_h) + (s.mold === "Two-part block" ? 2 : 1) * m + (s.mold === "Two-part block" ? 0 : m)), obj = n(s.obj_l) * n(s.obj_w) * n(s.obj_h) * n(s.object_fill) / 100;
   const ci = Math.max(0, pour ? box - obj : n(s.brush_area_sq_in) * n(s.brush_thickness_in)) * (1 - (pour ? n(s.chunk_percent) / 100 : 0)), need = ci / r.ci * (1 + n(s.waste_percent) / 100);
-  const offers = c.filter(p => p.category === "Silicone" && r.re.test(p.item)).map(p => ({ ...p, qty: p.unit === "lb" && p.qty ? p.qty : 2, guess: !(p.unit === "lb" && p.qty) })), k = M.kits(need, offers);
+  const offers = c.filter(p => p.category === "Silicone" && r.re.test(p.item)).map(p => { const lbs = M.massLbs(p.qty, p.unit); return { ...p, qty: lbs > 0 ? lbs : 2, guess: !(lbs > 0) }; }), k = M.kits(need, offers);
   const shell = n(s.brush_area_sq_in) * 0.5 * 16.387 * 1.414;
   return <App reset={reset}><div className="sc-cols"><Panel title="Mold">
     <Pick s={s} set={set} k="mold" label="Kind of mold" options={["Poured block", "Two-part block", "Brushed skin"]} />

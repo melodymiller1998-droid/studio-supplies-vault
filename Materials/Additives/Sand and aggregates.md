@@ -92,3 +92,5 @@ More sand means cheaper and less shrinkage, but rougher and weaker once there is
 - Photo credits: [Alexander Klepnev](https://commons.wikimedia.org/wiki/File:%D0%9F%D0%B5%D1%81%D1%87%D0%B8%D0%BD%D0%BA%D0%B8-1._%D0%96%D0%B5%D0%BB%D1%82%D1%8B%D0%B9_%D1%81%D1%82%D1%80%D0%BE%D0%B8%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D1%8B%D0%B9_%D0%BF%D0%B5%D1%81%D0%BE%D0%BA.jpg) `(CC BY 4.0)` and [NASA](https://commons.wikimedia.org/wiki/File:Sand_under_electron_microscope.jpg) `(Public domain)`, via [[Photo credits]].
 
 ## Notes
+
+*Optional photo: a licensed grading/sieve-stack image would help readers compare sand grades; none is embedded here until a licensed asset is available.*

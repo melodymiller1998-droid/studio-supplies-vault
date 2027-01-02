@@ -67,6 +67,10 @@ Metal for that 17 lb figure is about $160 at $9.50/lb list ($190 per 20 lb ingot
 
 **Call for a bid:** [Atlas Metal Sales](https://atlasmetal.com/silicon-bronze-everdur.php) in Denver lists C873 Everdur ingot with no price online (properties read 2027-01-02, f); Bronze Services of Loveland, Art Castings of Colorado and Madd Castings publish no prices. Local foundry driving from Denver is about an hour north. Prices tracked on [[Master sheet]].
 
+![[Prices.base#Bronze]]
+
+Totals include tax and shipping where known; unknown shipping is excluded and 8.81% tax is an estimate unless checkout-confirmed. Set **Status** to Buy or Bought as you go. How totals work: [[Prices and shipping]].
+
 ## Sources
 - (f) [Atlas Metal Sales C873 Everdur](https://atlasmetal.com/silicon-bronze-everdur.php) and [Clay Planet C873 ingots](https://shop.clay-planet.com/silicon-bronze-ingots--everdur-c873.aspx), read 2027-01-02; supports Alloys and Buying.
 - (f) [Wikipedia: Bronze](https://en.wikipedia.org/wiki/Bronze), [Copper](https://en.wikipedia.org/wiki/Copper), [Brass](https://en.wikipedia.org/wiki/Brass), [Lost-wax casting](https://en.wikipedia.org/wiki/Lost-wax_casting), [Patina](https://en.wikipedia.org/wiki/Patina), read 2027-01-01; supports Alloys and Patina and care.
@@ -74,7 +78,5 @@ Metal for that 17 lb figure is about $160 at $9.50/lb list ($190 per 20 lb ingot
 - (s) [Metal Powders USA](https://www.metalpowdersusa.com/), read 2027-01-01; supports Cold-cast bronze. Catalog price points above, read as dated. `(inf)` Shrinkage, wall and powder amounts are common shop figures not sourced here: confirm or test. Photo credits in [[Photo credits]]. `(f)`
 
 **More:** [[High temperature casting]] · [[Lost-wax casting]] · [[Cold-cast bronze]] · [[Metalworking]] · [[Metalworking#Casting]] · [[Glass]] · [[Molds and releases]] · [[Finishes]] · [[Steel and armatures]] · [[Materials A to Z]]
-
-![[Prices.base#Bronze]]
 
 ## Notes

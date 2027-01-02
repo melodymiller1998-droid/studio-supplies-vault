@@ -33,4 +33,6 @@ Totals include tax and shipping where known; unknown shipping is excluded and 8.
 
 - ✓ [Duane Hanson's method](https://americanart.si.edu/blog/plastic-fantastic-duane-hansons-woman-eating)
 
+*Optional photo: no licensed body image is embedded here yet; add one only when a licensed, credited asset is available.*
+
 ## Notes

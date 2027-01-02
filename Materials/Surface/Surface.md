@@ -36,7 +36,7 @@ tags:
 ## Shared safety
 - **Dust:** pigments, gesso powder and sanding dust need wet cleanup and a P100; never dry-sweep or blow dust off.
 - **Solvent vapor:** a P100 stops particles, not vapor. Use organic-vapor cartridges and moving air for solvent paint, lacquer, shellac and patinas; keep flames away from alcohol, lacquer thinner and varnish.
-- **Oily rags:** drying oils oxidize and can ignite by themselves. Spread rags flat outdoors to dry, or soak them in water in a sealed metal can.
+- **Oily rags:** follow the reviewed procedure in [[Safety#Oily rags and spontaneous combustion]] — spread flat outdoors to dry fully, or submerge completely in water in a lidded metal container for hazardous-waste disposal; never seal a dry or damp rag in a can alone.
 - **Acid and heat:** phosphate baths release hydrogen gas and use hot acid; ventilate, wear goggles and gloves, and never add acid to bleach or liver of sulfur.
 - **Home-studio OK with listed controls** for acrylic, water-based grounds and brush-on oil finishes; **needs a booth or class** for sprayed solvent lacquer and two-part catalyzed finishes. See [[Safety]] and [[Respirator]].
 
@@ -49,5 +49,7 @@ Totals include tax and shipping where known; unknown shipping is excluded and 8.
 
 ## Sources
 - Surface selection, drying and hazard rules are summarised from the linked child pages and their cited references; see each child's Sources for read dates and evidence labels. Sequence guidance `(inf)`; confirm maker and SDS directions before mixing or spraying.
+
+*Optional photo: no licensed body image is embedded here yet; add one only when a licensed, credited asset is available.*
 
 ## Notes

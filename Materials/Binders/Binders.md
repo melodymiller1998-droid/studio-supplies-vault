@@ -53,4 +53,6 @@ Totals include tax and shipping where known; unknown shipping is excluded and 8.
 ## Sources
 - Binder selection and hazard gates are summarised from the linked child pages and their cited data sheets; see each child's Sources for read dates and evidence labels. Comparison logic `(inf)`; verify each product's technical data sheet before use.
 
+*Optional photo: no licensed body image is embedded here yet; add one only when a licensed, credited asset is available.*
+
 ## Notes

@@ -57,4 +57,6 @@ Totals include tax and shipping where known; unknown shipping is excluded and 8.
 - (f) [Aluminum Association safety](https://aluminum.org/resources/electrical-faqs-and-handbooks/safety) and [OSHA steam explosion release](https://osha.gov/news/newsreleases/chicago/20230814-0) — read 2027-01-02; supports moisture and fire controls.
 - (f) [[Metalworking]], [Mines Hot Shop](https://metallurgy.mines.edu/hot-shop/), [Atlas Metal Sales](https://www.atlasmetal.com/silicon-bronze.php), [C&M Iron and Metal](https://www.candmironandmetal.com/metal-sales), [Metal Supermarkets](https://www.metalsupermarkets.com/location/denver-englewood) — read 2027-01-01; supports casting routes, corrosion and sourcing.
 
+*Optional photo: no licensed body image is embedded here yet; add one only when a licensed, credited asset is available.*
+
 ## Notes

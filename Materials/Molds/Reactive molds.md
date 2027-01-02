@@ -109,4 +109,6 @@ Totals include tax and shipping where known; unknown shipping is excluded and 8.
 
 **Tools:** [[Mold block designer]] · [[Block vs brush-on calculator]] · [[Landed cost calculator]] · [[Quick tools]]
 
+*Optional photo: no licensed body image is embedded here yet; add one only when a licensed, credited asset is available.*
+
 ## Notes

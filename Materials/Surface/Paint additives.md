@@ -38,4 +38,6 @@ Totals include tax and shipping where known; unknown shipping is excluded and 8.
 - ✓ [Golden acrylic additives](https://goldenartistcolors.com/products/golden-artist-acrylics/additives)
 - unchecked: [Classic oil mediums](https://babajanyanart.com/oil-paint/)
 
+*Optional photo: no licensed body image is embedded here yet; add one only when a licensed, credited asset is available.*
+
 ## Notes

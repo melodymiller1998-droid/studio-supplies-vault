@@ -37,4 +37,6 @@ Totals include tax and shipping where known; unknown shipping is excluded and 8.
 - unchecked: [Hypertufa](https://garden.org/ideas/view/goldfinch4/32)
 - unchecked: [Papercrete](https://www.motherearthnews.com/sustainable-living/green-homes/papercrete-to-build-recycled-houses-zmaz00amzgo)
 
+*Optional photo: no licensed body image is embedded here yet; add one only when a licensed, credited asset is available.*
+
 ## Notes

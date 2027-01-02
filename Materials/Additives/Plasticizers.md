@@ -20,7 +20,7 @@ tags:
 | Naphthalene (SNF) | Same, brownish | 0.3-1.5% | Possible; stains white |
 | Lignosulfonate | Mild water reducer | 0.1-0.3% | Slows the set |
 
-PCE is the strongest per gram. Melamine is the safest first buy here, because it works in both your plaster and cement. How they work: [[How plasticizers work]].
+PCE is the strongest per gram. **Melamine is the most broadly compatible first trial** for both plaster and cement (formulation convenience, not a handling-safety rating — check the SDS for dust and skin/eye irritation; [[Safety]]). How they work: [[How plasticizers work]].
 
 **These are not plasticizers:** acrylic fortifier (adds toughness), dish soap (adds foam and weakness), and extra water. **Plasticizers for vinyl** are a different thing with the same name.
 
@@ -64,5 +64,8 @@ PCE is the strongest per gram. Melamine is the safest first buy here, because it
 ✓ = page read `(f)`; (s) = snippet only; (inf) = inference or untested studio practice.
 - (s)/(f) [CTS Cement: Flow Control](https://www.ctscement.com/product/flow-control) — supports the maker's Rapid Set-only recommendation; confirm the current product sheet before dosing.
 - (inf) Plasticizer types, gram doses, troubleshooting and the "melamine first buy" compatibility note are general practice, **not tested here**; verify with the product data sheet and a small trial batch.
+
+![[Plasticizer grains.svg|420]]
+*Plasticizer grains: schematic of the powder forms compared on this page (vault asset).*
 
 ## Notes

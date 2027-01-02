@@ -51,4 +51,6 @@ Totals include tax and shipping where known; unknown shipping is excluded and 8.
 - (f) [Atlas Metal Sales pewter](https://www.atlasmetal.com/pewter.php) and [[Metalworking]] — read 2027-01-01; supports composition and lead warnings.
 - (s) [RotoMetals pewter alloys](https://www.rotometals.com/pewter-alloys/) and [RotoMetals R92 ingot](https://www.rotometals.com/alloy-r92-pewter-casting-ingot-92-tin-8-antimony-466f-566f/) — read 2027-01-02; supports alloy tables, melting ranges and the dated price.
 
+*Optional photo: no licensed body image is embedded here yet; add one only when a licensed, credited asset is available.*
+
 ## Notes

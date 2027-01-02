@@ -49,4 +49,6 @@ Totals include tax and shipping where known; unknown shipping is excluded and 8.
 ## Sources
 - Selection, gating and safety rules are summarised from the linked child pages and their cited references; see each child's Sources for read dates and evidence labels. Comparison workflow `(inf)`; confirm maker and SDS guidance for any coating or heated process.
 
+*Optional photo: no licensed body image is embedded here yet; add one only when a licensed, credited asset is available.*
+
 ## Notes

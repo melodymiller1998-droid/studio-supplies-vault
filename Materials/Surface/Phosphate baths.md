@@ -8,6 +8,9 @@ updated: 2027-01-02
 tags:
   - surface
 ---
+> [!warning] Two access gates
+> **Cold phosphoric-acid metal prep:** small outdoor or well-ventilated bench tests with full acid PPE (goggles, face shield, acid-resistant gloves, apron, running water, hydrogen ventilation) can be a home-studio job. **Hot manganese/zinc phosphate baths:** supervised hot-shop or class only — heated acid plus hydrogen gas, burns and fume controls are beyond casual home use. Never treat galvanized or unknown coated metal ([[Metalworking#Galvanized and coated metal]]); see [[Safety]].
+
 **A phosphate bath grows a thin mineral skin on steel.** It turns the surface matte gray to black, holds oil or paint well, and slows rust. "Phosphorus bath" usually means this. **Never use elemental phosphorus**: it's poisonous and can catch fire in air.
 
 ![[Phosphoric acid rust remover.jpg|420]]
@@ -92,7 +95,7 @@ For real toughness, use [[Toughened plaster]]. For outdoors, use [[Outdoor GFRC]
 
 | Process | What it does | Home use? |
 |---|---|---|
-| **Cold patina** on steel or bronze | Color. See [[Finishes]] | Yes, outdoors with gloves |
+| **Cold patina** on steel or bronze | Color. See [[Finishes]] | Outdoors with ventilation, splash goggles, acid-resistant gloves and apron; same acid/hydrogen minimum as above |
 | **Tannic acid rust converter** | Turns rust blue-black before paint | Yes |
 | **Hot-salt black oxide** | Thin black on steel | **No.** Boiling caustic that can erupt |
 | **Oil blackening** | Brown-black from heated oil | With care. Smoke and fire risk |

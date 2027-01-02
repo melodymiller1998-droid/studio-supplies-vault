@@ -112,4 +112,7 @@ Totals include tax and shipping where known; unknown shipping is excluded and 8.
 ## Related
 [[Polyester resin and fiberglass]] (read its warning first) · [[Thermoplastics for sculptors]] · [[Materials A to Z]]
 
+![[Resin bottle.svg|360]]
+*Two-part resin bottle: schematic for the casting and laminating chemistry gates above (vault asset).*
+
 ## Notes

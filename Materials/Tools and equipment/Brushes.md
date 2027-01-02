@@ -96,12 +96,15 @@ Patina and sealer choices belong in [[Finishes]]; release agents for brush-on mo
 - **Brush cleaner:** The Masters Brush Cleaner 2.5 oz, $9.49, landed $10.33 pickup at Meininger ([page](https://www.meininger.com/brush-cleaner-2-5oz/), f 2027-01-01); product copy says it removes oil, acrylic, ink and dye and conditions the brush. (f)
 - **Silicone:** wipe clean or peel off dried paint; keep a separate tool for resin and wax. (f Colour Shaper page; separation advice inf) **Foam:** single-use, not for shellac or lacquer. (f Meininger foam page)
 
-## Buying and safety
+## Buying
 
 - **Shop local first:** Meininger is a Denver pickup supplier, so pickup shipping is $0; online orders ship free over $300 before tax, under 40 lb and 32 x 35 in, otherwise shipping is not quoted here. Call to check stock. (f, [Meininger shipping](https://www.meininger.com/shipping/), 2027-01-01) Freight estimates elsewhere are per order: Douglas & Sturgess $20 minimum and $12 (est), Sheffield free shipping on qualifying items over $89 and $10 (est), Sculpture Supply in Canada and $20 (est), Webstaurant $12 (est). (f supplier policies, 2027-01-01; freight est) Combine items to spread freight; $0.30 per round-trip mile driving is not included. (est)
 - **Prices tracked on [[Master sheet]].**
 
 ![[Prices.base#Tools and equipment]]
+
+Totals include tax and shipping where known; unknown shipping is excluded and 8.81% tax is an estimate unless checkout-confirmed. Set **Status** to Buy or Bought as you go.
+
 - **Individual products and sets** go through tools/studio into the catalog with snapshots, so prices stay maintainable. See [[Prices and shipping]] for landed totals and [[Suppliers around Denver]] for pickup options.
 - **Safety:** mineral spirits and solvent cleaners need ventilation and nitrile gloves; follow [[Safety#Oily rags and spontaneous combustion]] for oily rags (spread flat outdoors to dry fully, or submerge completely in water in a lidded metal container; never seal a dry or damp rag in a can alone). Wear goggles and gloves with acid and wire brushes, and keep studio brushes out of kitchens and off food. See [[Safety]].
 

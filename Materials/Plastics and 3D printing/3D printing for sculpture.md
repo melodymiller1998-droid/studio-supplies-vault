@@ -48,4 +48,6 @@ Totals include tax and shipping where known; unknown shipping is excluded and 8.
 - ✓ [3D scanning for artists](https://magiscan.app/blog/soro/3d-scanning-for-artists-in-2026-revolutionizing-creative-workflows-21qqe2.html)
 - unchecked: [Molding printed masters](https://1c3d.com/howtos/silicone-mold-making-resin-casting-3d-printed-masters)
 
+*Optional photo: no licensed body image is embedded here yet; add one only when a licensed, credited asset is available.*
+
 ## Notes

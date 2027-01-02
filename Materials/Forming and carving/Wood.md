@@ -15,7 +15,7 @@ Basswood (linden, *Tilia americana*) is pale with fine, straight grain and few k
 
 Wood is a bundle of long tubes. It splits along them, cuts cleanly across them, and shrinks about twice as much around the rings as across them. That uneven shrinkage is why whole logs crack. `(f)`
 
-**Species database:** [[Wood database]] lists 455 woods with unfinished and finished grain photos and sortable hardness, flexibility, color, grain complexity and price.
+**Species database:** [[Wood database]] lists 455 woods with physical properties, descriptions and **partial** grain-photo coverage (313 with both unfinished and finished photos, 78 with one, 64 with none); see [[Wood database]] for the exact counts.
 
 ![[Basswood leaves.jpg|420]]
 

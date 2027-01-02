@@ -52,4 +52,6 @@ Totals include tax and shipping where known; unknown shipping is excluded and 8.
 
 - unchecked (s): [Sorel cement, OpenWetWare-style wiki](https://owiki.org/wiki/Sorel_cement) — sole lead for the lab weights above; read and confirm a primary source before scaling up.
 
+*Optional photo: no licensed body image is embedded here yet; add one only when a licensed, credited asset is available.*
+
 ## Notes

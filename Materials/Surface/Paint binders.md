@@ -35,4 +35,6 @@ Totals include tax and shipping where known; unknown shipping is excluded and 8.
 ## Sources
 (inf) Written from general studio practice; **no primary source page was checked for the binder comparison or compatibility rules here.** Confirm medium and additive directions with the maker's technical sheet, and test the full paint sequence on a scrap before use.
 
+*Optional photo: no licensed body image is embedded here yet; add one only when a licensed, credited asset is available.*
+
 ## Notes

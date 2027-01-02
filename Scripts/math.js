@@ -133,6 +133,9 @@ const MOLD_DENS = {
 };
 const volMl = (v, unit) => Math.max(0, n(v)) * (unit === "cm" ? 1 : IN3);
 const massLb = (v, unit, rho) => volMl(v, unit) * Math.max(0, n(rho)) / LB;
+const MASS_G = { g: 1, kg: 1000, oz: 28.3495, lb: LB };
+// Catalog package mass in lb for g/kg/oz/lb; returns 0 for unknown or volume-only units.
+const massLbs = (qty, unit) => { const f = MASS_G[unit], q = Math.max(0, n(qty)); return f > 0 ? q * f / LB : 0; };
 
 // Pieces sit in one row inside a shared box; wall surrounds all six faces and separates cavities.
 function moldBlock(o = {}) {
@@ -646,4 +649,4 @@ function modelRequest(options = {}, result = null) {
   return lines.join("\n");
 }
 
-return { IN3, LB, TAX, MILE, n, solid, volume, PLASTERS, plaster, gfrc, kits, landed, STEELS, RODS, rod, tip, drying, steps, g, lb, usd, CM_IN, MM_IN, inToCm, cmToIn, clamp, has, MOLD_DENS, volMl, massLb, moldBlock, shrink, approxArea, blockVsBrush, BD_FT_ML, WOOD_VOL, boardFeet, boardFeetIn, linearFeet, linearCost, volumeConvert, wasteGross, packRound, landedCost, woodCost, resin, modelSlug, model3D, openScad, modelRequest };
+return { IN3, LB, TAX, MILE, n, solid, volume, PLASTERS, plaster, gfrc, kits, landed, STEELS, RODS, rod, tip, drying, steps, g, lb, usd, CM_IN, MM_IN, inToCm, cmToIn, clamp, has, MOLD_DENS, volMl, massLb, MASS_G, massLbs, moldBlock, shrink, approxArea, blockVsBrush, BD_FT_ML, WOOD_VOL, boardFeet, boardFeetIn, linearFeet, linearCost, volumeConvert, wasteGross, packRound, landedCost, woodCost, resin, modelSlug, model3D, openScad, modelRequest };

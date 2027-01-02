@@ -23,8 +23,10 @@ function useSaved(defaults) {
     clearTimeout(timers.current[p]); delete timers.current[p];
     const f = A.vault.getFileByPath(p);
     if (!f) return;
-    try { A.fileManager.processFrontMatter(f, fm => Object.assign(fm, d)); }
-    catch (e) { say("Could not save settings to " + p + ": " + (e?.message ?? e)); }
+    try {
+      const task = A.fileManager.processFrontMatter(f, fm => Object.assign(fm, d));
+      if (task && typeof task.catch === "function") task.catch(e => say("Could not save settings to " + p + ": " + (e?.message ?? e)));
+    } catch (e) { say("Could not save settings to " + p + ": " + (e?.message ?? e)); }
   };
   const set = (k, v) => {
     const d = typeof k === "object" ? k : { [k]: v };
@@ -78,8 +80,8 @@ const Btn = ({ on, children }) => <button className="sc-btn" onClick={on}>{child
 function catalog() {
   return A.vault.getMarkdownFiles().filter(f => f.path.startsWith("Shopping/Catalog/")).map(f => {
     const d = A.metadataCache.getFileCache(f)?.frontmatter; if (!d || d.type !== "product") return null;
-    const total = M.n(d.price) * (1 + M.TAX) + M.n(d.shipping), kg = { lb: 1 }[d.unit];
-    return { file: f, item: d.item ?? f.basename, category: d.category, supplier: String(d.supplier ?? "").replace(/[\[\]]/g, ""), price: M.n(d.price), shipping: M.n(d.shipping), total, qty: M.n(d.qty), unit: d.unit, perLb: kg && M.n(d.qty) ? total / M.n(d.qty) : null, status: d.status, delivery: d.delivery, warning: d.warning, link: d.link, checked: d.checked, group: d.group, priceLocked: !!d.price_locked, shipLocked: !!d.shipping_locked, needsInfo: d.needs_info === true, priced: M.n(d.price) > 0 || (d.price !== undefined && !d.needs_price) };
+    const total = M.n(d.price) * (1 + M.TAX) + M.n(d.shipping), lbs = M.massLbs(d.qty, d.unit);
+    return { file: f, item: d.item ?? f.basename, category: d.category, supplier: String(d.supplier ?? "").replace(/[\[\]]/g, ""), price: M.n(d.price), shipping: M.n(d.shipping), total, qty: M.n(d.qty), unit: d.unit, perLb: lbs > 0 ? total / lbs : null, status: d.status, delivery: d.delivery, warning: d.warning, link: d.link, checked: d.checked, group: d.group, priceLocked: !!d.price_locked, shipLocked: !!d.shipping_locked, needsInfo: d.needs_info === true, priced: M.n(d.price) > 0 || (d.price !== undefined && !d.needs_price) };
   }).filter(Boolean);
 }
 function useCatalog() {

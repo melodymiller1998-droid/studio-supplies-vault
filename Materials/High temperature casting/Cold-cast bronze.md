@@ -49,4 +49,6 @@ Totals include tax and shipping where known; unknown shipping is excluded and 8.
 - (f) [Metal Powders USA](https://www.metalpowdersusa.com/) — read 2027-01-01 and 2026-12-29; supports powder mesh and the dated price.
 - (inf) Equal-weight powder-to-resin starting ratio, 0000 steel wool buffing and failure modes are shop practice, not tested here: make a small test coat first.
 
+*Optional photo: no licensed body image is embedded here yet; add one only when a licensed, credited asset is available.*
+
 ## Notes

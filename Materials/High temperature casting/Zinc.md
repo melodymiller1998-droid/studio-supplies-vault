@@ -47,4 +47,6 @@ Totals include tax and shipping where known; unknown shipping is excluded and 8.
 - (s) [Wikipedia: Zinc](https://en.wikipedia.org/wiki/Zinc) and [EPA zinc profile](https://nepis.epa.gov/Exe/ZyPURL.cgi?Dockey=91013X3U.TXT) — read 2027-01-02; supports melting point, Zamak, fumes and ductility.
 - (f) [Wikipedia: Metal fume fever](https://en.wikipedia.org/wiki/Metal_fume_fever), [[Metalworking]], [Atlas Metal Sales](https://www.atlasmetal.com/silicon-bronze.php) — read 2027-01-01; supports fume timing, galvanized-steel controls and sourcing.
 
+*Optional photo: no licensed body image is embedded here yet; add one only when a licensed, credited asset is available.*
+
 ## Notes

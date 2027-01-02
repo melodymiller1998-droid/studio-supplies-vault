@@ -49,4 +49,6 @@ Totals include tax and shipping where known; unknown shipping is excluded and 8.
 ## Sources
 - Compatibility and safety rules are summarised from the linked child pages and their cited maker bulletins; see each child's Sources for read dates and evidence labels. Decision workflow `(inf)`; confirm every sealer and release pairing on the maker's sheet.
 
+*Optional photo: no licensed body image is embedded here yet; add one only when a licensed, credited asset is available.*
+
 ## Notes

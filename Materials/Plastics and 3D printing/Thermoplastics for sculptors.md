@@ -34,4 +34,6 @@ Totals include tax and shipping where known; unknown shipping is excluded and 8.
 - unchecked: [Acrylic forming temperatures](https://www.dennyplastics.co.uk/blog/beyond-the-basics-advanced-moulding-techniques-for-acrylic-sheets)
 - unchecked: [Worbla video](https://www.tapplastics.com/product_info/videos/play/worbla)
 
+*Optional photo: no licensed body image is embedded here yet; add one only when a licensed, credited asset is available.*
+
 ## Notes

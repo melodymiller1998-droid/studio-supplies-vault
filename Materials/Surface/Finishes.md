@@ -48,7 +48,8 @@ Degrease, apply thin, rinse, dry, then wax. Never mix patina chemicals together.
 **Why copper alloys change:** they go brown then green as verdigris, a mix of copper chlorides, sulfides, sulfates and carbonates depending on the air; clean air gives a basic copper carbonate ([Wikipedia: Patina](https://en.wikipedia.org/wiki/Patina), [Wikipedia: Copper](https://en.wikipedia.org/wiki/Copper), f, 2027-01-01). Wax slows the change; persistent powdery green on bronze is chloride-driven bronze disease ([[Bronze]]) and needs a conservator. Metal patinas on cast work start in [[Bronze#Patina and care]] and [[High temperature casting]].
 
 ## Cold-cast bronze
-Metal powder in the face coat, buffed until it shines. Smooth-On's [Forton recipe](https://www.smooth-on.com/tb/files/FORTON_MG_CASTING_SYSTEM_TB.pdf) uses 150 parts fine bronze powder per 100 plaster, plus polymer. I found no tested recipe for plain Denscal.
+> [!warning] Separate plaster/polymer system — do not combine with the resin process
+> Smooth-On's [Forton MG casting system TB](https://www.smooth-on.com/tb/files/FORTON_MG_CASTING_SYSTEM_TB.pdf) lists 150 parts fine bronze powder per 100 plaster plus polymer for **that specific system**, not for plain Denscal or ordinary plaster. Treat the numbers as a manufacturer's published ratio for Forton MG only, **untested here**, and do not mix its ratio or plaster backing with the epoxy/polyester face coat in [[Cold-cast bronze]]. For a resin cold-cast piece, follow [[Cold-cast bronze]].
 1. Brush a thin metal-rich face coat into the mold.
 2. Back it with ordinary plaster and [[Reinforcement|fiber]].
 3. Buff with 0000 steel wool until metal shows.

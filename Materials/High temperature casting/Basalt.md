@@ -54,4 +54,6 @@ Totals include tax and shipping where known; unknown shipping is excluded and 8.
 - (f) [Wikipedia: Basalt](https://en.wikipedia.org/wiki/Basalt) — read 2027-01-02; supports composition and mineral content.
 - (s) [MDPI: High-temperature melting behavior of basalt](https://www.mdpi.com/2075-163X/15/6/596) and [Mamurius: Casting basalt](https://mamurius.com/processes/basalt-casting/) — read 2027-01-02; supports melting ranges, industrial furnace conditions and cooling limits.
 
+*Optional photo: no licensed body image is embedded here yet; add one only when a licensed, credited asset is available.*
+
 ## Notes

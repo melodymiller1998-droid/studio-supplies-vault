@@ -82,4 +82,6 @@ Make your own: [[Paint binders]] · [[Paint additives]] · [[Gesso and grounds]]
 ## Sources
 (inf) Prices are from the linked store pages (see the catalog for checked dates); the painting advice, drying order and surface rules are common studio practice **not sourced to a primary document here**. Test on a scrap and confirm the maker's directions before relying on a number.
 
+*Optional photo: no licensed body image is embedded here yet; add one only when a licensed, credited asset is available.*
+
 ## Notes

@@ -52,4 +52,6 @@ Totals include tax and shipping where known; unknown shipping is excluded and 8.
 - (f) [Wikipedia: Brass](https://en.wikipedia.org/wiki/Brass), [Wikipedia: Metal fume fever](https://en.wikipedia.org/wiki/Metal_fume_fever) — read 2027-01-01; supports composition, melting range, corrosion and fume.
 - (f) [[Bronze]], [[Metalworking]], [Metal Supermarkets](https://www.metalsupermarkets.com/location/denver-englewood), [Atlas Metal Sales](https://www.atlasmetal.com/silicon-bronze.php) — read 2027-01-01 to 2027-01-02; supports alloy uncertainty and sourcing.
 
+*Optional photo: no licensed body image is embedded here yet; add one only when a licensed, credited asset is available.*
+
 ## Notes

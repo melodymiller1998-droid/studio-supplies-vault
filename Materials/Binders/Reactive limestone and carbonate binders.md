@@ -39,4 +39,6 @@ Totals include tax and shipping where known; unknown shipping is excluded and 8.
 
 - unchecked (s): [Study on carbonating compacted lime](https://www.sciencedirect.com/science/article/pii/S0958946506000527) — sole lead for the pressed-lime CO2 claims; verify the primary paper before using any ratio or cure claim.
 
+*Optional photo: no licensed body image is embedded here yet; add one only when a licensed, credited asset is available.*
+
 ## Notes

@@ -122,6 +122,9 @@ views:
         direction: ASC
   - type: table
     name: Most complex grain
+    groupBy:
+      property: color
+      direction: ASC
     order:
       - file.name
       - grain_complexity
@@ -166,3 +169,5 @@ views:
     sort:
       - property: density_kg_m3
         direction: DESC
+  - type: table
+    name: View

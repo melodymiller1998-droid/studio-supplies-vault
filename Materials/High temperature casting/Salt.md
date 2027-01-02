@@ -54,4 +54,6 @@ Totals include tax and shipping where known; unknown shipping is excluded and 8.
 - (f) [Wikipedia: Salt](https://en.wikipedia.org/wiki/Salt) and [PubChem: Sodium Chloride](https://pubchem.ncbi.nlm.nih.gov/compound/Sodium-Chloride) — read 2027-01-02; supports identity and melting point (PubChem gives 800.7 °C in HSDB).
 - (s) [Hackaday: NaCl casting technique](https://hackaday.com/2026/02/28/nacl-casting-technique-really-earns-its-salt), [Progress in Additive Manufacturing: NaCl molds](https://link.springer.com/article/10.1007/s40964-023-00528-2), [International Journal of Metalcasting: salt cores](https://link.springer.com/article/10.1007/s40962-025-01602-x) — read 2027-01-02; supports both processes and brittleness.
 
+*Optional photo: no licensed body image is embedded here yet; add one only when a licensed, credited asset is available.*
+
 ## Notes

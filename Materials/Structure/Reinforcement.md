@@ -65,7 +65,7 @@ Ordinary glass loses most of its strength in cement within years.
 | Fiber | Use in | Note |
 |---|---|---|
 | Burlap, sisal, hemp | Plaster | Cheap, traditional, great for mother molds. Coffee sacks are often free |
-| AR chopped strand | Cement | 3% of the total mix |
+| AR chopped strand | Cement | ~3% by weight of the total dry mix `(inf, shop starting point; product-dependent)` |
 | PVA fiber | Cement | Makes bendable concrete: [[Experiments]] |
 | Polypropylene | Cement | Limits shrinkage cracks only; adds no real strength |
 | Chicken wire, lath | Thick cement or plaster | Cover it fully or it will rust and stain |
@@ -81,7 +81,7 @@ From strongest to weakest for a thin plaster shell (rule of thumb):
 
 ## Working with loose fiber
 - Add it **last**. Mix just until it's wetted, or it balls up.
-- Start at 1-2% of the plaster weight. More makes it too stiff to pour.
+- Start at 1-2% of the plaster weight by weight `(inf, shop starting point; not a maker specification)`. More makes it too stiff to pour.
 - Keep it out of the face coat, or it shows.
 - Longer fiber is stronger and harder to mix. Half an inch is a good middle.
 
@@ -98,7 +98,7 @@ Free coffee sacks from a local roaster beat every price here.
 
 Totals include tax and shipping where known; unknown shipping is excluded and 8.81% tax is an estimate unless checkout-confirmed. Set **Status** to Buy or Bought as you go. Tick-off list: [[Reinforcement list]]. How totals work: [[Prices and shipping]].
 
-**Safety:** long sleeves, gloves, goggles, and a P100 when cutting.
+**Safety:** loose glass and natural fibers irritate skin and eyes and respirable glass/possible silica dust is a lung hazard: long sleeves, gloves, splash goggles and a fitted P100 when cutting or handling loose fiber, plus wet cleanup and local exhaust ([[Safety#Respirators and cartridges]]).
 
 **Tools:** [[Will it stand]] · [[Landed cost calculator]] · [[Unit converter]] · [[Quick tools]]
 
@@ -110,3 +110,5 @@ Totals include tax and shipping where known; unknown shipping is excluded and 8.
 - (inf) AR chopped-strand "3% of the total mix" and loose-fiber "1–2% of the plaster weight" are **unsourced shop starting points, not manufacturer specifications** — state the measurement basis (by weight of binder or total mix) before testing and check the fiber maker's data sheet. Silica/glass-fiber dust PPE and goggles follow [[Safety]]. Photo credits in [[Photo credits]] `(f)`.
 
 ## Notes
+
+*Optional photo: a licensed Identifying cast-metal or fiber-sample image would help readers distinguish AR glass from E-glass; none is embedded here until a licensed asset is available.*
