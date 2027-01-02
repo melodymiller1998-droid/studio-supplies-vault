@@ -73,3 +73,9 @@ All from Wikimedia Commons, resized. Keep the credit if you share a note.
 | [[Rotary vane vacuum pump.jpg]] | Gwhite4444 | CC BY-SA 4.0 | [page](https://commons.wikimedia.org/wiki/File%3AFruitland_RCF500_Rotary_Vane_Vacuum_Pump.jpg) |
 
 | Wood database photos (704 files in Assets/Wood database) | Eric Meier, The Wood Database | Personal reference only; source URL on each species note | [wood-database.com](https://www.wood-database.com) |
+| [[Wood stain application.jpg]] | Official U.S. Navy / Joshua E. Walters | Public domain | [page](https://commons.wikimedia.org/wiki/File%3AFlickr_-_Official_U.S._Navy_Imagery_-_A_Sailor_adds_wood_stain_to_a_plaque._in_the_wood_shop..jpg) |
+| [[Polyurethane varnished table.jpg]] | Bagoto | CC BY-SA 4.0 | [page](https://commons.wikimedia.org/wiki/File%3APolyurethane_varnished_table.jpg) |
+| [[Oiled and bare alder.jpg]] | Jem7v | CC BY-SA 3.0 | [page](https://commons.wikimedia.org/wiki/File%3AAlder_with_and_without_tung_oil.jpg) |
+| [[Shellac coats on pine.jpg]] | Nuberger13 | Public domain | [page](https://commons.wikimedia.org/wiki/File%3AShellac_board.JPG) |
+| [[Brushing varnish.jpg]] | Matt Boulton | CC BY-SA 2.0 | [page](https://commons.wikimedia.org/wiki/File%3AGMFT7-4_applying_varnish.jpg) |
+| [[Waxed wood sample.jpg]] | Simon A. Eugster | CC BY-SA 3.0 | [page](https://commons.wikimedia.org/wiki/File%3APiece03-CarnaubaBeeWax.jpg) |

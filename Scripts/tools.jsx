@@ -457,4 +457,158 @@ function WoodCost() {
   </App>;
 }
 
-return { Silicone, Clay, Landed, Resin, Pigment, Drying, Enlarge, Stand, Timer, Units, Trip, MoldBlock, Shrinkage, BlockVsBrush, WoodCost };
+// ===== 3D model designer: parametric mm geometry -> editable OpenSCAD source + export request
+const MODEL_DEFAULTS = {
+  model_name: "sample-model", preset: "Mold box blank", unit: "mm",
+  length: 100, width: 80, height: 40, wall: 3, bottom: 3,
+  diameter: 60, top_diameter: 30, density_g_cm3: 0, price_per_kg: 0,
+  purpose: "Mold box", material: "", parting_line: "", undercuts: "",
+  printer_limit_mm: "", project_path: "",
+};
+const MODEL_PRESETS = ["Mold box blank", "Plaque / tile", "Cylinder", "Tapered base"];
+const MODEL_DIM_FIELDS = {
+  "Mold box blank": [["length", "Length"], ["width", "Width"], ["height", "Height"], ["wall", "Side wall"], ["bottom", "Bottom"]],
+  "Plaque / tile": [["length", "Length"], ["width", "Width"], ["height", "Thickness"]],
+  "Cylinder": [["diameter", "Diameter"], ["height", "Height"]],
+  "Tapered base": [["diameter", "Bottom diameter"], ["top_diameter", "Top diameter"], ["height", "Height"]],
+};
+const MODEL_DIM_KEYS = ["length", "width", "height", "wall", "bottom", "diameter", "top_diameter"];
+const MODEL_DIM_LABELS = { length: "Length", width: "Width", height: "Height", wall: "Side wall", bottom: "Bottom", diameter: "Diameter", top_diameter: "Top diameter" };
+const MODEL_R6 = (x) => { const v = M.n(x); return Math.round(v * 1e6) / 1e6; };
+const MODEL_FMT = (x, d = 2) => MODEL_R6(x).toFixed(d);
+
+function Model3D() {
+  const [s, set, reset] = useSaved({ ...MODEL_DEFAULTS });
+  const [savedSig, setSavedSig] = dc.useState("");
+  const u = s.unit === "in" ? "in" : "mm";
+  const r = M.model3D(s), src = M.openScad(s, r), req = M.modelRequest(s, r);
+  const sig = r.slug + "\n" + src, saved = savedSig === sig;
+  const scadPath = "Assets/Models/" + K.safe(r.slug) + ".scad";
+  const projects = K.projects() || [];
+  const projectValue = projects.some(f => f.path === s.project_path) ? s.project_path : "";
+
+  // Preset changes update only preset; dimensions stay untouched.
+  // Unit changes convert every dimension field so the physical model is preserved.
+  const unitSwitch = (to) => {
+    if (to === u) return;
+    const f = to === "in" ? 1 / M.MM_IN : M.MM_IN, patch = { unit: to };
+    for (const k of MODEL_DIM_KEYS) patch[k] = M.has(s[k]) ? MODEL_R6(M.n(s[k]) * f) : "";
+    set(patch);
+  };
+
+  const svgPreview = () => {
+    const W = 460, Hh = 200;
+    const d = r.valid ? r.dimensionsMm : { length: M.n(s.length, 100), width: M.n(s.width, 80), height: M.n(s.height, 40), wall: M.n(s.wall, 3), diameter: M.n(s.diameter, 60), top_diameter: M.n(s.top_diameter, 30) };
+    if (r.preset === "Cylinder" || r.preset === "Tapered base") {
+      const D1 = Math.max(0.01, M.n(d.diameter, 60)), D2 = Math.max(0.01, M.n(d.top_diameter, 0)), H = Math.max(0.01, M.n(s.height, 40));
+      const big = Math.max(D1, D2), sc = Math.min(280 / big, 120 / H), base = 152, top = base - H * sc, cx = W / 2;
+      const b1 = D1 * sc, b2 = D2 * sc;
+      const shape = r.preset === "Cylinder" || Math.abs(b1 - b2) < 0.5
+        ? <rect x={cx - b1 / 2} y={top} width={b1} height={H * sc} rx="3" fill="var(--interactive-accent)" fillOpacity="0.2" stroke="var(--interactive-accent)" strokeWidth="2" />
+        : <polygon points={`${cx - b1 / 2},${base} ${cx + b1 / 2},${base} ${cx + b2 / 2},${top} ${cx - b2 / 2},${top}`} fill="var(--interactive-accent)" fillOpacity="0.2" stroke="var(--interactive-accent)" strokeWidth="2" />;
+      return <svg viewBox={`0 0 ${W} ${Hh}`} role="img" aria-label="Schematic diameter and height silhouette" style={{ width: "100%", maxWidth: "620px", display: "block", margin: "0 auto" }}>
+        <line x1={cx - 150} y1={base} x2={cx + 150} y2={base} stroke="var(--text-faint)" strokeWidth="1" />
+        {shape}
+        <text x={W / 2} y="16" textAnchor="middle" fontSize="12" fill="var(--text-normal)">{`${r.preset}: ${MODEL_FMT(D1, 2)} bottom × ${MODEL_FMT(D2, 2)} top × ${MODEL_FMT(H, 2)} high ${u}`}</text>
+        <text x={W / 2} y={Hh - 8} textAnchor="middle" fontSize="11" fill="var(--text-muted)">Schematic silhouette, not the exported mesh</text>
+      </svg>;
+    }
+    const L = Math.max(0.01, M.n(s.length, 100)), Wid = Math.max(0.01, M.n(s.width, 80));
+    const sc = Math.min(340 / L, 120 / Wid), bw = L * sc, bh = Wid * sc;
+    const bx = (W - bw) / 2, by = 26, t = r.preset === "Mold box blank" ? Math.min(bw / 2 - 1, Math.max(0, M.n(d.wall, 0)) * sc) : 0;
+    return <svg viewBox={`0 0 ${W} ${Hh}`} role="img" aria-label="Schematic top view of model" style={{ width: "100%", maxWidth: "620px", display: "block", margin: "0 auto" }}>
+      <rect x={bx} y={by} width={bw} height={bh} rx="4" fill="var(--interactive-accent)" fillOpacity="0.18" stroke="var(--interactive-accent)" strokeWidth="2" />
+      {r.preset === "Mold box blank" && bw - 2 * t > 0 && bh - 2 * t > 0 && <rect x={bx + t} y={by + t} width={bw - 2 * t} height={bh - 2 * t} rx="2" fill="var(--background-primary)" stroke="var(--color-orange)" strokeWidth="1.5" />}
+      <text x={W / 2} y="16" textAnchor="middle" fontSize="12" fill="var(--text-normal)">{`Top view: ${MODEL_FMT(L, 2)} × ${MODEL_FMT(Wid, 2)} × ${MODEL_FMT(Math.max(0.01, M.n(s.height, 40)), 2)} ${u}`}</text>
+      <text x={W / 2} y={Hh - 8} textAnchor="middle" fontSize="11" fill="var(--text-muted)">{r.preset === "Mold box blank" ? `Wall ${MODEL_FMT(M.n(d.wall), 2)} mm · schematic, not the exported mesh` : "Schematic, not the exported mesh"}</text>
+    </svg>;
+  };
+
+  const download = () => {
+    if (!r.valid) return;
+    if (typeof Blob === "undefined" || typeof URL === "undefined" || !URL.createObjectURL || typeof document === "undefined") {
+      K.say("Download unavailable here; use Copy .scad instead"); return;
+    }
+    const url = URL.createObjectURL(new Blob([src], { type: "text/plain;charset=utf-8" }));
+    const a = document.createElement("a");
+    a.href = url; a.download = r.slug + ".scad";
+    document.body.appendChild(a); a.click(); a.remove();
+    URL.revokeObjectURL(url);
+    K.say("Downloaded " + r.slug + ".scad — source only, no STL");
+  };
+  const saveNew = async () => {
+    if (!r.valid) return;
+    const ok = await K.make(scadPath, src);
+    if (!ok) { K.say("Name exists; change the model name"); return; }
+    setSavedSig(sig);
+    K.say("Source saved — STL not exported yet");
+  };
+  const copyRequest = () => {
+    if (!r.valid) return;
+    const head = saved
+      ? `Saved source: ${scadPath} (source only; STL not exported yet).`
+      : `Source NOT saved in the vault yet. Save new .scad first (or place the source at ${scadPath}), then run:`;
+    K.copy(head + "\n\n" + req);
+  };
+
+  const dims = MODEL_DIM_FIELDS[r.preset] || MODEL_DIM_FIELDS["Mold box blank"];
+  const dimRows = Object.entries(r.expected.dimensions_mm).map(([k, v]) => [MODEL_DIM_LABELS[k] || k, MODEL_FMT(v, 4) + " mm"]);
+  dimRows.push(["Bounding size", r.bboxMm.size.map(x => MODEL_FMT(x, 2)).join(" × ") + " mm"]);
+
+  return <App reset={reset}>
+    <Panel title="Model">
+      <Text s={s} set={set} k="model_name" label="Model name" />
+      <p>Saved source path: <code>{scadPath}</code> (slug normalized to lowercase letters, numbers and hyphens).</p>
+      <Pick s={s} set={set} k="preset" label="Shape" hint="Changing shape keeps your dimensions" options={MODEL_PRESETS} />
+      <Tabs s={s} set={(k, v) => unitSwitch(v)} k="unit" options={["mm", "in"]} />
+      {dims.map(([k, label]) => <Num key={k} s={s} set={set} k={k} label={label} unit={u} />)}
+    </Panel>
+
+    <Panel title="Material estimate">
+      <Num s={s} set={set} k="density_g_cm3" label="Your density" hint="0 = not set; no material constant is assumed" unit="g/cm³" />
+      <Num s={s} set={set} k="price_per_kg" label="Your material price" hint="0 = not set; no catalog price is assumed" unit="/kg" />
+      <Text s={s} set={set} k="material" label="Material / process note" />
+    </Panel>
+
+    <Panel title="Size and volume">
+      <Notes items={r.errors.map(e => ["stop", e])} />
+      <Big items={[
+        ["Bounding size", r.bboxMm.size.map(x => MODEL_FMT(x, 2)).join(" × ") + " mm", "X × Y × Z, centered in X/Y, base at Z=0"],
+        ["Material volume", MODEL_FMT(r.materialVolumeMm3, 1) + " mm³", MODEL_FMT(r.volumeCm3, 2) + " cm³"],
+        r.preset === "Mold box blank" && ["Cavity capacity", MODEL_FMT(r.cavityVolumeMm3, 1) + " mm³", "Open-top mold cavity"],
+        r.hasWeight && ["Weight estimate", MODEL_FMT(r.weightG, 2) + " g", "From your density, not measured"],
+        r.hasCost && ["Material estimate", usd(r.cost), "Your price/kg only; excludes tax, shipping, print time, supports, failures, and labor"],
+      ]} />
+      <Table head={["Canonical input", "Value (mm)"]} rows={dimRows} />
+      {svgPreview()}
+      <Notes items={r.warnings.map(w => [/exceeded|could not be parsed/.test(w) ? "warn" : "tip", w])} />
+    </Panel>
+
+    <Panel title="Fabrication brief">
+      <Text s={s} set={set} k="purpose" label="Purpose" />
+      <Text s={s} set={set} k="parting_line" label="Parting line" />
+      <Text s={s} set={set} k="undercuts" label="Undercuts" />
+      <Text s={s} set={set} k="printer_limit_mm" label="Printer limit" hint="Optional XxYxZ mm; checked in the stated orientation" />
+      <div className="sc-row"><span className="sc-label">Project destination<small>Optional; selected from your projects, never edited here</small></span>
+        <span className="sc-in"><select aria-label="Project" style={{ maxWidth: "100%" }} value={projectValue} onChange={e => set("project_path", e.target.value)}>
+          <option value="">New/none</option>{projects.map(f => <option value={f.path}>{f.basename}</option>)}
+        </select></span></div>
+      <Notes items={[["warn", "Purpose, parting line, undercuts, printer limit and project destination do not change the geometry; they travel in the export request."], ["tip", "Blank optional fields stay blank. No parting line, draft or undercut removal is derived by this calculator."]]} />
+    </Panel>
+
+    <Panel title="OpenSCAD source">
+      <Notes items={[saved ? ["ok", "Source saved — STL not exported yet. Run the export request to check the mesh and renders."] : ["ok", "Source only: this calculator creates editable .scad text, not an STL, renders, or a project embed."]]} />
+      {r.valid ? <pre style={{ overflowX: "auto", maxWidth: "100%", whiteSpace: "pre" }}>{src}</pre>
+        : <p>Fix the errors above before copying, downloading, saving or requesting an export.</p>}
+      {r.valid && <div className="sc-actions">
+        <Btn on={() => K.copy(src)}>Copy .scad</Btn>
+        <Btn on={download}>Download .scad</Btn>
+        <Btn on={saveNew}>Save new .scad</Btn>
+        <Btn on={copyRequest}>Copy export request</Btn>
+      </div>}
+      <Notes items={[["tip", "Save new .scad never overwrites an existing file; change the model name if that slug exists. STL export runs separately from the copied request."]]} />
+    </Panel>
+  </App>;
+}
+
+return { Silicone, Clay, Landed, Resin, Pigment, Drying, Enlarge, Stand, Timer, Units, Trip, MoldBlock, Shrinkage, BlockVsBrush, WoodCost, Model3D };

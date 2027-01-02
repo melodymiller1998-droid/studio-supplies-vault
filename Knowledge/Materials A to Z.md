@@ -119,6 +119,7 @@ Local makers: [[Materials produced in Colorado]] · [[Colorado materials.base|Co
 | Canvas, panels, stretchers | [[Canvas and supports]] |
 | Pigments | [[Pigments]] |
 | Sealers, patinas | [[Finishes]] |
+| Wood stains, dyes, oils and finishes | [[Wood stains, dyes, oils and finishes]] |
 | Phosphate baths | [[Phosphate baths]] |
 
 ## Tools and safety

@@ -72,7 +72,7 @@ The list has the individual colors of one good-value line each for acrylic, oil,
 
 ![[Prices.base#Paint]]
 
-**Sources:** prices are from the store pages. The painting advice is common studio practice I didn't source, so test on a scrap. **More:** [[Finishes]] · [[Pigments]] · [[Safety]]
+**Sources:** prices are from the store pages. The painting advice is common studio practice I didn't source, so test on a scrap. **More:** [[Finishes]] · [[Pigments]] · [[Wood stains, dyes, oils and finishes]] · [[Safety]]
 
 ## More (added 2026-12-31)
 Make your own: [[Paint binders]] · [[Paint additives]] · [[Gesso and grounds]] · [[Canvas and supports]]

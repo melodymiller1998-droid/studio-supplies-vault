@@ -37,4 +37,4 @@ Click any column header in the table to sort by it, or switch the view in the ta
 
 ## Related
 
-[[Wood]] · [[Wood calculator]] · [[Wood list]] · [[Prices and shipping]] · [[Quick tools]] · [[Materials A to Z]]
+[[Wood]] · [[Wood calculator]] · [[Wood stains, dyes, oils and finishes]] · [[Wood list]] · [[Prices and shipping]] · [[Quick tools]] · [[Materials A to Z]]

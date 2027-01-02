@@ -12,7 +12,7 @@ tags:
 # Finishes: sealers, wax and patinas
 **Dry the piece completely first.** Weigh it daily and wait until the weight stops dropping. Trapped water causes peeling and blisters.
 
-**Chemistry:** [[How patinas form]] · [[Efflorescence]]
+**Chemistry:** [[How patinas form]] · [[Efflorescence]] · For wood, see [[Wood stains, dyes, oils and finishes]]
 
 ![[Bronze patina.jpg|420]]
 *Patina on bronze. Photo: [MatthiasKabel](https://commons.wikimedia.org/wiki/File:Bronze_head_(Glyptothek_Munich_457)_with_and_without_patina_Bunte_G%C3%B6tter_exhibition_revised.jpg), CC BY-SA 3.0.*
