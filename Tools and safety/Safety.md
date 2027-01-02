@@ -105,6 +105,12 @@ Prices tracked on [[Master sheet]].
 ## Cleanup
 Never rinse plaster or cement down a drain: it sets in the pipes. Let the bucket settle, pour off the clear water, and bin the solids. Keep studio tools out of the kitchen. None of these materials is food-safe.
 
+## Diagram — Resin mixing and safety flow
+
+![[resin-safety-flow.excalidraw|700]]
+
+*Green = protection. Blue = process. Amber = time limit. Never skip gloves, P100, or ventilation: resin vapor and skin contact harm you.*
+
 ## Sources
 - Respirators and fit: [OSHA 1910.134](https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.134), [OSHA change schedules eTool](https://www.osha.gov/etools/respiratory-protection/change-schedules), [NIOSH Science Bulletin](https://www.cdc.gov/niosh/bulletin/2018/vday-respirator.html), [CDPR/NIOSH cartridge color chart](https://www.cdpr.ca.gov/wp-content/uploads/2024/08/niosh_approved_respirator_cartridges.pdf), read 2027-01-01 `(f)`; [42 CFR 84 Subpart K](https://www.ecfr.gov/current/title-42/chapter-I/subchapter-G/part-84/subpart-K) and [NIOSH Guide 87-116](https://www.cdc.gov/niosh/media/pdfs/2026/07/87-116.pdf) `(s)`; [UNMC fit-testing guide](https://unmc.edu/publichealth/cscash/_documents/_resources/resources-respirator-fit-testing-guidebook.pdf) `(s)`.
 - Galvanized metal and oily rags: [Wikipedia: Galvanization](https://en.wikipedia.org/wiki/Galvanization), [Wikipedia: Metal fume fever](https://en.wikipedia.org/wiki/Metal_fume_fever) (read 2027-01-01, f) support the no-hot-work rule; [Wikipedia: Spontaneous combustion](https://en.wikipedia.org/wiki/Spontaneous_combustion), [Wikipedia: Linseed oil](https://en.wikipedia.org/wiki/Linseed_oil), [Wikipedia: Tung oil](https://en.wikipedia.org/wiki/Tung_oil) (read 2027-01-02, f) support the oily-rag procedure.

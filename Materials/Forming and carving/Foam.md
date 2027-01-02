@@ -77,6 +77,12 @@ Totals include tax and shipping where known; unknown shipping is excluded and 8.
 
 **Tools:** [[Enlarging calculator]] · [[Mold block designer]] · [[Landed cost calculator]] · [[Quick tools]]
 
+## Diagram — Building a foam core for sculpture
+
+![[foam-armature-build.excalidraw|700]]
+
+*Red = hazard: solvent glues, fillers and primers dissolve foam. Seal bare foam before any coating.*
+
 ## Sources
 ✓ = page read `(f)`; (s) = snippet only; (inf) = inference or untested studio practice.
 - (s) [SafeWork NSW: isocyanates technical fact sheet](https://www.safework.nsw.gov.au/resource-library/hazardous-chemicals/isocyanates-technical-fact-sheet) — supports the isocyanate hazard warning for hot-wire cutting of polyiso/urethane foam.

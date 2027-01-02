@@ -63,6 +63,12 @@ Find a foundry first, then match the alloy to its furnace. [Bronze Services of L
 
 Totals include tax and shipping where known; unknown shipping is excluded and 8.81% tax is an estimate unless checkout-confirmed. Set **Status** to Buy or Bought as you go. How totals work: [[Prices and shipping]].
 
+## Diagram — Lost-wax casting: wax to bronze
+
+![[lost-wax-casting-flow.excalidraw|700]]
+
+*Burnout must finish before the pour: leftover wax or moisture becomes steam and can crack the shell.*
+
 ## Sources
 - (f) [Bronze Services of Loveland foundry process](https://www.bronzeservicesofloveland.com/foundry-process.html) and [Wikipedia: Lost-wax casting](https://en.wikipedia.org/wiki/Lost-wax_casting) — read 2027-01-01; supports How it works, Design and Buying.
 - (f) [Wikipedia: Bronze](https://en.wikipedia.org/wiki/Bronze), [Getty's bronze guidelines](https://www.getty.edu/publications/bronze-guidelines/vol-1/1/) — read 2027-01-01; supports alloys and surface preparation.

@@ -54,3 +54,10 @@ Use a request when a preset is too simple. Fill in the canonical [[3D models in 
 The calculator makes simple solids only. It does not infer a parting line, remove undercuts, choose draft, engineer an armature, or guarantee printability. A closed mesh can still have thin walls, bad tolerances, trapped air, or an unsuitable orientation. Weight and material estimates come only from entered values. For mold sizing, carry the dimensions into [[Mold block designer]] separately; a printable box or master does not prove the mold will release.
 
 Next after T6 are checked STL import, a smoother request-to-worker handoff, and limited Excalidraw extrusion from closed, scaled shapes. Later work may include crude models from sketches or photos, scan cleanup, and a deeper OpenCode link; those workflows still need real scale, dimensions, fabrication intent, and inspection.
+
+## Diagram — 3D model to physical sculpture
+
+![[3d-model-export-flow.excalidraw|700]]
+
+*Watertight mesh + real wall thickness. Green = print direct, purple = mold-making.*
+

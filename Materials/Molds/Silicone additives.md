@@ -64,6 +64,12 @@ Prices tracked on [[Master sheet]].
 
 ![[Prices.base#Silicone]]
 
+## Diagram — Silicone additives: problem, fix and trade-off
+
+![[silicone-additive-effects.excalidraw|700]]
+
+*Purple = additive. Screen sticky batches with a small test swatch before pouring.*
+
 ## Sources
 ✓ = opened and read **2027-01-01** (f); (s) = snippet or abstract only; (inf) = inference, not studio-tested here.
 

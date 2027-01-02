@@ -56,6 +56,12 @@ Prices tracked on [[Master sheet]].
 
 Totals include tax and shipping where known. Set **Status** to Buy or Bought as you go. Tick-off list: [[Binders list]]. How totals work: [[Prices and shipping]].
 
+## Diagram — Choosing an adhesive by joint
+
+![[adhesive-selection-tree.excalidraw|700]]
+
+*Test joint first on scrap pieces. Green = PVA, blue = epoxy, purple = cyanoacrylate, clay = hot glue.*
+
 ## Sources
 
 ✓ = page loaded and read (f, 2027-01-02); (s) = search snippet only. Safety gates and shop advice marked (inf) are **not studio-tested**.

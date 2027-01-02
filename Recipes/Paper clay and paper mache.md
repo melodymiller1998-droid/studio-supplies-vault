@@ -26,6 +26,12 @@ updated: 2026-12-31
 > Prefer wet smoothing or wet sanding; avoid making dust. If material is old, discolored, or may predate 1980, **stop and test for asbestos** before sanding or scraping. When dust is unavoidable, follow [[Safety]]: wet method or local exhaust first, then a fitted **P100** respirator, goggles and gloves. A P100 filters particles, not fumes.
 
 
+## Diagram — Paper clay and paper mache workflow
+
+![[paper-clay-workflow.excalidraw|700]]
+
+*Slow drying limits shrinkage cracks; seal only when bone dry to keep mold out.*
+
 ## Sources
 ✓ = the quoted text was found on the page. Unchecked = a lead not yet reread. Amounts and safety notes are general practice, **not tested here**.
 

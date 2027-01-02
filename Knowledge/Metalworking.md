@@ -40,6 +40,12 @@ Local stock cut to a list comes from [C&M Iron and Metal](https://www.candmirona
 - [[Metalworking welding safety and technique]] — helmet shades, fire watch, fume extraction, joint prep, machine settings and scrap tests.
 - [[Metalworking learning and buying]] — local suppliers, classes, dated prices, shipping and landed totals.
 
+## Diagram — Map of the metalworking section
+
+![[metalworking-hub-map.excalidraw|700]]
+
+*Green = start here; blue = main branches; amber = go deeper after joining; purple = cross-cutting. Read safety, then alloys.*
+
 ## Sources
 
 ✓ = page loaded and read (f, 2027-01-01 unless dated below); (inf) = shop inference, **not tested here**. Each child lists the sources for its own sections.

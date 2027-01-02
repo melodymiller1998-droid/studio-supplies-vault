@@ -112,6 +112,12 @@ Totals include tax and shipping where known; unknown shipping is excluded and 8.
 
 **Related:** [[Tools and equipment]] · [[Hand tools for sculptors]] · [[Power tools and studio equipment]] · [[Paint]] · [[Finishes]] · [[Gesso and grounds]] · [[Silicone]]
 
+## Diagram — Brush care cycle: natural and synthetic
+
+![[brush-care-cycle.excalidraw|700]]
+
+*Water-based: rinse or wipe. Oil or solvent: wipe, wash mild, rinse. Then reshape, dry flat, store dry.*
+
 ## Sources
 
 All opened and read **2027-01-01 (f)** unless marked (s): [Princeton Brush anatomy](https://www.princetonbrush.com/about/brush-anatomy) · [About Hair](https://www.princetonbrush.com/about/brush-anatomy/about-hair) · [Choose Your Brush](https://www.princetonbrush.com/about/brush-anatomy/choose-your-brush) · [Brush Care and Cleaning](https://www.princetonbrush.com/about/brush-anatomy/brush-care-and-cleaning) · [Meininger shipping](https://www.meininger.com/shipping/) · [Meininger chip brush](https://www.meininger.com/chip-brush/) · [Meininger foam](https://www.meininger.com/foam-poly-brush/) · [Meininger hake](https://www.meininger.com/sheep-hair-hake-brushes/) · [Meininger Heritage](https://www.meininger.com/princeton-heritage-professional-4-brush-set/) · [Meininger Aqua Elite](https://www.meininger.com/princeton-aqua-elite-professional-4-brush-box-set/) · [Meininger Black Velvet](https://www.meininger.com/black-velvet-watercolor-round-7-brush-set/) · [Meininger Princeton Select Artiste](https://www.meininger.com/princeton-select-artiste-mixed-media-3-brush-set-4-filbert-4-flat-shader-6-round-2/) · [Meininger Kuretake](https://www.meininger.com/kuretake-fude-brush-pen-no-22/) · [Douglas chip brush box](https://www.douglasandsturgess.com/products/1-brush-box-of-36) · [Sheffield Xiem glaze brush](https://sheffield-pottery.com/products/xiem-tools-short-cut-glaze-brush-1-high-quality-g-xt10286) · [Sculpture Supply Colour Shapers](https://www.sculpturesupply.com/products/colourshapers-taper-point) · [Webstaurant Carlisle pastry brush](https://www.webstaurantstore.com/carlisle-4040505-sparta-2-3-4w-silicone-bristle-pastry-basting-brush-with-hook/27140405.html) · [Wikipedia: Ink brush](https://en.wikipedia.org/wiki/Ink_brush). Studio use notes are marked (inf).

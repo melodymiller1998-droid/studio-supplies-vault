@@ -62,6 +62,12 @@ Prices tracked on [[Master sheet]].
 
 ![[Prices.base#Gypsum]]
 
+## Diagram — Slowing or speeding gypsum set
+
+![[gypsum-set-control.excalidraw|700]]
+
+*Amber = slow set, blue = fast set, grey = no additive. Warm room or big pours slow set; cold mix speeds it. Test every batch and record the set time.*
+
 ## Sources
 ✓ = opened and read **2027-01-01** (f); (s) = snippet or abstract only; (inf) = inference or general practice, not tested here.
 

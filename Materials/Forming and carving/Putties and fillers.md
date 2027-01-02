@@ -54,6 +54,12 @@ Totals include tax and shipping where known; unknown shipping is excluded and 8.
 
 **Tools:** [[Landed cost calculator]] · [[Unit converter]] · [[Quick tools]]
 
+## Diagram — Choosing a putty or filler
+
+![[putty-filler-choice.excalidraw|700]]
+
+*Deep holes take epoxy putty. Shallow outdoor fills take polyester; dry indoor cracks take compound or plaster. Sand flush, then prime.*
+
 ## Sources
 ✓ = read (f, 2027-01-01); (s) = snippet. Sawdust mixes and foam compatibility are general practice, **not tested here**.
 

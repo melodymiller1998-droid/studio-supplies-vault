@@ -115,6 +115,12 @@ Prices tracked on [[Master sheet]].
 
 Totals include tax and shipping where known; unknown shipping is excluded and 8.81% tax is an estimate unless checkout-confirmed. Set **Status** to Buy or Bought as you go. Tick-off list: [[Forming and carving list]]. How totals work: [[Prices and shipping]].
 
+## Diagram — Cardboard forming steps
+
+![[cardboard-forming-steps.excalidraw|700]]
+
+*Score first, then build stiffness: blue = shell, amber = build-up, green = seal and paint.*
+
 ## Sources
 
 All opened and read **2027-01-01** `(f)`: [Wikipedia: Cardboard](https://en.wikipedia.org/wiki/Cardboard) · [Wikipedia: Paperboard](https://en.wikipedia.org/wiki/Paperboard) · [Wikipedia: Corrugated fiberboard](https://en.wikipedia.org/wiki/Corrugated_fiberboard) · [Wikipedia: Cardboard modeling](https://en.wikipedia.org/wiki/Cardboard_modeling) · [Wikipedia: Papier-mâché](https://en.wikipedia.org/wiki/Papier-m%C3%A2ch%C3%A9) · [Wikipedia: Collagraphy](https://en.wikipedia.org/wiki/Collagraphy) · [Wikipedia: Acid-free paper](https://en.wikipedia.org/wiki/Acid-free_paper) · [Wikipedia: Polyvinyl acetate](https://en.wikipedia.org/wiki/Polyvinyl_acetate) · [Wikipedia: Shellac](https://en.wikipedia.org/wiki/Shellac) · [Wikipedia: Epoxy](https://en.wikipedia.org/wiki/Epoxy) · [C MIC Packaging](https://cmicpackaging.com/what-is-corrugated-cardboard-complete-guide/) · [International Paper](https://www.internationalpaper.com/resources/packaging/blog/what-corrugated-packaging) (2026-09-21) · [Art of Education: 12 uses](https://theartofeducation.edu/2021/12/dec-an-art-teachers-love-letter-to-cardboard-12-uses-for-cardboard/). Studio methods are marked `(inf)`; test on scrap first.

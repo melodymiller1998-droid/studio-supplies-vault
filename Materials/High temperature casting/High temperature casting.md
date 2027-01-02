@@ -48,6 +48,12 @@ Dated SKU prices checked on the casting pages: [Silicon bronze ingot (Everdur C8
 
 Totals include tax and shipping where known; unknown shipping is excluded and 8.81% tax is an estimate unless checkout-confirmed. Set **Status** to Buy or Bought as you go. How totals work: [[Prices and shipping]].
 
+## Diagram — Choosing a casting temperature window
+
+![[casting-temperature-choice.excalidraw|700]]
+
+*Blue = alloy and steps, amber = extra heat, purple = mold limit. Compare pour temperature with the mold limit before choosing crucible and mold.*
+
 ## Sources
 - (f) [Wikipedia: Bronze](https://en.wikipedia.org/wiki/Bronze), [Copper](https://en.wikipedia.org/wiki/Copper), [Brass](https://en.wikipedia.org/wiki/Brass), [Aluminium](https://en.wikipedia.org/wiki/Aluminium), [Bismuth](https://en.wikipedia.org/wiki/Bismuth), [Zinc](https://en.wikipedia.org/wiki/Zinc) — read 2027-01-01 to 2027-01-02; supports melt points.
 - (f) [Loveland foundry process](https://www.bronzeservicesofloveland.com/foundry-process.html), [Mines Hot Shop](https://metallurgy.mines.edu/hot-shop/), [Aluminum Association safety](https://aluminum.org/resources/electrical-faqs-and-handbooks/safety) — read 2027-01-01 to 2027-01-02; supports gates and safety.

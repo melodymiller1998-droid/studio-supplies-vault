@@ -102,6 +102,12 @@ Prices tracked on [[Master sheet]].
 
 **Tools:** [[Drying tracker]] · [[Landed cost calculator]] · [[Wood calculator]] · [[Quick tools]]
 
+## Diagram — Wood finish layer order
+
+![[wood-finish-layer-order.excalidraw|700]]
+
+*Bottom to top: bare wood to topcoat. White ovals are waits, not coats: dry, then seal; cure, then use.*
+
 ## Sources
 - (f) [The Wood Database: Wood Finishes: What Works When](https://www.wood-database.com/wood-articles/wood-finishes-works/) — read 2027-01-02; oils, blends, varnish, shellac, lacquer, pores, wax.
 - (f) [Wikipedia: Wood finishing](https://en.wikipedia.org/wiki/Wood_finishing) — read 2027-01-02; sanding, grain raising, clear-finish comparison, exterior limits.

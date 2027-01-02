@@ -70,6 +70,12 @@ Prices tracked on [[Master sheet]].
 
 ![[Prices.base#Molds and releases]]
 
+## Diagram — Alginate lifecasting: timed steps
+
+![[alginate-lifecasting-steps.excalidraw|700]]
+
+*Amber = short working window. Mix and brush on quickly; the plaster bandage is the support shell.*
+
 ## Sources
 ✓ = opened and read **2027-01-01** (f); (s) = snippet or abstract only; (inf) = inference or general practice, not tested here.
 

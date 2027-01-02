@@ -151,4 +151,10 @@ Plaster slowly dissolves in rain, even when sealed. Outdoors, use cement, stone,
 
 Read [[Safety]] before any new material.
 
+## Diagram — Research loop: from question to piece
+
+![[vault-research-apply-loop.excalidraw|700]]
+
+*Search, test, then write the result back. Blue = vault steps. Green = use in a piece. Amber = source needs another look.*
+
 ## Notes
