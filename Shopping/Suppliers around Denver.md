@@ -5,7 +5,7 @@ tags: [supplier]
 ---
 Call before driving. Hours and stock change, especially around New Year.
 
-Sortable version, with a note for each: [[Suppliers.base]].
+Sortable version, with a note for each: [[Suppliers.base]]. For Colorado-made materials rather than resellers, see [[Materials produced in Colorado]] and [[Colorado materials.base|the producers map]].
 
 ## Main stops
 

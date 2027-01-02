@@ -34,6 +34,13 @@ Industrial die casting, galvanized coatings, small hardware and as the zinc half
 ## Sourcing
 [Atlas Metal Sales](https://www.atlasmetal.com/silicon-bronze.php) lists zinc among its stock metals and quotes each order, with no published price (f, 2027-01-01). No verifiable dated retail zinc casting ingot price was found, so call for a bid; see [[Metalworking#Where to learn and buy]] and [[Master sheet]].
 
+## Buying
+[Atlas Metal Sales](https://www.atlasmetal.com/silicon-bronze.php) lists zinc and quotes each order with no published online price; call for a bid (f, 2027-01-01). No verifiable dated retail zinc casting ingot price was found. See Sourcing above and [[Master sheet]].
+
+![[Prices.base#High temperature casting]]
+
+Totals include tax and shipping. Set **Status** to Buy or Bought as you go. How totals work: [[Prices and shipping]].
+
 ## Sources
 - (s) [Wikipedia: Zinc](https://en.wikipedia.org/wiki/Zinc) and [EPA zinc profile](https://nepis.epa.gov/Exe/ZyPURL.cgi?Dockey=91013X3U.TXT) — read 2027-01-02; supports melting point, Zamak, fumes and ductility.
 - (f) [Wikipedia: Metal fume fever](https://en.wikipedia.org/wiki/Metal_fume_fever), [[Metalworking]], [Atlas Metal Sales](https://www.atlasmetal.com/silicon-bronze.php) — read 2027-01-01; supports fume timing, galvanized-steel controls and sourcing.

@@ -11,7 +11,7 @@ tags:
   - experimental
   - casting
 ---
-**Carve basalt; do not infer a home melt-cast procedure.** Cast basalt is an industrial product made in high-temperature shaft furnaces with controlled cooling. Published melting and cooling ranges exist, but no tested studio kiln process, mold system or recipe is established here. For sculpture, start with [[Stone]] ([[Stone#What it is|soft stone first]]) and wet carving methods.
+**Carve basalt; do not infer a home melt-cast procedure.** Cast basalt is an industrial product made in high-temperature shaft furnaces with controlled cooling. Published melting and cooling ranges exist, but no tested studio kiln process, mold system or recipe is established here. For sculpture, start with [[Stone]] (soft stone first) and wet carving methods.
 
 **Related:** [[High temperature casting]] · [[Stone]] · [[Glass]] · [[Grinders and abrasives]] · [[Power tools and studio equipment]] · [[Safety]]
 
@@ -40,6 +40,13 @@ For a dense dark stone look, buy basalt or another local stone and carve it with
 
 ## Sourcing
 No verified supplier or dated price for cast-basalt equipment or melt stock was found. Local carved stone is listed through [[Stone]] and [[Materials A to Z]]; catalog prices are on [[Master sheet]].
+
+## Buying
+No verified cast-basalt melt stock, furnace supplier or dated price was found; see Sourcing above. Local carved stone is listed through [[Stone]] and [[Materials A to Z]]; tracked prices are on [[Master sheet]].
+
+![[Prices.base#High temperature casting]]
+
+Totals include tax and shipping. Set **Status** to Buy or Bought as you go. How totals work: [[Prices and shipping]].
 
 ## Sources
 - (f) [Wikipedia: Basalt](https://en.wikipedia.org/wiki/Basalt) — read 2027-01-02; supports composition and mineral content.

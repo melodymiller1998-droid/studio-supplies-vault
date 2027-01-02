@@ -14,7 +14,7 @@ tags:
 ![[Bronze Age mold.jpg|420]]
 *A Bronze Age mold. The idea is 3,000 years old. Photo: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Bronze_spearhead_mold.JPG), Public domain.*
 
-**Chemistry:** [[How silicone cures]] · **Unusual molds:** [[Reactive molds]]
+**Chemistry:** [[How silicone cures]] · **Unusual molds:** [[Reactive molds]] · **Refractory casting molds and shells:** [[High temperature casting]], [[Lost-wax casting]]
 
 ## Plan before you mix
 Ask these in order:

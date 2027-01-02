@@ -37,6 +37,11 @@ Stir the powder into the brine until creamy. **Demold when** hard, usually next 
 
 **Never** embed plain steel: the chloride rusts it. Phosphate additions improve water resistance in studies. Compare [[Other binders]].
 
+## Buying
+![[Prices.base#Other binders]]
+
+Totals include tax and shipping. Set **Status** to Buy or Bought as you go. Tick-off list: [[Other binders list]]. How totals work: [[Prices and shipping]].
+
 ## Sources
 ✓ = the quoted text was found on the page. Unchecked = a lead not yet reread. Amounts and safety notes are general practice, **not tested here**.
 

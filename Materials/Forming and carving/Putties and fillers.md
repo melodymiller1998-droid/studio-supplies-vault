@@ -48,6 +48,10 @@ Hard detail, chips and gaps, bonding ceramic or stone, repairing [[Wood]] and [[
 ## Buying
 [Apoxie Sculpt, 1 lb](https://shop.sculpt.com/products/apoxie-sculpt): $26.99 at Compleat Sculptor (f, 2027-01-01), shipping at checkout (est $10; $39.37 landed with 8.81% tax, est). [Free Form SCULPT trial, 3 lb](https://www.reynoldsam.com/product/free-form-sculpt): $43.66 with free shipping (f, 2027-01-01), $47.51 landed with tax — best $/lb over 1 lb. [TotalBoat FixWood, 2-pint kit](https://www.totalboat.com/products/fixwood-wood-repair-epoxy-putty): $43.99 (f, 2027-01-01), shipping not published (est), $47.87 with tax before shipping. Prices tracked on [[Master sheet]].
 
+![[Prices.base#Forming and carving]]
+
+Totals include tax and shipping. Set **Status** to Buy or Bought as you go. Tick-off list: [[Forming and carving list]]. How totals work: [[Prices and shipping]].
+
 ## Sources
 ✓ = read (f, 2027-01-01); (s) = snippet. Sawdust mixes and foam compatibility are general practice, **not tested here**.
 

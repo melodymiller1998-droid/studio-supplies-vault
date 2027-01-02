@@ -4,6 +4,7 @@ item: Bronze powder, 1 lb
 category: Pigments
 group: Bright and special
 lists:
+  - High temperature casting
   - Bronze
   - Pigments
   - Finishes

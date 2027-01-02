@@ -9,7 +9,7 @@ updated: 2027-01-02
 tags:
   - structure
 ---
-**Cheapest route:** one cut list, priced at C&M Iron and Metal and at Metal Supermarkets. Both are on W Hampden Ave.
+**Cheapest route:** one cut list, priced at C&M Iron and Metal and at Metal Supermarkets. Both are on W Hampden Ave. Welded steel builds frames and armatures; [[Iron|cast iron]] is a separate brittle foundry alloy, covered with the other molten media in [[High temperature casting]].
 
 ![[Armature drawing.jpg|420]]
 *An armature. Photo: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Armature-sculpture.png), Public domain.*

@@ -37,6 +37,7 @@ The ten steps below follow the [Loveland foundry process](https://www.bronzeserv
 - Send a clean wax or mold and a written spec. Foundry labor usually costs more than metal, so bringing your own mold or finished wax, casting one piece with few undercuts, doing your own chasing and batching several pieces are the main ways to save money.
 
 ## Which mold for which job
+
 | Mold | For | Drawback |
 |---|---|---|
 | Ceramic shell | Most sculpture; fine detail, thin walls | Many dips over days; respirable silica |
@@ -55,6 +56,10 @@ The ten steps below follow the [Loveland foundry process](https://www.bronzeserv
 
 ## Buying and sourcing
 Find a foundry first, then match the alloy to its furnace. [Bronze Services of Loveland](https://www.bronzeservicesofloveland.com/foundry-process.html) (140 2nd St SE, Loveland; 970-667-2723) lists the full process and quotes jobs with no published prices (f, 2027-01-01). Art Castings of Colorado and Madd Castings are the other local bids. For metal and shell supplies, see [[Bronze#Buying]] and [[Master sheet]]; local stock is listed in [[Metalworking#Where to learn and buy]].
+
+![[Prices.base#High temperature casting]]
+
+Totals include tax and shipping. Set **Status** to Buy or Bought as you go. How totals work: [[Prices and shipping]].
 
 ## Sources
 - (f) [Bronze Services of Loveland foundry process](https://www.bronzeservicesofloveland.com/foundry-process.html) and [Wikipedia: Lost-wax casting](https://en.wikipedia.org/wiki/Lost-wax_casting) — read 2027-01-01; supports How it works, Design and Buying.

@@ -4,6 +4,7 @@ item: "Silicon bronze ingot (Everdur C873), about 20 lb"
 category: Bronze
 group: Metal
 lists:
+  - High temperature casting
   - Bronze
 price: 190
 shipping: 45

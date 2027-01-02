@@ -4,6 +4,7 @@ item: "SuspendaSlurry FS shell slurry, 60 lb"
 category: Bronze
 group: Shell molds
 lists:
+  - High temperature casting
   - Bronze
 price: 243.27
 shipping: 70

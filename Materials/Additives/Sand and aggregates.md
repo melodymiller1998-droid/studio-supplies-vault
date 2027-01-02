@@ -26,7 +26,7 @@ tags:
 | Solid cement casting | Medium, mixed sizes | Packs tightly, needs less paste |
 | Lime plaster | Clean, sharp, mixed sizes | Grips; crushes less |
 | Bendable concrete | Very fine, 100 mesh or finer | Coarse grains stop the bending |
-| Sand-mold casting | Fine foundry sand, even size | Lets gas escape |
+| Sand-mold casting | Fine foundry sand, even size | Lets gas escape; see [[High temperature casting]] |
 | Weighting a base | Whatever is cheapest | Doesn't matter |
 
 ## Mesh sizes

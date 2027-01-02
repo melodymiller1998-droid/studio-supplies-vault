@@ -50,6 +50,9 @@ For mild-steel armatures and frames, start with flux-core (FCAW) or MIG; TIG is 
 
 Sources read 2027-01-01 (f): [Miller fundamentals](https://www.millerwelds.com/en-us/resources/knowledge-hub/welding-basics/the-fundamentals-of-welding-process-equipment-and-applications), [Miller flux-core](https://www.millerwelds.com/en-us/resources/knowledge-hub/welding-basics/flux-cored-welding-the-basics-for-mild-steel), [Miller MIG](https://www.millerwelds.com/en-us/resources/knowledge-hub/mig-welding/how-to/mig-welding-tips-and-techniques-for-beginners), [Miller TIG basics](https://www.millerwelds.com/en-us/resources/knowledge-hub/tig-welding/how-to/guide-to-tig-welding-basics), [OSHA welding fact sheet](https://www.osha.gov/sites/default/files/publications/OSHA_FS-3647_Welding.pdf).
 
+## High-temperature casting equipment
+Furnaces, crucibles, refractory shells and heat PPE are foundry or hot-shop equipment, not a home kit. Match the furnace to the melt: lead-free pewter pours near 466–590 °F, bronze near 2,000 °F, and cast iron or [[Basalt]] far hotter ([[High temperature casting]]). Ceramic kilns listed above are for glass, ceramic and wax burnout, not verified metal-melting furnaces. Crucibles must be rated for the alloy and checked for cracks; dry every crucible, mold and ingot before use. Heat PPE means a face shield over splash goggles, aluminized or heavy leather apron and gloves, spats and natural-fiber clothing, plus local exhaust for fume; a P100 stops dust, not vapor. See [[High temperature casting]], [[Lost-wax casting]], [[Pewter and tin alloys]], [[Aluminum#Safety]] and [[Safety]].
+
 ## Buying
 Borrow or rent occasional heavy machines ([[Denver Tool Library]], [TinkerMill](https://tinkermill.org/)) before buying; buy guards and PPE new `(inf)`. Check CFM against the air tool and circuit capacity before ordering a welder or kiln.
 
@@ -66,6 +69,10 @@ Borrow or rent occasional heavy machines ([[Denver Tool Library]], [TinkerMill](
 - [Olympic 129E 120 V electric kiln](https://rockymountainclay.com/collections/in-stock-kilns), $1599.00, **$1739.87 landed** (pickup; 2026-12-31, f).
 
 Prices tracked on [[Master sheet]].
+
+![[Prices.base#Tools and equipment]]
+
+Totals include tax and shipping. Set **Status** to Buy or Bought as you go. Tick-off list: [[Tools and equipment list]]. How totals work: [[Prices and shipping]].
 
 ## Sources
 Sources read 2027-01-01 (f) unless marked: [Miller fundamentals](https://www.millerwelds.com/en-us/resources/knowledge-hub/welding-basics/the-fundamentals-of-welding-process-equipment-and-applications), [Miller flux-core](https://www.millerwelds.com/en-us/resources/knowledge-hub/welding-basics/flux-cored-welding-the-basics-for-mild-steel), [Miller MIG](https://www.millerwelds.com/en-us/resources/knowledge-hub/mig-welding/how-to/mig-welding-tips-and-techniques-for-beginners), [Miller TIG basics](https://www.millerwelds.com/en-us/resources/knowledge-hub/tig-welding/how-to/guide-to-tig-welding-basics), [Miller duty cycle](https://www.millerwelds.com/en-us/resources/knowledge-hub/welding-basics/duty-cycle-what-it-is-and-why-its-important), [OSHA welding fact sheet](https://www.osha.gov/sites/default/files/publications/OSHA_FS-3647_Welding.pdf), [OSHA Woodworking eTool](https://www.osha.gov/etools/woodworking). `(f)`

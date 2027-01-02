@@ -19,6 +19,7 @@ tags:
 Salt in this context is sodium chloride, the mineral halite ([Wikipedia: Salt](https://en.wikipedia.org/wiki/Salt), f, 2027-01-02). **Cast salt** means melting dry sodium chloride and pouring or pressing it into a mold to form a solid salt object, or forming a salt shape that will later be dissolved out of a metal casting. It is not [[Salt dough and soda clay]], which is a room-temperature flour-and-salt modeling paste, and not a molten-salt heat-treatment bath. The word "salt" also covers many other chemical salts with completely different melt points and hazards; always identify the compound.
 
 ## How the two processes differ
+
 | Process | What happens | Why a studio might try it |
 |---|---|---|
 | **Cast salt object** | Dry NaCl is melted near 801 °C (1,474 °F) (`s`) and poured into a sand or ceramic mold, then cooled slowly | Cheap crystalline or gunmetal-looking decorative test pieces; brittle |
@@ -39,6 +40,13 @@ Salt cores are a real industrial and research tool for water-soluble mold insert
 
 ## Sourcing
 Plain sodium chloride is cheap and widely sold; [Wikipedia: Salt](https://en.wikipedia.org/wiki/Salt) and [PubChem sodium chloride](https://pubchem.ncbi.nlm.nih.gov/compound/Sodium-Chloride) give the identity and melting point (f/s, 2027-01-02). No studio-grade cast-salt product or dated landed price was verified, so check supplier specs rather than guessing. See [[Sand and aggregates]] for foundry sand and [[Master sheet]] for tracked prices.
+
+## Buying
+No studio-grade cast-salt product or dated landed price was verified; plain sodium chloride is widely sold, so check supplier specs rather than guessing. See Sourcing above and [[Master sheet]].
+
+![[Prices.base#High temperature casting]]
+
+Totals include tax and shipping. Set **Status** to Buy or Bought as you go. How totals work: [[Prices and shipping]].
 
 ## Sources
 - (f) [Wikipedia: Salt](https://en.wikipedia.org/wiki/Salt) and [PubChem: Sodium Chloride](https://pubchem.ncbi.nlm.nih.gov/compound/Sodium-Chloride) — read 2027-01-02; supports identity and melting point (PubChem gives 800.7 °C in HSDB).

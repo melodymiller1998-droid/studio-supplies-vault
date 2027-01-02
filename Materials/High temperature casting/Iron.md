@@ -39,6 +39,13 @@ Industrial machine bases, stove plates, fire hydrants, manhole covers, fencework
 ## Sourcing
 Local stockyards such as [C&M Iron and Metal](https://www.candmironandmetal.com/metal-sales) and [Metal Supermarkets, Englewood](https://www.metalsupermarkets.com/location/denver-englewood) sell mild steel, stainless and aluminum stock, **not** casting-grade iron (f, 2027-01-01). Cast iron is bought as a foundry job: send a pattern and request a written quote, as with [[Bronze#Working with a foundry]]. I found no published consumer ingot price. See [[Metalworking#Where to learn and buy]] and [[Master sheet]] for tracked prices.
 
+## Buying
+Cast iron is bought as a foundry job: send a pattern and request a written bid; no published consumer ingot price was found. Local stockyards ([C&M Iron and Metal](https://www.candmironandmetal.com/metal-sales), [Metal Supermarkets, Englewood](https://www.metalsupermarkets.com/location/denver-englewood)) sell mild steel, stainless and aluminum stock, not casting-grade iron (f, 2027-01-01). See Sourcing above and [[Master sheet]].
+
+![[Prices.base#High temperature casting]]
+
+Totals include tax and shipping. Set **Status** to Buy or Bought as you go. How totals work: [[Prices and shipping]].
+
 ## Sources
 - (f) [Wikipedia: Cast iron](https://en.wikipedia.org/wiki/Cast_iron) and [Wikipedia: Patina](https://en.wikipedia.org/wiki/Patina) — read 2027-01-02 and 2027-01-01; supports identity, types and corrosion.
 - (s) [Foseco Ferrous Foundryman's Handbook](https://www.iqytechnicalcollege.com/Foseco_Ferrous_Foundrymans_Handbook.pdf) and [IEEE Technology Navigator: cast iron](http://technav.ieee.org/topic/cast-iron) — read 2027-01-02; supports melting range and foundry behavior.

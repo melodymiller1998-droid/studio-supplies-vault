@@ -6,6 +6,7 @@ tags:
 ---
 # Materials A to Z
 Every material and tool family with a page. Prices for everything: [[Prices.base|All prices]] · [[Master sheet]].
+Local makers: [[Materials produced in Colorado]] · [[Colorado materials.base|Colorado producers map]].
 
 ## Set in a mold or form
 
@@ -52,7 +53,19 @@ Every material and tool family with a page. Prices for everything: [[Prices.base
 
 | What | Page |
 |---|---|
-| Bronze and other casting metals | [[Bronze]] |
+| High temperature casting, molten-material choices | [[High temperature casting]] |
+| Bronze, silicon bronze | [[Bronze]] |
+| Lost-wax foundry process | [[Lost-wax casting]] |
+| Cold-cast bronze, metal powder in resin | [[Cold-cast bronze]] |
+| Cast iron vs steel armatures | [[Iron]] |
+| Brass | [[Brass]] |
+| Copper | [[Copper]] |
+| Aluminum casting alloys | [[Aluminum]] |
+| Lead-free tin pewter and tin alloys | [[Pewter and tin alloys]] |
+| Bismuth, low-melt casting metal | [[Bismuth]] |
+| Zinc and Zamak | [[Zinc]] |
+| Cast salt, sacrificial salt cores (experimental) | [[Salt]] |
+| Melt-cast basalt (experimental) | [[Basalt]] |
 | Glass | [[Glass]] |
 
 ## Molds

@@ -21,6 +21,7 @@ Brass is an alloy of [[Copper]] and [[Zinc]], generally with more copper than zi
 Brass melts at 900–940 °C (1,650–1,720 °F) depending on composition and flows well enough to cast ([Wikipedia: Brass](https://en.wikipedia.org/wiki/Brass), f, 2027-01-01). It machines and brazes readily, and is more malleable than bronze (f). Lead improves machinability in free-cutting grades but is a serious hazard when melted or ground. Zinc can leach out of ordinary brass in salt water, leaving porous copper; tin-bearing naval brass resists that dealloying (f). Outdoor brass darkens and can form verdigris; see [[How patinas form]] and [[Finishes]].
 
 ## Casting versus fabrication
+
 | Route | When it fits | Watch |
 |---|---|---|
 | **Fabrication** (saw, file, drill, bend, braze) | Plates, frames, fittings, small architectural pieces | Work hardens; anneal between bends; [[Metalworking#Cold working]] |
@@ -40,6 +41,10 @@ For most studio work, cut and join brass stock from a metal supplier rather than
 
 ## Buying
 [Metal Supermarkets, Englewood](https://www.metalsupermarkets.com/location/denver-englewood) cuts brass to size with no minimum order and quotes by phone (f, 2027-01-01). [Atlas Metal Sales](https://www.atlasmetal.com/silicon-bronze.php) lists brass and bronze ingot with no published online price (f, 2027-01-01). No verifiable dated retail ingot price was found for this page, so check current quotes; tracked prices are on [[Master sheet]] and [[Prices and shipping]].
+
+![[Prices.base#High temperature casting]]
+
+Totals include tax and shipping. Set **Status** to Buy or Bought as you go. How totals work: [[Prices and shipping]].
 
 ## Sources
 - (f) [Wikipedia: Brass](https://en.wikipedia.org/wiki/Brass), [Wikipedia: Metal fume fever](https://en.wikipedia.org/wiki/Metal_fume_fever) — read 2027-01-01; supports composition, melting range, corrosion and fume.

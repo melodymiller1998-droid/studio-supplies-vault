@@ -107,6 +107,10 @@ No dated solder or flux price points were verified for this page, so none are cl
 
 Metal stock and welding PPE are in [[Metalworking]], armature steel in [[Steel and armatures]], and shipping math in [[Prices and shipping]]. Prices tracked on [[Master sheet]].
 
+![[Prices.base#Additives]]
+
+Totals include tax and shipping. Set **Status** to Buy or Bought as you go. Tick-off list: [[Additives list]]. How totals work: [[Prices and shipping]].
+
 ## Sources
 
 - [Wikipedia: Soldering](https://en.wikipedia.org/wiki/Soldering) (f, 2027-01-01)

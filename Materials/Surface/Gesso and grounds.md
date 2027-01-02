@@ -44,6 +44,10 @@ Prime canvas, linen, panels, heavy paper and plaster or sculpture before [[Paint
 ## Buying
 [Jerry's World's Greatest White Acrylic Gesso Primer, 1 gal](https://www.jerrysartarama.com/jerrys-worlds-greatest-white-acrylic-gesso-primer-1-gallon-pail-63087): $50.89 (f, 2027-01-01), shipping not published (est), $55.37 with 8.81% tax before shipping. [Liquitex Clear Gesso, 1 gal](https://www.jerrysartarama.com/liquitex-acrylic-gesso-surface-prep-mediums-clear-1-gallon-61665): $103.33 (f, 2027-01-01), $112.43 with tax before shipping. [Gamblin PVA Size, 8.5 fl oz](https://bfasupply.com/product-page/pva-size): $16.00 (f, 2027-01-01; out of stock when read), $17.41 with tax before shipping; [Above Ground](https://store.abovegroundartsupplies.com/products/gamblin-pva-size-8oz-19607.html) lists $21.89 (s, 2027-01-01). Prices tracked on [[Master sheet]]. Tracked totals: [[Prices and shipping]].
 
+![[Prices.base#Surface]]
+
+Totals include tax and shipping. Set **Status** to Buy or Bought as you go. Tick-off list: [[Surface list]]. How totals work: [[Prices and shipping]].
+
 ## Sources
 ✓ = read (f, 2027-01-01); (s) = snippet. Unlinked notes are general practice, **not tested here**.
 

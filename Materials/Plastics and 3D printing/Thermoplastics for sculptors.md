@@ -20,6 +20,11 @@ updated: 2026-12-31
 
 **Oven forming:** use an oven never used for food. Don't overheat; bubbles mean too hot or damp sheet.
 
+## Buying
+![[Prices.base#Plastics and 3D printing]]
+
+Totals include tax and shipping. Set **Status** to Buy or Bought as you go. Tick-off list: [[Plastics and 3D printing list]]. How totals work: [[Prices and shipping]].
+
 ## Sources
 ✓ = the quoted text was found on the page. Unchecked = a lead not yet reread. Amounts and safety notes are general practice, **not tested here**.
 

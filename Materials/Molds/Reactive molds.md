@@ -96,4 +96,9 @@ Log each try in [[Test log]].
 
 **Sources:** [Alginate](https://en.wikipedia.org/wiki/Alginic_acid) · [Sodium silicate](https://en.wikipedia.org/wiki/Sodium_silicate) · [Exposed aggregate](https://en.wikipedia.org/wiki/Exposed_aggregate_concrete). **More:** [[Molds and releases]] · [[Geopolymers and water glass]] · [[Acids, bases and pH]] · [[How patinas form]]
 
+## Buying
+![[Prices.base#Molds]]
+
+Totals include tax and shipping. Set **Status** to Buy or Bought as you go. How totals work: [[Prices and shipping]].
+
 ## Notes

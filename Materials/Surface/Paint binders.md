@@ -25,4 +25,9 @@ Paint is pigment plus a binder (the glue), plus water or solvent, plus small amo
 
 *Written from general practice, without a page checked for it. Confirm with the maker's data sheet before relying on a number.*
 
+## Buying
+![[Prices.base#Paint]]
+
+Totals include tax and shipping. Set **Status** to Buy or Bought as you go. Tick-off list: [[Paint list]]. How totals work: [[Prices and shipping]].
+
 ## Notes

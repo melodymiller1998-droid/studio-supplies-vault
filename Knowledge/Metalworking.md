@@ -6,7 +6,7 @@ tags:
   - knowledge
   - metalworking
 ---
-**Short version:** Do the cold work first: cut stock, sawing, filing, bending, drilling and polishing cover a lot of small sculpture without a forge, anvil or welder. Learn hot work at a class before buying gear, and send real bronze wax or molds to a foundry. Facts below come from linked pages read **2027-01-01** (f) unless marked otherwise; they are general reference, not studio tests. Read [[Safety]] before any hot work.
+**Short version:** Do the cold work first: cut stock, sawing, filing, bending, drilling and polishing cover a lot of small sculpture without a forge, anvil or welder. Learn hot work at a class before buying gear, and send real bronze wax or molds to a foundry. Facts below come from linked pages read **2027-01-01** (f) unless marked otherwise; they are general reference, not studio tests. Read [[Safety]] before any hot work, and [[High temperature casting]] for molten-material choices, shared safety gates and individual casting metal pages.
 
 ## Where to learn and buy
 
@@ -17,7 +17,7 @@ tags:
 
 ## Metals and alloys
 
-Alloy facts from the linked pages (f, 2027-01-01); check the ingot sheet before pouring.
+Alloy facts from the linked pages (f, 2027-01-01); check the ingot sheet before pouring. Dedicated casting-metal pages are in [[High temperature casting]]: [[Bronze]], [[Iron]], [[Brass]], [[Copper]], [[Aluminum]], [[Pewter and tin alloys]], [[Bismuth]] and [[Zinc]].
 
 | Metal | What it is | Working notes | Watch |
 |---|---|---|---|
@@ -57,11 +57,11 @@ Alloy facts from the linked pages (f, 2027-01-01); check the ingot sheet before 
 
 ## Casting
 
-- **Cold-cast metal powder — start here.** Mix -325 mesh bronze, copper or aluminum powder into resin or Forton/plaster, cast in a silicone mold, cure, then buff to expose metal and patinate. Fine powder is a lung and fire hazard: P100, no sparks or flames ([[Bronze]], [[Molds and releases]], [[Polymers and resins]], [[Pigments]]).
+- **Cold-cast metal powder — start here.** Mix -325 mesh bronze, copper or aluminum powder into resin or Forton/plaster, cast in a silicone mold, cure, then buff to expose metal and patinate. Fine powder is a lung and fire hazard: P100, no sparks or flames. Procedure and failure modes are in [[Cold-cast bronze]] ([[Molds and releases]], [[Polymers and resins]], [[Pigments]]).
 - **Sand casting.** A pattern is packed in sand in a flask: cope on top, drag on bottom, with gates, risers and cores for hollows; the sand leaves a characteristic "sand skin." Common for aluminum, bronze and brass ([Wikipedia: Sand casting](https://en.wikipedia.org/wiki/Sand_casting), f, 2027-01-01). The Mines Hot Shop casts tin, aluminum and copper alloys in sand, investment and lost-foam molds ([Mines Hot Shop](https://metallurgy.mines.edu/hot-shop/), f, 2027-01-01).
-- **Lost wax.** Foundry steps from [Bronze Services of Loveland](https://www.bronzeservicesofloveland.com/foundry-process.html) (f, 2027-01-01): model → silicone mold with plaster or fiberglass mother mold → wax copy about 3/16 in thick → chase wax → sprue and gate → dip in silica slurry and sand repeatedly → burnout around 1300 F → preheat to roughly 1700 F → pour bronze at about 2000 F → break out shell, weld sections, chase, patina, wax. Wax is recovered and reused. Foundry labor usually costs more than metal; bring your own mold or finished wax ([[Bronze]]).
-- **Pewter and aluminum.** Low-melt lead-free tin pewter (466-566 F for R92, [RotoMetals](https://www.rotometals.com/pewter-alloys/), f, 2027-01-01) is the easiest real metal to cast small pieces, but it is still molten metal: dry molds, PPE, ventilation, no water ([[Safety]]). Atlas stocks 356 aluminum casting ingot (f); aluminum melts near 1220 F ([Wikipedia: Aluminium](https://en.wikipedia.org/wiki/Aluminium), f, 2027-01-01).
-- **Pattern rules:** keep walls even, round inside corners, avoid undercuts in rigid molds, and ask your foundry about shrinkage. The [[Bronze]] note uses 1.5-2% as a common un-sourced shop figure; confirm before scaling a pattern.
+- **Lost wax.** Model → reusable mold and wax copy → sprue → ceramic shell → burnout → preheat → pour → chase and patina. Steps, temperatures and foundry economics are in [[Lost-wax casting]] and [[Bronze#Working with a foundry]]; wax choices are in [[Casting and carving waxes]].
+- **Pewter and aluminum.** Low-melt lead-free tin pewter is the easiest real metal to cast small pieces, but it is still molten metal: dry molds, PPE, ventilation, no water ([[Pewter and tin alloys]], [[Safety]]). Atlas stocks 356 aluminum casting ingot (f); aluminum melts near 1220 F ([Wikipedia: Aluminium](https://en.wikipedia.org/wiki/Aluminium), f, 2027-01-01), with strict moisture controls in [[Aluminum]].
+- **Pattern rules:** keep walls even, round inside corners, avoid undercuts in rigid molds, and ask your foundry about shrinkage. The [[Bronze#Design for casting]] note gives an unsourced 1.5-2% shop figure; confirm before scaling a pattern.
 
 ## Blacksmithing
 
@@ -177,6 +177,6 @@ Totals include 8.81% Denver tax on the item price where shown; shipping marked (
 - ✓ Wikipedia: [Steel](https://en.wikipedia.org/wiki/Steel), [Aluminium](https://en.wikipedia.org/wiki/Aluminium), [Copper](https://en.wikipedia.org/wiki/Copper), [Brass](https://en.wikipedia.org/wiki/Brass), [Bronze](https://en.wikipedia.org/wiki/Bronze), [Forging](https://en.wikipedia.org/wiki/Forging), [Heat treating](https://en.wikipedia.org/wiki/Heat_treating), [Work hardening](https://en.wikipedia.org/wiki/Work_hardening), [Patina](https://en.wikipedia.org/wiki/Patina), [Galvanic corrosion](https://en.wikipedia.org/wiki/Galvanic_corrosion), [Soldering](https://en.wikipedia.org/wiki/Soldering), [Brazing](https://en.wikipedia.org/wiki/Brazing), [Welding](https://en.wikipedia.org/wiki/Welding), [Metal fume fever](https://en.wikipedia.org/wiki/Metal_fume_fever) — all read 2027-01-01 (f).
 ## Related
 
-[[Steel and armatures]] · [[Bronze]] · [[Grinders and abrasives]] · [[Power tools and studio equipment]] · [[Phosphate baths]] · [[Finishes]] · [[How patinas form]] · [[Safety]] · [[Materials A to Z]] · [[Books]]
+[[Steel and armatures]] · [[High temperature casting]] · [[Bronze]] · [[Grinders and abrasives]] · [[Power tools and studio equipment]] · [[Phosphate baths]] · [[Finishes]] · [[How patinas form]] · [[Safety]] · [[Materials A to Z]] · [[Books]]
 
 ## Notes

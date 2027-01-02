@@ -51,6 +51,10 @@ Three good gouges or loops plus a strop beat a large cheap set. Buy handles that
 
 Prices tracked on [[Master sheet]].
 
+![[Prices.base#Tools and equipment]]
+
+Totals include tax and shipping. Set **Status** to Buy or Bought as you go. Tick-off list: [[Tools and equipment list]]. How totals work: [[Prices and shipping]].
+
 ## Sources
 - Tool families and bench practice: [Wikipedia: Woodworking](https://en.wikipedia.org/wiki/Woodworking), [Sharpening](https://en.wikipedia.org/wiki/Sharpening) and [Wood Carving](https://en.wikipedia.org/wiki/Wood_carving), read 2027-01-02 `(f)`; bevel and joinery detail in [[Wood]].
 - Price points: vault catalog pages checked 2026-12-27 to 2026-12-31 `(f)`; photo credits in [[Photo credits]]. `(f)`

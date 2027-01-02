@@ -55,6 +55,10 @@ Apply at least 1/2 in thick; extend deeper patches with non-calcareous aggregate
 ## Buying
 A 50 lb bag of SikaQuick Set-45 is $44.19 at [Chase Phipps](https://chasephipps.com/sikaquick-set-45) (f, 2027-01-01); shipping is not stated on the page, so confirm at checkout (est). Other listed 50 lb prices, checked as snippets only (s, 2027-01-01): [Indcon Supply](https://www.indconsupply.com/sika-sikaquick-set-45-50lb-bag) $75.19, [EMI Supply](https://www.emisupply.com/sika-807965-sikaquick-set-45-very-rapid-setting-chemical-action-mortar-50lb-bag) $90.40, [Best Materials](https://www.bestmaterials.com/detail.aspx?ID=19262) $69.99 but full 60-bag pallet only. Add 8.81% sales tax ($48.08 on $44.19) where tax is not already included. Prices tracked on [[Master sheet]]. Tracked totals: [[Prices and shipping]].
 
+![[Prices.base#Cement and GFRC]]
+
+Totals include tax and shipping. Set **Status** to Buy or Bought as you go. Tick-off list: [[Cement and GFRC list]]. How totals work: [[Prices and shipping]].
+
 ## Sources
 ✓ = page loaded and read (f, 2027-01-01); (s) = snippet only. (inf) = inference or unsourced general practice, **not tested here**.
 

@@ -41,6 +41,10 @@ Small figurines, jewelry-scale casts, awards, buttons, prototypes and test molds
 ## Buying
 [RotoMetals](https://www.rotometals.com/pewter-alloys/) listed Alloy R92 pewter casting ingot, 1 lb, at $37.99 (s, 2027-01-02; shipping calculated at checkout, so landed total unknown). [Atlas Metal Sales](https://www.atlasmetal.com/pewter.php) lists pewter with no published online price (f, 2027-01-01). Tracked prices are on [[Master sheet]] and [[Prices and shipping]].
 
+![[Prices.base#High temperature casting]]
+
+Totals include tax and shipping. Set **Status** to Buy or Bought as you go. How totals work: [[Prices and shipping]].
+
 ## Sources
 - (f) [Atlas Metal Sales pewter](https://www.atlasmetal.com/pewter.php) and [[Metalworking]] — read 2027-01-01; supports composition and lead warnings.
 - (s) [RotoMetals pewter alloys](https://www.rotometals.com/pewter-alloys/) and [RotoMetals R92 ingot](https://www.rotometals.com/alloy-r92-pewter-casting-ingot-92-tin-8-antimony-466f-566f/) — read 2027-01-02; supports alloy tables, melting ranges and the dated price.

@@ -21,6 +21,11 @@ Cheap, strong and smelly. Used for fiberglass sculpture since the 1950s.
 
 Dissolves polystyrene foam. Epoxy is the safer, costlier choice. See [[Polymers and resins]] and [[Reinforcement]].
 
+## Buying
+![[Prices.base#Plastics and 3D printing]]
+
+Totals include tax and shipping. Set **Status** to Buy or Bought as you go. Tick-off list: [[Plastics and 3D printing list]]. How totals work: [[Prices and shipping]].
+
 ## Sources
 ✓ = the quoted text was found on the page. Unchecked = a lead not yet reread. Amounts and safety notes are general practice, **not tested here**.
 

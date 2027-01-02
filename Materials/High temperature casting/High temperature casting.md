@@ -39,6 +39,13 @@ Casting means melting a material and pouring or pressing it into a mold. This ca
 - **Molds must survive the heat.** Plain plaster breaks down at metal temperatures. Use ceramic shell, silica-bonded investment or foundry sand ([[Molds and releases]], [[Sand and aggregates]], [[Casting and carving waxes]]).
 - **Where to learn.** [Mines Hot Shop](https://metallurgy.mines.edu/hot-shop/) and [Rocky Mountain Smiths](https://rockymountainsmiths.org/) start local training; see [[Metalworking]] and [[Power tools and studio equipment]].
 
+## Buying
+Dated SKU prices checked on the casting pages: [Silicon bronze ingot (Everdur C873), 20 lb](https://shop.clay-planet.com/silicon-bronze-ingots--everdur-c873.aspx) at Clay Planet, $190.00 + $45.00 est shipping (2027-01-02, f); [SuspendaSlurry FS shell slurry, 60 lb](https://shop.ransom-randolph.com/suspendaslurry-fs-60-insulated) at Ransom & Randolph, $243.27 + $70.00 est shipping (2026-12-31, f); [Bronze powder, 1 lb](https://www.metalpowdersusa.com/) at Metal Powders USA, $23.00 + $14.00 shipping (2026-12-29, f); [Alloy R92 pewter casting ingot, 1 lb](https://www.rotometals.com/alloy-r92-pewter-casting-ingot-92-tin-8-antimony-466f-566f/) at RotoMetals, $37.99 with shipping at checkout (2027-01-02, s). Call [Atlas Metal Sales](https://atlasmetal.com/silicon-bronze-everdur.php) for ingot quotes and [Bronze Services of Loveland](https://www.bronzeservicesofloveland.com/foundry-process.html) for foundry bids; neither publishes an online price (f, 2027-01-01 to 2027-01-02). Tracked prices live on [[Master sheet]] and [[Prices and shipping]].
+
+![[Prices.base#High temperature casting]]
+
+Totals include tax and shipping. Set **Status** to Buy or Bought as you go. How totals work: [[Prices and shipping]].
+
 ## Sources
 - (f) [Wikipedia: Bronze](https://en.wikipedia.org/wiki/Bronze), [Copper](https://en.wikipedia.org/wiki/Copper), [Brass](https://en.wikipedia.org/wiki/Brass), [Aluminium](https://en.wikipedia.org/wiki/Aluminium), [Bismuth](https://en.wikipedia.org/wiki/Bismuth), [Zinc](https://en.wikipedia.org/wiki/Zinc) — read 2027-01-01 to 2027-01-02; supports melt points.
 - (f) [Loveland foundry process](https://www.bronzeservicesofloveland.com/foundry-process.html), [Mines Hot Shop](https://metallurgy.mines.edu/hot-shop/), [Aluminum Association safety](https://aluminum.org/resources/electrical-faqs-and-handbooks/safety) — read 2027-01-01 to 2027-01-02; supports gates and safety.

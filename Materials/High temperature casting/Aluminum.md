@@ -24,6 +24,7 @@ Silicon improves fluidity and reduces shrinkage in casting alloys, while copper 
 Light large sculptures, relief panels, prototypes, patterns and lightweight armatures or masks. [Colorado School of Mines Hot Shop](https://metallurgy.mines.edu/hot-shop/) casts aluminum, tin and copper alloys in sand, investment and lost-foam molds (f, 2027-01-01). For structural frames choose welded steel ([[Metalworking#Welding]]); for fine art bronze choose [[Bronze]].
 
 ## Molds and casting routes
+
 | Route | Fit | Watch |
 |---|---|---|
 | **Bonded sand** (cope, drag, gates, risers, cores) | General sculpture and reliefs | Characteristic sand skin; [[Sand and aggregates]], [[Metalworking#Casting]] |
@@ -44,6 +45,10 @@ Follow the foundry's alloy data sheet for melting, degassing and pouring tempera
 
 ## Buying
 [Atlas Metal Sales](https://www.atlasmetal.com/silicon-bronze.php) lists 356 casting ingot and quotes orders (f, 2027-01-01); [C&M Iron and Metal](https://www.candmironandmetal.com/metal-sales) and [Metal Supermarkets, Englewood](https://www.metalsupermarkets.com/location/denver-englewood) cut aluminum sheet, rod and bar to a list (f, 2027-01-01). No verifiable dated retail 356 ingot price was found; call for a quote. Tracked prices live on [[Master sheet]].
+
+![[Prices.base#High temperature casting]]
+
+Totals include tax and shipping. Set **Status** to Buy or Bought as you go. How totals work: [[Prices and shipping]].
 
 ## Sources
 - (f) [Wikipedia: Aluminium](https://en.wikipedia.org/wiki/Aluminium) — read 2027-01-01 and 2027-01-02; supports melting point, oxide film and alloying elements.

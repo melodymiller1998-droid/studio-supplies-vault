@@ -43,6 +43,6 @@ Mileage is approximate. Go for one $20 item only if you're passing by.
 4. Try free sources first: [[Suppliers around Denver]].
 
 ## Prices by material
-[[Gypsum]] · [[Cement and GFRC]] · [[Other binders]] · [[Polymers and resins]] · [[Molds and releases]] · [[Silicone]] · [[Clay and wax]] · [[Stone]] · [[Wood]] · [[Foam]] · [[Reinforcement]] · [[Steel and armatures]] · [[Pigments]] · [[Finishes]]
+[[Gypsum]] · [[Cement and GFRC]] · [[Other binders]] · [[High temperature casting]] · [[Bronze]] · [[Polymers and resins]] · [[Molds and releases]] · [[Silicone]] · [[Clay and wax]] · [[Stone]] · [[Wood]] · [[Foam]] · [[Reinforcement]] · [[Steel and armatures]] · [[Pigments]] · [[Finishes]]
 
 ## Notes

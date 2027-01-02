@@ -1,0 +1,42 @@
+filters:
+  and:
+    - type == "supplier"
+    - file.hasTag("colorado-material")
+properties:
+  file.name:
+    displayName: Producer or site
+  note.producer_categories:
+    displayName: Category
+  note.materials:
+    displayName: Materials
+  note.where:
+    displayName: Where
+  note.location_status:
+    displayName: Status
+  note.coordinates:
+    displayName: Coordinates
+  note.website:
+    displayName: Website
+  note.checked:
+    displayName: Checked
+views:
+  - type: map
+    name: Colorado producers
+    coordinates: note.coordinates
+    markerIcon: note.icon
+    markerColor: note.color
+    defaultZoom: 7
+    order:
+      - file.name
+      - producer_categories
+      - materials
+      - where
+  - type: table
+    name: Producer list
+    order:
+      - file.name
+      - producer_categories
+      - materials
+      - location_status
+      - where
+      - checked

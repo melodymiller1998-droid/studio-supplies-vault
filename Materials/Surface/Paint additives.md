@@ -25,6 +25,11 @@ Start with the paint maker's own additive and its stated limit. Too much of any 
 
 **Never** leave oily rags heaped: dry them flat outside or keep under water in a metal can. Compare [[Acrylic solids]].
 
+## Buying
+![[Prices.base#Paint]]
+
+Totals include tax and shipping. Set **Status** to Buy or Bought as you go. Tick-off list: [[Paint list]]. How totals work: [[Prices and shipping]].
+
 ## Sources
 ✓ = the quoted text was found on the page. Unchecked = a lead not yet reread. Amounts and safety notes are general practice, **not tested here**.
 

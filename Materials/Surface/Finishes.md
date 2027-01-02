@@ -45,7 +45,7 @@ These react with real metal: bronze, brass, copper, or metal powder exposed at t
 
 Degrease, apply thin, rinse, dry, then wax. Never mix patina chemicals together.
 
-**Why copper alloys change:** they go brown then green as verdigris, a mix of copper chlorides, sulfides, sulfates and carbonates depending on the air; clean air gives a basic copper carbonate ([Wikipedia: Patina](https://en.wikipedia.org/wiki/Patina), [Wikipedia: Copper](https://en.wikipedia.org/wiki/Copper), f, 2027-01-01). Wax slows the change; persistent powdery green on bronze is chloride-driven bronze disease ([[Bronze]]) and needs a conservator.
+**Why copper alloys change:** they go brown then green as verdigris, a mix of copper chlorides, sulfides, sulfates and carbonates depending on the air; clean air gives a basic copper carbonate ([Wikipedia: Patina](https://en.wikipedia.org/wiki/Patina), [Wikipedia: Copper](https://en.wikipedia.org/wiki/Copper), f, 2027-01-01). Wax slows the change; persistent powdery green on bronze is chloride-driven bronze disease ([[Bronze]]) and needs a conservator. Metal patinas on cast work start in [[Bronze#Patina and care]] and [[High temperature casting]].
 
 ## Cold-cast bronze
 Metal powder in the face coat, buffed until it shines. Smooth-On's [Forton recipe](https://www.smooth-on.com/tb/files/FORTON_MG_CASTING_SYSTEM_TB.pdf) uses 150 parts fine bronze powder per 100 plaster, plus polymer. I found no tested recipe for plain Denscal.

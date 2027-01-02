@@ -20,6 +20,11 @@ Cheap bulk mixes for big, rough or lightweight work. By volume unless noted.
 
 **Carve** hypertufa within a day or two, while soft. **Test** any of these through a freeze before a Denver winter piece.
 
+## Buying
+![[Prices.base#Cement and GFRC]]
+
+Totals include tax and shipping. Set **Status** to Buy or Bought as you go. Tick-off list: [[Cement and GFRC list]]. How totals work: [[Prices and shipping]].
+
 ## Sources
 ✓ = the quoted text was found on the page. Unchecked = a lead not yet reread. Amounts and safety notes are general practice, **not tested here**.
 

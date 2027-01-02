@@ -29,6 +29,6 @@ tags:
 
 **Liver of sulfur plus acid makes poisonous gas.** Keep them apart.
 
-**Next:** [[Finishes]] · [[Safety]]
+**Next:** [[Finishes]] · [[Bronze#Patina and care]] · [[Cold-cast bronze]] · [[High temperature casting]] · [[Safety]]
 
 ## Notes

@@ -39,6 +39,10 @@ Cold-cast bronze is a composite of -325 mesh bronze powder and a casting resin, 
 ## Buying
 [[Pigments]] lists powdered metal sources; [Metal Powders USA](https://www.metalpowdersusa.com/) listed bronze powder, 1 lb, at $23.00 plus $14 shipping, $39.03 landed with 8.81% tax (f, 2026-12-29). Resins and silicone are priced in [[Polymers and resins]], [[Silicone]] and [[Master sheet]]. Keep SKU prices in the catalog rather than freezing them here.
 
+![[Prices.base#High temperature casting]]
+
+Totals include tax and shipping. Set **Status** to Buy or Bought as you go. How totals work: [[Prices and shipping]].
+
 ## Sources
 - (f) [Metal Powders USA](https://www.metalpowdersusa.com/) — read 2027-01-01 and 2026-12-29; supports powder mesh and the dated price.
 - (inf) Equal-weight powder-to-resin starting ratio, 0000 steel wool buffing and failure modes are shop practice, not tested here: make a small test coat first.

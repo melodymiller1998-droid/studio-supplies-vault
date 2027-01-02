@@ -16,6 +16,8 @@ tags: [safety]
 > - Put water on a wax fire.
 > - Mix liver of sulfur with acid, or ammonia with bleach.
 > - Spray urethane or polyurea at home.
+> - Melt, torch or weld unknown scrap, galvanized steel, painted or zinc-coated metal. Zinc oxide fume causes metal fume fever; unknown alloys may carry lead, cadmium or beryllium.
+> - Pour molten metal or salt into a damp mold, or use water on a molten-metal fire.
 
 | Hazard | Where | Protection |
 |---|---|---|
@@ -70,6 +72,9 @@ Get hands-on instruction before welding anything you care about; process choice 
 - **Fire:** clear combustible material at least 35 ft away or guard it, sweep combustible floor material for 35 ft, keep an extinguisher ready and a fire watch for at least 30 min after hot work if a fire could develop ([OSHA 1910.252](https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.252), f). Put up welding screens so others are not exposed to arc flash ([Miller safety tips](https://www.millerwelds.com/en-us/resources/knowledge-hub/welding-safety/12-tips-for-improving-welding-safety), f).
 - **Ventilation and fumes:** keep the extractor or hood close to the plume and draw fumes away from your face, never across your breathing zone; outdoor work is not automatically adequate ([OSHA welding fact sheet](https://www.osha.gov/sites/default/files/publications/OSHA_FS-3647_Welding.pdf), f). Fume order, most to least: FCAW, SMAW, GMAW, GTAW (same source, f). Stainless fume contains hexavalent chromium, a carcinogen, and welding fume includes metal oxides such as manganese ([OSHA hexavalent chromium](https://www.osha.gov/hexavalent-chromium), [NIOSH](https://www.cdc.gov/niosh/topics/welding/), f). A P100 stops particles, **not** gases or ozone: use local exhaust first, then the right cartridge or supplied air ([Miller garage safety](https://www.millerwelds.com/en-us/resources/knowledge-hub/welding-safety/the-garage-guys-guide-to-welding-welding-safely-in-the-home-shop), f; inf).
 - **Shop setup:** do not weld in damp or wet conditions; make a clean bare-metal work-clamp connection. Chain gas cylinders upright to a fixed support or cart, cap when moving or storing, and check hoses with soapy water ([Miller garage safety](https://www.millerwelds.com/en-us/resources/knowledge-hub/welding-safety/the-garage-guys-guide-to-welding-welding-safely-in-the-home-shop), f).
+
+## Molten-material casting
+**Foundry, hot shop or class — not a home studio pour.** Moisture under molten metal or salt flashes to steam and explodes. Dry every mold, shell, crucible, tool and ingot; never pour over damp concrete and never put water on a metal fire; keep a dry-sand bed and a dry-metal fire plan. Wear a face shield over splash goggles, aluminized or heavy leather apron and gloves, spats and natural-fiber clothing, with a trained partner and local exhaust at the plume. A P100 stops silica and metal dust, **not** metal vapor or gases. Gates per material and shared rules are in [[High temperature casting]]; specific fume and process gates are in [[Bronze#Safety]], [[Lost-wax casting#Safety]], [[Aluminum#Safety]], [[Brass#Safety]], [[Zinc#Safety]], [[Pewter and tin alloys#Safety]], [[Bismuth#Safety]], [[Salt#Safety]] and [[Basalt#Safety]]. Lower-heat ways to get a metal look are [[Cold-cast bronze]] and [[Sautering]].
 
 ## Buying
 Buy PPE new; used masks, cartridges and seals are not a bargain `(inf)`. Start with a NIOSH-certified P100/OV half mask, sealed goggles, nitrile gloves and hearing protection.

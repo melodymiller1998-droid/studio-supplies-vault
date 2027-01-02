@@ -24,7 +24,7 @@ The payoff is low porosity, low permeability and resistance to acids that attack
 ![[sulfur-temperature-windows.svg|800]]
 
 ## Where it is used
-Mainly acid-exposure industrial floors, chemical-resistant pipes and tanks, and recyclable railway sleepers; Belgium has mass-produced sulfur-concrete sleepers and acid-resistant drain pipes (Wikipedia, f, 2027-01-01). It has also been researched as a waterless lunar or Martian building material ([ASCE: waterless concrete](https://ascelibrary.org/doi/10.1061/40988%28323%2946), s, 2027-01-01). For a studio, it is an outdoor experimental material and a way to make a heat-remeltable sand cast, not a general binder.
+Mainly acid-exposure industrial floors, chemical-resistant pipes and tanks, and recyclable railway sleepers; Belgium has mass-produced sulfur-concrete sleepers and acid-resistant drain pipes (Wikipedia, f, 2027-01-01). It has also been researched as a waterless lunar or Martian building material ([ASCE: waterless concrete](https://ascelibrary.org/doi/10.1061/40988%28323%2946), s, 2027-01-01). For a studio, it is an outdoor experimental material and a way to make a heat-remeltable sand cast, not a general binder. Compare the molten-material gates in [[High temperature casting]] and, for a different salt process, [[Salt]].
 
 ## How to use it
 - **Dry the aggregate completely.** Any moisture turns to steam in a 130-140 °C mix and ruins the cast (PMC review, s, 2027-01-01).
@@ -40,6 +40,10 @@ Mainly acid-exposure industrial floors, chemical-resistant pipes and tanks, and 
 
 ## Buying
 99% elemental sulfur pastilles, 50 lb, are $56.00 at [Custom Hydro Nutrients](https://customhydronutrients.com/products/pastille-99-elem-sulfur-50-lb) (f, 2027-01-01; sold out when read). [Tractor Supply](https://www.tractorsupply.com/tsc/product/howard-johnsons-enterprises-0-0-0-elemental-sulfur-40-50-lb-100207733-1331827) lists a 50 lb elemental sulfur bag at $49.99 (s, 2027-01-01). Shipping is not published on those pages, so add it at checkout (est); with 8.81% tax the Custom Hydro bag is $60.93 before shipping. Buy dry silica sand or aggregate from [[Sand and aggregates]]. Prices tracked on [[Master sheet]].
+
+![[Prices.base#Cement and GFRC]]
+
+Totals include tax and shipping. Set **Status** to Buy or Bought as you go. Tick-off list: [[Cement and GFRC list]]. How totals work: [[Prices and shipping]].
 
 ## Sources
 ✓ = page loaded and read (f, 2027-01-01); (s) = snippet or abstract only. Mixing amounts from the literature are **not tested here**.

@@ -40,6 +40,10 @@ Small decorative casts, crystals, low-melt test pieces and non-structural protot
 ## Buying
 Buy labeled lead-free bismuth ingot or a named bismuth-tin alloy from a metal supplier; [Atlas Metal Sales](https://www.atlasmetal.com/silicon-bronze.php) and [Metal Supermarkets, Englewood](https://www.metalsupermarkets.com/location/denver-englewood) are the local stocklists checked for other metals (f, 2027-01-01), but I did not verify a bismuth SKU or a dated retail price. Check current quotes and [[Master sheet]] before ordering.
 
+![[Prices.base#High temperature casting]]
+
+Totals include tax and shipping. Set **Status** to Buy or Bought as you go. How totals work: [[Prices and shipping]].
+
 ## Sources
 - (s) [Wikipedia: Bismuth](https://en.wikipedia.org/wiki/Bismuth), [RSC: Bismuth](https://periodic-table.rsc.org/element/83/bismuth), [Britannica: Bismuth](https://britannica.com/science/bismuth) — read 2027-01-02; supports melting point, brittleness and expansion on solidification.
 - (f) [[Metalworking]], [[High temperature casting]] — read 2027-01-01 to 2027-01-02; supports shared molten-metal and fume controls.

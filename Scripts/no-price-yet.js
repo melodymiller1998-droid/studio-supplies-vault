@@ -1451,5 +1451,95 @@ return [
   "item": "Metal Supermarkets cut steel stock",
   "how": "",
   "flag": ""
+ },
+ {
+  "category": "High temperature casting",
+  "item": "Pewter (Atlas Metal Sales)",
+  "how": "",
+  "flag": ""
+ },
+ {
+  "category": "High temperature casting",
+  "item": "Alloy R95 pewter",
+  "how": "",
+  "flag": ""
+ },
+ {
+  "category": "High temperature casting",
+  "item": "Alloy R97 pewter",
+  "how": "",
+  "flag": ""
+ },
+ {
+  "category": "High temperature casting",
+  "item": "Alloy R98 pewter",
+  "how": "",
+  "flag": ""
+ },
+ {
+  "category": "High temperature casting",
+  "item": "Zamak 2 (zinc-based pewter), 93% zinc",
+  "how": "",
+  "flag": ""
+ },
+ {
+  "category": "High temperature casting",
+  "item": "Aluminum sheet, rod and bar cut to list (C&M Iron and Metal)",
+  "how": "",
+  "flag": ""
+ },
+ {
+  "category": "High temperature casting",
+  "item": "Aluminum sheet, rod and bar cut to list (Metal Supermarkets, Englewood)",
+  "how": "",
+  "flag": ""
+ },
+ {
+  "category": "High temperature casting",
+  "item": "Brass cut to size (Metal Supermarkets, Englewood)",
+  "how": "",
+  "flag": ""
+ },
+ {
+  "category": "High temperature casting",
+  "item": "Brass and bronze ingot (Atlas Metal Sales)",
+  "how": "",
+  "flag": ""
+ },
+ {
+  "category": "High temperature casting",
+  "item": "Copper stock cut to list (C&M Iron and Metal)",
+  "how": "",
+  "flag": ""
+ },
+ {
+  "category": "High temperature casting",
+  "item": "Copper stock cut to list (Metal Supermarkets, Englewood)",
+  "how": "",
+  "flag": ""
+ },
+ {
+  "category": "High temperature casting",
+  "item": "Copper sheet (Atlas Metal Sales)",
+  "how": "",
+  "flag": ""
+ },
+ {
+  "category": "High temperature casting",
+  "item": "Zinc stock (Atlas Metal Sales)",
+  "how": "",
+  "flag": ""
+ },
+ {
+  "category": "High temperature casting",
+  "item": "Art Castings of Colorado foundry casting",
+  "how": "",
+  "flag": ""
+ },
+ {
+  "category": "High temperature casting",
+  "item": "Madd Castings foundry casting",
+  "how": "",
+  "flag": ""
  }
 ];

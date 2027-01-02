@@ -40,6 +40,10 @@ CSA is alkaline like Portland cement: wet mix burns skin slowly and painlessly a
 ## Buying
 [Trinic](https://trinic.us/products/csa-additive) lists CSA Cement, 50 lb bag, at $35.00 (f, 2027-01-01). [GlobMarble](https://globmarble.com/csa-cement-fast-additive.html) lists 50 lb at $38.80, shipping UPS/FedEx from Brooklyn, NY, with 56 bags per pallet (f, 2027-01-01; snippet gives $34.00/bag at 56+, s). Neither page publishes a shipping charge, so add it at checkout (est). With 8.81% tax: Trinic $38.08 and GlobMarble $42.22 before shipping. Prices tracked on [[Master sheet]]. Tracked totals: [[Prices and shipping]].
 
+![[Prices.base#Cement and GFRC]]
+
+Totals include tax and shipping. Set **Status** to Buy or Bought as you go. Tick-off list: [[Cement and GFRC list]]. How totals work: [[Prices and shipping]].
+
 ## Sources
 ✓ = page loaded and read (f, 2027-01-01); (s) = snippet or abstract only; (inf) = inference or general practice, **not tested here**.
 

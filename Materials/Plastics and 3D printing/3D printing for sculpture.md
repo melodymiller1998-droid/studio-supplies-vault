@@ -34,6 +34,11 @@ Uncured resin can cause lasting allergy. Nitrile gloves, goggles, ventilation. C
 ## Molding from prints
 Seal layer lines with primer, then test a dab under [[Silicone]]: some printed resins stop platinum silicone curing. Post-cure fully, seal, or use tin-cure.
 
+## Buying
+![[Prices.base#Plastics and 3D printing]]
+
+Totals include tax and shipping. Set **Status** to Buy or Bought as you go. Tick-off list: [[Plastics and 3D printing list]]. How totals work: [[Prices and shipping]].
+
 ## Sources
 ✓ = the quoted text was found on the page. Unchecked = a lead not yet reread. Amounts and safety notes are general practice, **not tested here**.
 

@@ -115,6 +115,6 @@ Source: [glass coloring](https://en.wikipedia.org/wiki/Glass_coloring_and_color_
 
 ![[Prices.base#Glass]]
 
-**More:** [[Bronze]] · [[Molds and releases]] · [[Grinders and abrasives]] · [[Safety]]
+**More:** [[High temperature casting]] · [[Bronze]] · [[Molds and releases]] · [[Grinders and abrasives]] · [[Safety]]
 
 ## Notes

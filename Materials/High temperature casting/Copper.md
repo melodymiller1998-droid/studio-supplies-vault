@@ -39,6 +39,10 @@ Sheet and raised forms, chasing and repoussé, roofing, chemical and electrical 
 ## Buying
 [C&M Iron and Metal](https://www.candmironandmetal.com/metal-sales) and [Metal Supermarkets, Englewood](https://www.metalsupermarkets.com/location/denver-englewood) cut copper stock to a list (f, 2027-01-01); [Atlas Metal Sales](https://www.atlasmetal.com/silicon-bronze.php) lists copper sheet and quotes each order (f, 2027-01-01). I found no verifiable dated retail copper ingot price, so call for a bid rather than guessing. Tracked prices are on [[Master sheet]].
 
+![[Prices.base#High temperature casting]]
+
+Totals include tax and shipping. Set **Status** to Buy or Bought as you go. How totals work: [[Prices and shipping]].
+
 ## Sources
 - (f) [Wikipedia: Copper](https://en.wikipedia.org/wiki/Copper) — read 2027-01-01; supports identity, melting and boiling points, patina and history.
 - (f) [[Metalworking]], [[Bronze]], [C&M Iron and Metal](https://www.candmironandmetal.com/metal-sales), [Metal Supermarkets](https://www.metalsupermarkets.com/location/denver-englewood), [Atlas Metal Sales](https://www.atlasmetal.com/silicon-bronze.php) — read 2027-01-01 to 2027-01-02; supports work hardening, corrosion and sourcing.

@@ -53,7 +53,7 @@ Current **Materials** categories are:
 
 Use **Chemistry** for mechanisms and chemistry reference, **Knowledge** for cross-material techniques and guides, **Tools and safety** for workshop safety and mixing guidance, **Recipes** for an actual measured mixture and procedure, **Projects** for one user's artwork, **Inventory** for owned items, and **Shopping/Catalog** for one SKU. Do not use Additions or Drafts as a finished-page destination.
 
-A planned **Materials/High temperature casting/** category will hold Bronze, moved from **Materials/Bronze/**, plus Iron, Brass, Copper, Aluminum, Salt, Bismuth, Basalt and similar hot-cast media. Its hub will be **High temperature casting.md** in that folder. Until those notes exist, use plain text, not wikilinks.
+**Materials/High temperature casting/** holds the **High temperature casting** hub ([[High temperature casting]]) and its children: Bronze, moved from Materials/Bronze, plus Lost-wax casting, Cold-cast bronze, Iron, Brass, Copper, Aluminum, Salt, Bismuth, Basalt, Pewter and tin alloys and Zinc. Link to the hub and the individual pages with wikilinks, and add them to their category hub and [[Materials A to Z]].
 
 ### Frontmatter schemas
 Copy a close sibling's field order and scalar/list shape. Omit unknown optional fields. Quote wikilinks in YAML.
