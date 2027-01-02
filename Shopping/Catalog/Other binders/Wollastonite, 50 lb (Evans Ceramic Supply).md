@@ -14,6 +14,7 @@ supplier: "[[Evans Ceramic Supply]]"
 link: "https://evansceramics.com/product/wollastonite-vancil-w30-50-pounds/"
 proof: Search only
 status: Maybe
+robot_checked: 2027-01-01
 ---
 For [[Other binders]]. [Open the listing](https://evansceramics.com/product/wollastonite-vancil-w30-50-pounds/).
 

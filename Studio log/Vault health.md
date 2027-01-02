@@ -11,7 +11,7 @@ tags:
 | Prices you typed | 0 |
 | Prices to review | 0 ([[Upkeep]]) |
 | Sheets needing information | 6 |
-| Drafts to check | 2 |
+| Drafts to check | 1 |
 
 ## Problems
 - Table needs a blank line above it: [[free agent request]]

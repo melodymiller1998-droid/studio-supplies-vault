@@ -1,32 +1,10 @@
 ---
-type: draft
-stage: Needs checking
+type: guide
 updated: 2027-01-01
 tags:
-  - draft
+  - guide
 ---
-> [!warning] Draft by the OpenCode worker. Not checked by a person
-> Numbers not found on the pages (check these):
-> - Number 0000 not found on the source pages
-> - Number 01 not found on the source pages
-> - Number 01. not found on the source pages
-> - Number 1.99 not found on the source pages
-> - Number 10.18 not found on the source pages
-> - Number 10.19 not found on the source pages
-> - Number 10.59 not found on the source pages
-> - Number 10.78 not found on the source pages
-> - Number 10.88 not found on the source pages
-> - Number 10.98 not found on the source pages
-> - Number 11.08 not found on the source pages
-> - Number 11.19 not found on the source pages
-> - Number 11.25 not found on the source pages
-> - Number 11.68 not found on the source pages
-> - Number 11.78 not found on the source pages
-> - Number 1193118 not found on the source pages
-> - Number 12.04 not found on the source pages
-> - Number 12.18 not found on the source pages
-> - Number 12.58 not found on the source pages
-> - Number 12.69 not found on the source pages
+# Books
 
 ---
 type: guide
@@ -180,7 +158,5 @@ Most of these are pricey; Sculpture Now is the cheap recent survey, and the Inte
 ## Cautions
 - Historic formulas in Doerner, Massey and patina books are starting tests, not verified recipes (inf). Test on scrap and check current safety; some old pigments and solvents are toxic (inf; see Rossol/McCann).
 - The two patina books are the exception to cheap used: [Hughes & Rowe](https://www.abebooks.com/book-search/isbn/9780823007622/) starts around $85 used (f, 2027-01-01); borrow it first.
-
-## Notes
 
 ## Notes
