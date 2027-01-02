@@ -2,14 +2,19 @@ filters:
   and:
     - type == "product"
 formulas:
-  total: (price * 1.0881 + shipping).round(2)
-  each: if(qty, ((price * 1.0881 + shipping) / qty).round(2), "")
+  shipping_unknown: 'delivery == "Shipping not known" || (!warning.isEmpty() && warning.contains("Shipping isn''t in the total"))'
+  shipping_known: '!formula.shipping_unknown && !price.isEmpty() && !shipping.isEmpty() && (delivery == "Pick up" || delivery == "Ships free" || (!delivery.isEmpty() && delivery.startsWith("Shipped")))'
+  total: 'if(formula.shipping_known, (price * 1.0881 + shipping).round(2), if(!price.isEmpty() && !shipping.isEmpty(), "shipping unknown", ""))'
+  each: 'if(formula.shipping_known && qty, ((price * 1.0881 + shipping) / qty).round(2), "")'
   per: if(unit, "per " + unit, "")
   age: if(checked, if((today() - date(checked)).days > 60, "Recheck", "OK"), "Confirm first")
+  needs_confirm: 'proof != "Store page" || formula.age != "OK"'
   product: link(file, item)
 properties:
   formula.product:
     displayName: Item
+  formula.shipping_known:
+    displayName: Shipping known
   formula.total:
     displayName: Total $
   formula.each:
@@ -46,6 +51,7 @@ views:
       - price
       - shipping
       - delivery
+      - formula.shipping_known
       - supplier
       - proof
       - formula.age
@@ -70,6 +76,7 @@ views:
       - price
       - shipping
       - delivery
+      - formula.shipping_known
       - supplier
       - proof
       - formula.age
@@ -94,6 +101,7 @@ views:
       - price
       - shipping
       - delivery
+      - formula.shipping_known
       - supplier
       - proof
       - formula.age
@@ -118,6 +126,7 @@ views:
       - price
       - shipping
       - delivery
+      - formula.shipping_known
       - supplier
       - proof
       - formula.age
@@ -130,7 +139,7 @@ views:
     name: Confirm the price
     filters:
       and:
-        - proof != "Store page"
+        - formula.needs_confirm
     groupBy:
       property: category
       direction: ASC
@@ -142,6 +151,7 @@ views:
       - price
       - shipping
       - delivery
+      - formula.shipping_known
       - supplier
       - proof
       - formula.age
@@ -163,6 +173,7 @@ views:
       - price
       - shipping
       - delivery
+      - formula.shipping_known
       - supplier
       - proof
       - formula.age
@@ -187,6 +198,7 @@ views:
       - price
       - shipping
       - delivery
+      - formula.shipping_known
       - supplier
       - proof
       - formula.age
@@ -211,6 +223,7 @@ views:
       - price
       - shipping
       - delivery
+      - formula.shipping_known
       - supplier
       - proof
       - formula.age
@@ -235,6 +248,7 @@ views:
       - price
       - shipping
       - delivery
+      - formula.shipping_known
       - supplier
       - proof
       - formula.age
@@ -259,6 +273,7 @@ views:
       - price
       - shipping
       - delivery
+      - formula.shipping_known
       - supplier
       - proof
       - formula.age
@@ -283,6 +298,7 @@ views:
       - price
       - shipping
       - delivery
+      - formula.shipping_known
       - supplier
       - proof
       - formula.age
@@ -307,6 +323,7 @@ views:
       - price
       - shipping
       - delivery
+      - formula.shipping_known
       - supplier
       - proof
       - formula.age
@@ -331,6 +348,7 @@ views:
       - price
       - shipping
       - delivery
+      - formula.shipping_known
       - supplier
       - proof
       - formula.age
@@ -355,6 +373,7 @@ views:
       - price
       - shipping
       - delivery
+      - formula.shipping_known
       - supplier
       - proof
       - formula.age
@@ -379,6 +398,7 @@ views:
       - price
       - shipping
       - delivery
+      - formula.shipping_known
       - supplier
       - proof
       - formula.age
@@ -403,6 +423,7 @@ views:
       - price
       - shipping
       - delivery
+      - formula.shipping_known
       - supplier
       - proof
       - formula.age
@@ -427,6 +448,7 @@ views:
       - price
       - shipping
       - delivery
+      - formula.shipping_known
       - supplier
       - proof
       - formula.age
@@ -451,6 +473,7 @@ views:
       - price
       - shipping
       - delivery
+      - formula.shipping_known
       - supplier
       - proof
       - formula.age
@@ -475,6 +498,7 @@ views:
       - price
       - shipping
       - delivery
+      - formula.shipping_known
       - supplier
       - proof
       - formula.age
@@ -499,6 +523,7 @@ views:
       - price
       - shipping
       - delivery
+      - formula.shipping_known
       - supplier
       - proof
       - formula.age
@@ -523,6 +548,7 @@ views:
       - price
       - shipping
       - delivery
+      - formula.shipping_known
       - supplier
       - proof
       - formula.age
@@ -547,6 +573,7 @@ views:
       - price
       - shipping
       - delivery
+      - formula.shipping_known
       - supplier
       - proof
       - formula.age
@@ -571,6 +598,7 @@ views:
       - price
       - shipping
       - delivery
+      - formula.shipping_known
       - supplier
       - proof
       - formula.age
@@ -595,6 +623,7 @@ views:
       - price
       - shipping
       - delivery
+      - formula.shipping_known
       - supplier
       - proof
       - formula.age
@@ -619,6 +648,7 @@ views:
       - price
       - shipping
       - delivery
+      - formula.shipping_known
       - supplier
       - proof
       - formula.age
@@ -643,6 +673,7 @@ views:
       - price
       - shipping
       - delivery
+      - formula.shipping_known
       - supplier
       - proof
       - formula.age
@@ -667,6 +698,7 @@ views:
       - price
       - shipping
       - delivery
+      - formula.shipping_known
       - supplier
       - proof
       - formula.age
@@ -691,6 +723,7 @@ views:
       - price
       - shipping
       - delivery
+      - formula.shipping_known
       - supplier
       - proof
       - formula.age
@@ -715,6 +748,7 @@ views:
       - price
       - shipping
       - delivery
+      - formula.shipping_known
       - supplier
       - proof
       - formula.age
@@ -739,6 +773,7 @@ views:
       - price
       - shipping
       - delivery
+      - formula.shipping_known
       - supplier
       - proof
       - formula.age
@@ -763,6 +798,7 @@ views:
       - price
       - shipping
       - delivery
+      - formula.shipping_known
       - supplier
       - proof
       - formula.age
@@ -787,6 +823,7 @@ views:
       - price
       - shipping
       - delivery
+      - formula.shipping_known
       - supplier
       - proof
       - formula.age
@@ -811,6 +848,7 @@ views:
       - price
       - shipping
       - delivery
+      - formula.shipping_known
       - supplier
       - proof
       - formula.age
@@ -835,6 +873,7 @@ views:
       - price
       - shipping
       - delivery
+      - formula.shipping_known
       - supplier
       - proof
       - formula.age
@@ -859,6 +898,7 @@ views:
       - price
       - shipping
       - delivery
+      - formula.shipping_known
       - supplier
       - proof
       - formula.age
@@ -883,6 +923,7 @@ views:
       - price
       - shipping
       - delivery
+      - formula.shipping_known
       - supplier
       - proof
       - formula.age
@@ -907,6 +948,7 @@ views:
       - price
       - shipping
       - delivery
+      - formula.shipping_known
       - supplier
       - proof
       - formula.age
@@ -931,6 +973,7 @@ views:
       - price
       - shipping
       - delivery
+      - formula.shipping_known
       - supplier
       - proof
       - formula.age

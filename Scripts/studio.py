@@ -796,10 +796,11 @@ def cmd_project_link(a):
         label = str(req.get("label") or "").strip().replace("[", "(").replace("]", ")").replace("\n", " ") or tgt
         if any(("](%s)" % tgt) in l for l in lines):
             print(json.dumps({"ok": True, "project": rel, "kind": "url", "already": True, "line": None, "heading": "## Notes"})); return
-        if not any(l.strip() == "## Notes" for l in lines):
-            print(json.dumps({"ok": False, "error": "no '## Notes' section in this project note"})); return
-        newline = "- [%s](%s), added %s" % (label, tgt, TODAY)
         body = lines[:]
+        newline = "- [%s](%s), added %s" % (label, tgt, TODAY)
+        if not any(l.strip() == "## Notes" for l in body):
+            if body and body[-1].strip() != "": body.append("")
+            body += ["## Notes", ""]
         if body and body[-1] == "": body = body[:-1]
         if body and body[-1].strip() != "": body.append("")
         new_text = "\n".join(body + [newline]) + "\n"

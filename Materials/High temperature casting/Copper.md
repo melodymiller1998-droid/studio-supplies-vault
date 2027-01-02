@@ -23,7 +23,7 @@ Copper is a soft, malleable, ductile metal with very high thermal and electrical
 Copper melts at 1,084.62 °C (1,984.32 °F) and boils at 2,562 °C (4,643 °F) (Wikipedia: Copper, f). It conducts heat away from the pour fast, absorbs gases that can cause porosity, and shrinks as it freezes, so foundries control deoxidation and gating carefully. In the solid state, hammering or bending below the recrystallization temperature work-hardens it; heating and cooling soften it, and it does **not** harden by quenching in water ([Metalworking#Heat, work hardening and annealing], f, 2027-01-01). Outdoors, copper oxidizes to brown and then to a green verdigris of copper carbonates, chlorides, sulfides and sulfates depending on the air; wax slows the change ([[Finishes]], [[How patinas form]]).
 
 ## Where it is used
-Sheet and raised forms, chasing and repoussé, roofing, chemical and electrical hardware, and as the base metal for bronze, brass and cupronickel. In a sculpture studio, copper is often better as a sheet you raise or hammer than as a melt. Choose [[Bronze]] for fine lost-wax detail, [[Brass]] for a bright golden cast, and [[Cold-cast bronze]] if you want the look without a furnace. Copper in contact with steel in wet conditions drives galvanic corrosion ([Metalworking#Chemistry]).
+Sheet and raised forms, chasing and repoussé, roofing, chemical and electrical hardware, and as the base metal for bronze, brass and cupronickel. In a sculpture studio, copper is often better as a sheet you raise or hammer than as a melt. Choose [[Bronze]] for fine lost-wax detail, [[Brass]] for a bright golden cast, and [[Cold-cast bronze]] if you want the look without a furnace. Copper in contact with steel in wet conditions drives galvanic corrosion ([[Metalworking#Chemistry]]).
 
 ## How to use it
 - **Sheet route (home studio OK with listed controls):** saw or shear, anneal with heat and air cool, chase on pitch and re-anneal as it stiffens, then pickle off oxide and flux following the SDS; see [[Metalworking#Cold working]] and [[Metalworking#Flux, pickle and fumes]]. Join by [[Sautering|soft soldering]] or [[Metalworking#Fabrication and joining|brazing]] with silicon-bronze filler.
@@ -32,7 +32,7 @@ Sheet and raised forms, chasing and repoussé, roofing, chemical and electrical 
 
 ## Safety
 > [!danger] High-heat foundry work
-> - **Water and molten metal explode.** Dry every mold, tool and charge; never pour over damp concrete ([Safety]).
+> - **Water and molten metal explode.** Dry every mold, tool and charge; never pour over damp concrete ([[Safety]]).
 > - Molten copper gives severe burns and intense radiant heat: face shield, aluminized or leather gear, spats, hearing protection, trained partner and a dry-sand fire plan.
 > - Heating and brazing give metal oxide fume: local exhaust at the plume; a P100 stops particles, not gases ([[Respirator]]).
 > - Pickling acid and patina chemicals need goggles, gloves and ventilation; add acid to water, never water to acid ([[Safety]]).
@@ -43,7 +43,7 @@ Sheet and raised forms, chasing and repoussé, roofing, chemical and electrical 
 
 ![[Prices.base#High temperature casting]]
 
-Totals include tax and shipping. Set **Status** to Buy or Bought as you go. How totals work: [[Prices and shipping]].
+Totals include tax and shipping where known; unknown shipping is excluded and 8.81% tax is an estimate unless checkout-confirmed. Set **Status** to Buy or Bought as you go. How totals work: [[Prices and shipping]].
 
 ## Sources
 - (f) [Wikipedia: Copper](https://en.wikipedia.org/wiki/Copper) — read 2027-01-01; supports identity, melting and boiling points, patina and history.

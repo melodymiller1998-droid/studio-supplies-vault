@@ -22,7 +22,7 @@ Cement reacts with water to form a mineral glue (C-S-H) plus free lime. The lime
 
 - **Water:** 0.30-0.35 parts per part of cement for GFRC. Less water is stronger. Thin it with superplasticizer, not water.
 - **Curing isn't drying.** It needs moisture and warmth. Below about [62°F it slows to a crawl](https://www.concretedecor.net/departments/concrete-countertops/high-performance-mix-design-understanding-gfrc-mixes/).
-- **Metakaolin** replaces 10-25% of the cement. It uses up free lime, so the mix is denser and has less white bloom.
+- **Metakaolin** replaces 10-15% of the cement by weight to start (20% at most until tested; [[Kaolin and metakaolin]]). It uses up free lime, so the mix is denser and has less white bloom. Wider published replacement ranges are product-specific, not a default.
 - **Acrylic polymer** at 5-6% [[Acrylic solids|solids]] holds water in, and can replace a 7-day wet cure. Below that, keep the piece wrapped and damp for a week.
 
 ## Choose a cement
@@ -57,7 +57,7 @@ Cement reacts with water to form a mineral glue (C-S-H) plus free lime. The lime
 | Ingredient | Job | Usual amount |
 |---|---|---|
 | Sand, fine and dry | Bulk, less shrinkage | About equal to the cement, by weight |
-| Metakaolin | Denser, less bloom | 10-25% of the cement |
+| Metakaolin | Denser, less bloom | 10-15% to start, up to 20% with tests ([[Kaolin and metakaolin]]) |
 | Acrylic | Holds water in, toughens | 5-6% *solids* |
 | Superplasticizer | Flow without extra water | Follow the maker; often under 1% |
 | AR glass fiber | Bending strength | About 3% of the whole mix |
@@ -78,12 +78,21 @@ Buy cement and sand locally. Order fiber and additives together to share shippin
 
 ![[Prices.base#Cement and GFRC]]
 
-Totals include tax and shipping. Set **Status** to Buy or Bought as you go. Tick-off list: [[Cement and GFRC list]]. How totals work: [[Prices and shipping]].
+Totals include tax and shipping where known; unknown shipping is excluded and 8.81% tax is an estimate unless checkout-confirmed. Set **Status** to Buy or Bought as you go. Tick-off list: [[Cement and GFRC list]]. How totals work: [[Prices and shipping]].
+
+**Tools:** [[GFRC batch calculator]] · [[Acrylic calculator]] · [[Landed cost calculator]] · [[Quick tools]]
 
 **Additives:** [[Kaolin and metakaolin]] · [[Sand and aggregates]] · [[Plasticizers]]
 
 **Recipes:** [[Outdoor GFRC]] · [[Fast outdoor cement]]
 
 **Safety:** wet cement burns skin slowly and painlessly at first. Gloves, goggles, P100. See [[Safety]].
+
+## Sources
+✓ = page read `(f)`; (s) = snippet only; (inf) = inference or untested studio practice.
+- (f) [Concrete Decor: high-performance GFRC mix design](https://www.concretedecor.net/departments/concrete-countertops/high-performance-mix-design-understanding-gfrc-mixes/) — supports the ~62 °F slow-cure caution cited in the body.
+- (f) [Rapid Set Cement All product data](https://www.buildsite.com/pdf/cts/Rapid-Set-Cement-All-Product-Data-2993316.pdf) — supports the 15-minute set and low-shrinkage claim.
+- (inf) Mix proportions, metakaolin range (see [[Kaolin and metakaolin]]), acrylic solids dose (see [[Acrylic solids]]) and troubleshooting are shop practice; confirm with the maker's sheet for your bag.
+- Photo: [[Photo credits]] `(f)`.
 
 ## Notes

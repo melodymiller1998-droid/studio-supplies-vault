@@ -8,6 +8,11 @@ tags:
 Every material and tool family with a page. Prices for everything: [[Prices.base|All prices]] · [[Master sheet]].
 Local makers: [[Materials produced in Colorado]] · [[Colorado materials.base|Colorado producers map]].
 
+## Browse by category
+[[Additives]] · [[Binders]] · [[Canvas and supports]] · [[Forming and carving]] · [[Glass]] · [[High temperature casting]] · [[Molds]] · [[Plastics and 3D printing]] · [[Surface]] · [[Tools and equipment]]
+
+**Structure:** [[Reinforcement]] · [[Steel and armatures]]
+
 ## Set in a mold or form
 
 | What | Page |
@@ -22,6 +27,7 @@ Local makers: [[Materials produced in Colorado]] · [[Colorado materials.base|Co
 | Magnesium phosphate cement | [[Magnesium phosphate cement]] |
 | Carbonated lime, limestone binders | [[Reactive limestone and carbonate binders]] |
 | Geopolymer, water glass | [[Geopolymers and water glass]] |
+| Lime, magnesia, geopolymer, other binders | [[Other binders]] |
 | Sulfur concrete | [[Sulfur concrete]] |
 | Cob, tabby, hempcrete, papercrete, hypertufa | [[Earth, tabby and light cement mixes]] |
 
@@ -65,6 +71,7 @@ Local makers: [[Materials produced in Colorado]] · [[Colorado materials.base|Co
 | Lead-free tin pewter and tin alloys | [[Pewter and tin alloys]] |
 | Bismuth, low-melt casting metal | [[Bismuth]] |
 | Zinc and Zamak | [[Zinc]] |
+| Soldering, silver soldering, brazing ("sautering") | [[Sautering]] |
 | Cast salt, sacrificial salt cores (experimental) | [[Salt]] |
 | Melt-cast basalt (experimental) | [[Basalt]] |
 | Glass | [[Glass]] |
@@ -85,6 +92,7 @@ Local makers: [[Materials produced in Colorado]] · [[Colorado materials.base|Co
 
 | What | Page |
 |---|---|
+| Plastics and 3D printing: choose a route | [[Plastics and 3D printing]] |
 | Epoxy, urethane, acrylic polymer | [[Polymers and resins]] |
 | Polyester and fiberglass | [[Polyester resin and fiberglass]] |
 | PCL, Worbla, acrylic sheet, EVA | [[Thermoplastics for sculptors]] |

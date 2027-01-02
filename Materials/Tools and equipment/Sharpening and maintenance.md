@@ -40,7 +40,7 @@ Whetstones wear hollow in the middle and put a curve on an edge; flatten them wi
 Wipe carbon steel tools dry and leave a thin oil film to prevent rust; store edges tip-down in a tool roll `(inf)`. Wipe the stone face after each session, keep compound off the stone, and store oilstones in their box `(f, Knife Merchant; inf for separation)`.
 
 ## Safety
-**Home-studio OK with listed controls.** `(inf)` Freshly sharpened edges cut without much pressure: clamp work, cut away from the holding hand and carry tools tip-down. Abrasive swarf and stone dust: wipe with a damp rag, never blow or dry-sweep, and use a P100 for dry stone dust; wear splash goggles at any powered wheel. Oil on stones makes slick floors and oily rags can self-heat, so dry rags flat outdoors or in a sealed metal can. See [[Safety]].
+**Home-studio OK with listed controls.** `(inf)` Freshly sharpened edges cut without much pressure: clamp work, cut away from the holding hand and carry tools tip-down. Abrasive swarf and stone dust: wipe with a damp rag, never blow or dry-sweep, and use a P100 for dry stone dust; wear splash goggles at any powered wheel. Oil on stones makes slick floors and oily rags can self-heat: follow the reviewed oily-rag procedure in [[Safety#Oily rags and spontaneous combustion]] (spread flat outdoors to dry fully, or submerge completely in water in a lidded metal container for hazardous-waste disposal; never seal a dry or damp rag in a can alone). See [[Safety]].
 
 ## Buying
 One combination stone and one charged strop cover most carving tools before you add specialty slips. Dated price points (8.81% Denver tax shown; shipping status honest at each listing):
@@ -53,7 +53,7 @@ Prices tracked on [[Master sheet]].
 
 ![[Prices.base#Tools and equipment]]
 
-Totals include tax and shipping. Set **Status** to Buy or Bought as you go. Tick-off list: [[Tools and equipment list]]. How totals work: [[Prices and shipping]].
+Totals include tax and shipping where known; unknown shipping is excluded and 8.81% tax is an estimate unless checkout-confirmed. Set **Status** to Buy or Bought as you go. Tick-off list: [[Tools and equipment list]]. How totals work: [[Prices and shipping]].
 
 ## Sources
 - Sharpening mechanism, angles, stone types and grit sizes: [Wikipedia: Sharpening](https://en.wikipedia.org/wiki/Sharpening), [Wikipedia: Sharpening stone](https://en.wikipedia.org/wiki/Sharpening_stone), [Wikipedia: Wood carving](https://en.wikipedia.org/wiki/Wood_carving), read 2027-01-02 `(f)`.

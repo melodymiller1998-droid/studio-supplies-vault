@@ -50,7 +50,7 @@ Follow the foundry's alloy data sheet for melting, degassing and pouring tempera
 
 ![[Prices.base#High temperature casting]]
 
-Totals include tax and shipping. Set **Status** to Buy or Bought as you go. How totals work: [[Prices and shipping]].
+Totals include tax and shipping where known; unknown shipping is excluded and 8.81% tax is an estimate unless checkout-confirmed. Set **Status** to Buy or Bought as you go. How totals work: [[Prices and shipping]].
 
 ## Sources
 - (f) [Wikipedia: Aluminium](https://en.wikipedia.org/wiki/Aluminium) — read 2027-01-01 and 2027-01-02; supports melting point, oxide film and alloying elements.

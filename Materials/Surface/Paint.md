@@ -61,7 +61,7 @@ Titanium white, black, yellow ochre, burnt sienna, burnt umber, ultramarine, a w
 ## Safety
 - **Cadmium, cobalt and chromium colors:** fine to brush. **Never spray or sand them.** Choose "hue" versions for those jobs.
 - **Spray paint and solvents:** outdoors or with strong ventilation, no flames, and an organic vapor respirator.
-- **Oil rags:** dry flat outside or keep in water in a sealed metal can.
+- **Oil rags:** follow [[Safety#Oily rags and spontaneous combustion]] — spread flat outdoors to dry fully, or submerge completely in water in a lidded metal container for hazardous-waste disposal; never seal a dry or damp rag in a can alone.
 - **Old paint:** may contain lead. Don't sand it.
 - None of this is food-safe.
 
@@ -78,5 +78,8 @@ The list has the individual colors of one good-value line each for acrylic, oil,
 Make your own: [[Paint binders]] · [[Paint additives]] · [[Gesso and grounds]] · [[Canvas and supports]]
 
 **Tools:** [[Pigment test calculator]] · [[Landed cost calculator]] · [[Quick tools]]
+
+## Sources
+(inf) Prices are from the linked store pages (see the catalog for checked dates); the painting advice, drying order and surface rules are common studio practice **not sourced to a primary document here**. Test on a scrap and confirm the maker's directions before relying on a number.
 
 ## Notes

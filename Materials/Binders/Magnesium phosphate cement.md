@@ -8,7 +8,7 @@ tags:
   - material
 updated: 2027-01-01
 ---
-**Easiest route:** buy a bagged magnesium phosphate repair mortar and follow its data sheet. Mixing raw chemicals from scratch is for small, well-ventilated test batches: the acid-base reaction sets in minutes and gets hot. See [[Phosphate baths]] and [[Other binders]].
+**Easiest route:** buy a bagged magnesium phosphate repair mortar and follow its data sheet. **Raw-chemical mixing is experimental and test-only, not a production recipe:** the acid-base reaction sets in minutes and gets hot, and no raw-mix formulation here is verified or studio-tested. Small ventilated trials only, with P100, goggles, gloves and a heatproof open container; see [[Safety]] and [[Experiments]]. See [[Phosphate baths]] and [[Other binders]].
 
 ## What it is
 Magnesium phosphate cement (MPC) is a chemically bonded ceramic, not a Portland cement. It is made from calcined magnesia (MgO) plus a soluble phosphate salt and water. The potassium-phosphate version (MKPC) is the usual modern repair binder because ammonium-phosphate versions give off ammonia while setting ([Frontiers review](https://www.frontiersin.org/journals/materials/articles/10.3389/fmats.2024.1451079/full), f, 2027-01-01). It sets fast, gains strength in hours, shrinks little and bonds well to prepared old concrete.
@@ -44,11 +44,12 @@ Bagged mortar is the safe starting point. [SikaQuick Set-45](https://chasephipps
 
 Apply at least 1/2 in thick; extend deeper patches with non-calcareous aggregate per the maker's sheet. Mix only what you can place inside the working time.
 
-**Raw-mix starting point (inf):** older studio practice suggests about 3 parts MgO to 1 part phosphate by weight, a few percent borax to slow it, and sand. That proportion is not sourced here and is a long way from the stoichiometric 1:1 molar ratio in the reaction above, so treat it as a lead to test, not a recipe. Use a published formulation or a bagged product.
+> [!warning] Experimental only — not a production recipe
+> **Unsourced raw-mix lead (inf, not tested here):** older studio practice suggests about 3 parts MgO to 1 part phosphate by weight, a few percent borax to slow it, and sand. That proportion has **no primary source in this vault** and is far from the stoichiometric 1:1 molar ratio in the reaction above, so it is a hypothesis for tiny labelled tests, **not a mix to cast functional work with**. Do not scale it up, do not seal the container, and do not rely on it for structural repairs. Prefer the bagged product's published instructions above or a cited published formulation.
 
 ## Safety
 - **Hot reaction:** mix tiny test batches in a metal or heatproof container; never seal a mixing cup. High Mg/P ratios release more heat early (Frontiers, f, 2027-01-01).
-- **Dust and splash:** P100 respirator, goggles and gloves; the powder is alkaline and the fresh paste can burn skin.
+- **Dust and splash:** P100 respirator, goggles and gloves; the powder is alkaline and the fresh paste can burn skin. Test-only raw mixes: tiny batches in a heatproof open vessel, ventilation, and let the exotherm finish before handling ([[Safety]]).
 - **Borax** is classified in the EU as a substance of reproductive toxicity, so avoid dust and wash hands (Frontiers, f, 2027-01-01). Avoid ammonium-phosphate formulations indoors because of ammonia gas (Frontiers, f, 2027-01-01).
 - **Don't count on it to protect rebar:** MKPC is not normally used with steel reinforcement, and early immersion in water can dissolve unreacted phosphate and raise porosity (Frontiers, f, 2027-01-01). See [[Safety]].
 
@@ -57,7 +58,7 @@ A 50 lb bag of SikaQuick Set-45 is $44.19 at [Chase Phipps](https://chasephipps.
 
 ![[Prices.base#Cement and GFRC]]
 
-Totals include tax and shipping. Set **Status** to Buy or Bought as you go. Tick-off list: [[Cement and GFRC list]]. How totals work: [[Prices and shipping]].
+Totals include tax and shipping where known; unknown shipping is excluded and 8.81% tax is an estimate unless checkout-confirmed. Set **Status** to Buy or Bought as you go. Tick-off list: [[Cement and GFRC list]]. How totals work: [[Prices and shipping]].
 
 **Tools:** [[Unit converter]] · [[Landed cost calculator]] · [[Quick tools]]
 

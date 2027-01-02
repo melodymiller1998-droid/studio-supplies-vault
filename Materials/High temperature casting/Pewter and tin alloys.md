@@ -27,7 +27,7 @@ Small figurines, jewelry-scale casts, awards, buttons, prototypes and test molds
 
 ## Working with it
 - **Buy a named lead-free alloy and record its maker's melting and pouring range.** Do not mix alloys or melt salvage pewter, solder or type metal.
-- **Dry the mold and ingot completely.** Moisture in a mold throws molten metal; never pour onto damp concrete ([Safety]).
+- **Dry the mold and ingot completely.** Moisture in a mold throws molten metal; never pour onto damp concrete ([[Safety]]).
 - **Use a small dedicated crucible, ladle and thermometer.** Do not overheat; higher heat raises antimony fume and oxidation. Never use kitchen utensils or ovens.
 - **Check mold temperature limits.** Metal, graphite and refractory molds are straightforward `(inf)`; if using [[Silicone]], confirm the maker's continuous-use temperature before pouring.
 - **Vent the mold.** Trapped air and mold gas cause pits and misruns; see [[Molds and releases]] and [[Casting and carving waxes]] for pattern and sprue basics.
@@ -35,7 +35,7 @@ Small figurines, jewelry-scale casts, awards, buttons, prototypes and test molds
 
 ## Safety
 > [!warning] Molten tin alloy
-> - **Burns and splatter:** 466–590 °F causes severe burns. Splash goggles, face shield, heavy leather or aluminized gloves and apron, long natural-fiber sleeves, closed leather shoes and a trained partner ([Safety]).
+> - **Burns and splatter:** 466–590 °F causes severe burns. Splash goggles, face shield, heavy leather or aluminized gloves and apron, long natural-fiber sleeves, closed leather shoes and a trained partner ([[Safety]]).
 > - **Fume:** antimony and any trace lead or zinc in unknown alloys are inhalation hazards. Use local exhaust at the crucible; a P100 stops dust, not gases ([[Respirator]]).
 > - **Water and molten metal explode.** Dry all tools and molds, keep a dry-sand bed and a dry-metal fire plan; never use water on a metal fire.
 > - **No food contact** unless the alloy and finish are certified food-safe by the maker; old pewter often contains lead.
@@ -45,7 +45,7 @@ Small figurines, jewelry-scale casts, awards, buttons, prototypes and test molds
 
 ![[Prices.base#High temperature casting]]
 
-Totals include tax and shipping. Set **Status** to Buy or Bought as you go. How totals work: [[Prices and shipping]].
+Totals include tax and shipping where known; unknown shipping is excluded and 8.81% tax is an estimate unless checkout-confirmed. Set **Status** to Buy or Bought as you go. How totals work: [[Prices and shipping]].
 
 ## Sources
 - (f) [Atlas Metal Sales pewter](https://www.atlasmetal.com/pewter.php) and [[Metalworking]] — read 2027-01-01; supports composition and lead warnings.

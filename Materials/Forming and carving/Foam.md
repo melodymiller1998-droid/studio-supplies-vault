@@ -71,10 +71,17 @@ Your roll is well suited to this for **indoor** pieces. Stick it to the foam, ov
 
 ![[Prices.base#Foam]]
 
-Totals include tax and shipping. Set **Status** to Buy or Bought as you go. Tick-off list: [[Foam list]]. How totals work: [[Prices and shipping]].
+Totals include tax and shipping where known; unknown shipping is excluded and 8.81% tax is an estimate unless checkout-confirmed. Set **Status** to Buy or Bought as you go. Tick-off list: [[Foam list]]. How totals work: [[Prices and shipping]].
 
 **Safety:** P100 for sanding. Uncoated foam burns fast, so keep [[Grinders and abrasives|sparks]] away.
 
 **Tools:** [[Enlarging calculator]] · [[Mold block designer]] · [[Landed cost calculator]] · [[Quick tools]]
+
+## Sources
+✓ = page read `(f)`; (s) = snippet only; (inf) = inference or untested studio practice.
+- (s) [SafeWork NSW: isocyanates technical fact sheet](https://www.safework.nsw.gov.au/resource-library/hazardous-chemicals/isocyanates-technical-fact-sheet) — supports the isocyanate hazard warning for hot-wire cutting of polyiso/urethane foam.
+- (f) [IATSE hot-wire foam cutting exposure assessment](https://www.iatse.com/_content/documents/public/IA170101%20Hot-Wire%20Foam%20Cutting%20Exposure%20Assessment%20Oct%204%202017%20FINAL.pdf) — supports the two large ventilated-shop styrene result and its small-room limit.
+- (s) [Universal Foam: styrofoam for sculpture](https://univfoam.com/projects/styrofoam-for-sculpture/) — supplier lead for delivered quotes.
+- (inf) Hot-wire and hard-coat workflow is general practice; see [[Safety]].
 
 ## Notes

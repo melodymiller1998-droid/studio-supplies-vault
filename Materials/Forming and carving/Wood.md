@@ -138,7 +138,7 @@ Mechanical values below are at 12% moisture content from The Wood Database speci
 
 - **Open-pore woods** (oak, walnut, ash, mahogany, sapele, purpleheart, zebrawood, teak, cocobolo) need pore filling for a glass-smooth film; **close-pore woods** (maple, cherry, holly, poplar) need less. `(f)` — [Wood Finishes](https://www.wood-database.com/wood-articles/wood-finishes-works/)
 - Sand through the grits, raise the grain with a damp wipe between coats, and stop around 220–320 grit before oil or film finish. Test every finish on scrap. `(inf)`
-- **Oily rags:** spread flat outdoors to dry or soak in water; do not wad them in a bin. See [[Finishes]] and [[Safety]].
+- **Oily rags:** follow [[Safety#Oily rags and spontaneous combustion]] — spread flat outdoors to dry fully, or submerge completely in water in a lidded metal container for hazardous-waste disposal; never seal a dry or damp rag in a can alone. See [[Finishes]] and [[Safety]].
 - **Full guide:** [[Wood stains, dyes, oils and finishes]] covers dyes, oil and film finishes, dry times and prep.
 
 ## Buying
@@ -203,5 +203,7 @@ Shopping: [[Wood list]] · [[Prices and shipping]] · [[Denver Tool Library]].
 
 ## More (added 2026-12-31)
 Gap filling: [[Putties and fillers]].
+
+**Tools:** [[Enlarging calculator]] · [[Landed cost calculator]] · [[Unit converter]] · [[Quick tools]]
 
 ## Notes

@@ -103,12 +103,19 @@ Earth Pigments' smallest jars are 70-100 g on the pages I opened. The full color
 
 ![[Prices.base#Pigments]]
 
-Totals include tax and shipping. Set **Status** to Buy or Bought as you go. Tick-off list: [[Pigments list]]. How totals work: [[Prices and shipping]].
+Totals include tax and shipping where known; unknown shipping is excluded and 8.81% tax is an estimate unless checkout-confirmed. Set **Status** to Buy or Bought as you go. Tick-off list: [[Pigments list]]. How totals work: [[Prices and shipping]].
 
 **Safety:** P100 while weighing. Titanium dioxide dust is a suspected cancer risk when inhaled.
 
 **Tools:** [[Pigment test calculator]] · [[Landed cost calculator]] · [[Quick tools]]
 
 **Related:** [[Gypsum]] · [[Cement and GFRC]] · [[Scagliola]] · [[Finishes]]
+
+## Sources
+✓ = page read `(f)`; (s) = snippet only; (inf) = inference or untested studio practice.
+- (f) [Jesmonite AC100 user guide](https://cdn.shopify.com/s/files/1/0011/0831/2108/files/AC100-user-guide.pdf) — warns that pigment above ~2% of total mix can stop the set or weaken it.
+- (s) [Davis Colors architect guide](https://www.buildsite.com/pdf/daviscolors/Davis-Colors-Architect-Guide-2985786.pdf) — cited for the 10% cement dosage reference.
+- (f) [Cameo: Spanish red oxide](https://cameo.mfa.org/wiki/Spanish_red_oxide) · [Earth Pigments: burnt sienna](https://www.earthpigments.com/burnt-sienna-usa/) · [Earth Pigments color list](https://www.earthpigments.com/brands/Earth-Pigments.html) · [DOAJ: ultramarine in cement](https://doaj.org/article/0daef58af62642418f89388271fa27a9) — pigment identity, lightfastness and cement compatibility.
+- (s) [Blick shipping](https://www.dickblick.com/customerservice/shipping/) — shipping policy cited in Buying. Photo credits in [[Photo credits]] `(f)`.
 
 ## Notes

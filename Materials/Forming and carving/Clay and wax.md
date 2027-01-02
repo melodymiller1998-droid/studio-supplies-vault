@@ -73,12 +73,19 @@ Brown sculpture wax bends where candle wax snaps. Victory Brown melts at about [
 
 ![[Prices.base#Clay and wax]]
 
-Totals include tax and shipping. Set **Status** to Buy or Bought as you go. Tick-off list: [[Clay and wax list]]. How totals work: [[Prices and shipping]].
+Totals include tax and shipping where known; unknown shipping is excluded and 8.81% tax is an estimate unless checkout-confirmed. Set **Status** to Buy or Bought as you go. Tick-off list: [[Clay and wax list]]. How totals work: [[Prices and shipping]].
 
+**Tools:** [[Clay shrinkage calculator]] · [[Enlarging calculator]] · [[Landed cost calculator]] · [[Quick tools]]
 **Safety:** dry clay dust contains silica. Mop or wipe, never sweep. See [[Safety]].
 **Related:** [[Molds and releases]] · [[Steel and armatures]] · [[Joint compound clay]]
 
 ## More (added 2026-12-31)
 Homemade: [[Paper clay and paper mache]] · [[Cold porcelain]] · [[Salt dough and soda clay]] · [[Homemade oil clay]] · [[Putties and fillers]]
+
+## Sources
+✓ = page read `(f)`; (s) = snippet only; (inf) = inference or untested studio practice.
+- (s) [The Ceramics Shop: sculpture clay 420](https://www.theceramicshop.com/product/1632/sculpture-clay-420/) — cited for the 7–8% shrinkage figure; product-specific, not all clays.
+- (s) [Conservation Support Systems: Victory Brown microcrystalline wax](https://conservationsupportsystems.com/product/show/victory-brown-microcrystalline/waxes-microcrystalline) — cited for ~175 °F melt point.
+- (inf) Modeling, drying and storage guidance is general practice; photo credit in [[Photo credits]] `(f)`.
 
 ## Notes

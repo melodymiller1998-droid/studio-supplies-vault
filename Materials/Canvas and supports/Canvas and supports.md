@@ -37,4 +37,7 @@ Keep fingers behind the staple gun. Wet-sand grounds.
 
 **Tools:** [[Unit converter]] · [[Landed cost calculator]] · [[Quick tools]]
 
+## Sources
+(inf) Written from general studio practice; **no primary page was checked for the span, canvas-weight or tension guidance here.** Confirm weight/tension and sizing directions with the maker's data sheet, and compare [[Gesso and grounds]] for PVA size vs rabbit-skin glue. Photo credits, if used, are in [[Photo credits]].
+
 ## Notes

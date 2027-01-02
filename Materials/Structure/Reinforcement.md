@@ -96,12 +96,17 @@ Free coffee sacks from a local roaster beat every price here.
 
 ![[Prices.base#Reinforcement]]
 
-Totals include tax and shipping. Set **Status** to Buy or Bought as you go. Tick-off list: [[Reinforcement list]]. How totals work: [[Prices and shipping]].
+Totals include tax and shipping where known; unknown shipping is excluded and 8.81% tax is an estimate unless checkout-confirmed. Set **Status** to Buy or Bought as you go. Tick-off list: [[Reinforcement list]]. How totals work: [[Prices and shipping]].
 
 **Safety:** long sleeves, gloves, goggles, and a P100 when cutting.
 
 **Tools:** [[Will it stand]] · [[Landed cost calculator]] · [[Unit converter]] · [[Quick tools]]
 
 **Related:** [[Gypsum]] · [[Cement and GFRC]] · [[Steel and armatures]]
+
+## Sources
+✓ = page read `(f)`; (s) = snippet only; (inf) = inference or untested studio practice.
+- (s) [Ace Hardware: fiberglass mesh listing](https://www.acehardware.com/p/1767680) — cited for one roll not marked alkali-resistant; confirm AR status with your supplier.
+- (inf) AR chopped-strand "3% of the total mix" and loose-fiber "1–2% of the plaster weight" are **unsourced shop starting points, not manufacturer specifications** — state the measurement basis (by weight of binder or total mix) before testing and check the fiber maker's data sheet. Silica/glass-fiber dust PPE and goggles follow [[Safety]]. Photo credits in [[Photo credits]] `(f)`.
 
 ## Notes

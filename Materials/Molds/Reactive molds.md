@@ -8,21 +8,21 @@ updated: 2026-12-31
 tags:
   - mold
 ---
-I took "reactive" three ways: molds that **set** by a reaction, molds that **dissolve or melt** away, and molds that **react with the cast** to mark its surface. The amounts are starting tests unless a source is linked.
+I took "reactive" three ways: molds that **set** by a reaction, molds that **dissolve or melt** away, and molds that **react with the cast** to mark its surface. **All amounts below are experimental screening tests unless a source is linked — none is a verified studio recipe.** Test on small coupons before casting anything you care about, and log results in [[Test log]]. See [[Safety]].
 
 ## 1. Molds that set by a reaction
 
 | Mold | What reacts | Start with | Cast in it |
 |---|---|---|---|
 | Alginate | Alginate + calcium makes a gel | The ratio on the bag | Plaster, wax. Within the hour |
-| Sand + water glass + CO2 | CO2 turns silicate to silica gel | 2-4% silicate by weight of sand | Metal, plaster, cement with release |
+| Sand + water glass + CO2 | CO2 turns silicate to silica gel | 2-4% silicate by weight of sand | Plaster, cement with release; **metal only in a foundry/hot shop** ([[Lost-wax casting]], [[Safety]]) |
 | Plaster + sand | Plaster takes up water | 1:1 by weight | Clay, wax, cement with release |
 | Lime + sand | Lime takes CO2 from air | 1:3 by volume. Weeks | Slow and weak: texture only |
 | Magnesia + phosphate | Acid and base, in minutes | See [[Other binders]] | Heat-resistant shells |
 
-**CO2 sand:** [a 2024 review](https://link.springer.com/10.1007/s40962-024-01277-w) reports good strength with only 2-2.5% binder. Too much CO2 makes the bond weak and crumbly, so gas it in short bursts. Use dry, clean sand. Ask for RU grade; N grade is weak for this. **CO2 can suffocate you:** work outside or with the doors open.
+**CO2 sand (experimental; foundry gate for metal):** [a 2024 review](https://link.springer.com/10.1007/s40962-024-01277-w) reports good strength with only 2-2.5% binder (s, 2026-12-31). Too much CO2 makes the bond weak and crumbly, so gas it in short bursts. Use dry, clean sand. Ask for RU grade; N grade is weak for this. **Do not use "doors open" as a CO2 control:** CO2 is an asphyxiant, is heavier than air and can collect at floor level. Use a properly ventilated foundry/hot-shop gassing cabinet with local exhaust and a CO2 monitor/alarms; a home studio has no established safe CO2-gassing procedure. Metal casting in CO2-silicate sand is **foundry or qualified hot shop only** — see [[Lost-wax casting]] and [[Safety]]. Non-metal plaster/cement trials are small experimental tests only.
 
-**No CO2?** Published tests also set silicate sand with heat, about 1 hour at 320°F. A little sugar in the mix helps the mold break away afterward.
+**No CO2?** Published tests also set silicate sand with heat, about 1 hour at 320°F (s, 2026-12-31; experimental, not a tested studio schedule). A little sugar in the mix helps the mold break away afterward (inf). Heat-set sand for metal still requires [[High temperature casting]] and [[Safety]] gates.
 
 ## 2. Molds that dissolve or melt
 
@@ -94,12 +94,18 @@ Log each try in [[Test log]].
 >
 > Never use thick plaster around hands or limbs. It can burn badly.
 
-**Sources:** [Alginate](https://en.wikipedia.org/wiki/Alginic_acid) · [Sodium silicate](https://en.wikipedia.org/wiki/Sodium_silicate) · [Exposed aggregate](https://en.wikipedia.org/wiki/Exposed_aggregate_concrete). **More:** [[Molds and releases]] · [[Geopolymers and water glass]] · [[Acids, bases and pH]] · [[How patinas form]]
+**Related:** [[Molds and releases]] · [[Geopolymers and water glass]] · [[Acids, bases and pH]] · [[How patinas form]] · [[Lost-wax casting]] · [[Safety]] · [[Materials A to Z]]
+
+## Sources
+✓ = page read `(f)`; (s) = snippet only; (inf) = inference or untested studio practice.
+- (f) [Wikipedia: Alginic acid](https://en.wikipedia.org/wiki/Alginic_acid) · [Sodium silicate](https://en.wikipedia.org/wiki/Sodium_silicate) · [Exposed aggregate concrete](https://en.wikipedia.org/wiki/Exposed_aggregate_concrete) — read 2026-12-31; supports reaction and surface-marking mechanisms.
+- (s) [Springer 2024 CO2-silicate sand review](https://link.springer.com/10.1007/s40962-024-01277-w) — snippet read 2026-12-31; supports the 2-2.5% binder figure and over-gassing weakness; primary procedure and CO2 controls not verified here.
+- (inf) Starting test ratios, worked examples and failure tables are experimental leads, **not studio-tested recipes**; CO2 gassing of metal is gated by [[High temperature casting]] and [[Safety]].
 
 ## Buying
 ![[Prices.base#Molds]]
 
-Totals include tax and shipping. Set **Status** to Buy or Bought as you go. How totals work: [[Prices and shipping]].
+Totals include tax and shipping where known; unknown shipping is excluded and 8.81% tax is an estimate unless checkout-confirmed. Set **Status** to Buy or Bought as you go. How totals work: [[Prices and shipping]].
 
 **Tools:** [[Mold block designer]] · [[Block vs brush-on calculator]] · [[Landed cost calculator]] · [[Quick tools]]
 

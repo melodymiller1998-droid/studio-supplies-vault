@@ -49,6 +49,12 @@ views:
       - grain_complexity
       - density_kg_m3
     sort:
+      - property: price_tier
+        direction: ASC
+      - property: janka_lb
+        direction: DESC
+      - property: grain_complexity
+        direction: DESC
       - property: file.name
         direction: ASC
   - type: table
@@ -75,7 +81,33 @@ views:
       - price_tier
     sort:
       - property: moe_gpa
+        direction: ASC
+  - type: table
+    name: Stiffest first
+    order:
+      - file.name
+      - moe_gpa
+      - janka_lb
+      - mor_mpa
+      - density_kg_m3
+      - price_tier
+    sort:
+      - property: moe_gpa
         direction: DESC
+  - type: table
+    name: MOE unknown
+    filters:
+      and:
+        - "!note.moe_gpa"
+    order:
+      - file.name
+      - janka_lb
+      - mor_mpa
+      - density_kg_m3
+      - price_tier
+    sort:
+      - property: file.name
+        direction: ASC
   - type: table
     name: Cheapest first
     order:

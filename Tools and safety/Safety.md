@@ -11,12 +11,12 @@ tags: [safety]
 > [!danger] Never
 > - Cast plaster around a hand, foot or any body part. It can cause deep burns; [USG's SDS](https://www.usg.com/content/dam/USG_Marketing_Communications/united_states/sds/usg-pottery-plaster-regular-sds-en-52000000002.pdf) warns of burns needing surgery and even amputation. Use skin-safe [[Alginate and lifecasting|alginate]] or Body Double silicone instead.
 > - Hot-wire urethane, polyiso or unknown foam.
-> - Weld or torch galvanized, painted or unknown zinc-coated metal. Grind zinc back 1-4 in around the joint first; zinc oxide fume causes metal fume fever.
+> - **Weld, torch, braze or melt galvanized, painted or unknown zinc-coated metal in a home studio, even after grinding the coating back 1-4 in around the joint.** Local grinding does not verify or remove zinc on hidden seams or heated zones; zinc oxide fume causes metal fume fever. One conservative vault-wide rule is in [[Metalworking#Galvanized and coated metal]].
 > - Add water to lye or acid. Add the chemical **to the water**, slowly.
 > - Put water on a wax fire.
 > - Mix liver of sulfur with acid, or ammonia with bleach.
 > - Spray urethane or polyurea at home.
-> - Melt, torch or weld unknown scrap, galvanized steel, painted or zinc-coated metal. Zinc oxide fume causes metal fume fever; unknown alloys may carry lead, cadmium or beryllium.
+> - Melt, torch or weld unknown scrap, old plumbing or painted metal; unknown alloys may carry lead, cadmium or beryllium (galvanized metal is covered by the rule above).
 > - Pour molten metal or salt into a damp mold, or use water on a molten-metal fire.
 
 | Hazard | Where | Protection |
@@ -29,7 +29,7 @@ tags: [safety]
 | Isocyanates | Urethane resin | Ventilation, gloves, organic-vapor respirator |
 | Skin allergy | Epoxy, acrylic fortifier | Nitrile gloves (vinyl for silicone). It can become permanent |
 | Fire | Oily rags, solvents, foam, grinding sparks | Clear the area; keep an extinguisher |
-| Welding arc and fume | Mild steel, stainless, galvanized | ANSI Z87.1 glasses under an auto-dark helmet, flame-resistant clothing, leather gloves and apron, local exhaust, welding screen, fire watch ([[Metalworking#Welding]]) |
+| Welding arc and fume | Bare, known mild steel or stainless only — never galvanized or coated | ANSI Z87.1 glasses under an auto-dark helmet, flame-resistant clothing, leather gloves and apron, local exhaust, welding screen, fire watch ([[Metalworking#Welding]], [[Metalworking#Galvanized and coated metal]]) |
 | Hexavalent chromium, manganese | Stainless and other welding fume | Local exhaust at the plume; P100 for particles, correct cartridge or supplied air for gases; never weld in a closed room |
 
 **A P100 stops dust, not fumes.** Solvents need an organic-vapor cartridge as well. A beard breaks the seal.
@@ -76,6 +76,13 @@ Get hands-on instruction before welding anything you care about; process choice 
 ## Molten-material casting
 **Foundry, hot shop or class — not a home studio pour.** Moisture under molten metal or salt flashes to steam and explodes. Dry every mold, shell, crucible, tool and ingot; never pour over damp concrete and never put water on a metal fire; keep a dry-sand bed and a dry-metal fire plan. Wear a face shield over splash goggles, aluminized or heavy leather apron and gloves, spats and natural-fiber clothing, with a trained partner and local exhaust at the plume. A P100 stops silica and metal dust, **not** metal vapor or gases. Gates per material and shared rules are in [[High temperature casting]]; specific fume and process gates are in [[Bronze#Safety]], [[Lost-wax casting#Safety]], [[Aluminum#Safety]], [[Brass#Safety]], [[Zinc#Safety]], [[Pewter and tin alloys#Safety]], [[Bismuth#Safety]], [[Salt#Safety]] and [[Basalt#Safety]]. Lower-heat ways to get a metal look are [[Cold-cast bronze]] and [[Sautering]].
 
+## Oily rags and spontaneous combustion
+**Reviewed studio procedure (link from every oil-finish page):** drying oils (linseed, tung, Danish), oil stains and oil-soaked abrasive rags oxidize and give off heat; folded or heaped rags trap it and can self-ignite without any added solvent ([Wikipedia: Spontaneous combustion](https://en.wikipedia.org/wiki/Spontaneous_combustion), [Wikipedia: Linseed oil](https://en.wikipedia.org/wiki/Linseed_oil), [Wikipedia: Tung oil](https://en.wikipedia.org/wiki/Tung_oil), f, 2027-01-02).
+
+- **Option A — dry flat outdoors:** spread rags in a single layer on a noncombustible surface outdoors, away from buildings, dryers and combustibles, until fully stiff and dry; then dispose of them with household waste only once completely cool and dry.
+- **Option B — water immersion:** submerge rags **completely** in water in a metal container with a tight-fitting lid, then hand the container to your local hazardous-waste program. **Never seal a merely dry or damp oily rag in a metal can alone** — a closed can with little or no water is not a safe substitute for immersion, and oily water still needs hazardous-waste disposal.
+- Never put oily rags in a trash bin, washer or dryer; keep fresh oil containers closed and wipe up spills promptly. Procedure synthesis (inf) from the sources above.
+
 ## Buying
 Buy PPE new; used masks, cartridges and seals are not a bargain `(inf)`. Start with a NIOSH-certified P100/OV half mask, sealed goggles, nitrile gloves and hearing protection.
 
@@ -100,5 +107,6 @@ Never rinse plaster or cement down a drain: it sets in the pipes. Let the bucket
 
 ## Sources
 - Respirators and fit: [OSHA 1910.134](https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.134), [OSHA change schedules eTool](https://www.osha.gov/etools/respiratory-protection/change-schedules), [NIOSH Science Bulletin](https://www.cdc.gov/niosh/bulletin/2018/vday-respirator.html), [CDPR/NIOSH cartridge color chart](https://www.cdpr.ca.gov/wp-content/uploads/2024/08/niosh_approved_respirator_cartridges.pdf), read 2027-01-01 `(f)`; [42 CFR 84 Subpart K](https://www.ecfr.gov/current/title-42/chapter-I/subchapter-G/part-84/subpart-K) and [NIOSH Guide 87-116](https://www.cdc.gov/niosh/media/pdfs/2026/07/87-116.pdf) `(s)`; [UNMC fit-testing guide](https://unmc.edu/publichealth/cscash/_documents/_resources/resources-respirator-fit-testing-guidebook.pdf) `(s)`.
+- Galvanized metal and oily rags: [Wikipedia: Galvanization](https://en.wikipedia.org/wiki/Galvanization), [Wikipedia: Metal fume fever](https://en.wikipedia.org/wiki/Metal_fume_fever) (read 2027-01-01, f) support the no-hot-work rule; [Wikipedia: Spontaneous combustion](https://en.wikipedia.org/wiki/Spontaneous_combustion), [Wikipedia: Linseed oil](https://en.wikipedia.org/wiki/Linseed_oil), [Wikipedia: Tung oil](https://en.wikipedia.org/wiki/Tung_oil) (read 2027-01-02, f) support the oily-rag procedure.
 - Welding, dust and first aid: [OSHA 1910.133](https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.133), [1910.252](https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.252), [OSHA welding fact sheet](https://www.osha.gov/sites/default/files/publications/OSHA_FS-3647_Welding.pdf), [OSHA hexavalent chromium](https://www.osha.gov/hexavalent-chromium), [NIOSH welding](https://www.cdc.gov/niosh/topics/welding/), [OSHA Wood Dust](https://www.osha.gov/wood-dust), [Miller helmet guide](https://www.millerwelds.com/en-us/resources/knowledge-hub/welding-safety/selecting-the-right-welding-helmet-for-you) and [Miller garage safety](https://www.millerwelds.com/en-us/resources/knowledge-hub/welding-safety/the-garage-guys-guide-to-welding-welding-safely-in-the-home-shop), read 2027-01-01 `(f)`; [USG pottery plaster SDS](https://www.usg.com/content/dam/USG_Marketing_Communications/united_states/sds/usg-pottery-plaster-regular-sds-en-52000000002.pdf) `(f)`.
 - Prices: vault catalog pages checked 2026-12-27 to 2026-12-31 `(f)`; photo credit in [[Photo credits]]. `(f)`

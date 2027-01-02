@@ -76,19 +76,22 @@ function Landed() {
 }
 
 // ===== Resin
-const RES = { "Urethane, 1:1 by volume": { a: 1, b: 1, by: "Volume", da: 1.05, db: 1.05, rho: 1.05, k: "u" }, "Epoxy, 2:1 by volume": { a: 2, b: 1, by: "Volume", da: 1.15, db: 1.0, rho: 1.1, k: "e" }, "Epoxy, 3:1 by volume": { a: 3, b: 1, by: "Volume", da: 1.15, db: 1.0, rho: 1.1, k: "e" }, "Polyester + catalyst": { a: 100, b: 1.5, by: "Weight", da: 1.1, db: 1.1, rho: 1.1, k: "p" }, "My own": { a: 100, b: 50, by: "Weight", da: 1.1, db: 1.1, rho: 1.1, k: "" } };
-const RES_NAME = { u: "Smooth-Cast 300", e: "Epoxy", p: "Polyester resin" };
-const FILLER_NAME = fd => fd >= 8 ? "Bronze powder" : fd >= 2.4 ? "Limestone powder" : fd <= 0.3 ? "Pumice" : "Fine sand";
+// Presets set starting numbers only. "My own" asserts no resin identity.
+const RES = { "Urethane, 1:1 by volume": { a: 1, b: 1, by: "Volume", da: 1.05, db: 1.05, rho: 1.05, k: "u", name: "Smooth-Cast 300" }, "Epoxy, 2:1 by volume": { a: 2, b: 1, by: "Volume", da: 1.15, db: 1.0, rho: 1.1, k: "e", name: "Epoxy" }, "Epoxy, 3:1 by volume": { a: 3, b: 1, by: "Volume", da: 1.15, db: 1.0, rho: 1.1, k: "e", name: "Epoxy" }, "Polyester + catalyst": { a: 100, b: 1.5, by: "Weight", da: 1.1, db: 1.1, rho: 1.1, k: "p", name: "Polyester resin" }, "My own": { a: 100, b: 50, by: "Weight", da: 1.1, db: 1.1, rho: 1.1, k: "", name: "" } };
 function Resin() {
-  const [s, set, reset] = useSaved({ ...SIZE, resin: "Urethane, 1:1 by volume", part_a: 1, part_b: 1, ratio_by: "Volume", density_a: 1.05, density_b: 1.05, filler_percent: 0, filler_density: 2.7, extra_percent: 10, room_humidity: 40 });
-  const r0 = RES[s.resin] ?? RES["My own"], v = sizeVol(s) * (1 + n(s.extra_percent) / 100), a = n(s.part_a), b = n(s.part_b), da = n(s.density_a, 1.1), db = n(s.density_b, 1.1);
-  const wa = s.ratio_by === "Volume" ? a * da : a, wb = s.ratio_by === "Volume" ? b * db : b, va = s.ratio_by === "Volume" ? a : a / da, vb = s.ratio_by === "Volume" ? b : b / db;
-  const f = n(s.filler_percent) / 100, fd = n(s.filler_density, 1), rho = (wa + wb) / (va + vb), tot = v / ((1 - f) / rho + f / fd), res = tot * (1 - f), A_ = res * wa / (wa + wb), B_ = res * wb / (wa + wb);
+  const [s, set, reset] = useSaved({ ...SIZE, resin: "Urethane, 1:1 by volume", resin_name: "Smooth-Cast 300", filler_name: "", part_a: 1, part_b: 1, ratio_by: "Volume", density_a: 1.05, density_b: 1.05, filler_percent: 0, filler_density: 2.7, extra_percent: 10, room_humidity: 40 });
+  const r0 = RES[s.resin] ?? RES["My own"], v = sizeVol(s) * (1 + n(s.extra_percent) / 100), f = n(s.filler_percent) / 100;
+  const r = M.resin({ volume: v, part_a: s.part_a, part_b: s.part_b, ratio_by: s.ratio_by,
+    density_a: s.density_a, density_b: s.density_b, filler_percent: s.filler_percent, filler_density: s.filler_density });
+  const resinName = String(s.resin_name ?? "").trim(), fillerName = String(s.filler_name ?? "").trim();
+  const named = !!resinName && (f <= 0 || !!fillerName);
+  const items = [{ n: resinName || "Resin (name needed)", g: r.resin }, ...(f > 0 ? [{ n: fillerName || "Filler (name needed)", g: r.filler }] : [])];
   return <App reset={reset}><div className="sc-cols"><Panel title="Mold"><Size s={s} set={set} /><Num s={s} set={set} k="extra_percent" label="Extra" unit="%" slide max={30} step={5} /></Panel><Panel title="Resin">
-    <Pick s={s} set={set} k="resin" label="Start from" options={Object.keys(RES)} on={x => { const q = RES[x]; set({ part_a: q.a, part_b: q.b, ratio_by: q.by, density_a: q.da, density_b: q.db }); }} /><Num s={s} set={set} k="part_a" label="Part A" /><Num s={s} set={set} k="part_b" label="Part B" /><Pick s={s} set={set} k="ratio_by" label="Label ratio is by" options={["Volume", "Weight"]} /><Num s={s} set={set} k="density_a" label="A weighs" unit="g/mL" /><Num s={s} set={set} k="density_b" label="B weighs" unit="g/mL" /><Num s={s} set={set} k="filler_percent" label="Filler" hint="Percent of total weight" unit="%" slide max={80} step={5} />{n(s.filler_percent) > 0 && <Num s={s} set={set} k="filler_density" label="Filler weighs" hint="Marble 2.7, bronze 8.8, glass bubbles 0.15" unit="g/mL" />}{r0.k === "u" && <Num s={s} set={set} k="room_humidity" label="Room humidity" unit="%" />}</Panel></div>
-    <Big items={[["Part A", g(A_), (A_ / da).toFixed(0) + " mL"], ["Part B", g(B_), (B_ / db).toFixed(r0.k === "p" ? 1 : 0) + " mL"], f > 0 && ["Filler", g(tot * f)], ["Whole mix", g(tot), lb(tot)]]} />
-    <Notes items={[["warn", "The ratio and densities here are typical. Copy yours from the label or datasheet."], r0.k === "u" && n(s.room_humidity) > 50 && ["warn", "Over 50% humidity: expect bubbles and foaming."], r0.k === "u" && ["stop", "Isocyanates. Ventilate, wear gloves and an organic-vapor respirator."], r0.k === "p" && ["stop", "Peroxide catalyst can blind you: goggles. Never let it touch the accelerator directly. Follow the maker's chart for the amount."], r0.k === "e" && res > 500 && ["warn", "Over 500 g of epoxy in one cup or pour can overheat and smoke. Pour in thin layers."], r0.k === "e" && ["tip", "Skin contact builds up an allergy. Gloves every time."], f > 0.6 && ["tip", "Very thick mix. Use it for the face coat, then back it with plain resin."]]} />
-    {SaveMix(s.resin + " cast", "resin", [{ n: RES_NAME[r0.k] ?? "Epoxy", g: res }, ...(f > 0 ? [{ n: FILLER_NAME(fd), g: tot * f }] : [])])}</App>;
+    <Pick s={s} set={set} k="resin" label="Start from" options={Object.keys(RES)} on={x => { const q = RES[x]; set({ part_a: q.a, part_b: q.b, ratio_by: q.by, density_a: q.da, density_b: q.db, resin_name: q.name, filler_name: "" }); }} /><Num s={s} set={set} k="part_a" label="Part A" /><Num s={s} set={set} k="part_b" label="Part B" /><Pick s={s} set={set} k="ratio_by" label="Label ratio is by" options={["Volume", "Weight"]} /><Num s={s} set={set} k="density_a" label="A weighs" unit="g/mL" /><Num s={s} set={set} k="density_b" label="B weighs" unit="g/mL" /><Num s={s} set={set} k="filler_percent" label="Filler" hint="Percent of total weight" unit="%" slide max={80} step={5} />{n(s.filler_percent) > 0 && <><Num s={s} set={set} k="filler_density" label="Filler weighs" hint="Marble 2.7, bronze 8.8, glass bubbles 0.15" unit="g/mL" /><Text s={s} set={set} k="filler_name" label="Filler name for your notes" /></>}<Text s={s} set={set} k="resin_name" label="Resin name for your notes" hint="Type the name on your container; a preset does not identify it" /></Panel></div>
+    {r.valid ? <Big items={[["Part A", g(r.partA), r.partAMl.toFixed(0) + " mL"], ["Part B", g(r.partB), r.partBMl.toFixed(r0.k === "p" ? 1 : 0) + " mL"], f > 0 && ["Filler", g(r.filler)], ["Whole mix", g(r.total), lb(r.total)]]} />
+      : <Notes items={r.errors.map(e => ["stop", e.message])} />}
+    <Notes items={[["warn", "The ratio and densities here are typical. Copy yours from the label or datasheet."], r0.k === "u" && n(s.room_humidity) > 50 && ["warn", "Over 50% humidity: expect bubbles and foaming."], r0.k === "u" && ["stop", "Isocyanates. Ventilate, wear gloves and an organic-vapor respirator."], r0.k === "p" && ["stop", "Peroxide catalyst can blind you: goggles. Never let it touch the accelerator directly. Follow the maker's chart for the amount."], r0.k === "e" && r.valid && r.resin > 500 && ["warn", "Over 500 g of epoxy in one cup or pour can overheat and smoke. Pour in thin layers."], r0.k === "e" && ["tip", "Skin contact builds up an allergy. Gloves every time."], f > 0.6 && ["tip", "Very thick mix. Use it for the face coat, then back it with plain resin."], !named && ["stop", "Enter the resin name (and filler name, if used) before saving to a project. Presets don't identify your material."]]} />
+    {r.valid && named && <div className="sc-actions"><K.SaveTo mix={{ title: resinName + " cast", family: "resin", items }} /></div>}</App>;
 }
 
 // ===== Pigment ladder
@@ -108,7 +111,7 @@ function Pigment() {
 // ===== Drying
 function Drying() {
   const [s, set, reset] = useSaved({ piece: "My piece", material: "Plaster", weights: [], new_weight: "", new_date: today(), wet_plaster_g: 1000, water_per_100: 34.5 });
-  const ws = (Array.isArray(s.weights) ? s.weights : []).map(x => { const [d, v] = String(x).split("="); return { d, t: new Date(d + "T12:00").getTime(), g: n(v) }; }), r = M.drying(ws), S = r.s;
+  const ws = (Array.isArray(s.weights) ? s.weights : []).map(x => { const [d, v] = String(x).split("="); const t = new Date(d + "T12:00").getTime(); return { d, t: Number.isFinite(t) ? t : NaN, g: n(v) }; }), r = M.drying(ws), S = r.s;
   const add = () => { if (!(n(s.new_weight) > 0) || !/^\d{4}-\d\d-\d\d$/.test(s.new_date)) return say("Enter a date and a weight"); set({ weights: [...(s.weights || []).filter(x => !String(x).startsWith(s.new_date + "=")), `${s.new_date}=${n(s.new_weight)}`].sort(), new_weight: "" }); };
   const goal = n(s.wet_plaster_g) * 1.186, damp = s.material === "Plaster" && S.length > 0 && S[S.length - 1].g > goal * 1.06, W = 520, Hh = 170, mx = S.length ? Math.max(...S.map(p => p.g)) : 1, mn = S.length ? Math.min(...S.map(p => p.g)) : 0, sp = mx - mn || 1, t0 = S[0]?.t, t1 = S[S.length - 1]?.t, X = t => 50 + (t1 > t0 ? (t - t0) / (t1 - t0) : 0) * (W - 110), Y = v => 20 + (mx - v) / sp * (Hh - 55);
   return <App><div className="sc-cols"><Panel title="Piece"><Text s={s} set={set} k="piece" label="Name" /><Pick s={s} set={set} k="material" label="Material" options={["Plaster", "Cement", "Raw clay", "Wood"]} />{s.material === "Plaster" && <Num s={s} set={set} k="wet_plaster_g" label="Plaster powder used" hint="Predicts the dry weight" unit="g" />}</Panel>
@@ -177,14 +180,15 @@ function Trip() {
   const want = c.filter(p => p.status === "Buy"), by = {}; want.forEach(p => (by[p.supplier] ??= []).push(p));
   const reach = x => { const f = A.vault.getFileByPath(`Shopping/Suppliers/${x}.md`); return (f && A.metadataCache.getFileCache(f)?.frontmatter) || {}; };
   const G = Object.entries(by).map(([k, v]) => ({ k, v, r: reach(k), goods: v.reduce((t, p) => t + p.price * (1 + M.TAX), 0), ship: v.reduce((t, p) => t + p.shipping, 0), one: Math.max(...v.map(p => p.shipping)) })).sort((a, b) => a.ship - b.ship || a.k.localeCompare(b.k));
-  const den = G.some(x => x.r.reach === "Denver pickup" && x.v.some(p => p.delivery === "Pick up")), far = G.some(x => x.r.reach === "Day trip"), drive = ((den ? n(s.miles_denver) : 0) + (far ? n(s.miles_far) : 0)) * n(s.cost_per_mile);
+  const pickup = x => x.v.some(p => p.delivery === "Pick up");
+  const den = G.some(x => x.r.reach === "Denver pickup" && pickup(x)), far = G.some(x => x.r.reach === "Day trip" && pickup(x)), drive = ((den ? n(s.miles_denver) : 0) + (far ? n(s.miles_far) : 0)) * n(s.cost_per_mile);
   const goods = G.reduce((t, x) => t + x.goods, 0), hi = G.reduce((t, x) => t + x.ship, 0), lo = G.reduce((t, x) => t + x.one, 0);
   const q = find.toLowerCase().split(/\s+/).filter(Boolean), hits = q.length ? c.filter(p => p.status !== "Buy" && q.every(w => (p.item + p.supplier + p.category).toLowerCase().includes(w))).sort((a, b) => a.total - b.total).slice(0, 12) : [];
   const list = G.map(x => `${x.k}${x.r.phone ? " (" + x.r.phone + ")" : ""}\n` + x.v.map(p => `- ${p.item}: ${usd(p.price)}`).join("\n")).join("\n\n");
   return <App><Panel title="Add something"><input type="text" placeholder={`Search ${c.length} products: try 'sand' or 'silicone'`} style={{ width: "100%" }} value={find} onInput={e => setFind(e.target.value)} aria-label="Search products" />{hits.length > 0 && <Table head={["Item", "From", "Total", ""]} rows={hits.map(p => [<Go to={p.file.path}>{p.item}</Go>, p.supplier, usd(p.total), <Btn on={() => setStatus(p, "Buy")}>Add</Btn>])} />}{q.length > 0 && !hits.length && <p>Nothing matches.</p>}</Panel>
     {want.length ? <><Big items={[["To pay", usd(goods + lo + drive) + (hi > lo ? "-" + usd(goods + hi + drive) : ""), "tax, shipping and driving"], ["Items", want.length], ["Suppliers", G.length], ["Driving", usd(drive)]]} />
       {G.map(x => <Panel title={x.k}><p>{[x.r.reach, x.r.where, x.r.phone].filter(Boolean).join(" · ")} <Go to={x.k}>Details</Go></p><Table rows={x.v.map(p => [<Go to={p.file.path}>{p.item}</Go>, usd(p.price), p.shipping ? `+ ${usd(p.shipping)} shipping` : p.delivery, <><Btn on={() => setStatus(p, "Bought")}>Bought</Btn> <button className="sc-link" onClick={() => setStatus(p, "Maybe")}>remove</button></>])} />
-        <Notes items={[x.k === "Douglas and Sturgess" && x.v.reduce((t, p) => t + p.price, 0) < 20 && ["warn", "Under their $20 minimum."], x.v.length > 1 && x.ship > x.one && ["tip", `Shipping together should cost between ${usd(x.one)} and ${usd(x.ship)}.`], x.v.length === 1 && x.ship > x.goods && ["warn", "Shipping costs more than the item. Add something else from here, or find it locally."], ...x.v.filter(p => p.warning).map(p => ["warn", `${p.item}: ${p.warning}.`])]} /></Panel>)}
+        <Notes items={[pickup(x) && ["tip", `Pickup loop (${x.r.reach === "Day trip" ? n(s.miles_far) : n(s.miles_denver)} miles) is included in Driving above.`], x.k === "Douglas and Sturgess" && x.v.reduce((t, p) => t + p.price, 0) < 20 && ["warn", "Under their $20 minimum."], x.v.length > 1 && x.ship > x.one && ["tip", `Shipping together should cost between ${usd(x.one)} and ${usd(x.ship)}.`], x.v.length === 1 && x.ship > x.goods && ["warn", "Shipping costs more than the item. Add something else from here, or find it locally."], ...x.v.filter(p => p.warning).map(p => ["warn", `${p.item}: ${p.warning}.`])]} /></Panel>)}
       <div className="sc-actions"><Btn on={() => copy(list)}>Copy the list</Btn></div></> : <p>Your list is empty. Search above, or set a product's Status to Buy.</p>}
     <Panel title="Driving"><Num s={s} set={set} k="miles_denver" label="Denver loop" unit="miles" /><Num s={s} set={set} k="miles_far" label="Loveland or other day trip" unit="miles" /><Num s={s} set={set} k="cost_per_mile" label="Per mile" unit="$" /></Panel>
     <Notes items={[["tip", "Most shipping is estimated. This never orders anything. Call before driving."]]} /></App>;
@@ -224,6 +228,13 @@ function MoldBlock() {
         <Num s={s} set={set} k="chunks_percent" label="Old chunks inside" hint="Displace mix for free" unit="%" slide max={40} step={5} />
         <Num s={s} set={set} k="waste_percent" label="Left in the cup" unit="%" slide max={30} step={1} />
       </Panel>
+      <Panel title="Box / printer limit (optional)">
+        <p>Set the inside size of your box or printer to see which division options fit.</p>
+        <Num s={s} set={set} k="max_l" label="Maximum length" unit={u} />
+        <Num s={s} set={set} k="max_w" label="Maximum width" unit={u} />
+        <Num s={s} set={set} k="max_h" label="Maximum height" unit={u} />
+        <Btn on={() => set({ max_l: "", max_w: "", max_h: "" })}>Clear limit</Btn>
+      </Panel>
     </div>
     <Panel title="Top view of the mold block">
       <svg viewBox={`0 0 ${W} ${Hh}`} role="img" aria-label="Mold block top view with wall and cavities" style={{ width: "100%", maxWidth: "620px", display: "block", margin: "0 auto" }}>
@@ -244,9 +255,9 @@ function MoldBlock() {
     <Notes items={[
       r.overloaded && ["stop", "The pieces take up more room than the block. Check the dimensions or the measured volume."],
       u === "in" && r.wall < 0.375 && ["warn", "Under 3/8 in of rubber tears easily."],
-      u === "cm" && r.wall < 0.95 && ["warn", "Under 2.4 cm of rubber tears easily."],
+      u === "cm" && r.wall < 0.95 && ["warn", "Under 0.95 cm (3/8 in) of rubber tears easily."],
       r.grams / M.LB > 40 && ["warn", "Over 40 lb of mix: split the block, or pour in batches before it gels."],
-      M.has(s.max_l) || M.has(s.max_w) || M.has(s.max_h) ? (fitsAny ? null : ["stop", "No division fits inside the box limit you set."]) : null,
+      M.has(s.max_l) || M.has(s.max_w) || M.has(s.max_h) ? (fitsAny ? ["tip", "Options marked (too big) exceed the box or printer limit you set."] : ["stop", "No division fits inside the box limit you set."]) : null,
       r.divisions > 1 && ["tip", "Wall between cavities stops thin spots. Leave a gap for pour sprues if you need them."],
       ["tip", "Density is an estimate for " + s.material + ". Weigh your own kit for exact amounts."],
       ["tip", "Need surface area instead? See Block vs brush-on calculator."],
@@ -258,9 +269,8 @@ function MoldBlock() {
 function Shrinkage() {
   const [s, set, reset] = useSaved({ unit: "in", direction: "Wet → fired", percent: 8, dry_percent: 0, fire_percent: 0, dimension: 20, mark_wet: 100, mark_fired: 92 });
   const u = s.unit === "cm" ? "cm" : "in";
-  const r = M.shrink(s), staged = n(s.dry_percent) > 0 || n(s.fire_percent) > 0;
-  const scale = staged ? r.stageScale : r.scale, pct = staged ? r.stagePercent : r.percent;
-  const basis = M.shrink({ percent: pct, dimension: n(s.dimension) }), before = basis.beforeShrink;
+  const r = M.shrink(s), staged = r.staged;
+  const scale = r.effectiveScale, pct = r.effectivePercent, before = r.effectiveBefore;
   const wet = s.direction === "Finished → wet" ? before : n(s.dimension), after = wet * scale;
   const unitSwitch = (to) => { if (to !== u) set({ unit: to, dimension: n(s.dimension) * (to === "cm" ? M.CM_IN : 1 / M.CM_IN) }); };
   const W = 460, Hh = 175, ow = 280, oh = 112, x0 = (W - ow) / 2, y0 = 30, iw = ow * scale, ih = oh * scale;
@@ -295,17 +305,20 @@ function Shrinkage() {
       ["Scale factor", scale.toFixed(4) + "×", "multiply wet by this"],
       ["Wet → fired", (n(s.dimension) * scale).toFixed(2) + " " + u, "for a " + n(s.dimension).toFixed(1) + " " + u + " wet piece"],
       ["Finished → wet", before.toFixed(2) + " " + u, "make it this big"],
-      ["Volume lost", r.volumeLost.toFixed(1) + "%", "from " + r.percent.toFixed(1) + "% linear"],
+      ["Volume lost", r.effectiveVolumeLost.toFixed(1) + "%", "from " + pct.toFixed(1) + "% linear"],
     ]} />
-    <Table head={["Finished", "Make it (wet)", "After drying only", "After firing only"]}
+    <Table
+      head={staged ? ["Finished", "Make it (wet)", "After drying", "After firing"] : ["Finished", "Make it (wet)"]}
       rows={[1, 2, 4, 6, 12, 24].map(x => {
-        const d = M.shrink({ percent: pct, dimension: x }).beforeShrink;
-        return [x + " " + u, d.toFixed(2) + " " + u, (x * (1 - n(s.dry_percent) / 100)).toFixed(2) + " " + u, (x * (1 - n(s.fire_percent) / 100)).toFixed(2) + " " + u];
+        const d = x / scale; // wet size needed for this finished size
+        return staged
+          ? [x + " " + u, d.toFixed(2) + " " + u, (d * r.dryScale).toFixed(2) + " " + u, (d * r.dryScale * r.fireScale).toFixed(2) + " " + u]
+          : [x + " " + u, d.toFixed(2) + " " + u];
       })} />
     <Notes items={[
-      staged && ["tip", `Drying ${r.dryPercent.toFixed(1)}% then firing ${r.firePercent.toFixed(1)}% compound to ${r.stagePercent.toFixed(1)}% total (scale ${r.stageScale.toFixed(4)}×).`],
-      r.percent > 12 && ["warn", "High shrinkage: dry slowly under plastic, on newspaper so it can slide."],
-      r.percent >= 60 && ["stop", "That much shrinkage is not realistic. Check the percent."],
+      staged && ["tip", `Drying ${r.dryPercent.toFixed(1)}% then firing ${r.firePercent.toFixed(1)}% compound to ${r.stagePercent.toFixed(1)}% total (scale ${r.stageScale.toFixed(4)}×). Table sizes follow that wet basis.`],
+      pct > 12 && ["warn", "High shrinkage: dry slowly under plastic, on newspaper so it can slide."],
+      pct >= 60 && ["stop", "That much shrinkage is not realistic. Check the percent."],
       ["tip", "Percent is linear, not volume: 10% linear loses about 27% of the volume."],
       ["tip", "Clay and kiln fit: see Clay shrinkage calculator."],
     ]} />
@@ -402,9 +415,8 @@ function WoodCost() {
   const item = n(s.price_override) > 0 ? { ...it, price: n(s.price_override) } : it;
   const pk = WOOD_PACKING[s.packing] ?? WOOD_PACKING["Whole boards / packs (up)"];
   const r = M.woodCost({ ...s, round: pk.round, unit: pk.unit, tax_percent: s.include_tax ? s.tax_percent : 0 }, item);
-  const buyUnit = pk.unit === "exact" ? (it.mode === "linft" ? "lin ft" : "bd ft")
-    : (pk.unit === "pack" || it.mode === "pack" ? "packs" : "boards");
-  const buyQty = pk.unit === "exact" ? r.billable : r.packs;
+  const buyUnit = r.purchaseUnit;
+  const buyQty = r.unit === "exact" ? r.billable : r.packs;
   const fit = r.extra > 0 ? `${r.extra.toFixed(2)} left over` : r.short > 0 ? `${r.short.toFixed(2)} short` : "exact fit";
   const onDataset = v => set({ dataset: v, item: WOOD_PRICES[v].items[0].name, price_override: 0, shipping_override: "" });
   return <App reset={reset}>
@@ -427,12 +439,12 @@ function WoodCost() {
         {s.include_tax && <Num s={s} set={set} k="tax_percent" label="Sales tax" unit="%" />}
       </Panel>
     </div>
-    <p><b>{it.name}</b> — {usd(item.price)} {WOOD_PRICE_UNIT[it.mode]} · {it.label} {it.date} · {it.source}. {it.note || D.shippingNote}</p>
+    <p><b>{it.name}</b> — {usd(item.price)} {WOOD_PRICE_UNIT[it.mode]}{n(s.price_override) > 0 ? " (your price)" : ""} · {n(s.price_override) > 0 ? `Listed ${usd(it.price)}: ` : ""}{it.label} {it.date} · {it.source}. {it.note || D.shippingNote}</p>
     {it.url && <p><a href={it.url} target="_blank" rel="noopener noreferrer">Open the source listing</a></p>}
     <Big items={[
       ["Board feet", `${r.netBf.toFixed(2)} net`, `${r.grossBf.toFixed(2)} with ${r.wastePercent.toFixed(0)}% waste`],
       ["Volume", `${r.cuIn.toFixed(0)} cu in`, `${r.cuFt.toFixed(2)} cu ft · ${r.liters.toFixed(1)} L`],
-      ["Buy", `${buyQty.toFixed(buyQty < 10 && pk.unit === "exact" ? 2 : 0)} ${buyUnit}`, `${r.boards.toFixed(r.boards < 10 ? 1 : 0)} board-equivalent · ${fit}`],
+      ["Buy", `${buyQty.toFixed(buyQty < 10 && r.unit === "exact" ? 2 : 0)} ${buyUnit}`, `${r.boards.toFixed(r.boards < 10 ? 1 : 0)} board-equivalent · ${fit}`],
       ["Landed", usd(r.landed), `${usd(r.material)} stock + ${usd(r.shipping)} shipping${s.include_tax ? " + " + usd(r.tax) + " tax" : ", no tax"}`],
     ]} />
     <Table head={["Line", "Amount"]} rows={[
@@ -448,6 +460,7 @@ function WoodCost() {
     <Notes items={[
       ["tip", "Board feet use nominal rough dimensions: T(in) × W(in) × L(ft) ÷ 12. Actual surfaced stock is thinner and narrower."],
       ["tip", `Waste ${r.wastePercent.toFixed(0)}% is a share of what you buy: gross = net ÷ (1 − ${(r.wastePercent / 100).toFixed(2)}).`],
+      n(s.price_override) > 0 && ["warn", "Your price replaces the listed quote; the evidence label and date above still belong to the original listing."],
       [it.label === "(est)" ? "warn" : "tip", `Price evidence ${it.label}, checked ${it.date}: ${it.source}. Store prices change; confirm before driving or ordering.`],
       it.mode === "bf" && !M.has(s.shipping_override) && ["warn", "Per-board-foot listings do not include shipping. Enter a shipping quote above, or assume pickup."],
       s.include_tax && ["tip", `Denver tax ${n(s.tax_percent)}% is on material only, not shipping. Uncheck to compare pre-tax prices.`],
@@ -566,7 +579,7 @@ function Model3D() {
 
     <Panel title="Material estimate">
       <Num s={s} set={set} k="density_g_cm3" label="Your density" hint="0 = not set; no material constant is assumed" unit="g/cm³" />
-      <Num s={s} set={set} k="price_per_kg" label="Your material price" hint="0 = not set; no catalog price is assumed" unit="/kg" />
+      <Num s={s} set={set} k="price_per_kg" label="Your material price" hint="0 = not set; no catalog price is assumed" unit="$/kg" />
       <Text s={s} set={set} k="material" label="Material / process note" />
     </Panel>
 
@@ -589,11 +602,11 @@ function Model3D() {
       <Text s={s} set={set} k="parting_line" label="Parting line" />
       <Text s={s} set={set} k="undercuts" label="Undercuts" />
       <Text s={s} set={set} k="printer_limit_mm" label="Printer limit" hint="Optional XxYxZ mm; checked in the stated orientation" />
-      <div className="sc-row"><span className="sc-label">Project destination<small>Optional; selected from your projects, never edited here</small></span>
+      <div className="sc-row"><span className="sc-label">Project mentioned in export request<small>Optional; selected from your projects, never linked or edited here</small></span>
         <span className="sc-in"><select aria-label="Project" style={{ maxWidth: "100%" }} value={projectValue} onChange={e => set("project_path", e.target.value)}>
           <option value="">New/none</option>{projects.map(f => <option value={f.path}>{f.basename}</option>)}
         </select></span></div>
-      <Notes items={[["warn", "Purpose, parting line, undercuts, printer limit and project destination do not change the geometry; they travel in the export request."], ["tip", "Blank optional fields stay blank. No parting line, draft or undercut removal is derived by this calculator."]]} />
+      <Notes items={[["warn", "Purpose, parting line, undercuts, printer limit and project path do not change the geometry; they travel in the export request. Saving a .scad does not link or embed it in that project."], ["tip", "Blank optional fields stay blank. No parting line, draft or undercut removal is derived by this calculator."]]} />
     </Panel>
 
     <Panel title="OpenSCAD source">

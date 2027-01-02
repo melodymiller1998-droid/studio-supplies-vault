@@ -32,7 +32,7 @@ tags:
 
 ## What it does in cement
 Cement makes free lime as it hardens. Metakaolin eats that lime and turns it into more glue. The chemistry is in [[Pozzolans and metakaolin]].
-- **Stronger:** reviews report roughly 8-36% more strength at 10-15% replacement. (From a search summary; I haven't read the paper itself.)
+- **Stronger:** reviews report roughly 8-36% more strength at 10-15% replacement (s, search summary only; primary paper not read). **Screening evidence only, not a validated studio dose.**
 - **Denser:** water and salt get in more slowly.
 - **Whiter bloom is reduced,** because less lime is left to wash out. (General knowledge: I found no figure.)
 - **Kinder to glass fiber,** for the same reason. Still use AR glass.
@@ -64,7 +64,7 @@ Works for small amounts if you can use a kiln. **Test first:** the temperatures 
 ## Is it reactive? A home test
 1. Mix 10 g powder, 10 g hydrated lime and enough water for a paste. Make a second one with raw kaolin.
 2. Seal both in bags and keep them warm, about 100°F, for 7 days.
-3. Drop them in water. Good metakaolin stays hard. Raw kaolin and lime turn to mud.
+3. Drop them in water. Good metakaolin stays hard. Raw kaolin and lime turn to mud. This is a **qualitative screening test, not a performance validation** — confirm reactivity and strength on small cement coupons before using a batch in finished work ([[Experiments]]).
 
 Wear goggles and gloves: lime is caustic.
 
@@ -83,9 +83,18 @@ Wear goggles and gloves: lime is caustic.
 - **Ready-mix concrete plants:** ask for "a bucket of metakaolin or white pozzolan". Unproven, but free to ask.
 - **A pottery studio** may roast a bowl for you in a low firing.
 
+## Buying
 ![[Prices.base#Kaolin and metakaolin]]
 
+**Tools:** [[Metakaolin roasting calculator]] · [[GFRC batch calculator]] · [[Landed cost calculator]] · [[Quick tools]]
 **Safety:** raw kaolin contains some silica and all of these are fine dust. P100, mix gently, wipe up wet.
 **Related:** [[Cement and GFRC]] · [[Pozzolans and metakaolin]] · [[Sand and aggregates]] · [[Clay minerals and firing]]
+
+## Sources
+✓ = page read `(f)`; (s) = snippet only; (inf) = inference or untested studio practice. Status applies to the claims linked in the body above.
+- (s)/(f) [Optipozz](https://www.optipozz.com/shop/), [Sculpture Supply VCAS](https://sculpturesupply.com/products/vcas-160-pozzolan) — supplier listings cited in the body; check the current data sheet and shipping before ordering.
+- (s) [Digitalfire: calcined kaolin](https://digitalfire.com/material/calcined+kaolin) — supports reduced reactivity on further heating.
+- (s) [ResearchGate: thermal treatment of kaolin to metakaolin](https://www.researchgate.net/publication/275922964_Thermal_treatment_of_kaolin_clay_to_obtain_metakaolin) — supports the 650 °C / 90 min lab finding; full paper not read here.
+- (s)/(inf) The 8–36% strength range is from an unread search summary (screening evidence only); reactivity water test and dose guidance are untested studio practice (inf). Photo credit in [[Photo credits]] `(f)`.
 
 ## Notes

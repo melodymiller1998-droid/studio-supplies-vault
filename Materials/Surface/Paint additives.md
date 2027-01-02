@@ -23,12 +23,12 @@ Start with the paint maker's own additive and its stated limit. Too much of any 
 | Cobalt or manganese drier | Faster oil drying | Toxic; a few drops only; too much cracks |
 | Solvent (mineral spirits) | Thins oil | Ventilate; rags with drying oil can self-ignite |
 
-**Never** leave oily rags heaped: dry them flat outside or keep under water in a metal can. Compare [[Acrylic solids]].
+**Never** leave oily rags heaped: follow the reviewed procedure in [[Safety#Oily rags and spontaneous combustion]] — spread flat outdoors to dry fully, or submerge completely in water in a lidded metal container for hazardous-waste disposal; never seal a dry or damp rag in a can alone. Compare [[Acrylic solids]].
 
 ## Buying
 ![[Prices.base#Paint]]
 
-Totals include tax and shipping. Set **Status** to Buy or Bought as you go. Tick-off list: [[Paint list]]. How totals work: [[Prices and shipping]].
+Totals include tax and shipping where known; unknown shipping is excluded and 8.81% tax is an estimate unless checkout-confirmed. Set **Status** to Buy or Bought as you go. Tick-off list: [[Paint list]]. How totals work: [[Prices and shipping]].
 
 **Tools:** [[Pigment test calculator]] · [[Unit converter]] · [[Quick tools]]
 

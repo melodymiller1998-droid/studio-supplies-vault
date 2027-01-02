@@ -37,7 +37,7 @@ Seal layer lines with primer, then test a dab under [[Silicone]]: some printed r
 ## Buying
 ![[Prices.base#Plastics and 3D printing]]
 
-Totals include tax and shipping. Set **Status** to Buy or Bought as you go. Tick-off list: [[Plastics and 3D printing list]]. How totals work: [[Prices and shipping]].
+Totals include tax and shipping where known; unknown shipping is excluded and 8.81% tax is an estimate unless checkout-confirmed. Set **Status** to Buy or Bought as you go. Tick-off list: [[Plastics and 3D printing list]]. How totals work: [[Prices and shipping]].
 
 **Tools:** [[Enlarging calculator]] · [[Landed cost calculator]] · [[Quick tools]]
 

@@ -1,5 +1,5 @@
 ---
-type: suppliers
+type: supplier
 updated: 2026-12-29
 tags: [supplier]
 ---

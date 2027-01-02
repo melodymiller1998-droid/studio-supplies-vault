@@ -101,13 +101,15 @@ function tip(o) {
   return { W, cg, angle: cg > 0 ? Math.atan(edge / cg) * 180 / Math.PI : 0, push: n(o.pushAt) > 0 ? W * edge / n(o.pushAt) : 0 };
 }
 
-// ---- drying: compare the last two weighings
+// ---- drying: compare the last two weighings. Fewer than two valid readings has no verdict yet.
 function drying(ws) {
-  const s = ws.filter(x => x.g > 0).sort((a, b) => a.t - b.t);
-  if (s.length < 2) return { s };
+  const s = (Array.isArray(ws) ? ws : [])
+    .filter(x => x && Number.isFinite(x.t) && Number.isFinite(x.g) && x.g > 0)
+    .sort((a, b) => a.t - b.t);
+  if (s.length < 2) return { s, days: null, rate: null, lost: 0, dry: false };
   const a = s[s.length - 2], b = s[s.length - 1], days = (b.t - a.t) / 864e5;
   const rate = days > 0 ? (a.g - b.g) / a.g * 100 / days : null;
-  return { s, days, rate, lost: s[0].g - b.g, dry: rate !== null && days >= 0.8 && Math.abs(rate) < 0.1 };
+  return { s, days, rate, lost: Math.max(0, s[0].g - b.g), dry: rate !== null && days >= 0.8 && Math.abs(rate) < 0.1 };
 }
 
 const steps = (lo, hi, k) => Array.from({ length: k }, (_, i) => k < 2 ? lo : lo * Math.pow(hi / lo, i / (k - 1)));
@@ -169,20 +171,29 @@ function moldBlock(o = {}) {
 }
 
 // Linear shrinkage p% means fired = wet * (1 - p/100); inverse gives wet needed for a target fired size.
+// When dry_percent or fire_percent is supplied, those two stages compound into one effective basis
+// and every result in this object uses that basis (never mixing the two).
 function shrink(o = {}) {
   const percent = clamp(o.percent, 0, 60);
   const scale = 1 - percent / 100;
   const inverse = scale > 0 ? 1 / scale : 0;
   const dimension = Math.max(0, n(o.dimension));
   const dry = clamp(o.dry_percent, 0, 60), fire = clamp(o.fire_percent, 0, 60);
-  const stageScale = (1 - dry / 100) * (1 - fire / 100);
+  const dryScale = 1 - dry / 100, fireScale = 1 - fire / 100;
+  const stageScale = dryScale * fireScale;
+  const staged = dry > 0 || fire > 0;
+  const effectiveScale = staged ? stageScale : scale;
+  const effectivePercent = (1 - effectiveScale) * 100;
+  const effectiveVolumeLost = (1 - effectiveScale ** 3) * 100;
   const markWet = Math.max(0, n(o.mark_wet)), markFired = Math.max(0, n(o.mark_fired));
   return {
     percent, scale, inverse, dimension,
     afterShrink: dimension * scale, beforeShrink: dimension * inverse,
     areaFactor: scale * scale, volumeLost: (1 - scale ** 3) * 100,
-    dryPercent: dry, firePercent: fire, stageScale, stagePercent: (1 - stageScale) * 100,
+    dryPercent: dry, firePercent: fire, staged, dryScale, fireScale, stageScale, stagePercent: (1 - stageScale) * 100,
     stageAfter: dimension * stageScale, stageBefore: stageScale > 0 ? dimension / stageScale : 0,
+    effectiveScale, effectivePercent, effectiveVolumeLost,
+    effectiveAfter: dimension * effectiveScale, effectiveBefore: effectiveScale > 0 ? dimension / effectiveScale : 0,
     measuredPercent: markWet > 0 ? clamp((1 - markFired / markWet) * 100, 0, 100) : 0,
   };
 }
@@ -256,8 +267,10 @@ function woodCost(o = {}, item = null) {
   const mode = ["piece", "bf", "linft", "pack"].includes(it.mode) ? it.mode : "bf";
   const t = Math.max(0, n(o.thickness_in)), w = Math.max(0, n(o.width_in)), l = Math.max(0, n(o.length_ft));
   const qty = Math.max(0, n(o.qty, 1)), waste = clamp(o.waste_percent, 0, 90);
-  const round = o.round === "nearest" ? "nearest" : "up";
-  const defUnit = mode === "piece" ? "board" : mode === "pack" ? "pack" : "exact";
+  const round = o.round === "nearest" ? "nearest" : o.round === "down" ? "down" : "up";
+  // An omitted unit means "whole boards / packs" for every price mode (piece, bf, linft, pack),
+  // so per-bd-ft and per-linear-ft listings never silently fall back to exact fractional billing.
+  const defUnit = mode === "pack" ? "pack" : "board";
   const unit = ["exact", "board", "pack"].includes(o.unit) ? o.unit : defUnit;
   const price = Math.max(0, n(it.price));
   const pieceBf = boardFeet(it.t_in, it.w_in, it.l_ft) || boardFeet(t, w, l);
@@ -267,13 +280,14 @@ function woodCost(o = {}, item = null) {
   const netBf = userBf * qty, netLf = linearFeet(l, qty);
   const grossBf = wasteGross(netBf, waste), grossLf = wasteGross(netLf, waste);
   const measure = mode === "linft" ? grossLf : grossBf;
-  const boardUnit = mode === "linft" ? (Math.max(0, n(l)) || Math.max(0, n(it.l_ft))) : (userBf || pieceBf);
+  const boardUnit = mode === "linft" ? (Math.max(0, n(it.l_ft)) || Math.max(0, n(l))) : (userBf || pieceBf);
   const packUnit = mode === "linft" ? (Math.max(0, n(it.l_ft)) || Math.max(0, n(l))) * boardsPerPack : packBf;
   const size = unit === "exact" ? 0 : unit === "pack" ? (packUnit || boardUnit)
     : (mode === "piece" || mode === "pack" ? pieceBf : boardUnit);
   const pr = size > 0 ? packRound(measure, size, round) : null;
   const billable = pr ? pr.total : measure;
   const packs = pr ? pr.packs : 0;
+  const purchaseUnit = unit === "exact" ? (mode === "linft" ? "lin ft" : "bd ft") : unit === "pack" ? "packs" : "boards";
   const material = mode === "piece" ? (pieceBf > 0 ? billable / pieceBf : 0) * price
     : mode === "pack" ? (packBf > 0 ? billable / packBf : 0) * price
     : billable * price;
@@ -281,7 +295,7 @@ function woodCost(o = {}, item = null) {
   const taxPercent = has(o.tax_percent) ? o.tax_percent : TAX * 100;
   const cost = landedCost({ price: material, shipping, qty }, taxPercent);
   return {
-    mode, unit, round, wastePercent: waste, taxPercent: cost.taxRate, netBf, netLf, grossBf, grossLf,
+    mode, unit, purchaseUnit, round, wastePercent: waste, taxPercent: cost.taxRate, netBf, netLf, grossBf, grossLf,
     billable, packs, size, short: pr ? pr.short : 0, extra: pr ? pr.extra : 0,
     boards: mode === "piece" || mode === "pack" ? (pieceBf > 0 ? billable / pieceBf : 0) : qty,
     material, shipping: cost.shipping, tax: cost.tax, landed: cost.total,
@@ -291,6 +305,49 @@ function woodCost(o = {}, item = null) {
     liters: volumeConvert(grossBf, "bd ft", "L"),
     itemName: it.name || "", source: it.source || "", date: it.date || "", label: it.label || "", url: it.url || "",
   };
+}
+
+// ---- resin: volume/ratio/density/filler -> weighed parts. Validates every divisor first.
+// Returns field-specific errors instead of NaN, Infinity or negative batch amounts.
+function resin(o = {}) {
+  const ratio_by = o.ratio_by === "Weight" ? "Weight" : "Volume";
+  const num = v => { const x = parseFloat(v); return Number.isFinite(x) ? x : NaN; };
+  const empty = (errors) => ({
+    valid: false, errors, ratio_by, volume: 0, percentFiller: 0, rho: 0,
+    total: 0, resin: 0, partA: 0, partB: 0, partAMl: 0, partBMl: 0, filler: 0, fillerMl: 0,
+  });
+  const errors = [];
+  const volume = num(o.volume), a = num(o.part_a), b = num(o.part_b);
+  const da = num(o.density_a), db = num(o.density_b);
+  const f = num(o.filler_percent) / 100, fd = num(o.filler_density);
+  if (!(volume > 0) || volume > 1e9) errors.push({ field: "volume", message: "Enter a mold volume above 0 mL." });
+  if (!(a > 0) || a > 1e9) errors.push({ field: "part_a", message: "Part A of the ratio must be greater than 0." });
+  if (!(b > 0) || b > 1e9) errors.push({ field: "part_b", message: "Part B of the ratio must be greater than 0." });
+  if (!(da > 0) || da > 100) errors.push({ field: "density_a", message: "Density A must be between 0 and 100 g/mL." });
+  if (!(db > 0) || db > 100) errors.push({ field: "density_b", message: "Density B must be between 0 and 100 g/mL." });
+  if (!Number.isFinite(f) || f < 0 || f >= 0.85) errors.push({ field: "filler_percent", message: "Filler must be 0 to under 85% of total weight." });
+  if (f > 0 && (!(fd > 0) || fd > 100)) errors.push({ field: "filler_density", message: "Enter the filler's density above 0 g/mL." });
+  if (errors.length) return empty(errors);
+  const wa = ratio_by === "Volume" ? a * da : a, wb = ratio_by === "Volume" ? b * db : b;
+  const va = ratio_by === "Volume" ? a : a / da, vb = ratio_by === "Volume" ? b : b / db;
+  const sumW = wa + wb, sumV = va + vb, rho = sumW / sumV;
+  const effFd = f > 0 ? fd : 1;
+  const denom = (1 - f) / rho + f / effFd;
+  if (![wa, wb, va, vb, sumW, sumV, rho, denom].every(x => Number.isFinite(x) && x > 0)) {
+    return empty([{ field: "ratio", message: "The ratio and densities don't give a usable density. Check them." }]);
+  }
+  const total = volume / denom, res = total * (1 - f);
+  const partA = res * wa / sumW, partB = res * wb / sumW, filler = total * f;
+  const partAMl = partA / da, partBMl = partB / db, fillerMl = filler / effFd;
+  const out = {
+    valid: true, errors: [], ratio_by, volume, percentFiller: f * 100, rho,
+    total, resin: res, partA, partB, partAMl, partBMl, filler, fillerMl,
+  };
+  const nums = Object.entries(out).filter(([, v]) => typeof v === "number");
+  if (!nums.every(([, v]) => Number.isFinite(v) && v >= 0)) {
+    return empty([{ field: "ratio", message: "These inputs give an out-of-range batch. Check the numbers." }]);
+  }
+  return out;
 }
 
 // ---- 3D model designer: canonical-mm geometry, estimates, OpenSCAD source, export brief
@@ -589,4 +646,4 @@ function modelRequest(options = {}, result = null) {
   return lines.join("\n");
 }
 
-return { IN3, LB, TAX, MILE, n, solid, volume, PLASTERS, plaster, gfrc, kits, landed, STEELS, RODS, rod, tip, drying, steps, g, lb, usd, CM_IN, MM_IN, inToCm, cmToIn, clamp, has, MOLD_DENS, volMl, massLb, moldBlock, shrink, approxArea, blockVsBrush, BD_FT_ML, WOOD_VOL, boardFeet, boardFeetIn, linearFeet, linearCost, volumeConvert, wasteGross, packRound, landedCost, woodCost, modelSlug, model3D, openScad, modelRequest };
+return { IN3, LB, TAX, MILE, n, solid, volume, PLASTERS, plaster, gfrc, kits, landed, STEELS, RODS, rod, tip, drying, steps, g, lb, usd, CM_IN, MM_IN, inToCm, cmToIn, clamp, has, MOLD_DENS, volMl, massLb, moldBlock, shrink, approxArea, blockVsBrush, BD_FT_ML, WOOD_VOL, boardFeet, boardFeetIn, linearFeet, linearCost, volumeConvert, wasteGross, packRound, landedCost, woodCost, resin, modelSlug, model3D, openScad, modelRequest };

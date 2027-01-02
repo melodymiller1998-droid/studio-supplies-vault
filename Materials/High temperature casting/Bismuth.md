@@ -34,7 +34,7 @@ Small decorative casts, crystals, low-melt test pieces and non-structural protot
 
 ## Safety
 > [!warning] Low-melt is still molten metal
-> - **Burns:** 271 °C (521 °F) causes severe contact burns. Wear splash goggles plus a face shield, heat-resistant gloves and long natural-fiber sleeves; keep water away from the melt ([Safety]).
+> - **Burns:** 271 °C (521 °F) causes severe contact burns. Wear splash goggles plus a face shield, heat-resistant gloves and long natural-fiber sleeves; keep water away from the melt ([[Safety]]).
 > - **Fume and dust:** heat in moving air; a P100 controls bismuth dust from filing, not gases ([[Respirator]]). Unknown alloys can give off lead or antimony fume.
 > - **No food or kitchen use.** Never melt bismuth in an oven, toaster oven or cookware.
 > - **Brittle shards:** collect fragments and file dust wet; protect eyes when breaking out casts.
@@ -44,7 +44,7 @@ Buy labeled lead-free bismuth ingot or a named bismuth-tin alloy from a metal su
 
 ![[Prices.base#High temperature casting]]
 
-Totals include tax and shipping. Set **Status** to Buy or Bought as you go. How totals work: [[Prices and shipping]].
+Totals include tax and shipping where known; unknown shipping is excluded and 8.81% tax is an estimate unless checkout-confirmed. Set **Status** to Buy or Bought as you go. How totals work: [[Prices and shipping]].
 
 ## Sources
 - (s) [Wikipedia: Bismuth](https://en.wikipedia.org/wiki/Bismuth), [RSC: Bismuth](https://periodic-table.rsc.org/element/83/bismuth), [Britannica: Bismuth](https://britannica.com/science/bismuth) — read 2027-01-02; supports melting point, brittleness and expansion on solidification.

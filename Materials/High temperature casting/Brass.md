@@ -46,7 +46,7 @@ For most studio work, cut and join brass stock from a metal supplier rather than
 
 ![[Prices.base#High temperature casting]]
 
-Totals include tax and shipping. Set **Status** to Buy or Bought as you go. How totals work: [[Prices and shipping]].
+Totals include tax and shipping where known; unknown shipping is excluded and 8.81% tax is an estimate unless checkout-confirmed. Set **Status** to Buy or Bought as you go. How totals work: [[Prices and shipping]].
 
 ## Sources
 - (f) [Wikipedia: Brass](https://en.wikipedia.org/wiki/Brass), [Wikipedia: Metal fume fever](https://en.wikipedia.org/wiki/Metal_fume_fever) — read 2027-01-01; supports composition, melting range, corrosion and fume.

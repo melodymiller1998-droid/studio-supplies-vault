@@ -53,7 +53,7 @@ Brush-on silicone molds over vertical or sculpted originals, deep undercuts, lar
 5. **Use the right release.** If casting Slacker-modified silicone into a platinum silicone mold, apply [[Mold release agents|Ease Release 200]] first (Slacker TB, f). Wear vinyl gloves, not latex, with platinum systems (SLIDE STD TB, f).
 
 ## Safety
-Use room-size ventilation, safety glasses, long sleeves and gloves (Thi-Vex, Slo-Jo, Thinner, SLIDE STD TBs, f). Slo-Jo may irritate skin and eyes: flush eyes 15 minutes and remove from skin with waterless hand cleaner then soap and water (Slo-Jo TB, f). SLIDE STD is an allergen for people allergic to durian, tree nuts or musk thistle seed, and its cured surface must not be touched by them (SLIDE STD TB, f). Thi-Vex and Silc Pig are independently certified skin safe, which is not a license to ignore ventilation or skin contact (product pages, s; [[Safety]]). Latex gloves, sulfur clay, alcohol wipes and shellac stop platinum cure; see [[Silicone]].
+Use room-size ventilation, safety glasses, long sleeves and gloves (Thi-Vex, Slo-Jo, Thinner, SLIDE STD TBs, f). Slo-Jo may irritate skin and eyes: flush eyes 15 minutes and remove from skin with waterless hand cleaner then soap and water (Slo-Jo TB, f). SLIDE STD is an allergen for people allergic to durian, tree nuts or musk thistle seed, and its cured surface must not be touched by them (SLIDE STD TB, f). Thi-Vex and Silc Pig are independently certified skin safe, which is not a license to ignore ventilation or skin contact (product pages, s; [[Safety]]). Latex gloves and sulfur clay **inhibit platinum cure** (sticky mix); alcohol wipes and shellac instead cause **accidental bonding** to the master, not cure inhibition. See the canonical matrix in [[Mold release agents#How it works]] and [[Silicone#What stops it curing]].
 
 ## Buying
 Durable priced points checked 2027-01-01 at [Reynolds Advanced Materials: THI-VEX](https://www.reynoldsam.com/product/thi-vex): 1 oz $4.21, 1 pint $25.05, free shipping, $4.58 and $27.26 landed with 8.81% tax (f). [Reynolds: SLO-JO](https://www.reynoldsam.com/product/slo-jo): 1 pint $18.21, free shipping, $19.81 landed with tax (f). Smaller Thi-Vex and Slo-Jo units are enough to test before buying pints (inf). Tracked prices: [[Prices and shipping]].
@@ -73,5 +73,7 @@ Prices tracked on [[Master sheet]].
 - (s) [Reynolds: Silicone Thinner](https://www.reynoldsam.com/product/silicone-thinner) · [Reynolds: Silc Pig](https://www.reynoldsam.com/product/silc-pig) · [Reynolds: Slacker](https://www.reynoldsam.com/product/slacker)
 
 - (f) [Reynolds: Silicone Thinner](https://www.reynoldsam.com/product/silicone-thinner) · [Accel-T](https://www.reynoldsam.com/product/accel-t) · [Silc Pig](https://www.reynoldsam.com/product/silc-pig) · [Slacker](https://www.reynoldsam.com/product/slacker), prices read 2027-01-02.
+
+**Tools:** [[Silicone calculator]] · [[Block vs brush-on calculator]] · [[Landed cost calculator]] · [[Quick tools]]
 
 ## Notes

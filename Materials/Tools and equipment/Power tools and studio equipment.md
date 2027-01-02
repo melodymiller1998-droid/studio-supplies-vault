@@ -16,9 +16,10 @@ updated: 2027-01-02
 | Vacuum chamber | Removes bubbles **before** pouring | Rigid chamber rated for vacuum |
 | Pressure pot | Shrinks bubbles **after** pouring, 30-60 psi | Only a pot rated for it, with relief valve; never exceed its rating |
 | Heat gun | Wax, thermoplastics, encaustic | Burns, fumes |
-| Welder (MIG, flux core, stick or TIG) | Steel armatures and non-ferrous work | Shade lens, fire watch, strip zinc before welding; see [[Metalworking#Welding]] and [[Safety]] |
+| Welder (MIG, flux core, stick or TIG) | Steel armatures and non-ferrous work | Shade lens, fire watch; never weld galvanized or coated metal even after grinding; see [[Metalworking#Galvanized and coated metal]] and [[Safety]] |
 | Kiln | Ceramic, glass, burnout | Circuit capacity, venting, clearances |
-| P100 respirator | Silica, plaster, pigment dust | Fit matters; add organic vapor cartridges for resin |
+| P100 / particulate filter | Silica, plaster, pigment, grinding and metal dust | Wet methods and local exhaust first; filtration depends on fit and task conditions ([[Safety#Respirators and cartridges]]) |
+| Organic-vapor plus P100 cartridges | Resin vapors and solvents, with dust also present | P100 alone stops particles, not vapor; use ventilation and a cartridge change schedule ([[Safety#Respirators and cartridges]]) |
 | Bandsaw | Curves, resawing, large wood blocks | Blade drift, guards, push blocks, resaw fence |
 | Table saw | Straight cuts, dados, rabbets | Guard and riving knife; push stick; never reach over a spinning blade |
 | Router | Wood edges, grooves, templates | Small bites; climb-cutting can grab; unplug for bit changes |
@@ -72,7 +73,7 @@ Prices tracked on [[Master sheet]].
 
 ![[Prices.base#Tools and equipment]]
 
-Totals include tax and shipping. Set **Status** to Buy or Bought as you go. Tick-off list: [[Tools and equipment list]]. How totals work: [[Prices and shipping]].
+Totals include tax and shipping where known; unknown shipping is excluded and 8.81% tax is an estimate unless checkout-confirmed. Set **Status** to Buy or Bought as you go. Tick-off list: [[Tools and equipment list]]. How totals work: [[Prices and shipping]].
 
 **Tools:** [[Landed cost calculator]] · [[Unit converter]] · [[Quick tools]]
 

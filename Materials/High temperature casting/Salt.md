@@ -35,7 +35,7 @@ Salt cores are a real industrial and research tool for water-soluble mold insert
 ## Safety and limits
 > [!danger] Experimental hot shop only
 > - **801 °C (1,474 °F) is a furnace temperature**, far above wax or plaster work. Molten salt sticks to skin and causes severe burns; face shield, aluminized or heavy leather gear, spats and a trained partner are required.
-> - **Keep all water and damp mold material away.** Moisture in a hot mold flashes to steam and throws molten salt; never pour over damp concrete ([Safety]).
+> - **Keep all water and damp mold material away.** Moisture in a hot mold flashes to steam and throws molten salt; never pour over damp concrete ([[Safety]]).
 > - **Chloride corrosion:** salt attacks [[Steel and armatures|steel]], [[Aluminum]] and many tools. Use dedicated equipment; wash and dry it thoroughly. Do not use kitchen ovens, pans or tools.
 > - **Do not assume food safety** for any cast-salt object, and do not assume a salt cast is durable outdoors: NaCl is hygroscopic and dissolves in rain.
 > - Methods here come from reports and abstracts `(s)`, **not studio tests**. No measured mixture or kiln schedule is published on this page.
@@ -48,7 +48,7 @@ No studio-grade cast-salt product or dated landed price was verified; plain sodi
 
 ![[Prices.base#High temperature casting]]
 
-Totals include tax and shipping. Set **Status** to Buy or Bought as you go. How totals work: [[Prices and shipping]].
+Totals include tax and shipping where known; unknown shipping is excluded and 8.81% tax is an estimate unless checkout-confirmed. Set **Status** to Buy or Bought as you go. How totals work: [[Prices and shipping]].
 
 ## Sources
 - (f) [Wikipedia: Salt](https://en.wikipedia.org/wiki/Salt) and [PubChem: Sodium Chloride](https://pubchem.ncbi.nlm.nih.gov/compound/Sodium-Chloride) — read 2027-01-02; supports identity and melting point (PubChem gives 800.7 °C in HSDB).

@@ -119,4 +119,10 @@ Source: [glass coloring](https://en.wikipedia.org/wiki/Glass_coloring_and_color_
 
 **Tools:** [[Linear shrinkage calculator]] · [[Unit converter]] · [[Quick tools]]
 
+## Sources
+✓ = page read `(f)`; (s) = snippet only; (inf) = inference or untested studio practice.
+- (f) [Bullseye: annealing thick slabs (°C)](https://www.bullseyeglass.com/wp-content/uploads/2023/02/annealing_thick_slabs_celsius.pdf) — applies to **Bullseye clear glass in flat, even slabs only**; not a universal glass schedule.
+- (f) [Wikipedia: Glass coloring and color marking](https://en.wikipedia.org/wiki/Glass_coloring_and_color_marking) — factory/furnace coloring percentages, not a studio glass recipe.
+- (s)/(inf) Kiln-cast workflow, the plaster/silica investment test mix and the 635 g water-displacement example are **untested overview guidance**, not a verified studio recipe; confirm an investment and annealing schedule with the maker of your glass and mold. See [[Safety]] and [[High temperature casting]].
+
 ## Notes

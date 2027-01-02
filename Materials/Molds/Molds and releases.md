@@ -178,10 +178,16 @@ Start with petroleum jelly and a bag of water clay: enough for waste molds. Sili
 
 ![[Prices.base#Molds and releases]]
 
-Totals include tax and shipping. Set **Status** to Buy or Bought as you go. Tick-off list: [[Molds and releases list]]. How totals work: [[Prices and shipping]].
+Totals include tax and shipping where known; unknown shipping is excluded and 8.81% tax is an estimate unless checkout-confirmed. Set **Status** to Buy or Bought as you go. Tick-off list: [[Molds and releases list]]. How totals work: [[Prices and shipping]].
 
 **Tools:** [[Silicone calculator]] · [[Mold block designer]] · [[Block vs brush-on calculator]] · [[Quick tools]]
 
 **Related:** [[Silicone]] · [[Clay and wax]] · [[Gypsum]] · [[Reinforcement]] · [[Polymers and resins]] · [[Safety]] · [[Mother molds and shells]]
+
+## Sources
+✓ = page read `(f)`; (s) = snippet only; (inf) = inference or untested studio practice.
+- (f) [USG plasters brochure IG515](https://www.usg.com/content/dam/USG_Marketing_Communications/united_states/product_promotional_materials/finished_assets/usg-plasters-hydrocal-gypsum-cements-sealers-parting-compounds-brochure-en-IG515.pdf) — supports the plaster burn warning and mold-release notes.
+- (f) [Smooth-On: choosing release agents and sealers](https://www.smooth-on.com/learning-articles/choosing-release-agents-sealers/) — supports the Universal Mold Release bonding warning; see the canonical matrix in [[Mold release agents#How it works]].
+- (inf) Waste-mold, piece-mold, rubber-block and undercut/key procedures are general practice; see dedicated child pages for their own citations. Photo credit in [[Photo credits]] `(f)`.
 
 ## Notes

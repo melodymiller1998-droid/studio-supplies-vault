@@ -61,7 +61,7 @@ Find a foundry first, then match the alloy to its furnace. [Bronze Services of L
 
 ![[Prices.base#High temperature casting]]
 
-Totals include tax and shipping. Set **Status** to Buy or Bought as you go. How totals work: [[Prices and shipping]].
+Totals include tax and shipping where known; unknown shipping is excluded and 8.81% tax is an estimate unless checkout-confirmed. Set **Status** to Buy or Bought as you go. How totals work: [[Prices and shipping]].
 
 ## Sources
 - (f) [Bronze Services of Loveland foundry process](https://www.bronzeservicesofloveland.com/foundry-process.html) and [Wikipedia: Lost-wax casting](https://en.wikipedia.org/wiki/Lost-wax_casting) — read 2027-01-01; supports How it works, Design and Buying.

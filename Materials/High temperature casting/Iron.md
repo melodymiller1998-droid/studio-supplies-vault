@@ -33,7 +33,7 @@ Industrial machine bases, stove plates, fire hydrants, manhole covers, fencework
 
 ## Safety
 > [!danger] Foundry only
-> - **Moisture and molten iron explode.** Dry every ladle, mold and charge; never pour over damp concrete or use water on a metal fire ([Safety]).
+> - **Moisture and molten iron explode.** Dry every ladle, mold and charge; never pour over damp concrete or use water on a metal fire ([[Safety]]).
 > - Foundry fume, radiant heat and sparks require a face shield, aluminized or heavy leather gear, spats, local exhaust and a trained partner.
 > - Sand mold and scale dust is silica: wet cleanup and a fitted P100; a P100 stops particles, not gases ([[Respirator]]).
 > - Grinding and brazing produce metal fume; ventilate at the plume ([[Grinders and abrasives]]).
@@ -46,7 +46,7 @@ Cast iron is bought as a foundry job: send a pattern and request a written bid; 
 
 ![[Prices.base#High temperature casting]]
 
-Totals include tax and shipping. Set **Status** to Buy or Bought as you go. How totals work: [[Prices and shipping]].
+Totals include tax and shipping where known; unknown shipping is excluded and 8.81% tax is an estimate unless checkout-confirmed. Set **Status** to Buy or Bought as you go. How totals work: [[Prices and shipping]].
 
 ## Sources
 - (f) [Wikipedia: Cast iron](https://en.wikipedia.org/wiki/Cast_iron) and [Wikipedia: Patina](https://en.wikipedia.org/wiki/Patina) — read 2027-01-02 and 2027-01-01; supports identity, types and corrosion.

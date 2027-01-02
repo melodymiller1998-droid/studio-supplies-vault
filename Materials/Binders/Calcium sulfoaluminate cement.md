@@ -42,7 +42,7 @@ CSA is alkaline like Portland cement: wet mix burns skin slowly and painlessly a
 
 ![[Prices.base#Cement and GFRC]]
 
-Totals include tax and shipping. Set **Status** to Buy or Bought as you go. Tick-off list: [[Cement and GFRC list]]. How totals work: [[Prices and shipping]].
+Totals include tax and shipping where known; unknown shipping is excluded and 8.81% tax is an estimate unless checkout-confirmed. Set **Status** to Buy or Bought as you go. Tick-off list: [[Cement and GFRC list]]. How totals work: [[Prices and shipping]].
 
 **Tools:** [[GFRC batch calculator]] · [[Landed cost calculator]] · [[Quick tools]]
 

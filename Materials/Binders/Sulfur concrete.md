@@ -43,7 +43,7 @@ Mainly acid-exposure industrial floors, chemical-resistant pipes and tanks, and 
 
 ![[Prices.base#Cement and GFRC]]
 
-Totals include tax and shipping. Set **Status** to Buy or Bought as you go. Tick-off list: [[Cement and GFRC list]]. How totals work: [[Prices and shipping]].
+Totals include tax and shipping where known; unknown shipping is excluded and 8.81% tax is an estimate unless checkout-confirmed. Set **Status** to Buy or Bought as you go. Tick-off list: [[Cement and GFRC list]]. How totals work: [[Prices and shipping]].
 
 **Tools:** [[Unit converter]] · [[Landed cost calculator]] · [[Quick tools]]
 

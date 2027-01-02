@@ -104,7 +104,7 @@ Reynolds in Denver sells bronze powder too, but one pound comes to about $69 aga
 Tick-off list: [[Finishes list]]. How totals work: [[Prices and shipping]].
 Prices tracked on [[Master sheet]].
 
-**Safety:** oily rags can catch fire by themselves. Dry them flat outdoors or soak them in water. See [[Safety]].
+**Safety:** oily rags can catch fire by themselves. Follow [[Safety#Oily rags and spontaneous combustion]] — spread flat outdoors to dry fully, or submerge completely in water in a lidded metal container for hazardous-waste disposal; never seal a dry or damp rag in a can alone.
 **Steel:** acid prep, gray or black coats and rust: [[Phosphate baths]].
 
 **Tools:** [[Drying tracker]] · [[Pigment test calculator]] · [[Landed cost calculator]] · [[Quick tools]]

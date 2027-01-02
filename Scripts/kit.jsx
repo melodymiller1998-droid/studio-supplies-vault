@@ -15,17 +15,36 @@ function useSaved(defaults) {
     return o;
   }, [path]);
   const [s, setS] = dc.useState(start);
-  const timer = dc.useRef(null), dirty = dc.useRef({});
-  const flush = () => {
-    const f = A.vault.getFileByPath(path), d = dirty.current; dirty.current = {};
-    if (f && Object.keys(d).length) A.fileManager.processFrontMatter(f, fm => Object.assign(fm, d));
+  const timers = dc.useRef({}), dirty = dc.useRef({}), prevPath = dc.useRef(path);
+  const flush = (p) => {
+    const d = dirty.current[p];
+    if (!d || !Object.keys(d).length) return;
+    delete dirty.current[p];
+    clearTimeout(timers.current[p]); delete timers.current[p];
+    const f = A.vault.getFileByPath(p);
+    if (!f) return;
+    try { A.fileManager.processFrontMatter(f, fm => Object.assign(fm, d)); }
+    catch (e) { say("Could not save settings to " + p + ": " + (e?.message ?? e)); }
   };
   const set = (k, v) => {
     const d = typeof k === "object" ? k : { [k]: v };
-    setS(o => ({ ...o, ...d })); Object.assign(dirty.current, d);
-    clearTimeout(timer.current); timer.current = setTimeout(flush, 1500);
+    const p = path; // always the path of the render that triggered the edit
+    setS(o => ({ ...o, ...d }));
+    Object.assign(dirty.current[p] ??= {}, d);
+    clearTimeout(timers.current[p]);
+    timers.current[p] = setTimeout(() => flush(p), 1500);
   };
-  dc.useEffect(() => () => { clearTimeout(timer.current); flush(); }, []);
+  // Switching notes flushes the old note's pending edits and adopts the new note's frontmatter.
+  dc.useEffect(() => {
+    if (prevPath.current === path) return;
+    flush(prevPath.current);
+    prevPath.current = path;
+    setS(start);
+  }, [path, start]);
+  dc.useEffect(() => () => {
+    Object.keys(timers.current).forEach(p => clearTimeout(timers.current[p]));
+    Object.keys(dirty.current).forEach(flush);
+  }, []);
   return [s, set, () => set({ ...defaults })];
 }
 
@@ -52,7 +71,7 @@ const Big = ({ items }) => <div className="sc-big">{items.filter(Boolean).map(([
 const Table = ({ head, rows }) => <div className="sc-scroll"><table>{head && <thead><tr>{head.map(x => <th>{x}</th>)}</tr></thead>}<tbody>{rows.filter(Boolean).map(r => <tr>{r.map(c => <td>{c}</td>)}</tr>)}</tbody></table></div>;
 const Notes = ({ items }) => { const l = items.filter(Boolean); return l.length ? <ul className="sc-notes">{l.map(([kind, t]) => <li className={kind}><b>{{ stop: "Stop", warn: "Watch", tip: "Tip", ok: "Good" }[kind]}</b> {t}</li>)}</ul> : null; };
 const Bars = ({ rows, fmt }) => { const mx = Math.max(...rows.map(r => r[1]), 1e-9); return <div className="sc-bars">{rows.map(([l, v]) => <div><span>{l}</span><i style={{ width: Math.max(1, v / mx * 100) * .55 + "%" }} /><b>{fmt ? fmt(v) : v}</b></div>)}</div>; };
-const Go = ({ to, children }) => <a className="internal-link" onClick={e => { e.preventDefault(); A.workspace.openLinkText(to, "", e.ctrlKey || e.metaKey); }}>{children ?? to}</a>;
+const Go = ({ to, children }) => <a className="internal-link" href={to ?? ""} onClick={e => { if (e.ctrlKey || e.metaKey || e.shiftKey || e.altKey || e.button !== 0) return; e.preventDefault(); A.workspace.openLinkText(to, "", false); }} onKeyDown={e => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); A.workspace.openLinkText(to, "", e.ctrlKey || e.metaKey); } }}>{children ?? to}</a>;
 const Btn = ({ on, children }) => <button className="sc-btn" onClick={on}>{children}</button>;
 
 // ---- live prices from Shopping/Catalog
@@ -113,7 +132,17 @@ async function newProject(name) {
 }
 function SaveTo({ mix }) {
   const [v, setV] = dc.useState(""); const list = projects();
-  const go = async () => { const f = v ? A.vault.getFileByPath(v) : await newProject(mix.title + " project"); if (!f) return; await A.fileManager.processFrontMatter(f, fm => { fm.mixes = [...(fm.mixes ?? []), { copies: 1, ...mix, items: mix.items.filter(x => x.g > 0.01).map(x => ({ ...x, g: Math.round(x.g * 100) / 100 })) }]; }); say("Added to " + f.basename); };
+  const go = async () => {
+    const title = String(mix?.title ?? "").trim();
+    const items = (Array.isArray(mix?.items) ? mix.items : [])
+      .filter(x => x && Number.isFinite(+x.g) && +x.g > 0.01)
+      .map(x => ({ ...x, g: Math.round(+x.g * 100) / 100 }));
+    if (!title || !items.length) { say("Nothing to save: give it a name and at least one positive amount."); return; }
+    const f = v ? A.vault.getFileByPath(v) : await newProject(title + " project");
+    if (!f) return;
+    try { await A.fileManager.processFrontMatter(f, fm => { fm.mixes = [...(fm.mixes ?? []), { copies: 1, ...mix, title, items }]; }); say("Added to " + f.basename); }
+    catch (e) { say("Could not save to " + f.basename + ": " + (e?.message ?? e)); }
+  };
   return <><select aria-label="Project" value={v} onChange={e => setV(e.target.value)}><option value="">New project</option>{list.map(f => <option value={f.path}>{f.basename}</option>)}</select><Btn on={go}>Save to project</Btn></>;
 }
 const setStatus = (p, v) => A.fileManager.processFrontMatter(p.file, fm => { fm.status = v; });

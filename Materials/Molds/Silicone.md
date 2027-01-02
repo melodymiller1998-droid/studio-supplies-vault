@@ -66,7 +66,7 @@ Platinum silicone stays sticky where it touches:
 | Water clay | Keep it just damp; acrylic spray first, then test |
 | Resin 3D print | Wash, fully UV-cure, acrylic spray, test, or use tin |
 
-**Don't** use shellac, wipe with alcohol, or use Universal Mold Release under silicone. [Smooth-On warns](https://www.smooth-on.com/learning-articles/choosing-release-agents-sealers/) they can make it bond.
+**Don't** use shellac, wipe with alcohol, or use Universal Mold Release under silicone: [Smooth-On warns](https://www.smooth-on.com/learning-articles/choosing-release-agents-sealers/) these cause **accidental bonding** to the master, which is distinct from the **cure inhibition** listed above. See the canonical matrix in [[Mold release agents#How it works]].
 
 ## Mix and pour
 1. Work at about 73°F. Cold slows the cure; heat shortens working time.
@@ -133,11 +133,20 @@ Buy a small kit and test it on your own surfaces first. BBDINO is an off-brand: 
 
 ![[Prices.base#Silicone]]
 
-Totals include tax and shipping. Set **Status** to Buy or Bought as you go. Tick-off list: [[Silicone list]]. How totals work: [[Prices and shipping]].
+Totals include tax and shipping where known; unknown shipping is excluded and 8.81% tax is an estimate unless checkout-confirmed. Set **Status** to Buy or Bought as you go. Tick-off list: [[Silicone list]]. How totals work: [[Prices and shipping]].
+
+**Tools:** [[Silicone calculator]] · [[Block vs brush-on calculator]] · [[Mold block designer]] · [[Landed cost calculator]] · [[Quick tools]]
 
 **Related:** [[Molds and releases]] · [[Clay and wax]] · [[Polymers and resins]] · [[Gypsum]]
 
 ## More (added 2026-12-31)
 Printed masters can stop platinum silicone curing: [[3D printing for sculpture]].
+
+## Sources
+✓ = page read `(f)`; (s) = snippet only; (inf) = inference or untested studio practice.
+- (f) Smooth-On product pages: [Mold Star 30](https://www.smooth-on.com/products/mold-star-30/), [Rebound 25](https://www.smooth-on.com/products/rebound-25/), [Dragon Skin 20](https://www.smooth-on.com/products/dragon-skin-20/), [Smooth-Sil 940](https://www.smooth-on.com/products/smooth-sil-940/), [Ecoflex 00-30](https://www.smooth-on.com/products/ecoflex-00-30/), [Mold Max 30](https://www.smooth-on.com/products/mold-max-30/), [OOMOO 30](https://www.smooth-on.com/products/oomoo-30/) and [storage FAQ](https://www.smooth-on.com/support/faq/184/) — product properties, pot/cure times and storage life.
+- (f) [Mold Star 15/16/30 TB](https://www.smooth-on.com/tb/files/MOLD_STAR_15_16_30_TB.pdf) — sulfur-clay cure inhibition and acrylic-lacquer barrier advice.
+- (f) [Smooth-On: choosing release agents and sealers](https://www.smooth-on.com/learning-articles/choosing-release-agents-sealers/) — accidental bonding from shellac, alcohol and Universal Mold Release; distinction from cure inhibition in [[Mold release agents#How it works]].
+- (inf) Oogoo putty and general mold-making workflow are studio practice; photo credit in [[Photo credits]] `(f)`.
 
 ## Notes

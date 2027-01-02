@@ -36,7 +36,7 @@ For a dense dark stone look, buy basalt or another local stone and carve it with
 ## Safety
 > [!danger] Extreme heat and silica
 > - Industrial basalt melting runs above 1,100 °C (2,012 °F); there is no home-studio gate for this process.
-> - Silica-bearing dust from crushing, grinding or drilling basalt is a lung hazard: wet methods and a fitted P100, never dry-sweep ([Safety]).
+> - Silica-bearing dust from crushing, grinding or drilling basalt is a lung hazard: wet methods and a fitted P100, never dry-sweep ([[Safety]]).
 > - Thermal shock can shatter both crucibles and castings; keep water away from furnaces and hot molds.
 > - Face shield, aluminized or heavy leather gear, spats, hearing protection, local exhaust and a trained partner are mandatory in any hot-shop trial.
 
@@ -48,7 +48,7 @@ No verified cast-basalt melt stock, furnace supplier or dated price was found; s
 
 ![[Prices.base#High temperature casting]]
 
-Totals include tax and shipping. Set **Status** to Buy or Bought as you go. How totals work: [[Prices and shipping]].
+Totals include tax and shipping where known; unknown shipping is excluded and 8.81% tax is an estimate unless checkout-confirmed. Set **Status** to Buy or Bought as you go. How totals work: [[Prices and shipping]].
 
 ## Sources
 - (f) [Wikipedia: Basalt](https://en.wikipedia.org/wiki/Basalt) — read 2027-01-02; supports composition and mineral content.

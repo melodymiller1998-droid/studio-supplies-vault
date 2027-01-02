@@ -17,15 +17,18 @@ Reactive magnesium oxide sets in a magnesium chloride brine instead of plain wat
 - **Magnesium oxide, light-burned** (reactive). Dead-burned magnesia barely reacts here.
 - **Magnesium chloride hexahydrate** flakes. Check that ice-melt flakes aren't blended with other salts.
 
-## Starting test (lab only)
+> [!warning] Experimental lab formulation — unchecked source
+> The exact weights below come from a single **unchecked** wiki lead and have **not** been verified or tested in this studio. Treat them as a starting hypothesis for tiny labelled coupons only; do not cast functional or load-bearing work. MgO and chloride brine are dusty and irritating: P100, goggles, gloves, ventilation, wet cleanup; never embed plain steel ([[Safety]]).
 
-| Part | Amount |
+## Experimental starting test (lab only)
+
+| Part | Amount (unchecked, inf) |
 |---|---|
 | Brine: flakes and water, equal weights, left overnight | 100 g |
 | Light-burned MgO | 60-70 g |
 | Filler: marble dust or fine dry sand | 50-100 g |
 
-Stir the powder into the brine until creamy. **Demold when** hard, usually next day. Cure a week in dry air. Vary the MgO by ±10 g and keep the tile that doesn't sweat or crack.
+Stir the powder into the brine until creamy. These are screening trials only: **demold when** hard (often next day), cure a week in dry air, vary MgO by ±10 g and keep the tile that doesn't sweat or crack — but record that this is unvalidated lab practice, not a production schedule. See [[Experiments]] and [[Safety]].
 
 ## Problems
 
@@ -40,13 +43,13 @@ Stir the powder into the brine until creamy. **Demold when** hard, usually next 
 ## Buying
 ![[Prices.base#Other binders]]
 
-Totals include tax and shipping. Set **Status** to Buy or Bought as you go. Tick-off list: [[Other binders list]]. How totals work: [[Prices and shipping]].
+Totals include tax and shipping where known; unknown shipping is excluded and 8.81% tax is an estimate unless checkout-confirmed. Set **Status** to Buy or Bought as you go. Tick-off list: [[Other binders list]]. How totals work: [[Prices and shipping]].
 
 **Tools:** [[Unit converter]] · [[Landed cost calculator]] · [[Quick tools]]
 
 ## Sources
 ✓ = the quoted text was found on the page. Unchecked = a lead not yet reread. Amounts and safety notes are general practice, **not tested here**.
 
-- unchecked: [Sorel cement, OpenWetWare-style wiki](https://owiki.org/wiki/Sorel_cement)
+- unchecked (s): [Sorel cement, OpenWetWare-style wiki](https://owiki.org/wiki/Sorel_cement) — sole lead for the lab weights above; read and confirm a primary source before scaling up.
 
 ## Notes

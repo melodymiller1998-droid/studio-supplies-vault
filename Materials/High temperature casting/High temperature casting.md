@@ -23,7 +23,7 @@ Casting means melting a material and pouring or pressing it into a mold. This ca
 |---|---|---|---|
 | [[Bronze]] | ~950 °C (1,742 °F) tin bronze; ~2,000 °F pour | Foundry | Fine outdoor sculpture |
 | [[Lost-wax casting]] | 1,300–1,750 °F burnout | Foundry | One-off fine detail |
-| [[Cold-cast bronze]] | Room-temperature resin | Home OK with P100 | Low-cost bronze look |
+| [[Cold-cast bronze]] | Room-temperature resin | Resin SDS gate: P100 for powder, gloves, goggles, moving air and organic-vapor cartridge where needed | Low-cost bronze look |
 | [[Iron]] | ~1,150–1,300 °C cast iron | Foundry only | Heavy, rough forms |
 | [[Brass]] | 900–940 °C (1,650–1,720 °F) | Foundry; zinc fume | Bright golden detail |
 | [[Copper]] | 1,084.62 °C (1,984.32 °F) | Foundry or class | Sheet, chasing, alloys |
@@ -32,7 +32,7 @@ Casting means melting a material and pouring or pressing it into a mold. This ca
 | [[Bismuth]] | 271.5 °C (520.7 °F) | Precautions | Low-melt samples |
 | [[Zinc]] | 419.53 °C (787.15 °F) | Foundry; fume | Small cast parts |
 | [[Salt]] | 801 °C (1,474 °F) | Experimental hot shop | Cores, test casts |
-| [[Basalt]] | Above 1,100 °C | Experimental kiln | Melt-cast stone tests |
+| [[Basalt]] | Above 1,100 °C | Industrial/qualified hot shop only; no studio procedure established | Literature reference; carve basalt instead |
 
 ## Shared molten-material safety
 - **Moisture is the killer.** Steam expands violently under molten material. Dry molds, shells and ingots; never pour over damp concrete or use water on a metal fire. Keep a dry-sand fire plan.
@@ -46,7 +46,7 @@ Dated SKU prices checked on the casting pages: [Silicon bronze ingot (Everdur C8
 
 ![[Prices.base#High temperature casting]]
 
-Totals include tax and shipping. Set **Status** to Buy or Bought as you go. How totals work: [[Prices and shipping]].
+Totals include tax and shipping where known; unknown shipping is excluded and 8.81% tax is an estimate unless checkout-confirmed. Set **Status** to Buy or Bought as you go. How totals work: [[Prices and shipping]].
 
 ## Sources
 - (f) [Wikipedia: Bronze](https://en.wikipedia.org/wiki/Bronze), [Copper](https://en.wikipedia.org/wiki/Copper), [Brass](https://en.wikipedia.org/wiki/Brass), [Aluminium](https://en.wikipedia.org/wiki/Aluminium), [Bismuth](https://en.wikipedia.org/wiki/Bismuth), [Zinc](https://en.wikipedia.org/wiki/Zinc) — read 2027-01-01 to 2027-01-02; supports melt points.

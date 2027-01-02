@@ -1,0 +1,38 @@
+filters:
+  and:
+    - type == "suggestion"
+properties:
+  file.name:
+    displayName: Idea
+  note.status:
+    displayName: Status
+  note.area:
+    displayName: Area
+  note.added:
+    displayName: Added
+  note.source:
+    displayName: Source
+views:
+  - type: table
+    name: New ideas
+    filters:
+      and:
+        - status == "New"
+    order:
+      - file.name
+      - status
+      - area
+      - added
+    sort:
+      - property: added
+        direction: DESC
+  - type: table
+    name: All ideas
+    order:
+      - file.name
+      - status
+      - area
+      - added
+    sort:
+      - property: file.name
+        direction: ASC

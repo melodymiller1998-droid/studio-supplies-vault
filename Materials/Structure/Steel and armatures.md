@@ -116,7 +116,7 @@ Tick-off list: [[Steel and armatures list]]. How totals work: [[Prices and shipp
 
 Prices tracked on [[Master sheet]].
 
-**Safety:** never weld or torch galvanized, painted or unknown coated metal; zinc oxide fume causes metal fume fever. Grind zinc back 1-4 in around the joint first ([Wikipedia: Galvanization](https://en.wikipedia.org/wiki/Galvanization), [Wikipedia: Metal fume fever](https://en.wikipedia.org/wiki/Metal_fume_fever), f, 2027-01-01). Helmet, fire and ventilation rules: [[Metalworking#Welding safety]] and [[Safety]].
+**Safety:** one vault-wide rule — **never weld, torch, braze or melt galvanized, painted or unknown coated metal in a home studio, even after grinding zinc back 1-4 in around the joint**; zinc oxide fume causes metal fume fever, and local grinding does not verify hidden or heated zones. Mechanical fasteners or cold assembly are the home-studio route ([Wikipedia: Galvanization](https://en.wikipedia.org/wiki/Galvanization), [Wikipedia: Metal fume fever](https://en.wikipedia.org/wiki/Metal_fume_fever), f, 2027-01-01; [[Metalworking#Galvanized and coated metal]], [[Safety]]). Helmet, fire and ventilation rules: [[Metalworking#Welding safety]] and [[Safety]].
 
 **Tools:** [[Will it stand]] · [[Landed cost calculator]] · [[Unit converter]] · [[Quick tools]]
 

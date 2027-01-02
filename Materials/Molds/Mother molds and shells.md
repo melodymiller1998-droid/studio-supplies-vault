@@ -13,7 +13,7 @@ tags:
 **Use a plaster-and-burlap or Plasti-Paste II mother mold to hold a brush-on [[Silicone|silicone]] mold.** A support shell is a room-temperature cradle, not a heat-resistant casting shell; [[Lost-wax casting|molten metal]] needs a foundry ceramic shell.
 
 ![[Plaster bandage face shell.jpg|420]]
-*Plaster-impregnated bandage laid over a face to form a rigid shell. Photo: [Mattia Luigi Nappi](https://commons.wikimedia.org/wiki/File%3AFace_casting.jpg), CC BY-SA 4.0.*
+*Plaster-impregnated bandage **over a skin-safe alginate barrier** (never directly on skin) to form a rigid shell; see [[Alginate and lifecasting]]. Photo: [Mattia Luigi Nappi](https://commons.wikimedia.org/wiki/File%3AFace_casting.jpg), CC BY-SA 4.0.*
 
 **Tools:** [[Silicone calculator]] · [[Mold block designer]] · [[Block vs brush-on calculator]] · [[Quick tools]]
 
@@ -44,14 +44,14 @@ Maker figures (f, 2027-01-02); not studio tests.
 
 ## Keys and multi-part shells
 1. Mark the parting line and press rounded **registration keys** into a clay wall; embedded acorn nuts make positive and negative keys ([Smooth-On Mold Max 25](https://www.smooth-on.com/tutorials/mold-max-25-create-2-silicone-mold/preparing-model-constructing-a-mold-box), f, 2027-01-02). Carved keys are notches in the first shell rim, jelly-coated and filled by the second mix (Smooth-On HTB, f).
-2. Separate shell segments with clay shims or aluminum foil. Plasti-Paste II is adhesive: seal, then use Sonite Wax plus Universal Mold Release or Ease Release 200 over the rubber (Plasti-Paste II TB, f). **Never put Universal Mold Release under fresh silicone**; it can bond ([[Mold release agents]], f).
+2. Separate shell segments with clay shims or aluminum foil. Plasti-Paste II is adhesive: seal, then use Sonite Wax plus Universal Mold Release or Ease Release 200 over the rubber (Plasti-Paste II TB, f). **Never put Universal Mold Release or shellac under fresh silicone**: these cause **accidental bonding** of the silicone to the master, a different failure from platinum **cure inhibition** by sulfur, latex or uncured resin. See the canonical matrix in [[Mold release agents#How it works]] (f).
 3. Thicken rims and drill bolt holes **before** opening; hold halves with straps, bands or bolts (Smooth-On HTB, f; [[Molds and releases]]). Complex forms can need three or more shell parts ([Volpin Props helmet](https://www.smooth-on.com/spotlight/daft-punk-helmet-volpin-props), f). Seal plaster interiors with lacquer or shellac before casting.
 
 ## Refractory casting shells
-Ceramic shells come from repeated dips in refractory-flour slurry (colloidal silica or ethyl silicate binder) plus dry stucco ([Springer review](https://link.springer.com/article/10.1007/s12666-020-01872-5), s; [US patent 7,128,129](https://patents.google.com/patent/US07128129B2), s). Foundries burn out wax at 1,300–1,750 °F (704–954 °C) and pour bronze near 2,000 °F ([Bronze Services of Loveland](https://www.bronzeservicesofloveland.com/foundry-process.html), f, 2027-01-01). Dry flour and breakout release respirable crystalline silica (patent 7,128,129, s). **Foundry process — not for a home studio.** Plain [[Gypsum]] and all support shells belong behind rubber, never around molten metal.
+Ceramic shells come from repeated dips in refractory-flour slurry (colloidal silica or ethyl silicate binder) plus dry stucco ([Springer review](https://link.springer.com/article/10.1007/s12666-020-01872-5), s; [US patent 7,128,129](https://patents.google.com/patent/US07128129B2), s). Foundries burn out wax at 1,300–1,750 °F (704–954 °C) and pour bronze near 2,000 °F ([Bronze Services of Loveland](https://www.bronzeservicesofloveland.com/foundry-process.html), f, 2027-01-01). Dry flour and breakout release respirable crystalline silica (patent 7,128,129, s). **Foundry process — not for a home studio.** Detailed ceramic-shell dipping, burnout and pouring are in [[Lost-wax casting]]; this page keeps only the support-versus-refractory distinction and heat limits. Plain [[Gypsum]] and all support shells belong behind rubber, never around molten metal.
 
 ## Safety
-**Home-studio OK with listed controls** for plaster, bandage and resin shells; **needs a foundry or class** for refractory work.
+**Home-studio OK with listed controls for plaster and plaster-bandage support shells only.** Urethane and polyester resin shells are **not** covered by that approval: each resin chemistry needs its own maker/SDS gate for isocyanates, styrene vapor, ventilation and PPE ([[Polymers and resins#Safety by resin chemistry]], [[Polyester resin and fiberglass]], [[Safety#Respirators and cartridges]]). **Refractory work: foundry or qualified hot shop only** ([[Lost-wax casting]]).
 - Dry plaster and refractory dust: wet cleanup and a fitted P100; never dry-sweep ([[Safety]]).
 - Plasti-Paste II Part A contains isocyanates: chemical-resistant gloves, eye protection, ventilation (Plasti-Paste II TB, f).
 - Fiberglass and polyester: ventilation plus organic-vapor cartridges; a P100 stops particles, not vapor ([[Polyester resin and fiberglass]]).
@@ -70,7 +70,7 @@ Prices tracked on [[Master sheet]].
 
 ![[Prices.base#Molds]]
 
-Totals include tax and shipping. Set **Status** to Buy or Bought as you go. Tick-off list: [[Molds and releases list]]. How totals work: [[Prices and shipping]].
+Totals include tax and shipping where known; unknown shipping is excluded and 8.81% tax is an estimate unless checkout-confirmed. Set **Status** to Buy or Bought as you go. Tick-off list: [[Molds and releases list]]. How totals work: [[Prices and shipping]].
 
 ## Sources
 - (f) [Smooth-On HTB 2008](https://smooth-on.com/assets/pdf/Smoothon_HTB_2008.pdf), [Plasti-Paste II TB](https://smooth-on.com/tb/files/Plasti-Paste-II_TB.pdf), [Plasti-Paste Epoxy TB](https://smooth-on.com/tb/files/PLASTI-PASTE_EPOXY_TB.pdf), [Mold Max 25 tutorial](https://www.smooth-on.com/tutorials/mold-max-25-create-2-silicone-mold/preparing-model-constructing-a-mold-box), [Volpin Props spotlight](https://www.smooth-on.com/spotlight/daft-punk-helmet-volpin-props) — read 2027-01-02; shell purpose, keys, release, hazards.

@@ -16,6 +16,7 @@ return Home;
 > [!tiles]
 > - [[What I can make now|Make something]]Now, or one purchase away
 > - [[Project costs|Plan a project]]Amounts, cost, steps
+> - [[Projects.base#Projects|My projects]]Your projects, stage and dates
 > - [[Ask the vault|Ask a question]]Prices and know-how
 > - [[My shelf|My shelf]]Add what I have
 > - [[Quick tools|Quick tools]]Shelf, calculators, projects in one place
@@ -36,6 +37,11 @@ return Home;
 > **Mixes:** [[Acrylic calculator|Acrylic]] · [[Plasticizer calculator|Plasticizer]] · [[Pigment test calculator|Pigment tests]] · [[Metakaolin roasting calculator|Metakaolin roasting]]
 > **Size and strength:** [[Clay shrinkage calculator|Clay shrinkage]] · [[Enlarging calculator|Enlarging]] · [[Will it stand|Will it stand?]]
 > **Money and units:** [[Landed cost calculator|Real cost of an offer]] · [[Unit converter|Units]]
+
+## My projects
+![[Projects.base#Projects]]
+
+Plan amounts and costs in [[Project costs]]. Project sheets live under `Projects/Sheets` and link back to their project page.
 
 ## Recipes
 ![[Recipes.base#All recipes]]
@@ -74,7 +80,9 @@ hide backlink
 ```
 
 ## Records and upkeep
-[[Studio tests.base|Tests]] · [[Pieces.base|My pieces]] · [[Upkeep]] · [[Research requests]] · [[Sync with phone]]
+[[Studio tests.base|Tests]] · [[Ideas.base|Ideas inbox]] · [[About suggestions|About vault ideas]] · [[Pieces.base|My pieces]] · [[Upkeep]] · [[Research requests]] · [[Sync with phone]]
+
+Vault ideas (`type: suggestion`, added with **Meta+Shift+N**) are reviewed in [[Ideas.base]]; the panel's **All suggestions** button and badge show desktop health suggestions from `hermes-desk suggest`, a separate store. Contributors and upkeep rules: [[Style guide]].
 
 > [!question]- How sure is this?
 > - **Linked numbers** come from the page beside them.

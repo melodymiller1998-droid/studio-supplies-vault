@@ -67,7 +67,7 @@ Boulders are landscape stone: check for cracks and bring help. For soapstone, Sc
 
 ![[Prices.base#Stone]]
 
-Totals include tax and shipping. Set **Status** to Buy or Bought as you go. Tick-off list: [[Stone list]]. How totals work: [[Prices and shipping]].
+Totals include tax and shipping where known; unknown shipping is excluded and 8.81% tax is an estimate unless checkout-confirmed. Set **Status** to Buy or Bought as you go. Tick-off list: [[Stone list]]. How totals work: [[Prices and shipping]].
 
 **Tools:** [[Grinders and abrasives]] · **Safety:** work wet, P100, goggles: [[Safety]]
 
@@ -75,5 +75,11 @@ Totals include tax and shipping. Set **Status** to Buy or Bought as you go. Tick
 Tools: [[Hand tools for sculptors]] · [[Power tools and studio equipment]]
 
 **Tools:** [[Enlarging calculator]] · [[Unit converter]] · [[Quick tools]]
+
+## Sources
+✓ = page read `(f)`; (s) = snippet only; (inf) = inference or untested studio practice.
+- (f) [Clemson: Stone Sculpting Fact Sheet](https://media.clemson.edu/research/oes/industhygiene/IH%20Programs/arts/Stone%20Sculpting%20Fact%20Sheet.pdf) — supports asbestos minerals in some soapstone and the need for lab testing.
+- (s) [Marble Institute suppliers / symposium](https://marbleinst.org/suppliers/) — Colorado Yule marble offcuts and carving sessions.
+- (inf) Stone hardness, carving sequence and tool guidance are general practice; tool-kit prices are undated search results and should be confirmed in the catalog. Photo credits in [[Photo credits]] `(f)`.
 
 ## Notes

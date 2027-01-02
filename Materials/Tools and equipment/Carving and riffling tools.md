@@ -63,7 +63,7 @@ Prices tracked on [[Master sheet]].
 
 ![[Prices.base#Tools and equipment]]
 
-Totals include tax and shipping. Set **Status** to Buy or Bought as you go. Tick-off list: [[Tools and equipment list]]. How totals work: [[Prices and shipping]].
+Totals include tax and shipping where known; unknown shipping is excluded and 8.81% tax is an estimate unless checkout-confirmed. Set **Status** to Buy or Bought as you go. Tick-off list: [[Tools and equipment list]]. How totals work: [[Prices and shipping]].
 
 ## Sources
 - Tool types, sweep numbering, rasps and rifflers: [Wikipedia: Wood carving](https://en.wikipedia.org/wiki/Wood_carving), [Wikipedia: Chisel](https://en.wikipedia.org/wiki/Chisel), [Wikipedia: Woodworking](https://en.wikipedia.org/wiki/Woodworking), [Wikipedia: Sharpening](https://en.wikipedia.org/wiki/Sharpening), [Wikipedia: File (tool)](https://en.wikipedia.org/wiki/File_(tool)), [Australian Wood Review](https://woodreview.com.au/tools-and-equipment/files-rasps-and-rifflers) and [Woodcraft: Tools for Carving](https://www.woodcraft.com/blogs/woodcarving/tools-for-carving), read 2027-01-02 `(f)`; [Florida School of Woodwork](https://schoolofwoodwork.com/learn-about-chisels-and-gouges-the-parts-and-how-gouges-are-numbered/) `(s)`.

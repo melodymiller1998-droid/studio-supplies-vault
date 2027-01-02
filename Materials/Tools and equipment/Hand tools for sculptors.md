@@ -38,10 +38,12 @@ Prices tracked on [[Master sheet]].
 
 ![[Prices.base#Tools and equipment]]
 
-Totals include tax and shipping. Set **Status** to Buy or Bought as you go. Tick-off list: [[Tools and equipment list]]. How totals work: [[Prices and shipping]].
+Totals include tax and shipping where known; unknown shipping is excluded and 8.81% tax is an estimate unless checkout-confirmed. Set **Status** to Buy or Bought as you go. Tick-off list: [[Tools and equipment list]]. How totals work: [[Prices and shipping]].
 
 ## Sources
 - Tool families and bench practice: [Wikipedia: Woodworking](https://en.wikipedia.org/wiki/Woodworking), [Wikipedia: Sharpening](https://en.wikipedia.org/wiki/Sharpening) and [Wikipedia: Wood carving](https://en.wikipedia.org/wiki/Wood_carving), read 2027-01-02 `(f)`; bevel and sweep detail in [[Carving and riffling tools]].
 - Starter prices: vault catalog pages checked 2026-12-27 to 2026-12-31 `(f)`; [Flexcut: PW14 Knife Strop](https://www.flexcut.com/home/product/pw14-flexcut-knife-strop) read 2027-01-02 `(f)`. Photo credit in [[Photo credits]] `(f)`.
+
+**Tools:** [[Quick tools]] · [[Landed cost calculator]]
 
 ## Notes

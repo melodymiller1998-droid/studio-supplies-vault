@@ -57,7 +57,7 @@ Prices tracked on [[Master sheet]].
 
 ![[Prices.base#Tools and equipment]]
 
-Totals include tax and shipping. Set **Status** to Buy or Bought as you go. Tick-off list: [[Tools and equipment list]]. How totals work: [[Prices and shipping]].
+Totals include tax and shipping where known; unknown shipping is excluded and 8.81% tax is an estimate unless checkout-confirmed. Set **Status** to Buy or Bought as you go. Tick-off list: [[Tools and equipment list]]. How totals work: [[Prices and shipping]].
 
 ## Sources
 - Tool shapes, studio sequence, storage and safety: general studio practice `(inf)`; LT5 loop tool size from [Rocky Mountain Clay](https://rockymountainclay.com/products/lt5-loop-tool-1-3-4) read 2026-12-31 `(f)`.

@@ -28,8 +28,11 @@ Paint is pigment plus a binder (the glue), plus water or solvent, plus small amo
 ## Buying
 ![[Prices.base#Paint]]
 
-Totals include tax and shipping. Set **Status** to Buy or Bought as you go. Tick-off list: [[Paint list]]. How totals work: [[Prices and shipping]].
+Totals include tax and shipping where known; unknown shipping is excluded and 8.81% tax is an estimate unless checkout-confirmed. Set **Status** to Buy or Bought as you go. Tick-off list: [[Paint list]]. How totals work: [[Prices and shipping]].
 
 **Tools:** [[Pigment test calculator]] · [[Landed cost calculator]] · [[Quick tools]]
+
+## Sources
+(inf) Written from general studio practice; **no primary source page was checked for the binder comparison or compatibility rules here.** Confirm medium and additive directions with the maker's technical sheet, and test the full paint sequence on a scrap before use.
 
 ## Notes

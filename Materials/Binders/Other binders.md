@@ -71,11 +71,16 @@ Heavy bags are poor value by mail. Lime is the only one here with a cheap local 
 
 ![[Prices.base#Other binders]]
 
-Totals include tax and shipping. Set **Status** to Buy or Bought as you go. Tick-off list: [[Other binders list]]. How totals work: [[Prices and shipping]].
+Totals include tax and shipping where known; unknown shipping is excluded and 8.81% tax is an estimate unless checkout-confirmed. Set **Status** to Buy or Bought as you go. Tick-off list: [[Other binders list]]. How totals work: [[Prices and shipping]].
 
 ## More (added 2026-12-31)
 Own pages: [[Sorel cement]] · [[Reactive limestone and carbonate binders]] · [[Magnesium phosphate cement]] · [[Calcium sulfoaluminate cement]] · [[Sulfur concrete]] · [[Earth, tabby and light cement mixes]]
 
 **Tools:** [[GFRC batch calculator]] · [[Unit converter]] · [[Landed cost calculator]] · [[Quick tools]]
+
+## Sources
+✓ = page read `(f)`; (s) = snippet only; (inf) = inference or untested studio practice.
+- (s) [Imperial College spiral: Sorel cement pastes](https://spiral.imperial.ac.uk/server/api/core/bitstreams/0f56e6d1-ea65-467d-acc6-d02350eff0b4/content) — cited for the 87–108 MPa lab-paste result and acid/water durability; full paper not opened here, so treat as a lab literature figure, not a studio result.
+- (inf) Joinery, lime and geopolymer summaries are general background; see child pages [[Sorel cement]], [[Magnesium phosphate cement]], [[Reactive limestone and carbonate binders]], [[Calcium sulfoaluminate cement]] and [[Sulfur concrete]] for their own claim-to-source ledgers. Photo credits in [[Photo credits]] `(f)`.
 
 ## Notes

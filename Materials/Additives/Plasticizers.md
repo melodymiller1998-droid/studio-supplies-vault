@@ -54,8 +54,15 @@ PCE is the strongest per gram. Melamine is the safest first buy here, because it
 | Flows, then stiffens at once | Clash with fast cement | Add the last third at the end |
 | No effect | Too little mixing, or wrong type | Mix 2 more minutes |
 
+## Buying
 ![[Prices.base#Plasticizers]]
 
+**Tools:** [[Plasticizer calculator]] · [[GFRC batch calculator]] · [[Landed cost calculator]] · [[Quick tools]]
 **Safety:** keep it out of eyes and don't breathe the powder. **Related:** [[Cement and GFRC]] · [[Gypsum]] · [[Water and strength]]
+
+## Sources
+✓ = page read `(f)`; (s) = snippet only; (inf) = inference or untested studio practice.
+- (s)/(f) [CTS Cement: Flow Control](https://www.ctscement.com/product/flow-control) — supports the maker's Rapid Set-only recommendation; confirm the current product sheet before dosing.
+- (inf) Plasticizer types, gram doses, troubleshooting and the "melamine first buy" compatibility note are general practice, **not tested here**; verify with the product data sheet and a small trial batch.
 
 ## Notes

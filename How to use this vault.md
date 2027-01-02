@@ -64,7 +64,8 @@ A $30 bag can add $1 to a project and still cost $30 to start.
 - [[Quick tools]] sits in the right sidebar and works on whatever note is open. Send a note to a project as reading, add a material as a cost, use the shelf, or run a calculator. On a phone, use the **Quick tools** button.
 - After a pour, open [[My shelf]] and use **Take off what I used**. It marks an item low when under a fifth is left. Add a **Bought** date to be warned about old plaster, cement, acrylic or silicone.
 - To add a whole category, open [[Add many]]. Give it a store page, a pasted list or an idea, check the rows, then add them all.
-- For new features, write a note in the `Additions` folder. From the desktop: **Meta+Shift+N** (`hermes-idea`) adds a suggestion note in `Additions/Suggestions`; **Meta+Shift+L** (`hermes-project-link`) adds a link to a project page (a `[[note]]` to its `reading:` list, or a URL under `## Notes`).
+- For new features, write a note in the `Additions` folder. From the desktop: **Meta+Shift+N** (`hermes-idea`) adds a vault idea (`type: "suggestion"`, `status: "New"`) in `Additions/Suggestions`; review it in [[Ideas.base]] (see [[About suggestions]]). This is separate from the desktop panel's **All suggestions** list, which shows quiet health suggestions from `hermes-desk suggest`. **Meta+Shift+L** (`hermes-project-link`) adds a link to a project page (a `[[note]]` to its `reading:` list, or a URL under `## Notes`, creating that section if needed).
+- **Rules for contributors:** [[Style guide]] holds the page schemas, safety wording, linking rules and policy boundary between staged review and studio-auto direct writes.
 
 ## Your free agent
 A free online model you can give small jobs. It runs boxed in: it can't touch your files, and anything it writes for the vault waits in `Additions/Drafts`, marked unchecked. Open a terminal:
@@ -78,6 +79,7 @@ A free online model you can give small jobs. It runs boxed in: it can't touch yo
 - **Private chat:** goes only to Cloudflare, which [says it doesn't train on or keep it](https://developers.cloudflare.com/workers-ai/platform/data-usage/). Keep that account on the free plan, so it can never bill you.
 - **To save something,** ask it to "write a draft". Quit OpenCode to finish; drafts arrive then.
 - **Check what it says.** In testing it once claimed a web search it never made, and it turned feet into metres.
+- **Where drafts fit:** free-agent drafts are unchecked leads, never a finished-page destination. Lead-reviewed work is staged outside the vault and applied after review; the unattended `studio-auto` exception for small/medium Queued requests is documented in [[Style guide]] §3 ("Policy boundary: who writes where").
 
 # Part 2: The hard ideas
 

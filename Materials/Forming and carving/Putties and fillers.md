@@ -50,7 +50,7 @@ Hard detail, chips and gaps, bonding ceramic or stone, repairing [[Wood]] and [[
 
 ![[Prices.base#Forming and carving]]
 
-Totals include tax and shipping. Set **Status** to Buy or Bought as you go. Tick-off list: [[Forming and carving list]]. How totals work: [[Prices and shipping]].
+Totals include tax and shipping where known; unknown shipping is excluded and 8.81% tax is an estimate unless checkout-confirmed. Set **Status** to Buy or Bought as you go. Tick-off list: [[Forming and carving list]]. How totals work: [[Prices and shipping]].
 
 **Tools:** [[Landed cost calculator]] · [[Unit converter]] · [[Quick tools]]
 

@@ -46,7 +46,7 @@ From [Georgia-Pacific](https://www.gpindustrialplasters.com/arts-crafts-plaster/
 
 Another [GP listing](https://www.designerpages.com/products/81846-Industrial-Tooling-Plaster) gives 36 water and a 15-20 minute set, so time your own bag. Old plaster behaves differently.
 
-**Yours is confirmed as Denscal WH**, so these are your numbers.
+**Your bag is named Denscal WH, but these are competing manufacturer listings, not confirmed studio values:** one GP listing gives 34-35 water / 25-30 min set, the other gives 36 water / 15-20 min set. Time and weigh your own bag before trusting either schedule.
 
 **The name:** USG is phasing out Hydrocal White, Ultracal 30 and Hydro-Stone. Georgia-Pacific's matches are Denscal WH, Densite K-13 and Denscal ST. Old recipes that say "Hydrocal" can start with Denscal WH, using **its** water ratio.
 
@@ -58,7 +58,7 @@ Another [GP listing](https://www.designerpages.com/products/81846-Industrial-Too
 5. Brush on a thin face coat, then pour from one low corner.
 6. Dry with moving air, below about 120°F. More heat weakens it.
 
-**Slower set:** citric acid, starting at 0.05% (0.5 g per kg of plaster).
+**Slower set:** dosage guidance and conflicting published ranges are in [[Gypsum set retarders and accelerators]] — choose the right bag first and run a small scrap test; do not treat any single citric-acid dose as a studio recipe.
 **Faster set:** warm water, or a pinch of ground set plaster.
 
 ## When it goes wrong
@@ -110,11 +110,20 @@ Another [GP listing](https://www.designerpages.com/products/81846-Industrial-Too
 
 ![[Prices.base#Gypsum]]
 
-Totals include tax and shipping. Set **Status** to Buy or Bought as you go. Tick-off list: [[Gypsum list]]. How totals work: [[Prices and shipping]].
+Totals include tax and shipping where known; unknown shipping is excluded and 8.81% tax is an estimate unless checkout-confirmed. Set **Status** to Buy or Bought as you go. Tick-off list: [[Gypsum list]]. How totals work: [[Prices and shipping]].
+
+**Tools:** [[Plaster batch calculator]] · [[Unit converter]] · [[Landed cost calculator]] · [[Quick tools]]
 
 ## Use it in
 [[Plasticizers]] · [[Plain Denscal cast]] · [[Toughened plaster]] · [[DIY Jesmonite, indoor]] · [[Scagliola]] · [[Reinforcement]] · [[Pigments]]
 
 **Safety:** dust needs a P100. Never cast around body parts. See [[Safety]].
+
+## Sources
+✓ = page read `(f)`; (s) = snippet only; (inf) = inference or untested studio practice.
+- (f) [Georgia-Pacific industrial plasters](https://www.gpindustrialplasters.com/arts-crafts-plaster/) and [GP listing on Designer Pages](https://www.designerpages.com/products/81846-Industrial-Tooling-Plaster) — competing listings for Denscal WH water, set and strength; see [[Gypsum#Denscal WH numbers]] for the discrepancy.
+- (f) [GP plaster mixing notes](https://georgies.com/pdfs/plaster-alternates.pdf) — supports soak 30 s then mix 30–60 s.
+- (f) [USG plasters brochure IG515](https://www.usg.com/content/dam/USG_Marketing_Communications/united_states/product_promotional_materials/finished_assets/usg-plasters-hydrocal-gypsum-cements-sealers-parting-compounds-brochure-en-IG515.pdf) — supports slow-drying crust troubleshooting and plaster burn warning; see [[Gypsum set retarders and accelerators]] for set-control dose ranges.
+- (inf) Drying temperature, troubleshooting and mixing workflow are general practice; photo credits in [[Photo credits]] `(f)`.
 
 ## Notes

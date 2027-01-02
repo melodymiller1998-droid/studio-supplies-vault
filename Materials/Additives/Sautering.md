@@ -5,11 +5,13 @@ role: Join metal with a lower-melting filler
 outdoors: yes
 hazard: Flux fumes, hot metal, lead
 updated: 2027-01-01
+aliases:
+  - Soldering and brazing
 tags:
   - additive
   - metal
 ---
-**Soldering, the process meant by "sautering," joins metal with a filler that melts below the base metal.** Soft solder is for small, non-structural, electrical and sheet-metal joints. Silver soldering (hard soldering) is for jewelry and stronger work. Brazing gives the strongest non-welded joint and handles dissimilar metals and repairs. Facts below are from linked pages read 2027-01-01 (f). Read [[Safety]] before torch work.
+**Soldering, the process meant by "sautering," is a metal-joining process filed here for historical reasons, not an additive** (alias *Soldering and brazing*; see [[Metalworking#Fabrication and joining]]). Soft solder is for small, non-structural, electrical and sheet-metal joints. Silver soldering (hard soldering) is an **overlapping/subordinate silver-alloy brazing process**, not a separate rung below brazing: common silver-solder melting ranges (618-740 °C) sit inside the brazing range above 450 °C, so the categories describe filler alloy and working temperature rather than a simple strength ladder. Facts below are from linked pages read 2027-01-01 (f). Read [[Safety]] before torch work, and **never torch, braze or solder galvanized or unknown coated metal** ([[Metalworking#Galvanized and coated metal]]).
 
 ## What it is and what it can do
 
@@ -85,7 +87,7 @@ Copper pipe is usually heated with a propane torch; larger sizes may use MAPP, p
 - **Rosin fumes** can trigger occupational asthma in sensitive people. Keep flux fumes away from your face.
 - **Brazing fumes** are hazardous; control exposure with ventilation or extraction. Avoid cadmium-bearing fillers, and treat old silver solder as possibly containing cadmium.
 - **Lead:** use lead-free solder for drinking-water piping and electronics, keep lead out of precious-metal work, wash hands, and do not eat or drink in the work area.
-- **Hot work:** torch work needs eye protection, a fire extinguisher, a clear bench and good ventilation. More in [[Safety]] and [[Metalworking]].
+- **Hot work:** torch work needs eye protection, a fire extinguisher, a clear bench and good ventilation. Never heat galvanized, painted or unknown coated metal ([[Metalworking#Galvanized and coated metal]]). More in [[Safety]] and [[Metalworking]].
 
 Safety and fume points: [Wikipedia: Flux (metallurgy)](https://en.wikipedia.org/wiki/Flux_(metallurgy)), [Wikipedia: Brazing](https://en.wikipedia.org/wiki/Brazing), [Wikipedia: Soldering](https://en.wikipedia.org/wiki/Soldering), f, 2027-01-01; cadmium in old silver solder is noted in [[Metalworking]].
 
@@ -109,7 +111,7 @@ Metal stock and welding PPE are in [[Metalworking]], armature steel in [[Steel a
 
 ![[Prices.base#Additives]]
 
-Totals include tax and shipping. Set **Status** to Buy or Bought as you go. Tick-off list: [[Additives list]]. How totals work: [[Prices and shipping]].
+Totals include tax and shipping where known; unknown shipping is excluded and 8.81% tax is an estimate unless checkout-confirmed. Set **Status** to Buy or Bought as you go. Tick-off list: [[Additives list]]. How totals work: [[Prices and shipping]].
 
 ## Sources
 

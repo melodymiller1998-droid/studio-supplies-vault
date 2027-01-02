@@ -113,7 +113,7 @@ Prices tracked on [[Master sheet]].
 
 ![[Prices.base#Forming and carving]]
 
-Totals include tax and shipping. Set **Status** to Buy or Bought as you go. Tick-off list: [[Forming and carving list]]. How totals work: [[Prices and shipping]].
+Totals include tax and shipping where known; unknown shipping is excluded and 8.81% tax is an estimate unless checkout-confirmed. Set **Status** to Buy or Bought as you go. Tick-off list: [[Forming and carving list]]. How totals work: [[Prices and shipping]].
 
 ## Sources
 
