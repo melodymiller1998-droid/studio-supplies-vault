@@ -46,3 +46,5 @@ Buy tools by job, not by aisle. Six families cover most work: measuring and layo
 Live prices: [[Tools and equipment list]]; safety gear: [[Safety gear list]]; totals: [[Master sheet]]. Totals include 8.81% sales tax plus shipping or driving ([[Prices and shipping]], [[Landed cost calculator]]). Many tool listings show shipping as unknown; check the cart. Buy heavy items locally ([[Suppliers around Denver]]) or borrow from the [[Denver Tool Library]] (about $150 a year). Used tools are fine except respirators, masks, cartridges and guards. Track your kit in [[My shelf]].
 
 *General practice; no single page was checked for every claim. Price examples come from the vault catalog with dates shown: (f) page read, (s) search snippet only. Recheck listings and maker's data sheets before relying on a number.*
+
+![[Prices.base#Tools and equipment]]

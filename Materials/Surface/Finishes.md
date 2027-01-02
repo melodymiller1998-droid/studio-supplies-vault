@@ -14,6 +14,12 @@ tags:
 
 **Chemistry:** [[How patinas form]] · [[Efflorescence]]
 
+![[Bronze patina.jpg|420]]
+*Patina on bronze. Photo: [MatthiasKabel](https://commons.wikimedia.org/wiki/File:Bronze_head_(Glyptothek_Munich_457)_with_and_without_patina_Bunte_G%C3%B6tter_exhibition_revised.jpg), CC BY-SA 3.0.*
+
+![[Shellac flakes.jpg|420]]
+*Shellac flakes. Photo: [Nuberger13 at en.wikipedia](https://commons.wikimedia.org/wiki/File:Shellac_varities.png), Public domain.*
+
 ## Sealers
 
 | Where | Use | Avoid |
@@ -82,5 +88,7 @@ Tick-off list: [[Finishes list]]. How totals work: [[Prices and shipping]].
 **Steel:** acid prep, gray or black coats and rust: [[Phosphate baths]].
 
 **Related:** [[Metalworking#Chemistry]] · [[Pigments]] · [[Grinders and abrasives]]
+
+![[Prices.base#Finishes]]
 
 ## Notes

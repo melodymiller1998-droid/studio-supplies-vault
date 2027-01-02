@@ -11,6 +11,12 @@ tags:
 ---
 **Cheapest route:** one cut list, priced at C&M Iron and Metal and at Metal Supermarkets. Both are on W Hampden Ave.
 
+![[Armature drawing.jpg|420]]
+*An armature. Photo: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Armature-sculpture.png), Public domain.*
+
+![[Rebar.jpg|420]]
+*Rebar. Photo: [W.carter](https://commons.wikimedia.org/wiki/File:A_bunch_of_rebar.jpg), CC BY-SA 4.0.*
+
 ## Starting sizes
 Rules of thumb, not engineering. Heavy clay and outstretched limbs need the next size up.
 
@@ -56,6 +62,10 @@ Home Depot shelf prices from search results on Dec 29. Confirm for your store.
 
 **Ready-made:** TruForm in Loveland sells [backirons](https://truformarmatures.com/TruForm_Backiron) from $49.99 and [figure systems](https://truformarmatures.com/TruForm_Figure) from $87.99.
 
+![[Armature anatomy.excalidraw|700]]
+
+![[Steel price per foot.svg]]
+
 ## Metals and shapes
 
 | Stock | Good for | Joins with |
@@ -91,5 +101,7 @@ Tick-off list: [[Steel and armatures list]]. How totals work: [[Prices and shipp
 
 **Safety:** never weld or torch galvanized, painted or unknown coated metal; zinc oxide fume causes metal fume fever. Grind zinc back 1-4 in around the joint first ([Wikipedia: Galvanization](https://en.wikipedia.org/wiki/Galvanization), [Wikipedia: Metal fume fever](https://en.wikipedia.org/wiki/Metal_fume_fever), f, 2027-01-01). Helmet, fire and ventilation rules: [[Metalworking#Welding safety]] and [[Safety]].
 **Related:** [[Metalworking]] · [[Grinders and abrasives]] · [[Suppliers around Denver]] · [[Grinders, abrasives and armature steel]]
+
+![[Prices.base#Steel and armatures]]
 
 ## Notes

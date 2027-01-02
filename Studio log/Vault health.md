@@ -10,7 +10,7 @@ tags:
 | Unconfirmed, or older than 60 days | 67 |
 | Prices you typed | 0 |
 | Prices to review | 2 ([[Upkeep]]) |
-| Sheets needing information | 2 |
+| Sheets needing information | 0 |
 | Drafts to check | 1 |
 
 ## Problems

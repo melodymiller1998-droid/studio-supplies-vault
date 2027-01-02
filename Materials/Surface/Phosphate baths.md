@@ -113,4 +113,6 @@ Tracked prices and shipping: [[Prices and shipping]]. Stores may add a hazard fe
 
 **Related:** [[Metalworking#Chemistry]] · [[Finishes]] · [[Paint]] · [[Steel and armatures]] · [[Safety]]
 
+![[Prices.base#Phosphate and rust treatment]]
+
 ## Notes

@@ -1,6 +1,6 @@
 ---
 type: guide
-updated: 2026-12-31
+updated: 2027-01-01
 tags:
   - guide
 ---
@@ -12,6 +12,7 @@ Every material and tool family with a page. Prices for everything: [[Prices.base
 | What | Page |
 |---|---|
 | Gypsum plaster and alpha gypsum | [[Gypsum]] |
+| Gypsum set retarders and accelerators | [[Gypsum set retarders and accelerators]] |
 | Portland cement, GFRC | [[Cement and GFRC]] |
 | Rapid-set and CSA cement | [[Calcium sulfoaluminate cement]] |
 | Ciment Fondu | [[Cement and GFRC]] |
@@ -30,6 +31,7 @@ Every material and tool family with a page. Prices for everything: [[Prices.base
 | Water clay | [[Clay and wax]] |
 | Oil clay | [[Homemade oil clay]] |
 | Wax | [[Clay and wax]] |
+| Casting and carving waxes | [[Casting and carving waxes]] |
 | Polymer and air-dry clay | [[Clay and wax]] |
 | Paper clay, paper mache | [[Paper clay and paper mache]] |
 | Cardboard, paperboard | [[Cardboard]] |
@@ -58,7 +60,10 @@ Every material and tool family with a page. Prices for everything: [[Prices.base
 | What | Page |
 |---|---|
 | Silicone | [[Silicone]] |
-| Alginate, plaster molds, releases | [[Molds and releases]] |
+| Silicone additives (thickeners, retarders, deadeners, color) | [[Silicone additives]] |
+| Alginate and lifecasting | [[Alginate and lifecasting]] |
+| Plaster molds, releases | [[Molds and releases]] |
+| Mold release agents and sealers | [[Mold release agents]] |
 | Reactive and dissolvable molds | [[Reactive molds]] |
 
 ## Plastics

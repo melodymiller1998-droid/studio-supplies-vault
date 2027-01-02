@@ -4,6 +4,7 @@ group: Carving
 role: Carve with hand tools
 outdoors: With upkeep
 hazard: Wood dust
+photo: "[[Basswood leaves.jpg]]"
 updated: 2027-01-01
 tags:
   - carving
@@ -13,6 +14,8 @@ tags:
 Basswood (linden, *Tilia americana*) is pale with fine, straight grain and few knots, which makes it the standard carving wood; its leaves help spot the tree. Photo: [Plant Image Library](https://commons.wikimedia.org/wiki/File%3ATilia_americana_%28American_Linden%29_%2828268263222%29.jpg), CC BY-SA 2.0. `(f)`
 
 Wood is a bundle of long tubes. It splits along them, cuts cleanly across them, and shrinks about twice as much around the rings as across them. That uneven shrinkage is why whole logs crack. `(f)`
+
+![[Basswood leaves.jpg|420]]
 
 ## How it works
 
@@ -116,6 +119,8 @@ Mechanical values below are at 12% moisture content from The Wood Database speci
 - Oak and damp wood corrode plain steel. Use stainless or coated screws.
 - Oily tropical woods (cocobolo, teak, ipe) bond poorly with water-based glue; choose epoxy or polyurethane and test a scrap. `(f)` — [Gluing Oily Tropical Hardwoods](https://www.wood-database.com/wood-articles/gluing-oily-tropical-hardwoods/)
 
+![[Wood hardness.svg]]
+
 ## Finishes
 
 | Finish | Look | Use |
@@ -141,6 +146,8 @@ Mechanical values below are at 12% moisture content from The Wood Database speci
 **Conservation:** some desirable woods are threatened or regulated. Check provenance and prefer reclaimed or documented plantation stock. Brazilian Rosewood is CITES Appendix I; Cocobolo (Critically Endangered), Honduran Mahogany (Endangered), African Padauk and Gaboon Ebony are CITES Appendix II; Wenge is IUCN Endangered and Koa is scarce. `(f)` — [Restricted and Endangered Wood Species](https://www.wood-database.com/wood-articles/restricted-and-endangered-wood-species/)
 
 Shopping: [[Wood list]] · [[Prices and shipping]] · [[Denver Tool Library]].
+
+![[Prices.base#Wood]]
 
 ## First tools
 

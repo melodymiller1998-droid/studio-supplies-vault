@@ -40,6 +40,8 @@ Printed maquettes, armatures, enlargements and masters; vacuum-formed shells; cl
 ## Buying
 Listed prices read 2027-01-01 on [Prusament](https://prusament.com/) (f): PLA High Speed 1 kg $30.99, PETG Sky Blue 1 kg $29.99, ASA Olive Green 850 g $29.99, TPU 95A 500 g $34.99, Resin BioBased 1 kg $69.00. Shipping is not published on the page, so add it at checkout (est); with 8.81% tax the PLA spool is $33.72 before shipping. For sheet, pellets and local filament, ask plastics suppliers; tracked totals are in [[Prices and shipping]].
 
+![[Prices.base#Plastics and 3D printing]]
+
 ## Sources
 ✓ = page loaded and read (f, 2027-01-01); (s) = snippet or abstract only. Notes without a link are general practice, **not tested here**.
 

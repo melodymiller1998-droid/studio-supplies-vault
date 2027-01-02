@@ -108,4 +108,6 @@ Metal for that 17 lb figure is about $160 at $9.50/lb, before the extra for spru
 
 **More:** [[Metalworking]] · [[Metalworking#Casting]] · [[Glass]] · [[Molds and releases]] · [[Finishes]] · [[Steel and armatures]]
 
+![[Prices.base#Bronze]]
+
 ## Notes

@@ -13,16 +13,24 @@ link: "https://rockymountainclay.com/collections/in-stock-kilns"
 checked: 2026-12-31
 proof: Store page
 status: Maybe
-needs_info: true
+needs_info: drafted
 ---
 For [[Tools and equipment]]. [Open the listing](https://rockymountainclay.com/collections/in-stock-kilns).
 
-> [!todo] New material: information needed
+> [!warning] Drafted by the local model from the store page. Read the product's own safety sheet too
 
-## What it is
+### What it is
+*   The Olympic 129E is a 120 V electric kiln ([S1](https://rockymountainclay.com/collections/in-stock-kilns)).
+*   It fires to Cone 6 / 2250°F ([S1](https://rockymountainclay.com/collections/in-stock-kilns)).
+*   Inside dimensions are 11 ¼" wide x 9" deep ([S1](https://rockymountainclay.com/collections/in-stock-kilns)).
+*   It comes with a tall stand called the Bartlett ([S1](https://rockymountainclay.com/collections/in-stock-kilns)).
 
-## How to use it
+### How to use it
+*   The kiln is sold "As Is" and ready to ship from a warehouse in Denver, CO ([S1](https://rockymountainclay.com/collections/in-stock-kilns)).
+*   Additional options may be available; contact 303-805-0516 for more information ([S1](https://rockymountainclay.com/collections/in-stock-kilns)).
+*   It is listed as an electric model ([S1](https://rockymountainclay.com/collections/in-stock-kilns)).
 
-## Safety
+### Safety
+Not covered by the sources.
 
 ## Notes

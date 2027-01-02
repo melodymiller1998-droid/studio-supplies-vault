@@ -533,5 +533,41 @@ return [
   "item": "Tools and equipment",
   "how": "",
   "flag": ""
+ },
+ {
+  "category": "Additives",
+  "item": "Sautering",
+  "how": "",
+  "flag": ""
+ },
+ {
+  "category": "Forming and carving",
+  "item": "Casting and carving waxes",
+  "how": "",
+  "flag": ""
+ },
+ {
+  "category": "Molds",
+  "item": "Alginate and lifecasting",
+  "how": "",
+  "flag": ""
+ },
+ {
+  "category": "Molds",
+  "item": "Mold release agents",
+  "how": "",
+  "flag": ""
+ },
+ {
+  "category": "Molds",
+  "item": "Silicone additives",
+  "how": "",
+  "flag": ""
+ },
+ {
+  "category": "Tools and equipment",
+  "item": "Brushes",
+  "how": "",
+  "flag": ""
  }
 ];
