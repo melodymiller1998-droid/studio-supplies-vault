@@ -2,6 +2,7 @@ const K = await dc.require("Scripts/kit.jsx");
 const { M, A, useSaved, Num, Pick, Check, Tabs, Text, Panel, App, Big, Table, Notes, Bars, Go, Btn, useCatalog, best, setStatus, saveTest, today, copy, say } = K;
 const { g, lb, usd, n } = M;
 const { Size, sizeVol, SIZE, SaveMix } = await dc.require("Scripts/mixes.jsx");
+const { WOOD_PRICES } = await dc.require("Scripts/wood-prices.js");
 
 // ===== Silicone
 const RUB = {
@@ -383,4 +384,77 @@ function BlockVsBrush() {
     ]} />
   </App>;
 }
-return { Silicone, Clay, Landed, Resin, Pigment, Drying, Enlarge, Stand, Timer, Units, Trip, MoldBlock, Shrinkage, BlockVsBrush };
+// ===== Wood cost (board feet, volume, waste, pack rounding, landed cost)
+const WOOD_PACKING = {
+  "Whole boards / packs (up)": { round: "up", unit: "" },
+  "Nearest board / pack": { round: "nearest", unit: "" },
+  "Exact (fractional)": { round: "up", unit: "exact" },
+};
+const WOOD_PRICE_UNIT = { piece: "per piece", bf: "per bd ft", linft: "per linear ft", pack: "per pack" };
+function WoodCost() {
+  const ds = Object.keys(WOOD_PRICES);
+  const [s, set, reset] = useSaved({ dataset: ds[0], item: WOOD_PRICES[ds[0]].items[0].name,
+    thickness_in: 2, width_in: 4, length_ft: 8, qty: 6, waste_percent: 15,
+    packing: "Whole boards / packs (up)", price_override: 0, shipping_override: "",
+    tax_percent: 8.81, include_tax: true });
+  const D = WOOD_PRICES[s.dataset] ?? WOOD_PRICES[ds[0]], items = D.items;
+  const it = items.find(x => x.name === s.item) ?? items[0];
+  const item = n(s.price_override) > 0 ? { ...it, price: n(s.price_override) } : it;
+  const pk = WOOD_PACKING[s.packing] ?? WOOD_PACKING["Whole boards / packs (up)"];
+  const r = M.woodCost({ ...s, round: pk.round, unit: pk.unit, tax_percent: s.include_tax ? s.tax_percent : 0 }, item);
+  const buyUnit = pk.unit === "exact" ? (it.mode === "linft" ? "lin ft" : "bd ft")
+    : (pk.unit === "pack" || it.mode === "pack" ? "packs" : "boards");
+  const buyQty = pk.unit === "exact" ? r.billable : r.packs;
+  const fit = r.extra > 0 ? `${r.extra.toFixed(2)} left over` : r.short > 0 ? `${r.short.toFixed(2)} short` : "exact fit";
+  const onDataset = v => set({ dataset: v, item: WOOD_PRICES[v].items[0].name, price_override: 0, shipping_override: "" });
+  return <App reset={reset}>
+    <div className="sc-cols">
+      <Panel title="Piece and quantity">
+        <Pick s={s} set={set} k="dataset" label="Price dataset" options={ds} on={onDataset} hint={D.label + " " + D.date} />
+        <Pick s={s} set={set} k="item" label="Stock" options={items.map(x => x.name)} on={() => set({ price_override: 0, shipping_override: "" })}
+          hint={`${it.mode === "piece" ? `${it.t_in} × ${it.w_in} in × ${it.l_ft} ft piece` : WOOD_PRICE_UNIT[it.mode]} · ${usd(it.price)}`} />
+        <Num s={s} set={set} k="thickness_in" label="Thickness" hint="Nominal rough inches" unit="in" />
+        <Num s={s} set={set} k="width_in" label="Width" unit="in" />
+        <Num s={s} set={set} k="length_ft" label="Length" unit="ft" />
+        <Num s={s} set={set} k="qty" label="Pieces needed" />
+        <Num s={s} set={set} k="waste_percent" label="Waste allowance" hint="Share of what you buy, not of the net" unit="%" slide max={40} step={1} />
+      </Panel>
+      <Panel title="Buying and tax">
+        <Pick s={s} set={set} k="packing" label="Pack rounding" options={Object.keys(WOOD_PACKING)} hint="Whole boards or packs, nearest, or exact" />
+        <Num s={s} set={set} k="price_override" label="Your price" hint={`0 = listed ${WOOD_PRICE_UNIT[it.mode]}`} unit="$" />
+        <Num s={s} set={set} k="shipping_override" label="Shipping quote" hint="Blank = dataset default (usually $0)" unit="$" />
+        <Check s={s} set={set} k="include_tax" label="Include Denver sales tax" />
+        {s.include_tax && <Num s={s} set={set} k="tax_percent" label="Sales tax" unit="%" />}
+      </Panel>
+    </div>
+    <p><b>{it.name}</b> — {usd(item.price)} {WOOD_PRICE_UNIT[it.mode]} · {it.label} {it.date} · {it.source}. {it.note || D.shippingNote}</p>
+    {it.url && <p><a href={it.url} target="_blank" rel="noopener noreferrer">Open the source listing</a></p>}
+    <Big items={[
+      ["Board feet", `${r.netBf.toFixed(2)} net`, `${r.grossBf.toFixed(2)} with ${r.wastePercent.toFixed(0)}% waste`],
+      ["Volume", `${r.cuIn.toFixed(0)} cu in`, `${r.cuFt.toFixed(2)} cu ft · ${r.liters.toFixed(1)} L`],
+      ["Buy", `${buyQty.toFixed(buyQty < 10 && pk.unit === "exact" ? 2 : 0)} ${buyUnit}`, `${r.boards.toFixed(r.boards < 10 ? 1 : 0)} board-equivalent · ${fit}`],
+      ["Landed", usd(r.landed), `${usd(r.material)} stock + ${usd(r.shipping)} shipping${s.include_tax ? " + " + usd(r.tax) + " tax" : ", no tax"}`],
+    ]} />
+    <Table head={["Line", "Amount"]} rows={[
+      ["Net need", `${r.netBf.toFixed(2)} bd ft · ${r.netLf.toFixed(1)} linear ft · ${n(s.qty)} pieces`],
+      ["After waste", `${r.grossBf.toFixed(2)} bd ft · ${r.grossLf.toFixed(1)} linear ft`],
+      ["Gross volume", `${r.cuIn.toFixed(0)} cu in · ${r.cuFt.toFixed(2)} cu ft · ${r.liters.toFixed(1)} L`],
+      ["Material", usd(r.material)],
+      ["Shipping", usd(r.shipping) + (M.has(s.shipping_override) ? " (your quote)" : " (dataset default)")],
+      ["Tax", s.include_tax ? `${r.taxPercent.toFixed(2)}% on material = ${usd(r.tax)}` : "Off"],
+      ["Landed total", usd(r.landed)],
+      ["Effective price", `${usd(r.pricePerBf)}/bd ft · ${usd(r.pricePerLinFt)}/linear ft`],
+    ]} />
+    <Notes items={[
+      ["tip", "Board feet use nominal rough dimensions: T(in) × W(in) × L(ft) ÷ 12. Actual surfaced stock is thinner and narrower."],
+      ["tip", `Waste ${r.wastePercent.toFixed(0)}% is a share of what you buy: gross = net ÷ (1 − ${(r.wastePercent / 100).toFixed(2)}).`],
+      [it.label === "(est)" ? "warn" : "tip", `Price evidence ${it.label}, checked ${it.date}: ${it.source}. Store prices change; confirm before driving or ordering.`],
+      it.mode === "bf" && !M.has(s.shipping_override) && ["warn", "Per-board-foot listings do not include shipping. Enter a shipping quote above, or assume pickup."],
+      s.include_tax && ["tip", `Denver tax ${n(s.tax_percent)}% is on material only, not shipping. Uncheck to compare pre-tax prices.`],
+      r.short > 0 && ["warn", `Nearest rounding leaves ${r.short.toFixed(2)} short; switch to "Whole boards / packs (up)" to cover the cut list.`],
+      ["tip", "Denver pickup and free offcuts: see [[Wood#Buying]]. Free local logs are still cheaper than any dataset here."],
+    ]} />
+  </App>;
+}
+
+return { Silicone, Clay, Landed, Resin, Pigment, Drying, Enlarge, Stand, Timer, Units, Trip, MoldBlock, Shrinkage, BlockVsBrush, WoodCost };

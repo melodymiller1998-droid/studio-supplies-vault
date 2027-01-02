@@ -216,4 +216,81 @@ function blockVsBrush(o = {}) {
   };
 }
 
-return { IN3, LB, TAX, MILE, n, solid, volume, PLASTERS, plaster, gfrc, kits, landed, STEELS, RODS, rod, tip, drying, steps, g, lb, usd, CM_IN, MM_IN, inToCm, cmToIn, clamp, has, MOLD_DENS, volMl, massLb, moldBlock, shrink, approxArea, blockVsBrush };
+// ---- wood: board feet, volume, waste, packs and landed cost
+// 1 board foot = 144 cu in = 1/12 cu ft, using nominal rough dimensions.
+const BD_FT_ML = 144 * IN3;
+const WOOD_VOL = { "bd ft": BD_FT_ML, "cu in": IN3, "cu ft": 12 * BD_FT_ML, mL: 1, L: 1000, "cm³": 1, gal: 3785.41 };
+const boardFeet = (tIn, wIn, lFt) => Math.max(0, n(tIn)) * Math.max(0, n(wIn)) * Math.max(0, n(lFt)) / 12;
+const boardFeetIn = (tIn, wIn, lIn) => Math.max(0, n(tIn)) * Math.max(0, n(wIn)) * Math.max(0, n(lIn)) / 144;
+const linearFeet = (lFt, qty = 1) => Math.max(0, n(lFt)) * Math.max(0, n(qty));
+const linearCost = (lFt, pricePerLinFt, qty = 1) => linearFeet(lFt, qty) * Math.max(0, n(pricePerLinFt));
+const volumeConvert = (amount, from, to) => {
+  const a = Math.max(0, n(amount)), f = WOOD_VOL[from], t = WOOD_VOL[to];
+  return f > 0 && t > 0 ? a * f / t : 0;
+};
+// Waste is a fraction of what you buy: gross * (1 - waste%) = net. Capped at 90%.
+const wasteGross = (need, wastePercent) => {
+  const w = clamp(wastePercent, 0, 90) / 100, net = Math.max(0, n(need));
+  return net / (1 - w);
+};
+// Round a requirement up or to the nearest whole board/pack (size = one board's or pack's measure).
+function packRound(need, size, mode = "up") {
+  const net = Math.max(0, n(need)), unit = Math.max(0, n(size));
+  if (net <= 0 || unit <= 0) return { packs: 0, size: unit, total: 0, short: 0, extra: 0 };
+  const raw = net / unit;
+  const packs = mode === "nearest" ? Math.round(raw) : mode === "down" ? Math.floor(raw) : Math.ceil(raw);
+  const total = packs * unit;
+  return { packs, size: unit, total, short: Math.max(0, net - total), extra: Math.max(0, total - net) };
+}
+// Additive landed cost: price + shipping + sales tax on price (optionally on shipping too).
+function landedCost(o = {}, taxPercent = TAX * 100) {
+  const price = Math.max(0, n(o.price)), shipping = Math.max(0, n(o.shipping)),
+    rate = clamp(has(taxPercent) ? taxPercent : TAX * 100, 0, 100) / 100,
+    tax = (price + (o.taxShipping ? shipping : 0)) * rate, qty = Math.max(0, n(o.qty, 1));
+  return { price, shipping, taxRate: rate * 100, tax, total: price + shipping + tax, each: qty > 0 ? (price + shipping + tax) / qty : 0 };
+}
+// Composite for the Wood calculator: geometry -> board feet -> waste -> packs -> landed cost.
+// item: { mode: "piece"|"bf"|"linft"|"pack", price, t_in, w_in, l_ft, boards, shipping, name, source, date, label, url }
+function woodCost(o = {}, item = null) {
+  const it = item || {};
+  const mode = ["piece", "bf", "linft", "pack"].includes(it.mode) ? it.mode : "bf";
+  const t = Math.max(0, n(o.thickness_in)), w = Math.max(0, n(o.width_in)), l = Math.max(0, n(o.length_ft));
+  const qty = Math.max(0, n(o.qty, 1)), waste = clamp(o.waste_percent, 0, 90);
+  const round = o.round === "nearest" ? "nearest" : "up";
+  const defUnit = mode === "piece" ? "board" : mode === "pack" ? "pack" : "exact";
+  const unit = ["exact", "board", "pack"].includes(o.unit) ? o.unit : defUnit;
+  const price = Math.max(0, n(it.price));
+  const pieceBf = boardFeet(it.t_in, it.w_in, it.l_ft) || boardFeet(t, w, l);
+  const boardsPerPack = Math.max(1, Math.round(n(it.boards, 1)));
+  const packBf = Math.max(0, n(it.packBf)) || pieceBf * boardsPerPack;
+  const userBf = boardFeet(t, w, l);
+  const netBf = userBf * qty, netLf = linearFeet(l, qty);
+  const grossBf = wasteGross(netBf, waste), grossLf = wasteGross(netLf, waste);
+  const measure = mode === "linft" ? grossLf : grossBf;
+  const boardUnit = mode === "linft" ? (Math.max(0, n(l)) || Math.max(0, n(it.l_ft))) : (userBf || pieceBf);
+  const packUnit = mode === "linft" ? (Math.max(0, n(it.l_ft)) || Math.max(0, n(l))) * boardsPerPack : packBf;
+  const size = unit === "exact" ? 0 : unit === "pack" ? (packUnit || boardUnit)
+    : (mode === "piece" || mode === "pack" ? pieceBf : boardUnit);
+  const pr = size > 0 ? packRound(measure, size, round) : null;
+  const billable = pr ? pr.total : measure;
+  const packs = pr ? pr.packs : 0;
+  const material = mode === "piece" ? (pieceBf > 0 ? billable / pieceBf : 0) * price
+    : mode === "pack" ? (packBf > 0 ? billable / packBf : 0) * price
+    : billable * price;
+  const shipping = has(o.shipping_override) ? Math.max(0, n(o.shipping_override)) : Math.max(0, n(it.shipping));
+  const taxPercent = has(o.tax_percent) ? o.tax_percent : TAX * 100;
+  const cost = landedCost({ price: material, shipping, qty }, taxPercent);
+  return {
+    mode, unit, round, wastePercent: waste, netBf, netLf, grossBf, grossLf,
+    billable, packs, size, short: pr ? pr.short : 0, extra: pr ? pr.extra : 0,
+    boards: mode === "piece" || mode === "pack" ? (pieceBf > 0 ? billable / pieceBf : 0) : qty,
+    material, shipping: cost.shipping, tax: cost.tax, landed: cost.total,
+    perBoard: qty > 0 ? cost.total / qty : 0,
+    pricePerBf: grossBf > 0 ? material / grossBf : 0, pricePerLinFt: grossLf > 0 ? material / grossLf : 0,
+    cuIn: volumeConvert(grossBf, "bd ft", "cu in"), cuFt: volumeConvert(grossBf, "bd ft", "cu ft"),
+    liters: volumeConvert(grossBf, "bd ft", "L"),
+    itemName: it.name || "", source: it.source || "", date: it.date || "", label: it.label || "", url: it.url || "",
+  };
+}
+
+return { IN3, LB, TAX, MILE, n, solid, volume, PLASTERS, plaster, gfrc, kits, landed, STEELS, RODS, rod, tip, drying, steps, g, lb, usd, CM_IN, MM_IN, inToCm, cmToIn, clamp, has, MOLD_DENS, volMl, massLb, moldBlock, shrink, approxArea, blockVsBrush, BD_FT_ML, WOOD_VOL, boardFeet, boardFeetIn, linearFeet, linearCost, volumeConvert, wasteGross, packRound, landedCost, woodCost };

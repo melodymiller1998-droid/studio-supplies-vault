@@ -74,7 +74,7 @@ Mechanical values below are at 12% moisture content from The Wood Database speci
 - Keep tools razor sharp and strop often. Dull tools tear and slip.
 - Cut downhill with the grain. If it tears, turn around.
 - Clamp the work. Keep both hands behind the edge.
-- **Big forms:** glue up dry boards with the grain running the same way, and leave the center hollow.
+- **Big forms:** glue up dry boards with the grain running the same way, and leave the center hollow. Size the cut list and landed cost with [[Wood calculator]].
 - **Green logs:** split through the center or hollow them, seal the ends immediately with wax or paint, cut oversize, stack with stickers, and dry slowly. Track weight with [[Drying tracker]]. `(f)` — [Drying Wood at Home](https://www.wood-database.com/wood-articles/drying-wood-at-home/)
 - **Seasonal movement:** buy lumber near the EMC of its final room; in Denver bring stock indoors for days or weeks before final milling (winter indoor air is much drier). Let wide solid panels float in grooves or slots rather than gluing them across the grain, and finish both faces of a panel to slow one-sided moisture change. `(inf)`
 
@@ -136,7 +136,7 @@ Mechanical values below are at 12% moisture content from The Wood Database speci
 
 **Durable mail-order price point:** [Woodworkers Source 4/4 basswood lumber pack](https://www.woodworkerssource.com/Basswood/Basswood-44-Lumber-Pack.html) — 2 boards, 4 × 36 in nominal (13/16 in actual, S2S), $50.00 with free 48-state ground shipping, **$54.41 with 8.81% Denver tax** (about $27.20/bf); 10 boards $180.00, **$195.86 with tax** (about $19.59/bf). Checked 2027-01-01. `(f)`
 
-**Board-foot math:** 1 board foot = 144 cubic inches; thickness (in) × width (in) × length (in) ÷ 144, using nominal rough thickness. `(f)` — [Board Foot Calculator](https://www.woodworkerssource.com/how-to-calculate-board-feet/board-foot-calculator.html)
+**Board-foot math:** 1 board foot = 144 cubic inches; thickness (in) × width (in) × length (in) ÷ 144, using nominal rough thickness. `(f)` — [Board Foot Calculator](https://www.woodworkerssource.com/how-to-calculate-board-feet/board-foot-calculator.html) For waste, pack rounding and landed cost with Home Depot or Woodworkers Source prices, use [[Wood calculator]].
 
 **Conservation:** some desirable woods are threatened or regulated. Check provenance and prefer reclaimed or documented plantation stock. Brazilian Rosewood is CITES Appendix I; Cocobolo (Critically Endangered), Honduran Mahogany (Endangered), African Padauk and Gaboon Ebony are CITES Appendix II; Wenge is IUCN Endangered and Koa is scarce. `(f)` — [Restricted and Endangered Wood Species](https://www.wood-database.com/wood-articles/restricted-and-endangered-wood-species/)
 

@@ -17,6 +17,51 @@ function price(c, it, need) {
   return { ...o, used: it.g * o.buy / (o.packs * size(o.p)) };
 }
 
+// Idea 7, read-only: compare project amounts with Inventory notes.
+// kindOf and count come from makes.jsx (passed in so these modules never form a require cycle).
+const shelfFor = (name, shelf, kindOf) => {
+  const k = kindOf(name), q = String(name).trim().toLowerCase();
+  const exact = shelf.filter(x => !x.out && String(x.name).trim().toLowerCase() === q);
+  if (exact.length) return { kind: k, items: exact };
+  const byKind = k ? shelf.filter(x => !x.out && x.kind === k) : [];
+  if (byKind.length) return { kind: k, items: byKind };
+  return { kind: k, items: shelf.filter(x => !x.out && String(x.name).toLowerCase().includes(q)) };
+};
+function shelfRows(mixes, shelf = [], kindOf = () => "", count = () => null) {
+  const need = {}; mixes.forEach(m => m.items.forEach(i => { const k = i.n + "|" + (i.as ?? ""); need[k] = (need[k] ?? 0) + n(i.g) * n(m.copies, 1); }));
+  const rows = Object.keys(need).map(key => {
+    const name = key.slice(0, key.indexOf("|")), g = need[key];
+    if (R.FREE.test(name)) return { n: name, need: g, state: "free", have: 0, short: 0, items: [], unknown: [] };
+    const m = shelfFor(name, shelf, kindOf);
+    if (!m.items.length) return { n: name, need: g, state: m.kind ? "none" : "unmatched", have: 0, short: g, items: [], unknown: [] };
+    const parsed = m.items.map(x => ({ x, c: count(x.amount) })), known = parsed.filter(p => p.c), unknown = parsed.filter(p => !p.c).map(p => p.x.name);
+    if (!known.length) return { n: name, need: g, state: "unknown", have: 0, short: 0, items: [], unknown };
+    const stock = known.reduce((t, p) => t + p.c.v * p.c.g, 0);
+    return { n: name, need: g, state: stock + 1e-9 >= g ? "have" : "partial", have: Math.min(g, stock), short: Math.max(0, g - stock), items: known.map(p => p.x.name), unknown };
+  });
+  return { rows, haveG: rows.reduce((t, r) => t + r.have, 0), toBuyG: rows.reduce((t, r) => t + r.short, 0), totalG: rows.reduce((t, r) => t + r.need, 0), unknown: rows.filter(r => r.state === "unknown"), unmatched: rows.filter(r => r.state === "unmatched") };
+}
+// Read-only shelf view; it never changes Inventory notes or any project cost.
+function ShelfView({ mixes, W }) {
+  const shelf = W.useShelf(), s = shelfRows(mixes, shelf, W.kindOf, W.count);
+  const status = r => ({
+    have: ["On shelf", r.items.join(", ")], partial: ["Short by " + g(r.short), r.items.join(", ")],
+    none: ["Not on shelf", ""], unmatched: ["No shelf match", "Check the name"],
+    unknown: ["Fill in", "Amount not counted: " + r.unknown.join(", ")], free: ["Free", ""],
+  }[r.state]);
+  return <Panel title="Already on your shelf"><div className="sc-big">{[["Already on shelf", lb(s.haveG), "from Inventory amounts"], ["Still to buy", lb(s.toBuyG), "amounts left over"]].map(([l, v, sub]) => <div key={l}><small>{l}</small><b>{v}</b>{sub && <i>{sub}</i>}</div>)}</div>
+    <Table head={["Ingredient", "Needed", "Already on shelf", "Status"]} rows={s.rows.map(r => {
+      const [st, sub] = status(r), have = r.state === "unknown" ? "Fill in" : r.state === "free" ? "Free" : r.have > 0 ? g(r.have) : "0";
+      return [r.n, g(r.need), have, <>{st}{sub && <small> {sub}</small>}</>];
+    })} />
+    <Notes items={[s.unknown.length > 0 && ["warn", "Shelf amount is \"Fill in\" or can't be counted, so not guessed: " + s.unknown.map(r => r.n + " (" + r.unknown.join(", ") + ")").join("; ") + ". Put an amount like 5 lb on your shelf."], s.unmatched.length > 0 && ["warn", "No shelf match for: " + s.unmatched.map(r => r.n).join(", ") + ". Counted as still to buy; check the name."], ["tip", "Read-only: shelf amounts are shown, not deducted. Costs and \"To buy it all new\" stay unchanged."]]} /></Panel>;
+}
+function Shelf({ mixes }) {
+  const [W, setW] = dc.useState(null);
+  dc.useEffect(() => { let live = true; dc.require("Scripts/makes.jsx").then(m => { if (live) setW(m); }); return () => { live = false; }; }, []);
+  return W ? <ShelfView mixes={mixes} W={W} /> : null;
+}
+
 function useNote() {
   const path = dc.useCurrentPath(), f = A.vault.getFileByPath(path), read = () => A.metadataCache.getFileCache(A.vault.getFileByPath(path) ?? f)?.frontmatter ?? {};
   const [d, setD] = dc.useState(read);
@@ -101,6 +146,7 @@ function Project() {
       {mixes.map((m, i) => <Panel title={m.title}><div className="sc-actions"><label>Copies <input type="number" min="1" step="1" style={{ width: "4.5em" }} defaultValue={n(m.copies, 1)} onChange={e => { const v = Math.max(1, Math.round(n(e.target.value, 1))); edit(x => { x.mixes[i].copies = v; }); }} /></label><Btn on={() => drop("mixes", i)}>Remove</Btn><b>{usd(mixCost(m))}</b></div>
         <Table head={["Ingredient", "Amount", "Cost", "Priced from"]} rows={m.items.map(it => { const x = P[it.n + "|" + (it.as ?? "")], v = cost(it, m); return [it.n, g(n(it.g) * n(m.copies, 1)), x.free ? "Free" : v == null ? (x.p ? "Whole package" : "No price") : usd(v), x.p ? <Go to={x.p.file.path}>{x.p.item}</Go> : "-"]; })} /></Panel>)}
       {costs.length > 0 && <Panel title="Other costs"><Table rows={costs.map((x, i) => [x.what, `${x.amount} × ${usd(x.each)}`, usd(x.amount * x.each), <button aria-label={"Remove " + x.what} onClick={() => drop("costs", i)}>✕</button>])} /></Panel>}
+      <Shelf mixes={mixes} />
       {shop.length > 0 && <Panel title="If you own none of it, buy"><Table head={["Package", "How many", "Total", "From"]} rows={shop.map(b => [<Go to={b.p.file.path}>{b.p.item}</Go>, b.packs, usd(b.packs * b.p.total), b.p.supplier])} /></Panel>}
     </> : <p>Nothing here yet. Start with <b>Add a mix</b>, or use <b>Save to project</b> in the plaster, GFRC or silicone calculator.</p>)}
     {tab === "Add a mix" && <AddMix edit={edit} />}{tab === "Custom mix" && <Custom c={c} />}{tab === "Other cost" && <Costs edit={edit} />}
@@ -113,4 +159,4 @@ function Projects() {
   const [name, setName] = dc.useState(""); const go = async () => { const f = await K.newProject(name); A.workspace.openLinkText(f.path, "", false); };
   return <div className="sc"><div className="sc-actions"><input type="text" placeholder="Name of the project" aria-label="Name" value={name} onInput={e => setName(e.target.value)} onKeyDown={e => e.key === "Enter" && name.trim() && go()} /><button className="sc-btn" disabled={!name.trim()} onClick={go}>Start a project</button></div></div>;
 }
-return { Project, Projects, price, size };
+return { Project, Projects, price, size, shelfRows };

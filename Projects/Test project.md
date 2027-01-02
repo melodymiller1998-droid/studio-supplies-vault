@@ -79,4 +79,18 @@ const { Project } = await dc.require("Scripts/project.jsx");
 return Project;
 ```
 
+## 3D model
+
+Demo asset: a flat-backed stepped relief tile blank for a mold or cast master. Editable source: [[relief-tile-demo.scad]]; exported mesh: [[relief-tile-demo.stl]]. Units mm; 60 x 60 x 10 mm, 25.924 cm^3, watertight (404 triangles, 204 vertices, 606 edges, Euler V-E+F = 2). Parting line at z = 0 (flat back), no undercuts, intended for a PLA master boxed in platinum silicone. See [[3D models in projects]] for the embed syntax and checks.
+
+```3D
+"models": [
+  { "name": "Assets/Models/relief-tile-demo.stl", "scale": 1, "position": [0, 0, 0], "rotation": [0, 0, 0] }
+],
+"camera": { "camPosXYZ": [0, 60, 90], "LookatXYZ": [0, 0, 5] },
+"scene": { "showGuiOverlay": false, "autoRotation": [0, 0.001, 0], "backgroundColor": "transparent", "showGroundShadows": false, "orbitControlDamping": true, "showAxisHelper": false, "length": 5, "showGridHelper": false, "gridSize": 10 },
+"stl": { "stlColorHexString": "606060", "stlWireframe": false },
+"renderBlock": { "widthPercentage": 100, "height": 300, "alignment": "center" }
+```
+
 ## Notes

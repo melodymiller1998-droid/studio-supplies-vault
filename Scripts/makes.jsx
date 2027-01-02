@@ -157,4 +157,4 @@ function Home() {
     {work.length > 0 && <p><b>In progress:</b> {work.map((f, i) => <span key={f.path}>{i > 0 && " · "}<Go to={f.path}>{f.basename}</Go></span>)}</p>}
     {todo.length > 0 && <p><b>Needs you:</b> {todo.map(([t, to], i) => <span key={t}>{i > 0 && " · "}<Go to={to}>{t}</Go></span>)}</p>}</div>;
 }
-return { Home, Makes, Shelf, UseUp, useShelf, put, MAKES, ING, plan, readShelf, buy, kindOf };
+return { Home, Makes, Shelf, UseUp, useShelf, put, MAKES, ING, plan, readShelf, buy, kindOf, count };
