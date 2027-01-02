@@ -124,6 +124,8 @@ Tracked prices and shipping: [[Prices and shipping]]. Prices tracked on [[Master
 
 **How sure is this?** The hot-bath steps come from Brownells, and the plaster soak from the study. The cold prep, similar processes and extra safety points are general knowledge, so follow the product's own sheet.
 
+**Tools:** [[Unit converter]] · [[Landed cost calculator]] · [[Quick tools]]
+
 **Related:** [[Metalworking#Chemistry]] · [[Finishes]] · [[Paint]] · [[Steel and armatures]] · [[Safety]]
 
 ![[Prices.base#Phosphate and rust treatment]]

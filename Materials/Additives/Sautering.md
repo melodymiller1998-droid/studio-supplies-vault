@@ -117,6 +117,8 @@ Totals include tax and shipping. Set **Status** to Buy or Bought as you go. Tick
 - [Wikipedia: Brazing](https://en.wikipedia.org/wiki/Brazing) (f, 2027-01-01)
 - [Wikipedia: Flux (metallurgy)](https://en.wikipedia.org/wiki/Flux_(metallurgy)) (f, 2027-01-01)
 
+**Tools:** [[Unit converter]] · [[Landed cost calculator]] · [[Quick tools]]
+
 **Related:** [[Metalworking]] · [[Bronze]] · [[Steel and armatures]] · [[Finishes]] · [[Safety]] · [[Materials A to Z]]
 
 ## Notes

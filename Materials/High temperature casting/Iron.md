@@ -12,6 +12,8 @@ tags:
 ---
 **Foundry only.** Cast iron is a brittle, high-carbon iron alloy for heavy, relatively rough forms. For skeletons, bases and armature rod, use [[Steel and armatures]] instead: steel is lower in carbon, weldable and tough. Never try to melt and pour iron in a home studio.
 
+**Tools:** [[Mold block designer]] · [[Landed cost calculator]] · [[Quick tools]]
+
 **Related:** [[High temperature casting]] · [[Steel and armatures]] · [[Bronze]] · [[Metalworking]] · [[Sand and aggregates]] · [[Finishes]] · [[Safety]]
 
 ## What it is

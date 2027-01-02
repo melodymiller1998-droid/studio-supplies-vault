@@ -17,4 +17,6 @@ tags:
 ## Buying
 ![[Prices.base#Forming and carving]]
 
+**Tools:** [[Clay shrinkage calculator]] · [[Enlarging calculator]] · [[Mold block designer]] · [[Quick tools]]
+
 ## Notes

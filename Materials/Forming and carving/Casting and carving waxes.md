@@ -12,6 +12,8 @@ updated: 2027-01-01
 ---
 **Pick wax by job, not by color: brown microcrystalline for hand modeling and slush casting, hard carving wax for subtractive patterns, filled investment wax for lost-wax burnout.** See [[Clay and wax]] for the short introduction and [[Bronze]] for foundry patterns; the full burnout and pour sequence is in [[Lost-wax casting]].
 
+**Tools:** [[Enlarging calculator]] · [[Mold block designer]] · [[Landed cost calculator]] · [[Quick tools]]
+
 **Related:** [[Clay and wax]] · [[Molds and releases]] · [[Silicone]] · [[Hand tools for sculptors]] · [[Safety]]
 
 ![[Carving wax sheets.jpg|420]]

@@ -14,6 +14,8 @@ tags:
 ![[Molten bronze pour.jpg|420]]
 *Pouring molten bronze into investment molds. *Photo: [Takkk](https://commons.wikimedia.org/wiki/File%3ABorn_bronze_-_Bronze_casts.jpg), CC BY-SA 3.0.**
 
+**Tools:** [[Mold block designer]] · [[Landed cost calculator]] · [[Quick tools]]
+
 **Related:** [[High temperature casting]] · [[Lost-wax casting]] · [[Cold-cast bronze]] · [[Brass]] · [[Copper]] · [[Finishes]] · [[Metalworking]] · [[Safety]]
 
 ## Alloys

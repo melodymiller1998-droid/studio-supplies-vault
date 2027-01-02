@@ -17,4 +17,6 @@ tags:
 ## Buying
 ![[Prices.base#Additives]]
 
+**Tools:** [[Plaster batch calculator]] · [[Silicone calculator]] · [[Quick tools]]
+
 ## Notes

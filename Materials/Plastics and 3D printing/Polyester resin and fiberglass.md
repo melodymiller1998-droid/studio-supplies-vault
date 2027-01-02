@@ -26,6 +26,8 @@ Dissolves polystyrene foam. Epoxy is the safer, costlier choice. See [[Polymers 
 
 Totals include tax and shipping. Set **Status** to Buy or Bought as you go. Tick-off list: [[Plastics and 3D printing list]]. How totals work: [[Prices and shipping]].
 
+**Tools:** [[Resin calculator]] · [[Landed cost calculator]] · [[Quick tools]]
+
 ## Sources
 ✓ = the quoted text was found on the page. Unchecked = a lead not yet reread. Amounts and safety notes are general practice, **not tested here**.
 

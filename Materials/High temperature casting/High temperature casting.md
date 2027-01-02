@@ -12,6 +12,8 @@ tags:
 ---
 **Start with [[Cold-cast bronze]] or a foundry pour.** Real molten metal belongs in a foundry, hot shop or supervised class. Shared rule for this category: **water and molten material explode.** Dry every mold, tool, crucible and ingot, and never pour over damp concrete. Read [[Safety]] before hot work.
 
+**Tools:** [[Mold block designer]] · [[Silicone calculator]] · [[Landed cost calculator]] · [[Quick tools]]
+
 **Related:** [[Metalworking]] · [[Molds and releases]] · [[Silicone]] · [[Glass]] · [[Sulfur concrete]] · [[Finishes]] · [[Safety]] · [[Materials A to Z]]
 
 ## What counts as high-temperature casting

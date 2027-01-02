@@ -7,6 +7,7 @@ tags:
   - material
 ---
 > [!todo] New category: information needed
+Shells and keys: [[Mother molds and shells]] · [[Molds and releases]] · [[Silicone]] · [[Alginate and lifecasting]] · [[Mold release agents]] · [[Reactive molds]].
 
 ## How it works
 
@@ -16,5 +17,7 @@ tags:
 
 ## Buying
 ![[Prices.base#Molds]]
+
+**Tools:** [[Silicone calculator]] · [[Mold block designer]] · [[Block vs brush-on calculator]] · [[Quick tools]]
 
 ## Notes

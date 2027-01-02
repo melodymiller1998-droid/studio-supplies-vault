@@ -35,4 +35,6 @@ Keep fingers behind the staple gun. Wet-sand grounds.
 
 *Written from general practice, without a page checked for it. Confirm with the maker's data sheet before relying on a number.*
 
+**Tools:** [[Unit converter]] · [[Landed cost calculator]] · [[Quick tools]]
+
 ## Notes

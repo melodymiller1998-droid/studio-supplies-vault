@@ -91,7 +91,7 @@ For **slip-casting or press-molding clay**, use pottery plaster, not Denscal: it
 **Quicker:** pour one solid block, then cut a zigzag line partway with a scalpel and pop the piece out.
 
 ## Brush-on mold with a shell
-The rubber steps are in [[Silicone]]. Then make the shell:
+The rubber steps are in [[Silicone]]; shell materials, keys and multi-part shells are in [[Mother molds and shells]]. Then make the shell:
 1. Build a clay wall along the center line, with keys.
 2. Lay up plaster and burlap, or your sticky mesh, to 1/2 in or more with a thick rim.
 3. When it's hard, remove the wall. Release the plaster edge with petroleum jelly.
@@ -180,6 +180,8 @@ Start with petroleum jelly and a bag of water clay: enough for waste molds. Sili
 
 Totals include tax and shipping. Set **Status** to Buy or Bought as you go. Tick-off list: [[Molds and releases list]]. How totals work: [[Prices and shipping]].
 
-**Related:** [[Silicone]] · [[Clay and wax]] · [[Gypsum]] · [[Reinforcement]] · [[Polymers and resins]] · [[Safety]]
+**Tools:** [[Silicone calculator]] · [[Mold block designer]] · [[Block vs brush-on calculator]] · [[Quick tools]]
+
+**Related:** [[Silicone]] · [[Clay and wax]] · [[Gypsum]] · [[Reinforcement]] · [[Polymers and resins]] · [[Safety]] · [[Mother molds and shells]]
 
 ## Notes

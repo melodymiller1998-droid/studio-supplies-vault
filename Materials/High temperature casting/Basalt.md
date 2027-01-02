@@ -13,6 +13,8 @@ tags:
 ---
 **Carve basalt; do not infer a home melt-cast procedure.** Cast basalt is an industrial product made in high-temperature shaft furnaces with controlled cooling. Published melting and cooling ranges exist, but no tested studio kiln process, mold system or recipe is established here. For sculpture, start with [[Stone]] (soft stone first) and wet carving methods.
 
+**Tools:** [[Mold block designer]] · [[Landed cost calculator]] · [[Quick tools]]
+
 **Related:** [[High temperature casting]] · [[Stone]] · [[Glass]] · [[Grinders and abrasives]] · [[Power tools and studio equipment]] · [[Safety]]
 
 ## What it is

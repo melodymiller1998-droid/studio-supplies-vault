@@ -10,6 +10,8 @@ updated: 2027-01-02
 ---
 **Buy three gouges or chisels, a V-tool, a rasp, two rifflers and a wooden mallet; add stone points only when you work stone.** `(inf)` A shallow, medium and deep gouge covers most blocking out, while rifflers reach folds and hollows that flat rasps cannot ([Wikipedia: Wood carving](https://en.wikipedia.org/wiki/Wood_carving), f, read 2027-01-02). Sharpening belongs in [[Sharpening and maintenance]]; clay and wax blades belong in [[Clay and wax modeling tools]].
 
+**Tools:** [[Landed cost calculator]] · [[Unit converter]] · [[Quick tools]]
+
 **Related:** [[Hand tools for sculptors]] · [[Sharpening and maintenance]] · [[Clay and wax modeling tools]] · [[Wood]] · [[Stone]] · [[Foam]] · [[Safety]]
 
 ![[Riffler files.jpg|460]]

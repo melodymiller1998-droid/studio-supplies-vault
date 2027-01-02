@@ -107,6 +107,8 @@ Historic 18th–19th century panels used linseed oil, varnish and low heat to ma
 
 Prices tracked on [[Master sheet]].
 
+**Tools:** [[Landed cost calculator]] · [[Unit converter]] · [[Quick tools]]
+
 **Related:** [[Paper clay and paper mache]] · [[Clay and wax]] · [[Steel and armatures]] · [[Gesso and grounds]] · [[Paint]] · [[Safety]]
 
 ![[Prices.base#Forming and carving]]

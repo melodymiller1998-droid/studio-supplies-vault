@@ -19,4 +19,6 @@ tags:
 ## Buying
 ![[Prices.base#Binders]]
 
+**Tools:** [[Plaster batch calculator]] · [[GFRC batch calculator]] · [[Landed cost calculator]] · [[Quick tools]]
+
 ## Notes

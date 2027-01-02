@@ -45,6 +45,8 @@ Mainly acid-exposure industrial floors, chemical-resistant pipes and tanks, and 
 
 Totals include tax and shipping. Set **Status** to Buy or Bought as you go. Tick-off list: [[Cement and GFRC list]]. How totals work: [[Prices and shipping]].
 
+**Tools:** [[Unit converter]] · [[Landed cost calculator]] · [[Quick tools]]
+
 ## Sources
 ✓ = page loaded and read (f, 2027-01-01); (s) = snippet or abstract only. Mixing amounts from the literature are **not tested here**.
 

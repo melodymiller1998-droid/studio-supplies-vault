@@ -48,6 +48,8 @@ Prime canvas, linen, panels, heavy paper and plaster or sculpture before [[Paint
 
 Totals include tax and shipping. Set **Status** to Buy or Bought as you go. Tick-off list: [[Surface list]]. How totals work: [[Prices and shipping]].
 
+**Tools:** [[Acrylic calculator]] · [[Landed cost calculator]] · [[Quick tools]]
+
 ## Sources
 ✓ = read (f, 2027-01-01); (s) = snippet. Unlinked notes are general practice, **not tested here**.
 

@@ -12,6 +12,8 @@ tags:
 ---
 **Use cold-cast bronze for a realistic bronze look without a foundry.** Fine bronze powder suspended in resin takes a real [[Finishes|patina]] and costs a fraction of a poured [[Bronze]] sculpture. It is surface coating, not solid metal: it will never take a hot foundry pour or bear structural load.
 
+**Tools:** [[Resin calculator]] · [[Pigment test calculator]] · [[Landed cost calculator]] · [[Quick tools]]
+
 **Related:** [[High temperature casting]] · [[Bronze]] · [[Polymers and resins]] · [[Pigments]] · [[Silicone]] · [[Finishes]] · [[Safety]]
 
 ## What it is

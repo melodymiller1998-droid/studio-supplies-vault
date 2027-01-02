@@ -75,4 +75,6 @@ Totals include tax and shipping. Set **Status** to Buy or Bought as you go. Tick
 
 **Safety:** P100 for sanding. Uncoated foam burns fast, so keep [[Grinders and abrasives|sparks]] away.
 
+**Tools:** [[Enlarging calculator]] · [[Mold block designer]] · [[Landed cost calculator]] · [[Quick tools]]
+
 ## Notes

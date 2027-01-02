@@ -10,6 +10,8 @@ updated: 2027-01-02
 ---
 **Use a toughened two-part epoxy such as WEST SYSTEM G/flex 650 for permanent waterproof bonds between [[Wood]], metal, [[Glass]], masonry, fiberglass and many plastics, including damp wood.** For moving or gap-filling outdoor joints, use a moisture-curing polyurethane such as 3M 5200 instead, accepting lower strength and a multi-day cure.
 
+**Tools:** [[Resin calculator]] · [[Landed cost calculator]] · [[Quick tools]]
+
 **Related:** [[Adhesives and glues]] · [[Polymers and resins]] · [[Putties and fillers]] · [[How resins cure]] · [[Plastics and 3D printing]] · [[Metalworking]] · [[High temperature casting]] · [[Finishes]] · [[Safety]]
 
 ![[Epoxy putty.jpg|300]]

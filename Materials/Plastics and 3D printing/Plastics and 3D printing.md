@@ -47,6 +47,8 @@ Listed prices read 2027-01-01 on [Prusament](https://prusament.com/) (f): PLA Hi
 
 ![[Prices.base#Plastics and 3D printing]]
 
+**Tools:** [[Resin calculator]] · [[Enlarging calculator]] · [[Landed cost calculator]] · [[Quick tools]]
+
 ## Sources
 ✓ = page loaded and read (f, 2027-01-01); (s) = snippet or abstract only. Notes without a link are general practice, **not tested here**.
 

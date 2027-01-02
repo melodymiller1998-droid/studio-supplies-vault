@@ -25,6 +25,8 @@ Cheap bulk mixes for big, rough or lightweight work. By volume unless noted.
 
 Totals include tax and shipping. Set **Status** to Buy or Bought as you go. Tick-off list: [[Cement and GFRC list]]. How totals work: [[Prices and shipping]].
 
+**Tools:** [[GFRC batch calculator]] · [[Unit converter]] · [[Landed cost calculator]] · [[Quick tools]]
+
 ## Sources
 ✓ = the quoted text was found on the page. Unchecked = a lead not yet reread. Amounts and safety notes are general practice, **not tested here**.
 

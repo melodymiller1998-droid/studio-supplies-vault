@@ -69,3 +69,5 @@ All from Wikimedia Commons, resized. Keep the credit if you share a note.
 | [[Riffler files.jpg]] | Glenn McKechnie | CC BY-SA 3.0 | [page](https://commons.wikimedia.org/wiki/File%3ARifflerFiles.jpg) |
 | [[Wax carving tools.jpg]] | Mauro Cateb | CC BY-SA 3.0 | [page](https://commons.wikimedia.org/wiki/File%3ATools_for_wax_carving.JPG) |
 | [[Sharpening stone.jpg]] | bjornfalkevik | CC BY-SA 4.0 | [page](https://commons.wikimedia.org/wiki/File%3AKnife_sharpening_stone.jpg) |
+| [[Plaster bandage face shell.jpg]] | Mattia Luigi Nappi | CC BY-SA 4.0 | [page](https://commons.wikimedia.org/wiki/File%3AFace_casting.jpg) |
+| [[Rotary vane vacuum pump.jpg]] | Gwhite4444 | CC BY-SA 4.0 | [page](https://commons.wikimedia.org/wiki/File%3AFruitland_RCF500_Rotary_Vane_Vacuum_Pump.jpg) |

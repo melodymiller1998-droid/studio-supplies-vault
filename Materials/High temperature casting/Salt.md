@@ -13,6 +13,8 @@ tags:
 ---
 **Experimental only.** Sodium chloride melts near 801 °C (1,474 °F), so molten salt can be poured into a mold and cooled into a crystalline solid, or used as a water-soluble core inside a metal cast. There is no tested studio procedure in this vault and no recommended recipe here. Treat this as hot-shop research, not a home project.
 
+**Tools:** [[Mold block designer]] · [[Landed cost calculator]] · [[Quick tools]]
+
 **Related:** [[High temperature casting]] · [[Salt dough and soda clay]] · [[Aluminum]] · [[Molds and releases]] · [[Reactive molds]] · [[Safety]]
 
 ## What it is

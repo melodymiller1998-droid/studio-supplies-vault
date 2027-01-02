@@ -13,6 +13,11 @@ cssclasses:
   - calc
 tags:
   - calculator
+name_2: "Blick Art Materials: Utrecht Kraft Chipboard, 30 x 40 x 0.04 in"
+price_2: 2.04
+ship_2: 0
+miles_2: 0
+qty_2: 1
 ---
 Up to four offers, with tax, shipping, driving and leftovers.
 

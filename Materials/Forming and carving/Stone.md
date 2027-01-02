@@ -74,4 +74,6 @@ Totals include tax and shipping. Set **Status** to Buy or Bought as you go. Tick
 ## More (added 2026-12-31)
 Tools: [[Hand tools for sculptors]] · [[Power tools and studio equipment]]
 
+**Tools:** [[Enlarging calculator]] · [[Unit converter]] · [[Quick tools]]
+
 ## Notes

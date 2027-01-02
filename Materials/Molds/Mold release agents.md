@@ -12,6 +12,8 @@ updated: 2027-01-01
 ---
 **Seal a porous model first, then release; never use Universal Mold Release or shellac when making a silicone mold.** For [[Silicone|silicone]] molds use SuperSeal on plaster, wood or stone followed by a light mist of Ease Release 200. For [[Molds and releases|urethane rubber molds]] use spray shellac or SuperSeal plus Universal Mold Release.
 
+**Tools:** [[Silicone calculator]] · [[Landed cost calculator]] · [[Quick tools]]
+
 **Related:** [[Molds and releases]] · [[Silicone]] · [[Gypsum]] · [[Cement and GFRC]] · [[Safety]]
 
 ![[Plaster mold parting.jpg|420]]

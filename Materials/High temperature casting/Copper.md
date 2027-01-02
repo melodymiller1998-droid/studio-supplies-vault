@@ -12,6 +12,8 @@ tags:
 ---
 **Work copper as sheet first; cast it through a foundry or class.** Pure copper melts at 1,084.62 °C (1,984.32 °F) and asks for more heat and tighter gas control than [[Bronze]] or [[Brass]]. For a red-gold cast sculpture, a copper alloy is usually the easier buy.
 
+**Tools:** [[Mold block designer]] · [[Landed cost calculator]] · [[Quick tools]]
+
 **Related:** [[High temperature casting]] · [[Bronze]] · [[Brass]] · [[Metalworking]] · [[Finishes]] · [[Safety]]
 
 ## What it is

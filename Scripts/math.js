@@ -281,7 +281,7 @@ function woodCost(o = {}, item = null) {
   const taxPercent = has(o.tax_percent) ? o.tax_percent : TAX * 100;
   const cost = landedCost({ price: material, shipping, qty }, taxPercent);
   return {
-    mode, unit, round, wastePercent: waste, netBf, netLf, grossBf, grossLf,
+    mode, unit, round, wastePercent: waste, taxPercent: cost.taxRate, netBf, netLf, grossBf, grossLf,
     billable, packs, size, short: pr ? pr.short : 0, extra: pr ? pr.extra : 0,
     boards: mode === "piece" || mode === "pack" ? (pieceBf > 0 ? billable / pieceBf : 0) : qty,
     material, shipping: cost.shipping, tax: cost.tax, landed: cost.total,

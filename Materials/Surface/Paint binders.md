@@ -30,4 +30,6 @@ Paint is pigment plus a binder (the glue), plus water or solvent, plus small amo
 
 Totals include tax and shipping. Set **Status** to Buy or Bought as you go. Tick-off list: [[Paint list]]. How totals work: [[Prices and shipping]].
 
+**Tools:** [[Pigment test calculator]] · [[Landed cost calculator]] · [[Quick tools]]
+
 ## Notes

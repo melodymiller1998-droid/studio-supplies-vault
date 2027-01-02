@@ -106,6 +106,9 @@ Earth Pigments' smallest jars are 70-100 g on the pages I opened. The full color
 Totals include tax and shipping. Set **Status** to Buy or Bought as you go. Tick-off list: [[Pigments list]]. How totals work: [[Prices and shipping]].
 
 **Safety:** P100 while weighing. Titanium dioxide dust is a suspected cancer risk when inhaled.
+
+**Tools:** [[Pigment test calculator]] · [[Landed cost calculator]] · [[Quick tools]]
+
 **Related:** [[Gypsum]] · [[Cement and GFRC]] · [[Scagliola]] · [[Finishes]]
 
 ## Notes

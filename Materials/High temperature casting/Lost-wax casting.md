@@ -11,6 +11,8 @@ tags:
 ---
 **Send the wax or the mold to a foundry.** Lost-wax (investment) casting turns a disposable wax pattern into a one-piece metal sculpture with fine detail. Burnout and pouring are **not for a home studio**: shells run 1,300–1,750 °F and the bronze pour near 2,000 °F ([Bronze Services of Loveland](https://www.bronzeservicesofloveland.com/foundry-process.html), f, 2027-01-01).
 
+**Tools:** [[Mold block designer]] · [[Silicone calculator]] · [[Landed cost calculator]] · [[Quick tools]]
+
 **Related:** [[High temperature casting]] · [[Bronze]] · [[Casting and carving waxes]] · [[Silicone]] · [[Molds and releases]] · [[Metalworking]] · [[Safety]]
 
 ## What it is

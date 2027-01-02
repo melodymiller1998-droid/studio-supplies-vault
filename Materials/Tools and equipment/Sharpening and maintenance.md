@@ -10,6 +10,8 @@ updated: 2027-01-02
 ---
 **Set a bevel on a 150/400 combination oil stone, refine on the fine side, then remove the wire burr on a charged leather strop; use a slip stone or shaped strop for the inside of gouges and V-tools.** `(f, [Knife Merchant](https://knifemerchant.com/norton-ib6-combination-oil-stone.html), [Woodcraft](https://www.woodcraft.com/products/flexcut-slipstrop-sharpening-kit), read 2027-01-02; inf for the full sequence)` Sharpen before a tool is dull: a sharp edge needs less force and slips less.
 
+**Tools:** [[Unit converter]] · [[Landed cost calculator]] · [[Quick tools]]
+
 **Related:** [[Hand tools for sculptors]] · [[Carving and riffling tools]] · [[Clay and wax modeling tools]] · [[Power tools and studio equipment]] · [[Safety]]
 
 ![[Sharpening stone.jpg|420]]

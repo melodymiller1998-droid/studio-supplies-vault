@@ -12,6 +12,8 @@ tags:
 ---
 **Use a foundry or supervised hot shop, and treat moisture as an explosion hazard.** Aluminum melts at 660.32 °C (1,220.58 °F), much lower than [[Bronze]], which makes it attractive for light, large casts. Water on molten aluminum or in a damp charge can kill; there is no improvised home pour.
 
+**Tools:** [[Mold block designer]] · [[Landed cost calculator]] · [[Quick tools]]
+
 **Related:** [[High temperature casting]] · [[Bronze]] · [[Steel and armatures]] · [[Metalworking]] · [[Sand and aggregates]] · [[Safety]]
 
 ## What it is

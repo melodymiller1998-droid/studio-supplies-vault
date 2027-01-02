@@ -11,6 +11,8 @@ updated: 2027-01-01
 ---
 **For a one-off mold of a hand or face, use a skin-safe, silica-free alginate and cast it within a few hours.** It is cheap and captures fine detail, but it shrinks as it dries and makes only one or two casts. Ordinary [[Silicone|mold silicone]] is not for skin; for a reusable skin-contact mold use a certified skin-safe platinum silicone such as Body Double (f).
 
+**Tools:** [[Mold block designer]] · [[Plaster batch calculator]] · [[Quick tools]]
+
 **Related:** [[Molds and releases]] · [[Silicone]] · [[Gypsum]] · [[Safety]]
 
 ![[Alginate dental impression.jpg|420]]

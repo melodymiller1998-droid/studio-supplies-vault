@@ -99,6 +99,9 @@ Free coffee sacks from a local roaster beat every price here.
 Totals include tax and shipping. Set **Status** to Buy or Bought as you go. Tick-off list: [[Reinforcement list]]. How totals work: [[Prices and shipping]].
 
 **Safety:** long sleeves, gloves, goggles, and a P100 when cutting.
+
+**Tools:** [[Will it stand]] · [[Landed cost calculator]] · [[Unit converter]] · [[Quick tools]]
+
 **Related:** [[Gypsum]] · [[Cement and GFRC]] · [[Steel and armatures]]
 
 ## Notes

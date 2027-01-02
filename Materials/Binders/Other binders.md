@@ -76,4 +76,6 @@ Totals include tax and shipping. Set **Status** to Buy or Bought as you go. Tick
 ## More (added 2026-12-31)
 Own pages: [[Sorel cement]] · [[Reactive limestone and carbonate binders]] · [[Magnesium phosphate cement]] · [[Calcium sulfoaluminate cement]] · [[Sulfur concrete]] · [[Earth, tabby and light cement mixes]]
 
+**Tools:** [[GFRC batch calculator]] · [[Unit converter]] · [[Landed cost calculator]] · [[Quick tools]]
+
 ## Notes

@@ -10,6 +10,8 @@ updated: 2027-01-02
 ---
 **Use Titebond III PVA wood glue for [[Wood]] joints you can clamp, and medium cyanoacrylate (CA) for small, tight repairs that need a 5–10 second set.** PVA is cheap, water-cleanup and waterproof to ANSI/HPVA Type I, but softens at 150 °F (66 °C); CA is brittle and hates gaps and moisture. For wet or structural work, step up to [[Epoxy and structural adhesives]].
 
+**Tools:** [[Unit converter]] · [[Landed cost calculator]] · [[Quick tools]]
+
 **Related:** [[Adhesives and glues]] · [[Epoxy and structural adhesives]] · [[Wood]] · [[Foam]] · [[Paint binders]] · [[Gesso and grounds]] · [[Finishes]] · [[Safety]]
 
 ![[Cyanoacrylate bottle.jpg|260]]

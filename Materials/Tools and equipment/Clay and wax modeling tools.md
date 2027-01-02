@@ -10,6 +10,8 @@ updated: 2027-01-02
 ---
 **Start with two double-ended wooden modeling tools, one 1 3/4 in loop tool, a flexible rib and a cut-off wire; add metal spatulas and a wax-carving set for hard wax and fine detail.** `(inf)` Blades and loops cut and remove soft material, while ribs and spatulas compress and smooth it. This family works on [[Clay and wax]] and [[Casting and carving waxes]]; cutting tools for wood, stone and plaster are in [[Carving and riffling tools]].
 
+**Tools:** [[Landed cost calculator]] · [[Unit converter]] · [[Quick tools]]
+
 **Related:** [[Hand tools for sculptors]] · [[Carving and riffling tools]] · [[Sharpening and maintenance]] · [[Clay and wax]] · [[Casting and carving waxes]] · [[Molds and releases]] · [[Safety]]
 
 ![[Wax carving tools.jpg|420]]

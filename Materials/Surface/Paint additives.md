@@ -30,6 +30,8 @@ Start with the paint maker's own additive and its stated limit. Too much of any 
 
 Totals include tax and shipping. Set **Status** to Buy or Bought as you go. Tick-off list: [[Paint list]]. How totals work: [[Prices and shipping]].
 
+**Tools:** [[Pigment test calculator]] · [[Unit converter]] · [[Quick tools]]
+
 ## Sources
 ✓ = the quoted text was found on the page. Unchecked = a lead not yet reread. Amounts and safety notes are general practice, **not tested here**.
 

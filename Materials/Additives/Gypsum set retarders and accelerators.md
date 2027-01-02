@@ -11,6 +11,8 @@ updated: 2027-01-01
 ---
 **Choose a plaster with the set time you want before dosing it with additives.** USG's own guidance: its graders make many setting times, so picking the right product beats adding accelerators or retarders on site; if you do dose, weigh carefully and expect some loss of strength ([USG Plaster Mixing Procedures IG503](https://usg.com/content/dam/USG_Marketing_Communications/united_states/product_promotional_materials/finished_assets/plaster-mixing-procedures-application-en-IG503.pdf), f, 2027-01-01).
 
+**Tools:** [[Plaster batch calculator]] · [[Studio timer]] · [[Quick tools]]
+
 **Related:** [[Gypsum]] · [[How plaster sets]] · [[Plasticizers]] · [[Safety]]
 
 ![[Citric acid crystals.jpg|420]]

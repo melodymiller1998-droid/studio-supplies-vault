@@ -12,6 +12,8 @@ tags:
 ---
 **Lead-free tin pewter is the most accessible real casting metal here, but it is still molten metal.** Small figurines and prototypes pour near 466–590 °F depending on alloy. Dry every mold, wear heat PPE, ventilate, and never melt old pewter of unknown composition.
 
+**Tools:** [[Mold block designer]] · [[Landed cost calculator]] · [[Quick tools]]
+
 **Related:** [[High temperature casting]] · [[Bismuth]] · [[Zinc]] · [[Bronze]] · [[Metalworking]] · [[Safety]]
 
 ## What it is

@@ -77,4 +77,6 @@ The list has the individual colors of one good-value line each for acrylic, oil,
 ## More (added 2026-12-31)
 Make your own: [[Paint binders]] · [[Paint additives]] · [[Gesso and grounds]] · [[Canvas and supports]]
 
+**Tools:** [[Pigment test calculator]] · [[Landed cost calculator]] · [[Quick tools]]
+
 ## Notes

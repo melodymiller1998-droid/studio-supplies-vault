@@ -12,6 +12,8 @@ tags:
 ---
 **Bismuth is the lowest-melt casting metal here, but it is brittle.** Pure bismuth melts near 271.5 °C (520.7 °F) and expands as it freezes, which makes crisp small casts and hopper crystals. It belongs in [[High temperature casting]] because it is still a molten pour with dry-mold, burn, fume and alloy-identity controls, not a room-temperature resin or plaster.
 
+**Tools:** [[Mold block designer]] · [[Landed cost calculator]] · [[Quick tools]]
+
 **Related:** [[High temperature casting]] · [[Pewter and tin alloys]] · [[Zinc]] · [[Bronze]] · [[Metalworking]] · [[Safety]]
 
 ## What it is

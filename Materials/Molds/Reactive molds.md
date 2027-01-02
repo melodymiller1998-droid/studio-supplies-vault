@@ -101,4 +101,6 @@ Log each try in [[Test log]].
 
 Totals include tax and shipping. Set **Status** to Buy or Bought as you go. How totals work: [[Prices and shipping]].
 
+**Tools:** [[Mold block designer]] · [[Block vs brush-on calculator]] · [[Landed cost calculator]] · [[Quick tools]]
+
 ## Notes

@@ -78,6 +78,7 @@ Local makers: [[Materials produced in Colorado]] · [[Colorado materials.base|Co
 | Plaster molds, releases | [[Molds and releases]] |
 | Mold release agents and sealers | [[Mold release agents]] |
 | Reactive and dissolvable molds | [[Reactive molds]] |
+| Mother molds and support shells | [[Mother molds and shells]] |
 
 ## Plastics
 
@@ -129,6 +130,7 @@ Local makers: [[Materials produced in Colorado]] · [[Colorado materials.base|Co
 | Sharpening stones, slips, strops | [[Sharpening and maintenance]] |
 | Brushes | [[Brushes]] |
 | Power tools, vacuum, pressure, kiln | [[Power tools and studio equipment]] |
+| Vacuum degassing and pressure casting | [[Vacuum and pressure casting]] |
 | Grinders, abrasives | [[Grinders and abrasives]] |
 | Metalworking, welding | [[Metalworking]] |
 | Safety | [[Safety]] |

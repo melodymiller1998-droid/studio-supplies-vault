@@ -17,6 +17,7 @@ cssclasses:
   - calc
 tags:
   - calculator
+shipping_override: ""
 ---
 Board feet, volume conversions, waste, pack rounding and landed cost for Home Depot framing stock and Woodworkers Source hardwood.
 

@@ -10,6 +10,8 @@ updated: 2027-01-02
 ---
 **Use a PVA wood glue such as Titebond III for dry-to-damp [[Wood]] joints, and a toughened two-part epoxy such as WEST SYSTEM G/flex 650 for dissimilar materials, wet surfaces or outdoor loads.** PVA is cheap and strong on wood but softens in heat; epoxy costs more and needs exact measuring. Neither replaces a welded or foundry joint on hot metal.
 
+**Tools:** [[Resin calculator]] · [[Landed cost calculator]] · [[Quick tools]]
+
 **Related:** [[Binders]] · [[Polymers and resins]] · [[Paint binders]] · [[Putties and fillers]] · [[Wood]] · [[Finishes]] · [[Plastics and 3D printing]] · [[Glass]] · [[High temperature casting]] · [[Safety]]
 
 ![[Wood glue bottle.jpg|300]]

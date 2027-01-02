@@ -105,6 +105,8 @@ Patina and sealer choices belong in [[Finishes]]; release agents for brush-on mo
 - **Individual products and sets** go through tools/studio into the catalog with snapshots, so prices stay maintainable. See [[Prices and shipping]] for landed totals and [[Suppliers around Denver]] for pickup options.
 - **Safety:** mineral spirits and solvent cleaners need ventilation and nitrile gloves; dry oily rags flat outside or in a sealed metal can. Wear goggles and gloves with acid and wire brushes, and keep studio brushes out of kitchens and off food. See [[Safety]].
 
+**Tools:** [[Landed cost calculator]] · [[Unit converter]] · [[Quick tools]]
+
 **Related:** [[Tools and equipment]] · [[Hand tools for sculptors]] · [[Power tools and studio equipment]] · [[Paint]] · [[Finishes]] · [[Gesso and grounds]] · [[Silicone]]
 
 ## Sources

@@ -117,4 +117,6 @@ Source: [glass coloring](https://en.wikipedia.org/wiki/Glass_coloring_and_color_
 
 **More:** [[High temperature casting]] · [[Bronze]] · [[Molds and releases]] · [[Grinders and abrasives]] · [[Safety]]
 
+**Tools:** [[Linear shrinkage calculator]] · [[Unit converter]] · [[Quick tools]]
+
 ## Notes

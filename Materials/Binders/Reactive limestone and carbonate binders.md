@@ -32,6 +32,8 @@ Urease enzyme or bacteria break down urea in a calcium chloride solution, and ca
 
 Totals include tax and shipping. Set **Status** to Buy or Bought as you go. Tick-off list: [[Other binders list]]. How totals work: [[Prices and shipping]].
 
+**Tools:** [[Unit converter]] · [[Landed cost calculator]] · [[Quick tools]]
+
 ## Sources
 ✓ = the quoted text was found on the page. Unchecked = a lead not yet reread. Amounts and safety notes are general practice, **not tested here**.
 

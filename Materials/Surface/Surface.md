@@ -17,4 +17,6 @@ tags:
 ## Buying
 ![[Prices.base#Surface]]
 
+**Tools:** [[Pigment test calculator]] · [[Landed cost calculator]] · [[Quick tools]]
+
 ## Notes

@@ -12,6 +12,8 @@ tags:
 ---
 **Foundry or hot-shop only, and never melt unknown scrap.** Zinc melts at 419.53 °C (787.15 °F) but oxidizes readily to zinc oxide fume, which causes metal fume fever. Galvanized steel, die-cast junk and abandoned hardware are not casting stock. Zinc is mainly a die-casting and [[Brass]] alloy metal, not a first-choice studio sculpture metal.
 
+**Tools:** [[Mold block designer]] · [[Landed cost calculator]] · [[Quick tools]]
+
 **Related:** [[High temperature casting]] · [[Brass]] · [[Metalworking]] · [[Steel and armatures]] · [[Safety]]
 
 ## What it is

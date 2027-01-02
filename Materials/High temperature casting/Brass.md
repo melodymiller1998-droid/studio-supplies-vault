@@ -12,6 +12,8 @@ tags:
 ---
 **Buy brass stock and fabricate it first; send casting to a foundry.** Brass is a bright, workable copper-zinc alloy, but its alloy content is often unknown on secondhand or salvage stock. Never melt unknown brass: lead and zinc fume are the hazards. For a golden cast sculpture, compare [[Bronze]] before choosing brass.
 
+**Tools:** [[Mold block designer]] · [[Landed cost calculator]] · [[Quick tools]]
+
 **Related:** [[High temperature casting]] · [[Bronze]] · [[Copper]] · [[Zinc]] · [[Metalworking]] · [[Finishes]] · [[Safety]]
 
 ## What it is

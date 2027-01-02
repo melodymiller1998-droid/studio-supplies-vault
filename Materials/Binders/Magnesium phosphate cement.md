@@ -59,6 +59,8 @@ A 50 lb bag of SikaQuick Set-45 is $44.19 at [Chase Phipps](https://chasephipps.
 
 Totals include tax and shipping. Set **Status** to Buy or Bought as you go. Tick-off list: [[Cement and GFRC list]]. How totals work: [[Prices and shipping]].
 
+**Tools:** [[Unit converter]] · [[Landed cost calculator]] · [[Quick tools]]
+
 ## Sources
 ✓ = page loaded and read (f, 2027-01-01); (s) = snippet only. (inf) = inference or unsourced general practice, **not tested here**.
 

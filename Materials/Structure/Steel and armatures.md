@@ -117,6 +117,9 @@ Tick-off list: [[Steel and armatures list]]. How totals work: [[Prices and shipp
 Prices tracked on [[Master sheet]].
 
 **Safety:** never weld or torch galvanized, painted or unknown coated metal; zinc oxide fume causes metal fume fever. Grind zinc back 1-4 in around the joint first ([Wikipedia: Galvanization](https://en.wikipedia.org/wiki/Galvanization), [Wikipedia: Metal fume fever](https://en.wikipedia.org/wiki/Metal_fume_fever), f, 2027-01-01). Helmet, fire and ventilation rules: [[Metalworking#Welding safety]] and [[Safety]].
+
+**Tools:** [[Will it stand]] · [[Landed cost calculator]] · [[Unit converter]] · [[Quick tools]]
+
 **Related:** [[Metalworking]] · [[Grinders and abrasives]] · [[Suppliers around Denver]] · [[Grinders, abrasives and armature steel]]
 
 ![[Prices.base#Steel and armatures]]

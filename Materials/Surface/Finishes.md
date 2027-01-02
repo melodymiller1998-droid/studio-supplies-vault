@@ -107,6 +107,8 @@ Prices tracked on [[Master sheet]].
 **Safety:** oily rags can catch fire by themselves. Dry them flat outdoors or soak them in water. See [[Safety]].
 **Steel:** acid prep, gray or black coats and rust: [[Phosphate baths]].
 
+**Tools:** [[Drying tracker]] · [[Pigment test calculator]] · [[Landed cost calculator]] · [[Quick tools]]
+
 **Related:** [[Metalworking#Chemistry]] · [[Pigments]] · [[Grinders and abrasives]]
 
 ![[Prices.base#Finishes]]

@@ -74,10 +74,13 @@ Prices tracked on [[Master sheet]].
 
 Totals include tax and shipping. Set **Status** to Buy or Bought as you go. Tick-off list: [[Tools and equipment list]]. How totals work: [[Prices and shipping]].
 
+**Tools:** [[Landed cost calculator]] · [[Unit converter]] · [[Quick tools]]
+
 ## Sources
 Sources read 2027-01-01 (f) unless marked: [Miller fundamentals](https://www.millerwelds.com/en-us/resources/knowledge-hub/welding-basics/the-fundamentals-of-welding-process-equipment-and-applications), [Miller flux-core](https://www.millerwelds.com/en-us/resources/knowledge-hub/welding-basics/flux-cored-welding-the-basics-for-mild-steel), [Miller MIG](https://www.millerwelds.com/en-us/resources/knowledge-hub/mig-welding/how-to/mig-welding-tips-and-techniques-for-beginners), [Miller TIG basics](https://www.millerwelds.com/en-us/resources/knowledge-hub/tig-welding/how-to/guide-to-tig-welding-basics), [Miller duty cycle](https://www.millerwelds.com/en-us/resources/knowledge-hub/welding-basics/duty-cycle-what-it-is-and-why-its-important), [OSHA welding fact sheet](https://www.osha.gov/sites/default/files/publications/OSHA_FS-3647_Welding.pdf), [OSHA Woodworking eTool](https://www.osha.gov/etools/woodworking). `(f)`
 - Noise chart: [HSE WIS13(rev2) Table 1](https://www.hse.gov.uk/pubns/wis13.pdf), read 2027-01-02. `(f)`
 - Price points: vault catalog pages checked 2026-12-27 to 2027-01-01 `(f)`; photo credit in [[Photo credits]]. `(f)`
 - Unchecked lead: [Vacuum or pressure pot](https://resin-pro.co.uk/faq/vacuum-or-pressure-pot) `(s)`.
+- Full comparison, equipment ratings, dated prices and safety: [[Vacuum and pressure casting]]. `(f)`
 
 ## Notes
